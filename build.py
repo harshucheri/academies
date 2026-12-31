@@ -990,6 +990,13 @@ ADDNOTE = {
 # listing, with no fee or course length for the commercial strip to take out.
 NOTE_RAW = {
     'future-aviation-institute--dwarka-sector-18': "Maps has no listing for this school at this address, so the button searches its name. The Maps page at this address belongs to Bright Future Aviation Institute Pvt. Ltd., a different school registered in 2024, and all twelve pictures on it are Bright Future's, so the row has no photos.",
+    'lakme-academy-powered-by-aptech--karol-bagh': "The gallery is nail-art close-ups, model portraits and admission graphics, and one of the images is the Janakpuri branch's student-congratulation poster. There is no photograph of the Karol Bagh premises.",
+    'lakme-academy-powered-by-aptech--saket': "The gallery is nail art, bridal portraits and face and body art. No room, no building, no branch signage.",
+    'lakme-academy-powered-by-aptech--dwarka-sector-12': "The gallery is model portraits, nail art, an Instagram story graphic and a Lakme Academy Dwarka logo card. No photograph of the premises.",
+    'lakme-academy-powered-by-aptech--new-krishna-park': "The gallery is make-up close-ups, bridal portraits, a student grid graphic and two Janakpuri-branch internship posters, plus the Janakpuri logo card. Nothing of the New Krishna Park premises.",
+    'lakme-academy-powered-by-aptech--satya-niketan': "The gallery is bridal and body-art portraits, nail art, an admission graphic and a Lakme Academy South Campus logo card. No room or building.",
+    'wigp-model-training--karol-bagh': "The gallery is pageant stages, a runway, a workshop audience and WIGP promo cards. No photograph of the premises.",
+    'ihbas-college-of-nursing--dilshad-garden': "The Maps page returns two images and only one of them opens, a tree-lined road. Nothing of the college.",
 }
 
 MAPS_FIX = {
@@ -1022,7 +1029,6 @@ PHOTO_NOTE = {
 PHOTO_NOTE_LANE = {
     'baba-haridass-college-of-nursing--jharoda-kalan': "Photos left out on purpose: the gallery that comes back for this campus is lawns, geese and a gate, with no building or sign that ties it to the college, so none are used here.",
     'jdvc-janki-devi-vocational-centre--karol-bagh': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
-    'wigp-model-training--karol-bagh': "The gallery is pageant stages, a runway, a workshop audience and WIGP promo cards. No photograph of the premises.",
     'g-g-modeling-academy-gng-models--delhi-city': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
     'gleamdiva-academy--dwarka-sector-7': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
     'fima-frankfinn-institute-of-modelling-and-acting-janakpuri--janakpuri': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
@@ -1044,11 +1050,6 @@ PHOTO_NOTE_LANE = {
     'aptech-aviation-academy--preet-vihar': "Photos left out on purpose: the Maps listing has no gallery, so there is no picture of this address to use.",
     'indian-hotel-academy-iha--vasant-kunj': "Photos left out on purpose: the gallery is award ceremonies and event photographs, a car advertisement and the logo, with no frame of the venue, so none are used here.",
     'lakme-academy-powered-by-aptech--lajpat-nagar': "Photos left out on purpose: the gallery is Instagram reel frames and advertisement creatives with the academy's handle and captions burnt into every frame, including the two that show the salon studio, so no frame is clean.",
-    'lakme-academy-powered-by-aptech--karol-bagh': "The gallery is nail-art close-ups, model portraits and admission graphics, and one of the images is the Janakpuri branch's student-congratulation poster. There is no photograph of the Karol Bagh premises.",
-    'lakme-academy-powered-by-aptech--dwarka-sector-12': "The gallery is model portraits, nail art, an Instagram story graphic and a Lakme Academy Dwarka logo card. No photograph of the premises.",
-    'lakme-academy-powered-by-aptech--saket': "The gallery is nail art, bridal portraits and face and body art. No room, no building, no branch signage.",
-    'lakme-academy-powered-by-aptech--new-krishna-park': "The gallery is make-up close-ups, bridal portraits, a student grid graphic and two Janakpuri-branch internship posters, plus the Janakpuri logo card. Nothing of the New Krishna Park premises.",
-    'lakme-academy-powered-by-aptech--satya-niketan': "The gallery is bridal and body-art portraits, nail art, an admission graphic and a Lakme Academy South Campus logo card. No room or building.",
     'orane-international--vikaspuri': "Photos left out on purpose: the gallery is pageant and graduation event photographs plus nail art, with no frame of the venue, so none are used here.",
     'international-beauty-academy--pandav-nagar': "Photos left out on purpose: the only image is a bridal model portrait, not this academy, so none is used here.",
     'jawed-habib-academy--prashant-vihar': "Photos left out on purpose: the gallery shows other businesses, the Affinity Luxe Salon and The Nail Studio shopfronts, and make-up portraits, nothing carrying this academy's signage, so none are used here.",
@@ -1059,7 +1060,6 @@ PHOTO_NOTE_LANE = {
     'alaska-aviation-academy--dwarka-sector-7': "Photos left out on purpose: the gallery holds two placeholder tiles and no photographs, so none are used here.",
     'international-cabin-crew-academy-itnl--dwarka-sector-8': "Photos left out on purpose: the single image is a logo card for Ellan Cabin Crew Academy, a different school, so none is used here.",
     'tnc-aviation--aerocity': "Photos left out on purpose: the gallery is placeholder letter tiles, stock portraits and students photographed by another school's aircraft, with no frame of this venue, so none are used here.",
-    'ihbas-college-of-nursing--dilshad-garden': "The Maps page returns two images and only one of them opens, a tree-lined road. Nothing of the college.",
     'smt-j-r-t-moolchand-college-of-nursing--lajpat-nagar': "Photos left out on purpose: no Maps listing resolves for this college, and the only name match was Rajkumari Amrit Kaur College of Nursing's page, a different college, so none are used here.",
 }
 for _k, _v in PHOTO_NOTE_LANE.items():
