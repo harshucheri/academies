@@ -47,6 +47,7 @@ AREAS = {
     "dwarka-sector-18": ("Dwarka Sector 18", 28.5660, 77.0560),
     "dwarka-sector-23": ("Dwarka Sector 23", 28.5450, 77.0350),
     "dwarka-sector-12": ("Dwarka Sector 12", 28.5920, 77.0400),
+    "dwarka-sector-6": ("Dwarka Sector 6", 28.5925, 77.0468),
     "dwarka-sector-1": ("Dwarka Sector 1", 28.5900, 77.0470),
     "vikaspuri": ("Vikaspuri", 28.6386, 77.0731),
     "najafgarh": ("Najafgarh", 28.6123, 76.9824),
@@ -1013,6 +1014,7 @@ MAPS_FIX = {
     'british-ihm--nirman-vihar': "https://www.google.com/maps/search/?api=1&query=British+IHM",
     # No place pin exists for this school; Maps only carries the newer school at the
     # same address, so the button searches the name we mean and nothing else.
+    'lakme-academy-powered-by-aptech--dwarka-sector-12': "https://www.google.com/maps/search/?api=1&query=Lakm%C3%A9%20Academy%20Dwarka%20Pankaj%20Plaza%20Sector%206",
     'future-aviation-institute--dwarka-sector-18': "https://www.google.com/maps/search/?api=1&query=Future+Aviation+Institute",
     # An exact place pin, where the search query would land somewhere else.
     'british-ihm--rohini': "https://www.google.com/maps/place/C-9%2F8,+Bhagwan+Mahavir+Marg,+Pocket+9,+Sector+8C,+Rohini,+Delhi,+110085/@28.704823,77.128458,17z/data=!3m1!4b1!4m6!3m5!1s0x390d03df0a170e21:0xb4187f89e2b3f7e5!8m2!3d28.704823!4d77.128458!16s%2Fg%2F11w8krwhfk",
@@ -1135,6 +1137,12 @@ SEATS = {
     'vmmc-and-safdarjung-hospital--ansari-nagar': 'B.Sc (Hons) Nursing 50',
 }
 AREA_FIX = {'airborne-airhostess-academy--central-delhi': 'raja-garden', 'hope-institute-of-hospitality-management--central-delhi': 'laxmi-nagar', 'ipsm-institute-of-hotel-management--central-delhi': 'dwarka-sector-7'}
+
+# An area correction that must not move the row's id: AREA_FIX rebuilds the slug from name+area,
+# which renames a live row, so this one sets the area and its label only.
+AREA_LABEL_FIX = {
+    'lakme-academy-powered-by-aptech--dwarka-sector-12': 'dwarka-sector-6',
+}
 NAME_FIX = {'delhi-govt-iti-mayur-vihar--mayur-vihar': 'Delhi Govt ITI, Khichripur (Mayur Vihar)'}
 # Display name only: the id stays as it is, because photos.json and every
 # correction table above are keyed on the id. A renamed slug would orphan the
@@ -2510,6 +2518,10 @@ def build():
             r["areaName"] = (AREAS.get(r["area"], (None,))[0] or AREA_NAMES.get(r["area"])
                              or r["area"].replace("-", " ").title())
             r["id"] = slugify(r["name"])[:60] + "--" + r["area"]
+        if r["id"] in AREA_LABEL_FIX:
+            r["area"] = AREA_LABEL_FIX[r["id"]]
+            r["areaName"] = (AREAS.get(r["area"], (None,))[0] or AREA_NAMES.get(r["area"])
+                             or r["area"].replace("-", " ").title())
         if r["id"] in NAME_FIX:
             r["name"] = NAME_FIX[r["id"]]
             r["id"] = slugify(r["name"])[:60] + "--" + r["area"]

@@ -936,71 +936,6 @@
      "count": 3
     },
     {
-     "slug": "dwarka-sector-12",
-     "name": "Dwarka Sector 12",
-     "institutes": [
-      {
-       "id": "lakme-academy-powered-by-aptech--dwarka-sector-12",
-       "name": "Lakme Academy powered by Aptech",
-       "addr": "Sector 12B, Dwarka",
-       "addrs": [
-        "Sector 12B, Dwarka"
-       ],
-       "seats": "",
-       "note": "",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Dwarka Sector 12",
-        "km": 0.1,
-        "basis": "area"
-       },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20Sector%2012B%2C%20Dwarka%2C%20Dwarka%20Sector%2012%2C%20Delhi",
-       "phone": "",
-       "addnote": "The gallery is model portraits, nail art, an Instagram story graphic and a Lakme Academy Dwarka logo card. No photograph of the premises.",
-       "photos": [],
-       "cats": [
-        {
-         "slug": "makeup-and-beauty",
-         "name": "Makeup"
-        }
-       ]
-      },
-      {
-       "id": "orane-international--dwarka-sector-12",
-       "name": "Orane International",
-       "addr": "Sector 12B, Dwarka",
-       "addrs": [
-        "Sector 12B, Dwarka"
-       ],
-       "seats": "",
-       "note": "",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Dwarka Sector 12",
-        "km": 0.1,
-        "basis": "area"
-       },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Sector%2012B%2C%20Dwarka%2C%20Dwarka%20Sector%2012%2C%20Delhi",
-       "phone": "",
-       "addnote": "",
-       "photos": [
-        "photos/orane-international--dwarka-sector-12-1.jpg",
-        "photos/orane-international--dwarka-sector-12-2.jpg",
-        "photos/orane-international--dwarka-sector-12-3.jpg"
-       ],
-       "cats": [
-        {
-         "slug": "makeup-and-beauty",
-         "name": "Makeup"
-        }
-       ]
-      }
-     ],
-     "count": 2
-    },
-    {
      "slug": "greater-kailash",
      "name": "Greater Kailash",
      "institutes": [
@@ -1426,6 +1361,78 @@
         "photos/dseu-sir-cv-raman-campus--dheerpur-1.jpg",
         "photos/dseu-sir-cv-raman-campus--dheerpur-2.jpg"
        ],
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka-sector-12",
+     "name": "Dwarka Sector 12",
+     "institutes": [
+      {
+       "id": "orane-international--dwarka-sector-12",
+       "name": "Orane International",
+       "addr": "Sector 12B, Dwarka",
+       "addrs": [
+        "Sector 12B, Dwarka"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": 0.1,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Sector%2012B%2C%20Dwarka%2C%20Dwarka%20Sector%2012%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [
+        "photos/orane-international--dwarka-sector-12-1.jpg",
+        "photos/orane-international--dwarka-sector-12-2.jpg",
+        "photos/orane-international--dwarka-sector-12-3.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka-sector-6",
+     "name": "Dwarka Sector 6",
+     "institutes": [
+      {
+       "id": "lakme-academy-powered-by-aptech--dwarka-sector-12",
+       "name": "Lakme Academy powered by Aptech",
+       "addr": "Sector 12B, Dwarka",
+       "addrs": [
+        "Sector 12B, Dwarka"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": 0.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Lakm%C3%A9%20Academy%20Dwarka%20Pankaj%20Plaza%20Sector%206",
+       "phone": "",
+       "addnote": "The gallery is model portraits, nail art, an Instagram story graphic and a Lakme Academy Dwarka logo card. No photograph of the premises.",
+       "photos": [],
        "cats": [
         {
          "slug": "makeup-and-beauty",
