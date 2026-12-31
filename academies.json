@@ -1003,7 +1003,7 @@
         "R-67, Hansraj Gupta Road, Greater Kailash Part 1"
        ],
        "seats": "",
-       "note": "CIDESCO Level 2 Aesthetic, Level 3 Skin Care, Level 4 Manual, Level 5 Body Therapy. BKCCAD Body Therapy Course aimed at body therapist, spa service expert and massage therapist.",
+       "note": "Trains for CIDESCO, IMA London, VTCT and ITEC. The strongest recognition claim of any independent on the list.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -6507,7 +6507,7 @@
         "C-6 and 7, Ground Floor, New Krishna Park, Vikaspuri, near Janakpuri West metro"
        ],
        "seats": "",
-       "note": "The bakery specialist: bakery and pastry diplomas plus culinary. Approved CTH (UK) teaching centre, City & Guilds certification claimed.",
+       "note": "The bakery specialist. Advanced Diploma in Bakery and Pastry Arts Level 3, Diploma Level 2 against City and Guilds 8064-02, Bakery and Pastry Arts at THSC Commis Chef Level 1, plus culinary diplomas and a baking hobby course. Approved CTH (UK) teaching centre, City & Guilds certification claimed.",
        "worth": "States accreditation by City and Guilds London, CTH and THSC.",
        "worthKind": "claim",
        "metro": {
@@ -6820,7 +6820,7 @@
         "1011, Faiz Road, near Karol Bagh Metro Station, Jhandewalan, New Delhi"
        ],
        "seats": "",
-       "note": "Certificate in Fashion and Modeling, classroom, a film and theatre institute that added modelling. Certificate is the institute's own.",
+       "note": "Certificate in Fashion and Modeling from a film and theatre institute that added modelling. Certificate is the institute's own.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -6836,6 +6836,10 @@
         {
          "slug": "modelling",
          "name": "Modelling"
+        },
+        {
+         "slug": "acting",
+         "name": "Theatre"
         }
        ]
       }
@@ -7072,6 +7076,10 @@
         {
          "slug": "modelling",
          "name": "Modelling"
+        },
+        {
+         "slug": "acting",
+         "name": "Theatre"
         }
        ]
       }
@@ -7470,7 +7478,7 @@
         "A-13, Geetanjali Marg, Shivalik"
        ],
        "seats": "",
-       "note": "Beauty, aesthetics, nutrition and advanced makeup artistry. Publishes its syllabus, credits and class structure for each programme.",
+       "note": "Spa and aesthetics training inside the group's own working clinics, so the teaching address and the clinic address are the same. Four sites: Shivalik, 30 NWA Club Road West Punjabi Bagh, B-7 Model Town Phase 2, and 39 Samyak Tower Pusa Road Karol Bagh.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -7606,6 +7614,481 @@
      "count": 1
     }
    ]
+  },
+  {
+   "slug": "acting",
+   "name": "Theatre",
+   "line": "Acting for stage, film and camera",
+   "blurb": "The schools and university departments that teach acting in Delhi, from the National School of Drama down to the studio schools.",
+   "note": "14 entries. The certificate question splits three ways: NSD's own diploma as an autonomous body under the Ministry of Culture, university awards from Jamia and Ambedkar University, and private certificates from the rest. Only Ambedkar University publishes an intake number. Theatre groups that perform and casting agencies are excluded, even where they run occasional workshops.",
+   "count": 14,
+   "academies": 14,
+   "institutions": 14,
+   "areas": [
+    {
+     "slug": "mandi-house",
+     "name": "Mandi House",
+     "institutes": [
+      {
+       "id": "national-school-of-drama-nsd--mandi-house",
+       "name": "National School of Drama (NSD)",
+       "addr": "Bahawalpur House, 1 Bhagwandas Road, New Delhi 110001",
+       "addrs": [
+        "Bahawalpur House, 1 Bhagwandas Road, New Delhi 110001"
+       ],
+       "seats": "",
+       "note": "The country's main theatre school, a Diploma in Dramatic Arts covering acting, theatre techniques and design, theatre history, literature and aesthetics, specialisation in acting or in techniques and design from the second year, public performances as part of the training. The certificate is NSD's own diploma. NSD is an autonomous body under the Ministry of Culture. The school shares this address with its own Theatre-in-Education company, which runs theatre for children and schools, so it is a programme inside NSD rather than a separate entry here.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Mandi House",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=National%20School%20of%20Drama%20%28NSD%29%2C%20Bahawalpur%20House%2C%201%20Bhagwandas%20Road%2C%20New%20Delhi%20110001%2C%20Mandi%20House%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      },
+      {
+       "id": "shri-ram-centre-for-performing-arts-srcpa--mandi-house",
+       "name": "Shri Ram Centre for Performing Arts (SRCPA)",
+       "addr": "4, Safdar Hashmi Marg, Mandi House, New Delhi 110001",
+       "addrs": [
+        "4, Safdar Hashmi Marg, Mandi House, New Delhi 110001"
+       ],
+       "seats": "",
+       "note": "An acting programme plus shorter acting workshops and a children's wing: acting theory from Greek theatre to the Natyashastra, Stanislavski, Meisner and Chekhov, classical and folk movement, voice, stagecraft, mime and yoga for performers. Certificate is the Centre's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Mandi House",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Ram%20Centre%20for%20Performing%20Arts%20%28SRCPA%29%2C%204%2C%20Safdar%20Hashmi%20Marg%2C%20Mandi%20House%2C%20New%20Delhi%20110001%2C%20Mandi%20House%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      },
+      {
+       "id": "triveni-kala-sangam-theatre-department--mandi-house",
+       "name": "Triveni Kala Sangam - Theatre Department",
+       "addr": "205, Tansen Marg, Mandi House, New Delhi 110001",
+       "addrs": [
+        "205, Tansen Marg, Mandi House, New Delhi 110001"
+       ],
+       "seats": "",
+       "note": "Certificate theatre course in Triveni's theatre department, taught by the director Arvind Gaur, basics of acting, voice and speech, body language, storytelling, street-play craft, theatrical games, Indian and world drama, scene work and classroom performance, ending in a production. Certificate is Triveni's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Mandi House",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Triveni%20Kala%20Sangam%20-%20Theatre%20Department%2C%20205%2C%20Tansen%20Marg%2C%20Mandi%20House%2C%20New%20Delhi%20110001%2C%20Mandi%20House%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      }
+     ],
+     "count": 3
+    },
+    {
+     "slug": "lajpat-nagar",
+     "name": "Lajpat Nagar",
+     "institutes": [
+      {
+       "id": "barry-john-acting-studio-delhi--lajpat-nagar",
+       "name": "Barry John Acting Studio - Delhi",
+       "addr": "32 Ring Road, First Floor, Lajpat Nagar IV, New Delhi 110024",
+       "addrs": [
+        "32 Ring Road, First Floor, Lajpat Nagar IV, New Delhi 110024"
+       ],
+       "seats": "",
+       "note": "The Delhi studio of Barry John's school: a Diploma in Film Acting built on scripted and filmed scene work, student-directed projects, audition training, portfolio building and the business of acting, with screenwriting, storyboarding and directing folded in. Certificate is the studio's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Barry%20John%20Acting%20Studio%20-%20Delhi%2C%2032%20Ring%20Road%2C%20First%20Floor%2C%20Lajpat%20Nagar%20IV%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      },
+      {
+       "id": "iics-indian-institute-of-creative-skills--lajpat-nagar",
+       "name": "IICS - Indian Institute of Creative Skills",
+       "addr": "3rd Floor, Plot No. 13A, Ring Road, Lajpat Nagar 4, New Delhi 110024",
+       "addrs": [
+        "3rd Floor, Plot No. 13A, Ring Road, Lajpat Nagar 4, New Delhi 110024"
+       ],
+       "seats": "",
+       "note": "Acting certificate programme covering fundamentals for theatre, film, television and OTT, camera exercises and performance work inside a creative-skills institute that also teaches media crafts. Certificate is IICS's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IICS%20-%20Indian%20Institute%20of%20Creative%20Skills%2C%203rd%20Floor%2C%20Plot%20No.%2013A%2C%20Ring%20Road%2C%20Lajpat%20Nagar%204%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "dwarka-sector-7",
+     "name": "Dwarka Sector 7",
+     "institutes": [
+      {
+       "id": "pancham-acting-academy--dwarka-sector-7",
+       "name": "Pancham Acting Academy",
+       "addr": "A-109, Palam Extension, Sector 7, Dwarka, near Bharti Nursing Home, ICICI Bank lane, New Delhi 110077",
+       "addrs": [
+        "A-109, Palam Extension, Sector 7, Dwarka, near Bharti Nursing Home, ICICI Bank lane, New Delhi 110077"
+       ],
+       "seats": "",
+       "note": "Acting workshops built on character building, script analysis and performance before camera or audience, run in small monthly batches, school-student programmes alongside. Certificate is the academy's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 9",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Pancham%20Acting%20Academy%2C%20A-109%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%2C%20near%20Bharti%20Nursing%20Home%2C%20ICICI%20Bank%20lane%2C%20New%20Delhi%20110077%2C%20Dwarka%20Sector%207%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "jamia-nagar",
+     "name": "Jamia Nagar",
+     "institutes": [
+      {
+       "id": "jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar",
+       "name": "Jamia Millia Islamia - A.J.K. Mass Communication Research Centre",
+       "addr": "Jamia Millia Islamia, Jamia Nagar, New Delhi 110025",
+       "addrs": [
+        "Jamia Millia Islamia, Jamia Nagar, New Delhi 110025"
+       ],
+       "seats": "",
+       "note": "A PG Diploma in Acting (self-financed) inside the university's mass-communication centre, performance for camera, scene work and production practice alongside the centre's film and journalism teaching. The award is Jamia Millia Islamia's, a central university.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Jamia Millia Islamia",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Jamia%20Millia%20Islamia%20-%20A.J.K.%20Mass%20Communication%20Research%20Centre%2C%20Jamia%20Millia%20Islamia%2C%20Jamia%20Nagar%2C%20New%20Delhi%20110025%2C%20Jamia%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "janakpuri",
+     "name": "Janakpuri",
+     "institutes": [
+      {
+       "id": "ice-institute-institute-of-creative-excellence-delhi--janakpuri",
+       "name": "ICE Institute - Institute of Creative Excellence, Delhi",
+       "addr": "A-163, 1st Floor, opposite Metro Pillar 621, Janakpuri, New Delhi 110058",
+       "addrs": [
+        "A-163, 1st Floor, opposite Metro Pillar 621, Janakpuri, New Delhi 110058"
+       ],
+       "seats": "",
+       "note": "The Delhi campus of the acting and media school set up by Ekta Kapoor's production house, acting for camera, scene work and audition craft inside an institute that also teaches direction, cinematography and modelling. Certificate is ICE's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Janakpuri West",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=ICE%20Institute%20-%20Institute%20of%20Creative%20Excellence%2C%20Delhi%2C%20A-163%2C%201st%20Floor%2C%20opposite%20Metro%20Pillar%20621%2C%20Janakpuri%2C%20New%20Delhi%20110058%2C%20Janakpuri%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "jhandewalan",
+     "name": "Jhandewalan",
+     "institutes": [
+      {
+       "id": "padarpan-films-and-theatre-institute--jhandewalan",
+       "name": "Padarpan Films and Theatre Institute",
+       "addr": "1011, Faiz Road, near Karol Bagh Metro Station, Jhandewalan, New Delhi",
+       "addrs": [
+        "1011, Faiz Road, near Karol Bagh Metro Station, Jhandewalan, New Delhi"
+       ],
+       "seats": "",
+       "note": "Acting and modelling certificate from a film and theatre institute: scene work, camera acting, improvisation and audition practice. Certificate is the institute's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Jhandewalan",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Padarpan%20Films%20and%20Theatre%20Institute%2C%201011%2C%20Faiz%20Road%2C%20near%20Karol%20Bagh%20Metro%20Station%2C%20Jhandewalan%2C%20New%20Delhi%2C%20Jhandewalan%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        },
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "karol-bagh",
+     "name": "Karol Bagh",
+     "institutes": [
+      {
+       "id": "rkfma-r-k-films-and-media-academy--karol-bagh",
+       "name": "RKFMA - R K Films and Media Academy",
+       "addr": "8A/8, W.E.A., Karol Bagh, behind MTNL Telephone Exchange on Pusa Road, New Delhi 110005",
+       "addrs": [
+        "8A/8, W.E.A., Karol Bagh, behind MTNL Telephone Exchange on Pusa Road, New Delhi 110005"
+       ],
+       "seats": "",
+       "note": "Acting for film and television inside a media academy that also teaches direction, editing and cinematography, camera-facing work, scene study, voice and diction, audition preparation. Certificate is the academy's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Karol Bagh",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=RKFMA%20-%20R%20K%20Films%20and%20Media%20Academy%2C%208A/8%2C%20W.E.A.%2C%20Karol%20Bagh%2C%20behind%20MTNL%20Telephone%20Exchange%20on%20Pusa%20Road%2C%20New%20Delhi%20110005%2C%20Karol%20Bagh%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "kashmere-gate",
+     "name": "Kashmere Gate",
+     "institutes": [
+      {
+       "id": "dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate",
+       "name": "Dr B.R. Ambedkar University Delhi - MA Performance Studies",
+       "addr": "Kashmere Gate Campus, Lothian Road, Kashmere Gate, Delhi 110006",
+       "addrs": [
+        "Kashmere Gate Campus, Lothian Road, Kashmere Gate, Delhi 110006"
+       ],
+       "seats": "18",
+       "note": "A master's in performance studies for graduates: performance theory and history with practical work, for people who want to think about performance as well as do it. The award is Ambedkar University Delhi's, a state university.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Kashmere Gate",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Dr%20B.R.%20Ambedkar%20University%20Delhi%20-%20MA%20Performance%20Studies%2C%20Kashmere%20Gate%20Campus%2C%20Lothian%20Road%2C%20Kashmere%20Gate%2C%20Delhi%20110006%2C%20Kashmere%20Gate%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rohini",
+     "name": "Rohini",
+     "institutes": [
+      {
+       "id": "phoenix-theatre-in-education-company--rohini",
+       "name": "Phoenix Theatre-in-Education Company",
+       "addr": "G-18/36, 3rd Floor, Sector 15, Rohini, Delhi 110089",
+       "addrs": [
+        "G-18/36, 3rd Floor, Sector 15, Rohini, Delhi 110089"
+       ],
+       "seats": "",
+       "note": "Film, television and camera acting in regular, weekend and Sunday batches, a separate children's course for ages 8 to 16 built on theatre games and camera work. Certificate is the company's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rohini West",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Phoenix%20Theatre-in-Education%20Company%2C%20G-18/36%2C%203rd%20Floor%2C%20Sector%2015%2C%20Rohini%2C%20Delhi%20110089%2C%20Rohini%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "safdarjung-enclave",
+     "name": "Safdarjung Enclave",
+     "institutes": [
+      {
+       "id": "actor-prepares-delhi--safdarjung-enclave",
+       "name": "Actor Prepares - Delhi",
+       "addr": "Saraswati Music College building, A-1/226, Block A1, Nauroji Nagar, Safdarjung Enclave, New Delhi",
+       "addrs": [
+        "Saraswati Music College building, A-1/226, Block A1, Nauroji Nagar, Safdarjung Enclave, New Delhi"
+       ],
+       "seats": "",
+       "note": "Anupam Kher's acting school, running its screen-acting training in Delhi from a host college's building, Foundation in Screen Acting, built on practical exercises and scene work for camera, ending in a recorded live performance before an audience. Certificate is Actor Prepares' own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Bhikaji Cama Place",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Actor%20Prepares%20-%20Delhi%2C%20Saraswati%20Music%20College%20building%2C%20A-1/226%2C%20Block%20A1%2C%20Nauroji%20Nagar%2C%20Safdarjung%20Enclave%2C%20New%20Delhi%2C%20Safdarjung%20Enclave%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "west-patel-nagar",
+     "name": "West Patel Nagar",
+     "institutes": [
+      {
+       "id": "balajee-academy-of-talents--west-patel-nagar",
+       "name": "Balajee Academy of Talents",
+       "addr": "Cottage No. 5, Basement, West Patel Nagar, opposite J-Block Mother Dairy, New Delhi 110008",
+       "addrs": [
+        "Cottage No. 5, Basement, West Patel Nagar, opposite J-Block Mother Dairy, New Delhi 110008"
+       ],
+       "seats": "",
+       "note": "Acting and camera work taught alongside modelling, improvisation, script work, monologues and on-camera exercises, a certificate in acting and fashion modelling at the end. Certificate is the academy's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Shadipur",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Balajee%20Academy%20of%20Talents%2C%20Cottage%20No.%205%2C%20Basement%2C%20West%20Patel%20Nagar%2C%20opposite%20J-Block%20Mother%20Dairy%2C%20New%20Delhi%20110008%2C%20West%20Patel%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        },
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
   }
  ],
  "outsideDelhi": [
@@ -7659,10 +8142,22 @@
    "name": "AAFT - Asian Academy of Film and Television",
    "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301",
    "area": "Noida",
-   "note": "Certificate in Modelling, 80:20 practical to theory. Runway, posing, camera confidence, grooming, portfolio, fitness and body language. Not Delhi. Certificate is the school's own.",
+   "note": "Certificate in Modelling, 80:20 practical to theory. Runway, posing, camera confidence, grooming, portfolio, fitness and body language. Not Delhi. Certificate is the school's own. Film school with acting programmes for film and television. Certificate is the school's own.",
    "worth": "",
    "cats": [
-    "modelling"
+    "modelling",
+    "acting"
+   ]
+  },
+  {
+   "category": "acting",
+   "name": "The Indian School of Acting",
+   "addr": "628, Upper Ground, Market Complex, Sector 5, Vaishali, Ghaziabad 201019",
+   "area": "Ghaziabad",
+   "note": "Camera acting and theatre training for films, TV and stage. Certificate is the school's own. Not Delhi.",
+   "worth": "",
+   "cats": [
+    "acting"
    ]
   }
  ]

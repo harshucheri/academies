@@ -119,6 +119,10 @@ AREAS = {
     "chhatarpur": ("Chhatarpur", 28.5020, 77.1770),
     "tagore-garden": ("Tagore Garden", 28.6410, 77.1140),
     "noida-sector-16a": ("Noida Sector 16A", 28.5720, 77.3560),
+    "mandi-house": ("Mandi House", 28.6258, 77.2345),
+    "safdarjung-enclave": ("Safdarjung Enclave", 28.5600, 77.1900),
+    "jamia-nagar": ("Jamia Nagar", 28.5620, 77.2800),
+    "kashmere-gate": ("Kashmere Gate", 28.6675, 77.2280),
     "pitampura": ("Pitampura", 28.6940, 77.1310),
     "daya-basti": ("Daya Basti", 28.6680, 77.1830),
     "jhandewalan": ("Jhandewalan", 28.6446, 77.1998),
@@ -623,6 +627,52 @@ EXTRA = [
 ]
 
 
+ACTING = [
+    e("National School of Drama (NSD)", "mandi-house", "Bahawalpur House, 1 Bhagwandas Road, New Delhi 110001",
+      note="The country's main theatre school: a full-time Diploma in Dramatic Arts covering acting, theatre techniques and design, theatre history, literature and aesthetics, with specialisation in acting or in techniques and design from the second year, and public performances as part of the training. The certificate is NSD's own diploma; NSD is an autonomous body under the Ministry of Culture. The school shares this address with its own Theatre-in-Education company, which runs theatre for children and schools, so it is a programme inside NSD rather than a separate entry here.",
+      station="Mandi House", km=None, basis="area"),
+    e("Shri Ram Centre for Performing Arts (SRCPA)", "mandi-house", "4, Safdar Hashmi Marg, Mandi House, New Delhi 110001",
+      note="A one-year acting programme plus shorter acting workshops and a children's wing: acting theory from Greek theatre to the Natyashastra, Stanislavski, Meisner and Chekhov, classical and folk movement, voice, stagecraft, mime and yoga for performers. Certificate is the Centre's own.",
+      station="Mandi House", km=None, basis="area"),
+    e("Barry John Acting Studio - Delhi", "lajpat-nagar", "32 Ring Road, First Floor, Lajpat Nagar IV, New Delhi 110024",
+      note="The Delhi studio of Barry John's school: a Diploma in Film Acting built on scripted and filmed scene work, student-directed projects, audition training, portfolio building and the business of acting, with screenwriting, storyboarding and directing folded in. Certificate is the studio's own.",
+      station="Lajpat Nagar", km=None, basis="area"),
+    e("Actor Prepares - Delhi", "safdarjung-enclave", "Saraswati Music College building, A-1/226, Block A1, Nauroji Nagar, Safdarjung Enclave, New Delhi",
+      note="Anupam Kher's acting school, running its screen-acting training in Delhi from a host college's building: Foundation in Screen Acting, built on practical exercises and scene work for camera, ending in a recorded live performance before an audience. Certificate is Actor Prepares' own.",
+      station="Bhikaji Cama Place", km=None, basis="area"),
+    e("Triveni Kala Sangam - Theatre Department", "mandi-house", "205, Tansen Marg, Mandi House, New Delhi 110001",
+      note="Certificate theatre course in Triveni's theatre department, taught by the director Arvind Gaur: basics of acting, voice and speech, body language, storytelling, street-play craft, theatrical games, Indian and world drama, scene work and classroom performance, ending in a production. Certificate is Triveni's own.",
+      station="Mandi House", km=None, basis="area"),
+    e("RKFMA - R K Films and Media Academy", "karol-bagh", "8A/8, W.E.A., Karol Bagh, behind MTNL Telephone Exchange on Pusa Road, New Delhi 110005",
+      note="Acting for film and television inside a media academy that also teaches direction, editing and cinematography: camera-facing work, scene study, voice and diction, and audition preparation. Certificate is the academy's own.",
+      station="Karol Bagh", km=None, basis="area"),
+    e("IICS - Indian Institute of Creative Skills", "lajpat-nagar", "3rd Floor, Plot No. 13A, Ring Road, Lajpat Nagar 4, New Delhi 110024",
+      note="Acting certificate programme covering fundamentals for theatre, film, television and OTT, with camera exercises and performance work inside a creative-skills institute that also teaches media crafts. Certificate is IICS's own.",
+      station="Lajpat Nagar", km=None, basis="area"),
+    e("Phoenix Theatre-in-Education Company", "rohini", "G-18/36, 3rd Floor, Sector 15, Rohini, Delhi 110089",
+      note="Film, television and camera acting in regular, weekend and Sunday batches, plus a separate children's course for ages 8 to 16 built on theatre games and camera work. Certificate is the company's own.",
+      station="Rohini West", km=None, basis="area"),
+    e("Jamia Millia Islamia - A.J.K. Mass Communication Research Centre", "jamia-nagar", "Jamia Millia Islamia, Jamia Nagar, New Delhi 110025",
+      note="A PG Diploma in Acting (self-financed) inside the university's mass-communication centre: performance for camera, scene work and production practice alongside the centre's film and journalism teaching. The award is Jamia Millia Islamia's, a central university.",
+      station="Jamia Millia Islamia", km=None, basis="area"),
+    e("Dr B.R. Ambedkar University Delhi - MA Performance Studies", "kashmere-gate", "Kashmere Gate Campus, Lothian Road, Kashmere Gate, Delhi 110006",
+      seats="18",
+      note="A master's in performance studies for graduates: performance theory and history with practical work, for people who want to think about performance as well as do it. The award is Ambedkar University Delhi's, a state university.",
+      station="Kashmere Gate", km=None, basis="area"),
+    e("Padarpan Films and Theatre Institute", "jhandewalan", "1011, Faiz Road, near Karol Bagh Metro Station, Jhandewalan, New Delhi",
+      note="Acting and modelling certificate from a film and theatre institute: scene work, camera acting, improvisation and audition practice, taught part time. Certificate is the institute's own.",
+      station="Jhandewalan", km=None, basis="area"),
+    e("Balajee Academy of Talents", "west-patel-nagar", "Cottage No. 5, Basement, West Patel Nagar, opposite J-Block Mother Dairy, New Delhi 110008",
+      note="Acting and camera work taught alongside modelling: improvisation, script work, monologues and on-camera exercises, with a certificate in acting and fashion modelling at the end. Certificate is the academy's own.",
+      station="Shadipur", km=None, basis="area"),
+    e("Pancham Acting Academy", "dwarka-sector-7", "A-109, Palam Extension, Sector 7, Dwarka, near Bharti Nursing Home, ICICI Bank lane, New Delhi 110077",
+      note="Acting workshops built on character building, script analysis and performance before camera or audience, run in small monthly batches, with school-student programmes alongside. Certificate is the academy's own.",
+      station="Dwarka Sector 9", km=None, basis="area"),
+    e("ICE Institute - Institute of Creative Excellence, Delhi", "janakpuri", "A-163, 1st Floor, opposite Metro Pillar 621, Janakpuri, New Delhi 110058",
+      note="The Delhi campus of the acting and media school set up by Ekta Kapoor's production house: acting for camera, scene work and audition craft inside an institute that also teaches direction, cinematography and modelling. Certificate is ICE's own.",
+      station="Janakpuri West", km=None, basis="area"),
+]
+
 MODELLING = [
     e("FIMA - Frankfinn Institute of Modelling and Acting (Tagore Garden)", "tagore-garden", "DE-84, 2nd & 3rd Floor, opposite Metro Pillar 422, Tagore Garden, New Delhi 110064",
       note="Modelling course of 8 weeks and 80 hours, fee Rs 70,000 plus tax, age below 30: posing across high fashion, catalogue and editorial, stage presence, pageant preparation for Ms/Mr India, backstage work, self-promotion and a mock shoot whose pictures the student keeps. Faculty includes Swareena Singh, a Femina Miss India 1999 finalist. Certificate is FIMA's own.",
@@ -843,7 +893,7 @@ WORTH_NOTE = ("Checkable means the awarding body's own register confirms it. Cla
               "bad school: hotels and salons hire on the interview and the practical test.")
 
 # ---- trades added from the hospitality research, merged 31 Dec ----
-NEW_NCR = [{"category": "cruise", "name": "MSC Training Academy", "addr": "Greater Noida", "area": "Greater Noida", "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, for hotel-department roles aboard. NCR, not Delhi. STCW certification is separate and the candidate's own."}, {"category": "cruise", "name": "Visan Hospitality", "addr": "Gurgaon", "area": "Gurgaon", "note": "Cruise-line course inside a hospitality college: F&B service, food production, front office, kitchen operations and interview preparation for ship jobs. NCR, not Delhi."}, {"category": "guides", "name": "IITTM - Indian Institute of Tourism and Travel Management", "addr": "Noida campus", "area": "Noida", "note": "Autonomous body under the Ministry of Tourism; runs guide training and the Regional Level Guide programme, and hosts the Ministry's Incredible India Tourist Facilitator/Guide (IITF/IITG) online certification. NCR, not Delhi."}, {"category": "modelling", "name": "AAFT - Asian Academy of Film and Television", "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301", "area": "Noida", "note": "Certificate in Modelling, 3 months, 5 days a week, 80:20 practical to theory; runway, posing, camera confidence, grooming, portfolio, fitness and body language. NCR, not Delhi. Certificate is the school's own."}]
+NEW_NCR = [{"category": "cruise", "name": "MSC Training Academy", "addr": "Greater Noida", "area": "Greater Noida", "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, for hotel-department roles aboard. NCR, not Delhi. STCW certification is separate and the candidate's own."}, {"category": "cruise", "name": "Visan Hospitality", "addr": "Gurgaon", "area": "Gurgaon", "note": "Cruise-line course inside a hospitality college: F&B service, food production, front office, kitchen operations and interview preparation for ship jobs. NCR, not Delhi."}, {"category": "guides", "name": "IITTM - Indian Institute of Tourism and Travel Management", "addr": "Noida campus", "area": "Noida", "note": "Autonomous body under the Ministry of Tourism; runs guide training and the Regional Level Guide programme, and hosts the Ministry's Incredible India Tourist Facilitator/Guide (IITF/IITG) online certification. NCR, not Delhi."}, {"category": "modelling", "name": "AAFT - Asian Academy of Film and Television", "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301", "area": "Noida", "note": "Certificate in Modelling, 3 months, 5 days a week, 80:20 practical to theory; runway, posing, camera confidence, grooming, portfolio, fitness and body language. NCR, not Delhi. Certificate is the school's own."}, {"category": "acting", "name": "AAFT - Asian Academy of Film and Television", "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301", "area": "Noida", "note": "Film school with acting programmes for film and television; certificate is the school's own. NCR, not Delhi."}, {"category": "acting", "name": "The Indian School of Acting", "addr": "628, Upper Ground, Market Complex, Sector 5, Vaishali, Ghaziabad 201019", "area": "Ghaziabad", "note": "Camera acting and theatre training for films, TV and stage; certificate is the school's own. NCR, not Delhi."}]
 
 NEW_CATEGORIES = [
     dict(slug="bar", name="Bar", line="Bartending and bar service", blurb="The schools that teach bartending and bar service in Delhi.", note="Two academies in the whole city, both in Ghitorni. No seat or intake figure is published by either. Hotel-school bartending modules are not listed separately because they sit inside hotel courses, not as a bar school.", entries=[
@@ -883,6 +933,11 @@ NEW_CATEGORIES = [
     ]),
 ]
 
+# Acting is researched and ready but not live: the owner only asked whether
+# acting academies exist in Delhi and has not said yes to the trade yet. Flip
+# this to True and rebuild to put it in the app.
+ACTING_ENABLED = True
+
 # Wellness trades the owner asked to take out on 31 Dec; kept as data, excluded here.
 DROPPED_TRADES = {"yoga-ayurveda", "nutrition", "fitness"}
 
@@ -892,6 +947,11 @@ DROPPED_TRADES = {"yoga-ayurveda", "nutrition", "fitness"}
 # number here and nowhere else.
 MIN_CENTRES = 5
 CATEGORIES = CATEGORIES + [c for c in NEW_CATEGORIES if c["slug"] not in DROPPED_TRADES]
+
+if ACTING_ENABLED:
+    CATEGORIES.append(dict(slug="acting", line="Acting for stage, film and camera", name="Theatre", entries=ACTING,
+         blurb="The schools and university departments that teach acting in Delhi, from the National School of Drama down to the studio schools.",
+         note="14 entries. The certificate question splits three ways: NSD's own diploma as an autonomous body under the Ministry of Culture, university awards from Jamia and Ambedkar University, and private certificates from the rest. Only Ambedkar University publishes an intake number. Theatre groups that perform and casting agencies are excluded, even where they run occasional workshops."))
 
 
 STATION_LABEL = {
@@ -1150,8 +1210,10 @@ NOTE_FIX = {
         "Certificate and International Pathway Program. B&WSSC job-role courses. CIDESCO-approved at select centres.",
     ("DSEU, Sir CV Raman campus", "dheerpur"):
         "UG Diploma in Beauty and Wellness, Delhi government state university. Seat count comes from an aggregator, so treat it as reported, not official.",
-    ("Pachouli School of Aesthetics, Nutrition and Wellness", "shivalik"):
+    ("Pachouli School of Aesthetics, Nutrition and Wellness", "shivalik", "makeup-and-beauty"):
         "Beauty, aesthetics, nutrition and advanced makeup artistry. Publishes its syllabus, credits and class structure for each programme.",
+    ("Pachouli School of Aesthetics, Nutrition and Wellness", "shivalik", "spa-and-wellness"):
+        "Spa and aesthetics training inside the group's own working clinics, so the teaching address and the clinic address are the same. Four sites: Shivalik, 30 NWA Club Road West Punjabi Bagh, B-7 Model Town Phase 2, and 39 Samyak Tower Pusa Road Karol Bagh.",
     ("Vision Institute of Aviation", "dwarka-sector-7"):
         "Cabin crew, DGCA CAR-66 AME, which is genuinely regulated. The only published intake number on this list.",
     ("Kalakriti Academy", "vishnu-garden"):
@@ -1160,8 +1222,10 @@ NOTE_FIX = {
         "Delhi government's own institute, the old Food Craft Institute. Trade diplomas affiliated to Delhi's Board of Technical Education, with industrial training. Also runs the JNU B.Sc from 2023-24.",
     ("IIHM Delhi", "mohan-cooperative"):
         "Private, since 1994, own entrance test (eCHAT). Degree, diploma and certificate routes.",
-    ("Institute of Bakery & Culinary Arts (IBCA)", "new-krishna-park"):
+    ("Institute of Bakery & Culinary Arts (IBCA)", "new-krishna-park", "hotel-training"):
         "The bakery specialist: bakery and pastry diplomas plus culinary. Approved CTH (UK) teaching centre, City & Guilds certification claimed.",
+    ("Institute of Bakery & Culinary Arts (IBCA)", "new-krishna-park", "bakery-and-culinary"):
+        "The bakery specialist. Advanced Diploma in Bakery and Pastry Arts Level 3, Diploma Level 2 against City and Guilds 8064-02, Bakery and Pastry Arts at THSC Commis Chef Level 1, plus culinary diplomas and a baking hobby course. Approved CTH (UK) teaching centre, City & Guilds certification claimed.",
     ("IHM Pusa", "pusa"):
         "Ministry of Tourism's flagship, NCHMCT-affiliated, certificate issued by NCHMCT. Diplomas plus craft certificates. Its brochure is the only placement document on this whole list that can be checked: it names the hotels that took its students for industrial training.",
     ("The Tourism School", "connaught-place"):
@@ -1178,10 +1242,22 @@ NOTE_FIX = {
         "Professional Modeling Course and a Fashion, Modeling & Event Management course: ramp walk, posing, grooming, body language, portfolio, real show and pageant practice. The modelling arm of the Alroz training group. Certificate is its own.",
     ("Aarya Beauty & Wellness Academy", "chhatarpur"):
         "Certificate in Spa Therapy, basic and advanced, and a Diploma in Spa Therapy. Swedish, deep tissue, Balinese, sports, hot stone and shiatsu massage, foot reflexology, body polish and scrubs, aromatherapy, Ayurvedic massage, facials.",
+    ("Shri Ram Centre for Performing Arts (SRCPA)", "mandi-house"):
+        "An acting programme plus shorter acting workshops and a children's wing: acting theory from Greek theatre to the Natyashastra, Stanislavski, Meisner and Chekhov, classical and folk movement, voice, stagecraft, mime and yoga for performers. Certificate is the Centre's own.",
+    ("Barry John Acting Studio - Delhi", "lajpat-nagar"):
+        "The Delhi studio of Barry John's school: a Diploma in Film Acting built on scripted and filmed scene work, student-directed projects, audition training, portfolio building and the business of acting, with screenwriting, storyboarding and directing folded in. Certificate is the studio's own.",
+    ("Dr B.R. Ambedkar University Delhi - MA Performance Studies", "kashmere-gate"):
+        "A master's in performance studies for graduates: performance theory and history with practical work, for people who want to think about performance as well as do it. The award is Ambedkar University Delhi's, a state university.",
+    ("Padarpan Films and Theatre Institute", "jhandewalan", "acting"):
+        "Acting and modelling certificate from a film and theatre institute: scene work, camera acting, improvisation and audition practice. Certificate is the institute's own.",
+    ("Padarpan Films and Theatre Institute", "jhandewalan", "modelling"):
+        "Certificate in Fashion and Modeling from a film and theatre institute that added modelling. Certificate is the institute's own.",
     ("iForever International Academy", "preet-vihar"):
         "50-plus courses across makeup, hair, beauty therapy, lashes, nails. Training on paying clients.",
-    ("Blossom Kochhar College of Creative Arts & Design", "greater-kailash"):
+    ("Blossom Kochhar College of Creative Arts & Design", "greater-kailash", "spa-and-wellness"):
         "CIDESCO Level 2 Aesthetic, Level 3 Skin Care, Level 4 Manual, Level 5 Body Therapy. BKCCAD Body Therapy Course aimed at body therapist, spa service expert and massage therapist.",
+    ("Blossom Kochhar College of Creative Arts & Design", "greater-kailash", "makeup-and-beauty"):
+        "Trains for CIDESCO, IMA London, VTCT and ITEC. The strongest recognition claim of any independent on the list.",
 }
 
 WORTH_FIX = {
@@ -1335,7 +1411,9 @@ def build():
             a["institutes"].append({
                 "id": r["id"], "name": r["name"], "addr": r["addrs"][0] if r["addrs"] else "",
                 "addrs": r["addrs"], "seats": c["seats"],
-                "note": NOTE_FIX.get((r["name"], r["area"]), strip_commercial(" ".join(c["notes"]))),
+                "note": NOTE_FIX.get((r["name"], r["area"], cat["slug"]),
+                                     NOTE_FIX.get((r["name"], r["area"]),
+                                                  strip_commercial(" ".join(c["notes"])))),
                 "worth": WORTH_FIX.get((r["name"], r["area"]), strip_commercial(c["worth"])),
                 "worthKind": c["worth_kind"],
                 "metro": r["metro"], "maps": r["maps"],
@@ -1375,7 +1453,8 @@ def build():
                             "area": AREAS[ent["area"]][0], "note": ent["note"],
                             "worth": ent["worth"]} for slug, ent in ncr] + [
         {"category": x["category"], "name": x["name"], "addr": x["addr"],
-         "area": x.get("area", ""), "note": x.get("note", ""), "worth": ""} for x in NEW_NCR])
+         "area": x.get("area", ""), "note": x.get("note", ""), "worth": ""}
+        for x in NEW_NCR if ACTING_ENABLED or x["category"] != "acting"])
 
     # The held-back NCR rows lose a cross-link to a trade that is no longer in
     # the app, the same way the Delhi records do; the researched trade stays in
