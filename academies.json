@@ -71,7 +71,6 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/orane-international--lajpat-nagar-1.jpg",
         "photos/orane-international--lajpat-nagar-2.jpg",
         "photos/orane-international--lajpat-nagar-3.jpg"
        ],
@@ -161,12 +160,8 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Shweta%20Gaur%20Makeup%20Artist%20/%20Bollywood%20Makeup%20School%2C%20A-44%2C%20Veer%20Savarkar%20Marg%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "",
-       "photos": [
-        "photos/shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar-1.jpg",
-        "photos/shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar-2.jpg",
-        "photos/shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar-3.jpg"
-       ],
+       "addnote": "The gallery is a makeup artist at work on clients, a table of products and a mannequin hair style. No photograph of the premises.",
+       "photos": [],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -325,7 +320,6 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/orane-international--rajouri-garden-1.jpg",
         "photos/orane-international--rajouri-garden-2.jpg"
        ],
        "cats": [
@@ -384,9 +378,7 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/the-red-fox-makeup-academy--rajouri-garden-1.jpg",
-        "photos/the-red-fox-makeup-academy--rajouri-garden-2.jpg",
-        "photos/the-red-fox-makeup-academy--rajouri-garden-3.jpg"
+        "photos/the-red-fox-makeup-academy--rajouri-garden-1.jpg"
        ],
        "cats": [
         {
@@ -536,8 +528,7 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/iforever-international-academy--preet-vihar-1.jpg",
-        "photos/iforever-international-academy--preet-vihar-2.jpg"
+        "photos/iforever-international-academy--preet-vihar-1.jpg"
        ],
        "cats": [
         {
@@ -671,8 +662,7 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/lakme-academy-powered-by-aptech--kamla-nagar-1.jpg",
-        "photos/lakme-academy-powered-by-aptech--kamla-nagar-2.jpg"
+        "photos/lakme-academy-powered-by-aptech--kamla-nagar-1.jpg"
        ],
        "cats": [
         {
@@ -892,7 +882,6 @@
        "addnote": "No street address. Its own site names two salons, Rohini Sector 7 and Sector 8, with phones 81306 16206 and 85878 71230 and no building address. Teaching happens inside the salons.",
        "photos": [
         "photos/pd-beauty-academy--rohini-1.jpg",
-        "photos/pd-beauty-academy--rohini-2.jpg",
         "photos/pd-beauty-academy--rohini-3.jpg"
        ],
        "cats": [
@@ -1807,10 +1796,8 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20First%20Floor%2C%201643%2C%20opposite%20Najafgarh%20Thana%20Road%2C%20above%20IndusInd%20Bank%2C%20Todarmal%20Colony%2C%20Najafgarh%2C%20Delhi%20110043%2C%20Najafgarh%2C%20Delhi",
        "phone": "",
-       "addnote": "",
-       "photos": [
-        "photos/orane-international--najafgarh-1.jpg"
-       ],
+       "addnote": "The gallery is a dark salon interior and a group photograph. Nothing that reads as the academy at page size.",
+       "photos": [],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -2273,8 +2260,7 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-1.jpg",
-        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-2.jpg"
+        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-1.jpg"
        ],
        "cats": [
         {
@@ -7761,7 +7747,6 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/orane-international--rajouri-garden-1.jpg",
         "photos/orane-international--rajouri-garden-2.jpg"
        ],
        "cats": [

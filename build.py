@@ -1013,6 +1013,8 @@ NOTE_RAW = {
     'pachouli-school-of-aesthetics-nutrition-and-wellness--karol-bagh': "The only listing for the school is Pachouli School Of Aesthetics, Nutrition & Wellness at Lok Vihar, Pitampura, and its single photo is 500 by 500 pixels, below the size this app uses.",
     'pachouli-school-of-aesthetics-nutrition-and-wellness--model-town': "Maps holds the Pachouli Aesthetics & Wellness Clinic at B-7 Model Town Phase 2 for this address, a clinic rather than the school, and a treatment room is not a training floor.",
     'pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh': "Maps holds the Pachouli Aesthetics and Wellness Clinic at 30 NWA, Club Road, West Punjabi Bagh for this address, a clinic rather than the school.",
+    'shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar': "The gallery is a makeup artist at work on clients, a table of products and a mannequin hair style. No photograph of the premises.",
+    'orane-international--najafgarh': "The gallery is a dark salon interior and a group photograph. Nothing that reads as the academy at page size.",
 }
 
 MAPS_FIX = {
@@ -1279,19 +1281,26 @@ def slugify(s):
 # they read as a person, a body part or a craft item, not as a place. Dropped
 # after the batch 26 review.
 DROPPED_PHOTOS = {
+    'iforever-international-academy--preet-vihar': [2],
     'lakme-academy-powered-by-aptech--preet-vihar': [1],
     'lakme-academy-powered-by-aptech--lajpat-nagar': [1],
-    'lakme-academy-powered-by-aptech--kamla-nagar': [3],
+    'lakme-academy-powered-by-aptech--kamla-nagar': [2, 3],
+    'orane-international--lajpat-nagar': [1],
+    'orane-international--najafgarh': [1],
+    'orane-international--rajouri-garden': [1],
     'orane-international--vikaspuri': [1],
-    'm-clap-hair-beauty-makeup-academy--tejab-mill': [3],
+    'm-clap-hair-beauty-makeup-academy--tejab-mill': [2, 3],
     'aptech-aviation-academy--rajouri-garden': [3],
     'fly-aia--sadh-nagar': [2],
     'institute-of-bakery-culinary-arts-ibca--new-krishna-park': [1, 3],
     'hawk-tattoo-school--hauz-khas': [2],
     'k2n-beauty-lounge-academy--rohini': [3],
     'new-talent-models-grooming-school--rajouri-garden': [2],
+    'pd-beauty-academy--rohini': [2],
+    'shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar': [1, 2, 3],
     'the-ink-boy-tattoo-piercing-studio--lajpat-nagar': [1],
     'actor-prepares-delhi--safdarjung-enclave': [3],
+    'the-red-fox-makeup-academy--rajouri-garden': [2, 3],
 }
 
 
