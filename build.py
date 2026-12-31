@@ -1502,16 +1502,12 @@ PHOTOS = {
     ],
     'k2n-beauty-lounge-academy--rohini': [
         'photos/k2n-beauty-lounge-academy--rohini-1.jpg',
-        'photos/k2n-beauty-lounge-academy--rohini-2.jpg',
-        'photos/k2n-beauty-lounge-academy--rohini-3.jpg',
     ],
     'kalakriti-academy--vishnu-garden': [
         'photos/kalakriti-academy--vishnu-garden-1.jpg',
     ],
     'keywest-academy--central-delhi': [
         'photos/keywest-academy--central-delhi-1.jpg',
-        'photos/keywest-academy--central-delhi-2.jpg',
-        'photos/keywest-academy--central-delhi-3.jpg',
     ],
     'la-international-makeup-academy--vishal-enclave': [
         'photos/la-international-makeup-academy--vishal-enclave-1.jpg',
@@ -1557,12 +1553,10 @@ PHOTOS = {
     'nanak-training-institute--chanderlok': [
         'photos/nanak-training-institute--chanderlok-1.jpg',
         'photos/nanak-training-institute--chanderlok-2.jpg',
-        'photos/nanak-training-institute--chanderlok-3.jpg',
     ],
     'orane-international--aya-nagar': [
         'photos/orane-international--aya-nagar-1.jpg',
         'photos/orane-international--aya-nagar-2.jpg',
-        'photos/orane-international--aya-nagar-3.jpg',
     ],
     'orane-international--dwarka-sector-12': [
         'photos/orane-international--dwarka-sector-12-1.jpg',
@@ -1576,8 +1570,6 @@ PHOTOS = {
     ],
     'orane-international--kohat-enclave': [
         'photos/orane-international--kohat-enclave-1.jpg',
-        'photos/orane-international--kohat-enclave-2.jpg',
-        'photos/orane-international--kohat-enclave-3.jpg',
     ],
     'orane-international--lajpat-nagar': [
         'photos/orane-international--lajpat-nagar-1.jpg',
@@ -1604,7 +1596,6 @@ PHOTOS = {
     'orane-international--rajouri-garden': [
         'photos/orane-international--rajouri-garden-1.jpg',
         'photos/orane-international--rajouri-garden-2.jpg',
-        'photos/orane-international--rajouri-garden-3.jpg',
     ],
     'orane-international--vasant-kunj': [
         'photos/orane-international--vasant-kunj-1.jpg',
@@ -1614,7 +1605,6 @@ PHOTOS = {
     'pachouli-school-of-aesthetics--karol-bagh': [
         'photos/pachouli-school-of-aesthetics--karol-bagh-1.jpg',
         'photos/pachouli-school-of-aesthetics--karol-bagh-2.jpg',
-        'photos/pachouli-school-of-aesthetics--karol-bagh-3.jpg',
     ],
     'pachouli-school-of-aesthetics--model-town': [
         'photos/pachouli-school-of-aesthetics--model-town-1.jpg',
@@ -1645,7 +1635,6 @@ PHOTOS = {
     'sai-academy-makeup-hair-studio--lajpat-nagar': [
         'photos/sai-academy-makeup-hair-studio--lajpat-nagar-1.jpg',
         'photos/sai-academy-makeup-hair-studio--lajpat-nagar-2.jpg',
-        'photos/sai-academy-makeup-hair-studio--lajpat-nagar-3.jpg',
     ],
     'sarah-college-of-nursing--budhpur': [
         'photos/sarah-college-of-nursing--budhpur-1.jpg',
@@ -1679,7 +1668,6 @@ PHOTOS = {
     'swiss-school-of-beauty--rohini': [
         'photos/swiss-school-of-beauty--rohini-1.jpg',
         'photos/swiss-school-of-beauty--rohini-2.jpg',
-        'photos/swiss-school-of-beauty--rohini-3.jpg',
     ],
     'taran-virdi--lajpat-nagar': [
         'photos/taran-virdi--lajpat-nagar-1.jpg',
@@ -1707,7 +1695,6 @@ PHOTOS = {
     'toni-guy-academy--greater-kailash': [
         'photos/toni-guy-academy--greater-kailash-1.jpg',
         'photos/toni-guy-academy--greater-kailash-2.jpg',
-        'photos/toni-guy-academy--greater-kailash-3.jpg',
     ],
     'tritya-air-hostess-academy-taha--south-extension': [
         'photos/tritya-air-hostess-academy-taha--south-extension-1.jpg',
@@ -1730,7 +1717,6 @@ PHOTOS = {
     'vlcc-school-of-beauty--kohat-enclave': [
         'photos/vlcc-school-of-beauty--kohat-enclave-1.jpg',
         'photos/vlcc-school-of-beauty--kohat-enclave-2.jpg',
-        'photos/vlcc-school-of-beauty--kohat-enclave-3.jpg',
     ],
     'vlcc-school-of-beauty--lajpat-nagar': [
         'photos/vlcc-school-of-beauty--lajpat-nagar-1.jpg',
