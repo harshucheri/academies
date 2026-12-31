@@ -1309,7 +1309,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Keywest%20Academy%2C%20Building%2063%2C%201st%20floor%2C%20Central%20Delhi%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/keywest-academy--central-delhi-1.jpg",
+        "photos/keywest-academy--central-delhi-2.jpg",
+        "photos/keywest-academy--central-delhi-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1343,7 +1347,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Nanak%20Training%20Institute%2C%20566%2C%20Nanak%20Bhawan%2C%20Chanderlok%2C%20Shahdara%2C%20Chanderlok%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/nanak-training-institute--chanderlok-1.jpg",
+        "photos/nanak-training-institute--chanderlok-2.jpg",
+        "photos/nanak-training-institute--chanderlok-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1411,7 +1419,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=DSEU%2C%20Sir%20CV%20Raman%20campus%2C%20Dheerpur%20campus%2C%20Dheerpur%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/dseu-sir-cv-raman-campus--dheerpur-1.jpg",
+        "photos/dseu-sir-cv-raman-campus--dheerpur-2.jpg",
+        "photos/dseu-sir-cv-raman-campus--dheerpur-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1509,7 +1521,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=MBJ%20Makeup%20Studio%20and%20Salon%2C%2086A%2C%20Block%20C2B%2C%20Janakpuri%2C%20New%20Delhi%20110058%2C%20Janakpuri%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/mbj-makeup-studio-and-salon--janakpuri-1.jpg",
+        "photos/mbj-makeup-studio-and-salon--janakpuri-2.jpg",
+        "photos/mbj-makeup-studio-and-salon--janakpuri-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1543,7 +1559,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Kingsway%20Camp%2C%20GTB%20Nagar%2C%20Kingsway%20Camp%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/orane-international--kingsway-camp-1.jpg",
+        "photos/orane-international--kingsway-camp-2.jpg",
+        "photos/orane-international--kingsway-camp-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1577,7 +1597,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Jawed%20Habib%20Academy%2C%2065-A%2C%20near%20Nirman%20Vihar%20metro%2C%20Laxmi%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/jawed-habib-academy--laxmi-nagar-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1675,7 +1697,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20B-7%2C%20First%20Floor%2C%20Model%20Town%20Phase%202%2C%20New%20Delhi%20110009%2C%20Model%20Town%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/pachouli-school-of-aesthetics--model-town-1.jpg",
+        "photos/pachouli-school-of-aesthetics--model-town-2.jpg",
+        "photos/pachouli-school-of-aesthetics--model-town-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1769,7 +1795,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20First%20Floor%2C%201643%2C%20opposite%20Najafgarh%20Thana%20Road%2C%20above%20IndusInd%20Bank%2C%20Todarmal%20Colony%2C%20Najafgarh%2C%20Delhi%20110043%2C%20Najafgarh%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/orane-international--najafgarh-1.jpg",
+        "photos/orane-international--najafgarh-2.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
