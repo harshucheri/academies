@@ -993,7 +993,7 @@ NOTE_RAW = {
     'lakme-academy-powered-by-aptech--karol-bagh': "The gallery is nail-art close-ups, model portraits and admission graphics, and one of the images is the Janakpuri branch's student-congratulation poster. There is no photograph of the Karol Bagh premises.",
     'lakme-academy-powered-by-aptech--saket': "The gallery is nail art, bridal portraits and face and body art. No room, no building, no branch signage.",
     'lakme-academy-powered-by-aptech--dwarka-sector-12': "The gallery is model portraits, nail art, an Instagram story graphic and a Lakme Academy Dwarka logo card. No photograph of the premises.",
-    'lakme-academy-powered-by-aptech--new-krishna-park': "The gallery is make-up close-ups, bridal portraits, a student grid graphic and two Janakpuri-branch internship posters, plus the Janakpuri logo card. Nothing of the New Krishna Park premises.",
+    'lakme-academy-powered-by-aptech--new-krishna-park': "The gallery is make-up close-ups, bridal portraits, a student grid graphic and Janakpuri-branch internship posters. New Krishna Park and the Janakpuri West branch are the same premises, so the posters are this branch's own. There is no photograph of the premises.",
     'lakme-academy-powered-by-aptech--satya-niketan': "The gallery is bridal and body-art portraits, nail art, an admission graphic and a Lakme Academy South Campus logo card. No room or building.",
     'wigp-model-training--karol-bagh': "The gallery is pageant stages, a runway, a workshop audience and WIGP promo cards. No photograph of the premises.",
     'ihbas-college-of-nursing--dilshad-garden': "The Maps page returns two images and only one of them opens, a tree-lined road. Nothing of the college.",
