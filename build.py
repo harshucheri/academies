@@ -1281,6 +1281,8 @@ def slugify(s):
 # they read as a person, a body part or a craft item, not as a place. Dropped
 # after the batch 26 review.
 DROPPED_PHOTOS = {
+    'ahilya-bai-college-of-nursing--lok-nayak': [1],
+    'brahm-shakti-college-of-nursing--kanjhawala': [1],
     'iforever-international-academy--preet-vihar': [2],
     'lakme-academy-powered-by-aptech--preet-vihar': [1],
     'lakme-academy-powered-by-aptech--lajpat-nagar': [1],
@@ -1297,10 +1299,13 @@ DROPPED_PHOTOS = {
     'k2n-beauty-lounge-academy--rohini': [3],
     'new-talent-models-grooming-school--rajouri-garden': [2],
     'pd-beauty-academy--rohini': [2],
+    'rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar': [2],
+    'rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand': [3],
     'shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar': [1, 2, 3],
     'the-ink-boy-tattoo-piercing-studio--lajpat-nagar': [1],
     'actor-prepares-delhi--safdarjung-enclave': [3],
     'the-red-fox-makeup-academy--rajouri-garden': [2, 3],
+    'tirath-ram-shah-college-of-nursing--rajpur-road': [3],
 }
 
 
@@ -2273,6 +2278,19 @@ def write_service_worker():
     with open(os.path.join(HERE, "sw.js"), "w") as f:
         f.write(SW_TEMPLATE % {"version": version})
     print("wrote sw.js cache version", version)
+
+    # The frame index: one entry per row id with the exact frame filenames live for it, so a lane judging
+    # a trade reads what exists rather than its own numbering. Regenerated on every build.
+    index = {}
+    for _c in _d["categories"]:
+        for _a in _c["areas"]:
+            for _r in _a["institutes"]:
+                index[_r["id"]] = [p.rsplit("/", 1)[-1] for p in _r.get("photos", [])]
+    with open(os.path.join(HERE, "tools", "frame-index.json"), "w") as f:
+        json.dump({"build": version, "rows": index}, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write("\n")
+    print("wrote tools/frame-index.json:", len(index), "rows,",
+          sum(len(v) for v in index.values()), "frames")
 
 
 # ---- no money, no schedules -------------------------------------------------
