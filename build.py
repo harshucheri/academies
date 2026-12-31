@@ -118,6 +118,8 @@ AREAS = {
     "chhatarpur": ("Chhatarpur", 28.5020, 77.1770),
     "tagore-garden": ("Tagore Garden", 28.6410, 77.1140),
     "noida-sector-16a": ("Noida Sector 16A", 28.5720, 77.3560),
+    "surajmal-vihar": ("Surajmal Vihar", 28.6570, 77.3020),
+    "tilak-nagar": ("Tilak Nagar", 28.6380, 77.0960),
     "mehrauli": ("Mehrauli", 28.5210, 77.1790),
     "ito": ("ITO", 28.6285, 77.2410),
     "north-campus": ("North Campus", 28.6890, 77.2120),
@@ -677,6 +679,36 @@ ACTING = [
       station="Janakpuri West", km=None, basis="area"),
 ]
 
+TATTOO = [
+    e("Tattoosphere Tattoo & Piercing Academy", "surajmal-vihar", "101, Plot No. 1, LSC Market, Surajmal Vihar, New Delhi 110092",
+      note="Taught by Gaurav Aggarwal, the studio's founder, who runs the training himself rather than handing it to assistants. The course starts on paper - drawing, composition and design reading - then moves to machine handling, needle configuration, lining, shading and colour work, with practice on synthetic skin before any client work. It is the only studio in this list that teaches piercing as part of the programme: ear, nose, navel, eyebrow and surface piercings, with sterilisation and aftercare. Batches are small; the studio does not publish how many seats. Certificate is Tattoosphere's own and carries no outside standing.",
+      station="Nirman Vihar", km=None, basis="area"),
+    e("Inkinn Tattoo Studio & Academy", "south-extension", "1497, 2nd Floor, Bhisham Pitamah Marg, Wazir Nagar, South Extension Part 1, New Delhi 110049",
+      note="One of Delhi's oldest tattoo studios, running since 2011, with a separate academy arm taking admissions. The studio does not name the artist who teaches, and the academy site publishes no faculty list, so the row cannot name a lead - what is provable is the studio's age and its custom-work reputation, not a teacher. Teaching runs drawing and design first, then machine work, ink and needle handling, hygiene, aftercare and client consultation, with the studio's own formats for beginners and for working artists. Certificate is Inkinn's own and carries no outside standing.",
+      station="South Extension", km=None, basis="area"),
+    e("Manjeet Tattooz Academy", "tilak-nagar", "E-11, 1st Floor, Main Jail Road, Tilak Nagar, New Delhi 110018",
+      note="Manjeet Singh teaches here, and he is the reason to come: tattooing since 2005 after years painting film banners and murals, best known for portrait and realism work, winner of Best Portrait Tattoo at India's 2nd International Tattoo Convention, and holder with Rishi of a Guinness record for the most flags tattooed (199) between 2009 and 2010. Training covers drawing and design, machine and needle work, shading, colour and portrait technique, with the studio's working artists alongside him. Certificate is the studio's own and carries no outside standing.",
+      station="Tilak Nagar", km=None, basis="area"),
+    e("Devil'z Tattooz Academy", "greater-kailash", "M-37, 2nd Floor, above CCD, Greater Kailash Part 1, New Delhi 110048",
+      note="Lokesh Verma teaches here - one of the first people to tattoo in India, working since 2002, internationally experienced and award-winning, with a reputation built on large-scale and colour work. The course is aimed at people who already draw and want to move to professional standard: advanced styles, machine control, colour packing, and working to size on larger pieces. A second studio runs at Vegas Mall, Dwarka. Certificate is the studio's own and carries no outside standing.",
+      station="Greater Kailash", km=None, basis="area"),
+    e("Hawk Tattoo School", "hauz-khas", "Building Number 12, First Floor, Hauz Khas Village, New Delhi 110016",
+      note="A tattoo school rather than a studio that also teaches, and the only entry here that is set up as a school first. It does not name its lead artist on its site, advertising only 'the best artist in India', so no teacher can be named for this row - that is the honest position. Teaching is broad: realism, colour, portrait work and other styles, plus the parts studios usually skip - sterilisation and infectious disease control, health and safety, workstation setup and teardown, and the business side of running a chair. It states it offers internships to its students. Certificate is the school's own and carries no outside standing.",
+      station="Hauz Khas", km=None, basis="area"),
+    e("Sea of Ink Tattoos Academy", "punjabi-bagh", "23, N W Avenue Road, Club Road, Punjabi Bagh, New Delhi 110026",
+      note="Led by Damanpreet Singh, the studio's founder, with a team whose specialisms are stated plainly - Anshu on fine line and piercing, Aman on black and grey realism, Tushar on freehand - so a student can see whose work they are learning from. Training runs alongside the studio's own client work, covering design, machine handling, line and shade, colour and aftercare, with the studio describing it as certified training. Certificate is the studio's own and carries no outside standing.",
+      station="Punjabi Bagh", km=None, basis="area"),
+    e("Pure Ink Tattoo Studio & Training", "vishnu-garden", "WZ-283/30, Maddi Wali Gali, Vishnu Garden, New Delhi 110018",
+      note="Training is led by Aniket, the studio's senior artist, and the studio puts his name to the course rather than selling it anonymously. Teaching starts at design concepts and drawing, then moves to machine setup, line work, shading and application on skin, with students working under supervision in the studio. Certificate is the studio's own and carries no outside standing.",
+      station="Subhash Nagar", km=None, basis="area"),
+    e("The Ink Boy Tattoo & Piercing Studio", "lajpat-nagar", "C-34, 1st Floor, above The Chick Choice, Main Market, Amar Colony, Lajpat Nagar 4, New Delhi 110024",
+      note="Founded by Ankit Gupta, tattooing since 2010 and known for fine detail, charm-sized pieces and portraits, mixing traditional and modern styles, with a team of artists around him. Runs as a studio and an academy, so teaching happens inside a working shop rather than in a classroom, and it has advertised for interns - the studio's own advert, not a published apprenticeship scheme. Certificate is the studio's own and carries no outside standing.",
+      station="Lajpat Nagar", km=None, basis="area"),
+    e("Permanent Foundation - Madhulika Upadhyay", "lajpat-nagar", "C-12, Lajpat Nagar Market 2, South Delhi, New Delhi 110024",
+      note="Taught by Madhulika Upadhyay, who works in permanent makeup rather than body tattooing - eyebrows, lips, eyeliner and scalp work - using the same machines, needles and skin layers as a tattoo artist. This row is here because the craft overlaps and students do train in it in Delhi, not because it produces tattoo artists: anyone wanting to tattoo arms and backs should read the eight rows above it. Certificate is her own and carries no outside standing.",
+      station="Lajpat Nagar", km=None, basis="area"),
+]
+
 MEDIA = [
     e("Delhi Film Academy", "mehrauli", "1092/1, Third Floor, near Agrawal Sweets, Mehrauli, New Delhi 110030",
       subs=["filmmaking", "photography"],
@@ -837,6 +869,8 @@ CATEGORIES = [
 ]
 # ---- merged from the address pass and the Delhi Nursing Council seat set ----
 FILLS = {
+    'british-ihm--patel-nagar': {'addr': '', 'phone': '', 'note': "Photographs on this page are the operator's own and are used across its centres, so they are not specific to this one."},
+    'british-ihm--rohini': {'addr': '', 'phone': '', 'note': "Photographs on this page are the operator's own and are used across its centres, so they are not specific to this one."},
     'ihm-ashok--chanakyapuri': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the gallery that came back for this address is Hotel Samrat's lobby, banquet hall and gardens, with no classroom, training restaurant or lab and no institute signage, so none of it is used here."},
     'future-aviation-institute--dwarka-sector-18': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the gallery that came back for this address belongs to Bright Future Aviation Institute, a different name, so none of those pictures are used here."},
     'ahilya-bai-college-of-nursing--lok-nayak': {'addr': 'Lok Nayak Hospital, New Delhi 110002', 'phone': '', 'note': ''},
@@ -1036,6 +1070,10 @@ DROPPED_TRADES = {"yoga-ayurveda", "nutrition", "fitness"}
 # number here and nowhere else.
 MIN_CENTRES = 5
 CATEGORIES = CATEGORIES + [c for c in NEW_CATEGORIES if c["slug"] not in DROPPED_TRADES]
+
+CATEGORIES.append(dict(slug="tattoo", line="Tattoo studios that teach", name="Tattoo", entries=TATTOO,
+         blurb="Delhi studios that run a tattoo course, with the artist who teaches named where the studio names one.",
+         note="Nine Delhi studios advertise a tattoo course and publish a street address. In this trade the artist is the product and the certificate is not: every certificate here is the studio's own, issued by the shop that teaches, and none carries outside standing - no awarding body, no government recognition, no register to check it against. Eight of the nine teach body tattooing; Permanent Foundation teaches permanent makeup, which uses the same machine-and-skin craft for a different product, and its row says so. Only one studio, Tattoosphere, teaches piercing as part of the course. No studio publishes an intake or seat number. One further studio, N.A Tattoo Studio, advertises a course with certification but publishes no street address, so it is not counted. The apprenticeship route is real in Delhi and is how most artists actually learn, but no studio publishes it: every studio found taking learners also sells a course, so the unadvertised route cannot be evidenced and no rows are claimed for it."))
 
 CATEGORIES.append(    dict(slug="media", line="Film, music, dance, photography, radio and craft", name="Media", entries=MEDIA,
          blurb="One trade for the media crafts: filmmaking, music, dance, photography, anchoring and radio, dubbing, writing and action.",

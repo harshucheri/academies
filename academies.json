@@ -3649,7 +3649,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=British%20IHM%2C%20Rohini%20centre%2C%20Rohini%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photographs on this page are the operator's own and are used across its centres, so they are not specific to this one.",
        "photos": [
         "photos/british-ihm--rohini-1.jpg",
         "photos/british-ihm--rohini-2.jpg"
@@ -4027,7 +4027,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Institute%20of%20Hotel%20Management%20%26%20Catering%20Technology%20%28DIHM%26CT%29%2C%20Lajpat%20Nagar%20IV%2C%20near%20LSR%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar-1.jpg",
+        "photos/delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar-2.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -4099,7 +4102,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Indian%20Hotel%20Academy%20%28IHA%29%2C%20112A%2C%20Meenakshi%20Garden%2C%20Najafgarh%20Road%2C%20Subhash%20Nagar%2C%20Meenakshi%20Garden%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/indian-hotel-academy-iha--meenakshi-garden-2.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -4133,7 +4138,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=IIHM%20Delhi%2C%20B-2/70%2C%20Mohan%20Cooperative%20Industrial%20Estate%2C%20Mathura%20Road%2C%20Mohan%20Cooperative%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/iihm-delhi--mohan-cooperative-1.jpg",
+        "photos/iihm-delhi--mohan-cooperative-2.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -4167,7 +4175,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20C-6%20and%207%2C%20Ground%20Floor%2C%20New%20Krishna%20Park%2C%20Vikaspuri%2C%20near%20Janakpuri%20West%20metro%2C%20New%20Krishna%20Park%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-1.jpg",
+        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-2.jpg",
+        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -4205,7 +4217,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=British%20IHM%2C%20Nirman%20Vihar%20centre%2C%20Nirman%20Vihar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/british-ihm--nirman-vihar-1.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -4239,7 +4253,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Edu%20Brain%20Academy%2C%20A-13%2C%20FIEE%20Complex%2C%20Okhla%20Phase%202%2C%20Okhla%20Phase%202%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/edu-brain-academy--okhla-phase-2-1.jpg",
+        "photos/edu-brain-academy--okhla-phase-2-2.jpg",
+        "photos/edu-brain-academy--okhla-phase-2-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -4272,8 +4290,11 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=British%20IHM%2C%20Patel%20Nagar%20centre%2C%20Patel%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "",
-       "photos": [],
+       "addnote": "Photographs on this page are the operator's own and are used across its centres, so they are not specific to this one.",
+       "photos": [
+        "photos/british-ihm--patel-nagar-1.jpg",
+        "photos/british-ihm--patel-nagar-2.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -4307,7 +4328,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=IHM%20Pusa%2C%20Library%20Avenue%2C%20Pusa%2C%20Pusa%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/ihm-pusa--pusa-1.jpg",
+        "photos/ihm-pusa--pusa-2.jpg",
+        "photos/ihm-pusa--pusa-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -4341,7 +4366,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Edu%20Brain%20Academy%2C%20C-134%2C%20Ramesh%20Nagar%2C%20Rajouri%20Garden%2C%20Ramesh%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/edu-brain-academy--ramesh-nagar-1.jpg",
+        "photos/edu-brain-academy--ramesh-nagar-2.jpg",
+        "photos/edu-brain-academy--ramesh-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -6627,7 +6656,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20C-6%20and%207%2C%20Ground%20Floor%2C%20New%20Krishna%20Park%2C%20Vikaspuri%2C%20near%20Janakpuri%20West%20metro%2C%20New%20Krishna%20Park%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-1.jpg",
+        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-2.jpg",
+        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -7716,6 +7749,317 @@
         {
          "slug": "spa-and-wellness",
          "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "tattoo",
+   "name": "Tattoo",
+   "line": "Tattoo studios that teach",
+   "blurb": "Delhi studios that run a tattoo course, with the artist who teaches named where the studio names one.",
+   "note": "Nine Delhi studios advertise a tattoo course and publish a street address. In this trade the artist is the product and the certificate is not: every certificate here is the studio's own, issued by the shop that teaches, and none carries outside standing - no awarding body, no government recognition, no register to check it against. Eight of the nine teach body tattooing; Permanent Foundation teaches permanent makeup, which uses the same machine-and-skin craft for a different product, and its row says so. Only one studio, Tattoosphere, teaches piercing as part of the course. No studio publishes an intake or seat number. One further studio, N.A Tattoo Studio, advertises a course with certification but publishes no street address, so it is not counted. The apprenticeship route is real in Delhi and is how most artists actually learn, but no studio publishes it: every studio found taking learners also sells a course, so the unadvertised route cannot be evidenced and no rows are claimed for it.",
+   "count": 9,
+   "academies": 9,
+   "institutions": 9,
+   "areas": [
+    {
+     "slug": "lajpat-nagar",
+     "name": "Lajpat Nagar",
+     "institutes": [
+      {
+       "id": "permanent-foundation-madhulika-upadhyay--lajpat-nagar",
+       "name": "Permanent Foundation - Madhulika Upadhyay",
+       "addr": "C-12, Lajpat Nagar Market 2, South Delhi, New Delhi 110024",
+       "addrs": [
+        "C-12, Lajpat Nagar Market 2, South Delhi, New Delhi 110024"
+       ],
+       "seats": "",
+       "note": "Taught by Madhulika Upadhyay, who works in permanent makeup rather than body tattooing - eyebrows, lips, eyeliner and scalp work - using the same machines, needles and skin layers as a tattoo artist. This row is here because the craft overlaps and students do train in it in Delhi, not because it produces tattoo artists, anyone wanting to tattoo arms and backs should read the eight rows above it. Certificate is her own and carries no outside standing.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Permanent%20Foundation%20-%20Madhulika%20Upadhyay%2C%20C-12%2C%20Lajpat%20Nagar%20Market%202%2C%20South%20Delhi%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "tattoo",
+         "name": "Tattoo"
+        }
+       ]
+      },
+      {
+       "id": "the-ink-boy-tattoo-piercing-studio--lajpat-nagar",
+       "name": "The Ink Boy Tattoo & Piercing Studio",
+       "addr": "C-34, 1st Floor, above The Chick Choice, Main Market, Amar Colony, Lajpat Nagar 4, New Delhi 110024",
+       "addrs": [
+        "C-34, 1st Floor, above The Chick Choice, Main Market, Amar Colony, Lajpat Nagar 4, New Delhi 110024"
+       ],
+       "seats": "",
+       "note": "Founded by Ankit Gupta, tattooing since 2010 and known for fine detail, charm-sized pieces and portraits, mixing traditional and modern styles, a team of artists around him. Runs as a studio and an academy, so teaching happens inside a working shop rather than in a classroom, it has advertised for interns - the studio's own advert, not a published apprenticeship scheme. Certificate is the studio's own and carries no outside standing.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=The%20Ink%20Boy%20Tattoo%20%26%20Piercing%20Studio%2C%20C-34%2C%201st%20Floor%2C%20above%20The%20Chick%20Choice%2C%20Main%20Market%2C%20Amar%20Colony%2C%20Lajpat%20Nagar%204%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "tattoo",
+         "name": "Tattoo"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "greater-kailash",
+     "name": "Greater Kailash",
+     "institutes": [
+      {
+       "id": "devil-z-tattooz-academy--greater-kailash",
+       "name": "Devil'z Tattooz Academy",
+       "addr": "M-37, 2nd Floor, above CCD, Greater Kailash Part 1, New Delhi 110048",
+       "addrs": [
+        "M-37, 2nd Floor, above CCD, Greater Kailash Part 1, New Delhi 110048"
+       ],
+       "seats": "",
+       "note": "Lokesh Verma teaches here - one of the first people to tattoo in India, working since 2002, internationally experienced and award-winning, a reputation built on large-scale and colour work. The course is aimed at people who already draw and want to move to professional standard, advanced styles, machine control, colour packing, working to size on larger pieces. A second studio runs at Vegas Mall, Dwarka. Certificate is the studio's own and carries no outside standing.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Greater Kailash",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Devil%27z%20Tattooz%20Academy%2C%20M-37%2C%202nd%20Floor%2C%20above%20CCD%2C%20Greater%20Kailash%20Part%201%2C%20New%20Delhi%20110048%2C%20Greater%20Kailash%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "tattoo",
+         "name": "Tattoo"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "hauz-khas",
+     "name": "Hauz Khas",
+     "institutes": [
+      {
+       "id": "hawk-tattoo-school--hauz-khas",
+       "name": "Hawk Tattoo School",
+       "addr": "Building Number 12, First Floor, Hauz Khas Village, New Delhi 110016",
+       "addrs": [
+        "Building Number 12, First Floor, Hauz Khas Village, New Delhi 110016"
+       ],
+       "seats": "",
+       "note": "A tattoo school rather than a studio that also teaches, the only entry here that is set up as a school first. It does not name its lead artist on its site, advertising only 'the best artist in India', so no teacher can be named for this row - that is the honest position. Teaching is broad, realism, colour, portrait work and other styles, the parts studios usually skip - sterilisation and infectious disease control, health and safety, workstation setup and teardown, the business side of running a chair. It states it offers internships to its students. Certificate is the school's own and carries no outside standing.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Hauz Khas",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Hawk%20Tattoo%20School%2C%20Building%20Number%2012%2C%20First%20Floor%2C%20Hauz%20Khas%20Village%2C%20New%20Delhi%20110016%2C%20Hauz%20Khas%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "tattoo",
+         "name": "Tattoo"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "punjabi-bagh",
+     "name": "Punjabi Bagh",
+     "institutes": [
+      {
+       "id": "sea-of-ink-tattoos-academy--punjabi-bagh",
+       "name": "Sea of Ink Tattoos Academy",
+       "addr": "23, N W Avenue Road, Club Road, Punjabi Bagh, New Delhi 110026",
+       "addrs": [
+        "23, N W Avenue Road, Club Road, Punjabi Bagh, New Delhi 110026"
+       ],
+       "seats": "",
+       "note": "Led by Damanpreet Singh, the studio's founder, a team whose specialisms are stated plainly - Anshu on fine line and piercing, Aman on black and grey realism, Tushar on freehand - so a student can see whose work they are learning. Training runs alongside the studio's own client work, covering design, machine handling, line and shade, colour and aftercare, the studio describing it as certified training. Certificate is the studio's own and carries no outside standing.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Punjabi Bagh",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Sea%20of%20Ink%20Tattoos%20Academy%2C%2023%2C%20N%20W%20Avenue%20Road%2C%20Club%20Road%2C%20Punjabi%20Bagh%2C%20New%20Delhi%20110026%2C%20Punjabi%20Bagh%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "tattoo",
+         "name": "Tattoo"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "south-extension",
+     "name": "South Extension",
+     "institutes": [
+      {
+       "id": "inkinn-tattoo-studio-academy--south-extension",
+       "name": "Inkinn Tattoo Studio & Academy",
+       "addr": "1497, 2nd Floor, Bhisham Pitamah Marg, Wazir Nagar, South Extension Part 1, New Delhi 110049",
+       "addrs": [
+        "1497, 2nd Floor, Bhisham Pitamah Marg, Wazir Nagar, South Extension Part 1, New Delhi 110049"
+       ],
+       "seats": "",
+       "note": "One of Delhi's oldest tattoo studios, running since 2011, with a separate academy arm taking admissions. The studio does not name the artist who teaches, the academy site publishes no faculty list, so the row cannot name a lead - what is provable is the studio's age and its custom-work reputation, not a teacher. Teaching runs drawing and design first, machine work, ink and needle handling, hygiene, aftercare and client consultation, the studio's own formats for beginners and for working artists. Certificate is Inkinn's own and carries no outside standing.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "South Extension",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Inkinn%20Tattoo%20Studio%20%26%20Academy%2C%201497%2C%202nd%20Floor%2C%20Bhisham%20Pitamah%20Marg%2C%20Wazir%20Nagar%2C%20South%20Extension%20Part%201%2C%20New%20Delhi%20110049%2C%20South%20Extension%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "tattoo",
+         "name": "Tattoo"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "surajmal-vihar",
+     "name": "Surajmal Vihar",
+     "institutes": [
+      {
+       "id": "tattoosphere-tattoo-piercing-academy--surajmal-vihar",
+       "name": "Tattoosphere Tattoo & Piercing Academy",
+       "addr": "101, Plot No. 1, LSC Market, Surajmal Vihar, New Delhi 110092",
+       "addrs": [
+        "101, Plot No. 1, LSC Market, Surajmal Vihar, New Delhi 110092"
+       ],
+       "seats": "",
+       "note": "Taught by Gaurav Aggarwal, the studio's founder, who runs the training himself rather than handing it to assistants. The course starts on paper - drawing, composition and design reading - then moves to machine handling, needle configuration, lining, shading and colour work, practice on synthetic skin before any client work. It is the only studio in this list that teaches piercing as part of the programme, nose, navel, eyebrow and surface piercings, sterilisation and aftercare. Batches are small. The studio does not publish how many seats. Certificate is Tattoosphere's own and carries no outside standing.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Nirman Vihar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Tattoosphere%20Tattoo%20%26%20Piercing%20Academy%2C%20101%2C%20Plot%20No.%201%2C%20LSC%20Market%2C%20Surajmal%20Vihar%2C%20New%20Delhi%20110092%2C%20Surajmal%20Vihar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "tattoo",
+         "name": "Tattoo"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "tilak-nagar",
+     "name": "Tilak Nagar",
+     "institutes": [
+      {
+       "id": "manjeet-tattooz-academy--tilak-nagar",
+       "name": "Manjeet Tattooz Academy",
+       "addr": "E-11, 1st Floor, Main Jail Road, Tilak Nagar, New Delhi 110018",
+       "addrs": [
+        "E-11, 1st Floor, Main Jail Road, Tilak Nagar, New Delhi 110018"
+       ],
+       "seats": "",
+       "note": "Manjeet Singh teaches here, he is the reason to come, tattooing since 2005 after years painting film banners and murals, best known for portrait and realism work, winner of Best Portrait Tattoo at India's 2nd International Tattoo Convention, holder with Rishi of a Guinness record for the most flags tattooed (199) between 2009 and 2010. Training covers drawing and design, machine and needle work, shading, colour and portrait technique, the studio's working artists alongside him. Certificate is the studio's own and carries no outside standing.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Tilak Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Manjeet%20Tattooz%20Academy%2C%20E-11%2C%201st%20Floor%2C%20Main%20Jail%20Road%2C%20Tilak%20Nagar%2C%20New%20Delhi%20110018%2C%20Tilak%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "tattoo",
+         "name": "Tattoo"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "vishnu-garden",
+     "name": "Vishnu Garden",
+     "institutes": [
+      {
+       "id": "pure-ink-tattoo-studio-training--vishnu-garden",
+       "name": "Pure Ink Tattoo Studio & Training",
+       "addr": "WZ-283/30, Maddi Wali Gali, Vishnu Garden, New Delhi 110018",
+       "addrs": [
+        "WZ-283/30, Maddi Wali Gali, Vishnu Garden, New Delhi 110018"
+       ],
+       "seats": "",
+       "note": "Training is led by Aniket, the studio's senior artist, the studio puts his name to the course rather than selling it anonymously. Teaching starts at design concepts and drawing, moves to machine setup, line work, shading and application on skin, students working under supervision in the studio. Certificate is the studio's own and carries no outside standing.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Subhash Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Pure%20Ink%20Tattoo%20Studio%20%26%20Training%2C%20WZ-283/30%2C%20Maddi%20Wali%20Gali%2C%20Vishnu%20Garden%2C%20New%20Delhi%20110018%2C%20Vishnu%20Garden%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "tattoo",
+         "name": "Tattoo"
         }
        ]
       }

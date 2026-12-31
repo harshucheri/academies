@@ -82,6 +82,31 @@ const MARK = `<svg class="mark" viewBox="0 0 24 24" aria-hidden="true" fill="non
         <circle cx="12" cy="12" r="9.6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="55.3 5"/>
       </svg>`;
 
+
+// One glyph per trade: line only, one weight, the page's own ink. They sit in
+// the empty top-right corner of each card, level with the number, so the grid
+// keeps its exact height and rhythm. Drawn on a 24-unit box like the brand
+// mark, at the same stroke weight, and shown at 16px.
+const TRADE_ICONS = {
+  'makeup-and-beauty': '<rect x="8.5" y="11" width="7" height="9" rx="1.2"/><path d="M8.5 11V7.4L12 4.2l3.5 3.2V11"/>',
+  'cabin-crew': '<path d="M21 3 13.5 21l-2.5-7.5L3.5 11 21 3Z"/><path d="M21 3 11 13"/>',
+  'hotel-training': '<path d="M4 17.5h16"/><path d="M6 17.5a6 6 0 0 1 12 0"/><path d="M12 8.2V6.6"/><path d="M10.6 6.6h2.8"/>',
+  'nursing': '<circle cx="12" cy="12" r="8.6"/><path d="M12 7.2v9.6"/><path d="M7.2 12h9.6"/>',
+  'travel-and-tourism': '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.5 2.3 3.8 5.2 3.8 8.5S14.5 18.2 12 20.5c-2.5-2.3-3.8-5.2-3.8-8.5S9.5 5.8 12 3.5Z"/>',
+  'bakery-and-culinary': '<path d="M12 3.2c2.6 1.4 4 4 4 6.6 0 2.8-1.8 4.6-4 4.6s-4-1.8-4-4.6c0-2.6 1.4-5.2 4-6.6Z"/><path d="M12 3.2v11.2"/><path d="M12 14.4v3.2"/><path d="M9.4 19.6h5.2"/>',
+  'modelling': '<path d="M14.2 4.2a2 2 0 1 0-2.2 2v1.3"/><path d="M12 7.5 4 13.5h16L12 7.5Z"/>',
+  'spa-and-wellness': '<path d="M20 4C10.5 4 4 10.5 4 20c9.5 0 16-6.5 16-16Z"/><path d="M4.6 19.4 15 9"/>',
+  'acting': '<path d="M5 6.2h14v6a7 7 0 0 1-14 0Z"/><circle cx="9.2" cy="10" r="1"/><circle cx="14.8" cy="10" r="1"/><path d="M9.6 13.8a3.2 3.2 0 0 0 4.8 0"/>',
+  'media': '<rect x="3" y="7.2" width="18" height="12.8" rx="2.2"/><path d="M8.4 7.2 9.9 4.6h4.2l1.5 2.6"/><circle cx="12" cy="13.4" r="3.4"/>',
+  'tattoo': '<path d="M6.6 20.6h10.8"/><path d="M12 4.4v14"/><path d="M9.6 7.6h4.8"/><path d="M9.6 11h4.8"/><circle cx="12" cy="19.2" r="1.1"/>'
+};
+
+function tradeGlyph(slug) {
+  const g = TRADE_ICONS[slug];
+  if (!g) return '';
+  return `<svg class="trade-glyph" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${g}</svg>`;
+}
+
 function home() {
   const entries = DATA.categories.reduce((n, c) => n + c.count, 0);
   const areas = new Set();
@@ -93,6 +118,7 @@ function home() {
   const trades = DATA.categories.length;
 
   const cards = DATA.categories.map((c, i) => `<a class="trade" href="#/c/${esc(c.slug)}">
+      ${tradeGlyph(c.slug)}
       <span class="trade-idx">${String(i + 1).padStart(2, '0')}</span>
       <span class="trade-name">${esc(c.name)}</span>
       <span class="trade-line">${esc(c.line || '')}</span>

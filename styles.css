@@ -137,8 +137,9 @@ h1.group {
 @media (min-width: 1000px) { .tradegrid { grid-template-columns: repeat(3, 1fr); } }
 .trade {
   display: grid; gap: 8px; padding: 26px 0 22px; border-bottom: 1px solid var(--line);
-  align-content: start;
+  align-content: start; position: relative;
 }
+.trade-glyph { position: absolute; top: 25px; right: 2px; width: 16px; height: 16px; color: var(--green); opacity: .9; }
 .trade-idx { font: 500 9.5px/1 var(--sans); letter-spacing: .18em; color: var(--brass); }
 .trade-name { font: 400 clamp(25px, 2.8vw, 33px)/1.02 var(--serif); letter-spacing: -.018em; color: var(--ink); transition: color .16s ease; }
 .trade:hover .trade-name { color: var(--green-2); }
