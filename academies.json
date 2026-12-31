@@ -7387,7 +7387,7 @@
    "name": "Bar",
    "line": "Bartending and bar service",
    "blurb": "The schools that teach bartending and bar service in Delhi.",
-   "note": "Two academies in the whole city, both in Ghitorni. Hotel-school bartending modules are not listed separately because they sit inside hotel courses, not as a bar school.",
+   "note": "Two academies in the whole city, both in Ghitorni. No seat or intake figure is published by either. Hotel-school bartending modules are not listed separately because they sit inside hotel courses, not as a bar school.",
    "count": 2,
    "academies": 2,
    "institutions": 2,
@@ -7431,7 +7431,7 @@
         "711, Ghitorni Village, near MCD School, New Delhi 110030"
        ],
        "seats": "",
-       "note": "Professional bartending: 3 months, 5 days a week, 2 hours a day, with 60-plus cocktail and mocktail practicals behind the bar, covering bar operations, beverages, cocktail making and flair. Certificate is the academy's own.",
+       "note": "Professional bartending: 3 months, 5 days a week, 2 hours a day, Rs 60,000, with 60-plus cocktail and mocktail practicals behind the bar, covering bar operations, beverages, cocktail making and flair. Certificate is the academy's own.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -7460,10 +7460,10 @@
    "name": "Coffee",
    "line": "Barista and coffee training",
    "blurb": "Barista and coffee training, from a 15-day intensive to SCA certification.",
-   "note": "Two routes only: one Delhi academy, and one coffee-equipment company whose SCA-certified training lists Delhi among its cities without publishing a Delhi address.",
-   "count": 2,
-   "academies": 2,
-   "institutions": 2,
+   "note": "Three routes: a 15-day academy intensive, the Specialty Coffee Academy's Delhi chapter running SCA modules, and a coffee-equipment company whose SCA training lists Delhi among its cities without publishing a Delhi address. No seat figures are published by any of them.",
+   "count": 3,
+   "academies": 3,
+   "institutions": 3,
    "areas": [
     {
      "slug": "delhi-city",
@@ -7505,7 +7505,7 @@
         "Building No 4, Panchsheel Park North, New Delhi 110017"
        ],
        "seats": "",
-       "note": "15-day flagship coffee programme at Rs 59,000, plus shorter modules: espresso, brewing, milk texturing and cafe workflow. Certificate is the academy's own.",
+       "note": "15-day flagship coffee programme at Rs 59,000, plus shorter modules; trainers are Barista Hustle-certified. Certificate is the academy's own.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -7526,6 +7526,40 @@
       }
      ],
      "count": 1
+    },
+    {
+     "slug": "saidulajaib",
+     "name": "Saidulajaib",
+     "institutes": [
+      {
+       "id": "specialty-coffee-academy-of-india-scai-delhi-chapter--saidulajaib",
+       "name": "Specialty Coffee Academy of India (SCAI) - Delhi chapter",
+       "addr": "Plot No 8, Khasra No 261, Ground Floor, Westend Marg, Saidulajaib Village, New Delhi 110030",
+       "addrs": [
+        "Plot No 8, Khasra No 261, Ground Floor, Westend Marg, Saidulajaib Village, New Delhi 110030"
+       ],
+       "seats": "",
+       "note": "Runs the SCA's own module courses in Delhi - Brewing Foundation listed at Rs 17,999, with Barista Skills and Sensory in the pathway - so the certificate is the Specialty Coffee Association's, with or without the SCA certificate option.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Saket",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Specialty%20Coffee%20Academy%20of%20India%20%28SCAI%29%20-%20Delhi%20chapter%2C%20Plot%20No%208%2C%20Khasra%20No%20261%2C%20Ground%20Floor%2C%20Westend%20Marg%2C%20Saidulajaib%20Village%2C%20New%20Delhi%20110030%2C%20Saidulajaib%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "coffee",
+         "name": "Coffee"
+        }
+       ]
+      }
+     ],
+     "count": 1
     }
    ]
   },
@@ -7534,7 +7568,7 @@
    "name": "Cruise",
    "line": "Cruise and marine hospitality",
    "blurb": "Cruise and marine hospitality training.",
-   "note": "One Delhi entry. MSC Cruises' own academy is in Greater Noida, so it sits in the NCR list rather than here.",
+   "note": "One Delhi school. MSC Cruises' own academy and a Gurgaon hospitality college's cruise course are in the NCR list. Nothing in Delhi publishes an intake number.",
    "count": 1,
    "academies": 1,
    "institutions": 1,
@@ -7580,7 +7614,7 @@
    "name": "Guides",
    "line": "Tour-guide training",
    "blurb": "Tour-guide training, licensed and unlicensed.",
-   "note": "Delhi has no Ministry of Tourism-approved guide school of its own: the Ministry's Incredible India Tourist Facilitator/Guide programme runs online through IITTM, which sits in Noida and is in the NCR list. The two entries here are a travel academy's tour-guide diploma and a small trainer with no published address.",
+   "note": "Delhi has no Ministry of Tourism-approved guide school of its own: the Ministry's Incredible India Tourist Facilitator/Guide programme runs online through IITTM, which sits in Noida and is in the NCR list, and the Regional Level Guide licence is issued after the Ministry's own written and oral exams, not by a Delhi academy. The two entries here are a travel academy's tour-guide diploma and a small trainer with no published address.",
    "count": 2,
    "academies": 2,
    "institutions": 2,
@@ -7654,7 +7688,7 @@
    "name": "Facility",
    "line": "Facility management and housekeeping",
    "blurb": "Facility management and professional housekeeping.",
-   "note": "Two entries, and neither is a dedicated facility-management college: a distance-learning institute and a hotel school's housekeeping course. The corporate trainers that sell in-house FM programmes to companies are not academies and are left out.",
+   "note": "Two entries, and neither is a dedicated facility-management college: a distance-learning institute and a hotel school's housekeeping course. The corporate trainers that sell in-house FM programmes to companies are not academies and are left out. No seats published.",
    "count": 2,
    "academies": 2,
    "institutions": 2,
@@ -7671,7 +7705,7 @@
         "D-155, First Floor, Chhatarpur Extension, New Delhi 110074"
        ],
        "seats": "",
-       "note": "Short and certification courses in facilities management plus a distance-learning route, covering operations, housekeeping, maintenance and vendor management. Shares an address with IGMPI, which is listed under Food Safety; certificate is its own.",
+       "note": "Short and certification courses in facilities management plus a distance-learning route, covering operations, housekeeping, maintenance and vendor management. Shares a group and an address with IGMPI, which is listed under Food Safety; certificate is its own.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -7738,7 +7772,7 @@
    "name": "Floristry",
    "line": "Floristry and event decor",
    "blurb": "Floristry and event decor training.",
-   "note": "One school in the city, run by a florist chain - the school is the entry, not the shops. Commercial training companies that fly a trainer in for two days are not listed.",
+   "note": "One school in Delhi, run by a florist chain - the school is the entry, not the shops. Checked and left out: the Institute of Floral Design, which is accredited to IMTF Mexico and runs a Rs 49,500 advance certificate, but has branches only in Mumbai and Pune; and commercial training companies that fly a trainer in for a two-day public course in a hotel.",
    "count": 1,
    "academies": 1,
    "institutions": 1,
@@ -7784,11 +7818,45 @@
    "name": "Photo & Video",
    "line": "Event photography and videography",
    "blurb": "Event photography and videography training.",
-   "note": "Two Delhi schools. The big film schools are in Noida, so AAFT sits in the NCR list. Working studios that take assistants are not academies and are left out.",
-   "count": 2,
-   "academies": 2,
-   "institutions": 2,
+   "note": "Four Delhi rows from three schools - Delhi School of Photography runs from two Delhi venues. The big film schools are in Noida, so AAFT sits in the NCR list. Working studios that take assistants are not academies and are left out.",
+   "count": 4,
+   "academies": 4,
+   "institutions": 4,
    "areas": [
+    {
+     "slug": "ip-extension",
+     "name": "Ip Extension",
+     "institutes": [
+      {
+       "id": "delhi-school-of-photography-patparganj--ip-extension",
+       "name": "Delhi School of Photography - Patparganj",
+       "addr": "Mayo International School, I.P. Extension, Patparganj, New Delhi 110092",
+       "addrs": [
+        "Mayo International School, I.P. Extension, Patparganj, New Delhi 110092"
+       ],
+       "seats": "",
+       "note": "Runs its Foundation course, 10 classes over five weekends, from a school venue in IP Extension, with advanced and specialist courses above it. Certificate is the school's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "IP Extension",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20School%20of%20Photography%20-%20Patparganj%2C%20Mayo%20International%20School%2C%20I.P.%20Extension%2C%20Patparganj%2C%20New%20Delhi%20110092%2C%20Ip%20Extension%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "photo-video",
+         "name": "Photo & Video"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
     {
      "slug": "kingsway-camp",
      "name": "Kingsway Camp",
@@ -7856,6 +7924,40 @@
       }
      ],
      "count": 1
+    },
+    {
+     "slug": "vasant-kunj",
+     "name": "Vasant Kunj",
+     "institutes": [
+      {
+       "id": "delhi-school-of-photography-vasant-kunj--vasant-kunj",
+       "name": "Delhi School of Photography - Vasant Kunj",
+       "addr": "Aadyant School, 10-11 Nelson Mandela Marg, near Vasant Kunj Gurudwara, New Delhi 110070",
+       "addrs": [
+        "Aadyant School, 10-11 Nelson Mandela Marg, near Vasant Kunj Gurudwara, New Delhi 110070"
+       ],
+       "seats": "",
+       "note": "The second Delhi venue for the same school's Foundation and advanced photography courses. Certificate is the school's own. Its third venue, Museo Camera in Gurugram, is NCR and not listed.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Vasant Vihar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20School%20of%20Photography%20-%20Vasant%20Kunj%2C%20Aadyant%20School%2C%2010-11%20Nelson%20Mandela%20Marg%2C%20near%20Vasant%20Kunj%20Gurudwara%2C%20New%20Delhi%20110070%2C%20Vasant%20Kunj%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "photo-video",
+         "name": "Photo & Video"
+        }
+       ]
+      }
+     ],
+     "count": 1
     }
    ]
   },
@@ -7864,32 +7966,100 @@
    "name": "Food Safety",
    "line": "FSSAI FoSTaC and hygiene",
    "blurb": "Food safety and hygiene training, including FSSAI's FoSTaC.",
-   "note": "Both entries are on FSSAI's own FoSTaC empanelled-partner list for Delhi, which is the only register in this category; the FoSTaC certificate is FSSAI's, not the trainer's.",
-   "count": 2,
-   "academies": 2,
-   "institutions": 2,
+   "note": "Four entries, all on FSSAI's own FoSTaC empanelled-partner list for Delhi, which is the only register in this category; the FoSTaC certificate is FSSAI's, not the trainer's. FoSTaC modules run 8 to 12 hours over one or two days. No seats published; the partner list gives no intake figures.",
+   "count": 4,
+   "academies": 4,
+   "institutions": 4,
    "areas": [
     {
-     "slug": "chhatarpur",
-     "name": "Chhatarpur",
+     "slug": "janakpuri",
+     "name": "Janakpuri",
      "institutes": [
       {
-       "id": "igmpi-institute-of-good-manufacturing-practices-india--chhatarpur",
-       "name": "IGMPI - Institute of Good Manufacturing Practices India",
-       "addr": "D-155, First Floor, Chhatarpur Extension, New Delhi 110074",
+       "id": "edujoin-training-foundation--janakpuri",
+       "name": "Edujoin Training Foundation",
+       "addr": "B3A/10A, Janakpuri, South West Delhi, New Delhi 110058",
        "addrs": [
-        "D-155, First Floor, Chhatarpur Extension, New Delhi 110074"
+        "B3A/10A, Janakpuri, South West Delhi, New Delhi 110058"
        ],
        "seats": "",
-       "note": "On FSSAI's own FoSTaC empanelled-partner list for Delhi, so it can deliver FoSTaC training and the FoSTaC certificate; also runs food safety and quality courses of its own.",
+       "note": "Skill-training foundation on FSSAI's FoSTaC partner list for Delhi, running FoSTaC food-safety supervisor training alongside other vocational programmes. The FoSTaC certificate is FSSAI's.",
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Chhatarpur",
+        "station": "Janakpuri West",
         "km": null,
         "basis": "area"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=IGMPI%20-%20Institute%20of%20Good%20Manufacturing%20Practices%20India%2C%20D-155%2C%20First%20Floor%2C%20Chhatarpur%20Extension%2C%20New%20Delhi%20110074%2C%20Chhatarpur%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Edujoin%20Training%20Foundation%2C%20B3A/10A%2C%20Janakpuri%2C%20South%20West%20Delhi%2C%20New%20Delhi%20110058%2C%20Janakpuri%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "food-safety",
+         "name": "Food Safety"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "jasola",
+     "name": "Jasola",
+     "institutes": [
+      {
+       "id": "cphfs-centre-for-public-health-and-food-safety--jasola",
+       "name": "CPHFS - Centre for Public Health and Food Safety",
+       "addr": "165, Ground Floor, Block A, Pocket 11, DDA Flats, Jasola, New Delhi 110025",
+       "addrs": [
+        "165, Ground Floor, Block A, Pocket 11, DDA Flats, Jasola, New Delhi 110025"
+       ],
+       "seats": "",
+       "note": "Authorised FoSTaC training centre running the 16 competence-based FoSTaC programmes, 8 to 12 hours each over one or two days, in-house and open batches. The FoSTaC certificate is FSSAI's.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Jasola Vihar Shaheen Bagh",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=CPHFS%20-%20Centre%20for%20Public%20Health%20and%20Food%20Safety%2C%20165%2C%20Ground%20Floor%2C%20Block%20A%2C%20Pocket%2011%2C%20DDA%20Flats%2C%20Jasola%2C%20New%20Delhi%20110025%2C%20Jasola%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "food-safety",
+         "name": "Food Safety"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "qutab-institutional-area",
+     "name": "Qutab Institutional Area",
+     "institutes": [
+      {
+       "id": "igmpi-faculty-of-food-safety-and-quality--qutab-institutional-area",
+       "name": "IGMPI - Faculty of Food Safety and Quality",
+       "addr": "C-6, Qutab Institutional Area, near Old JNU Campus, New Delhi 110016",
+       "addrs": [
+        "C-6, Qutab Institutional Area, near Old JNU Campus, New Delhi 110016"
+       ],
+       "seats": "",
+       "note": "IGMPI's food-safety faculty, on FSSAI's FoSTaC empanelled-partner list for Delhi: FoSTaC training plus HACCP and FSMS courses. Certificate for FoSTaC is FSSAI's; the rest are IGMPI's.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "IIT Delhi",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IGMPI%20-%20Faculty%20of%20Food%20Safety%20and%20Quality%2C%20C-6%2C%20Qutab%20Institutional%20Area%2C%20near%20Old%20JNU%20Campus%2C%20New%20Delhi%20110016%2C%20Qutab%20Institutional%20Area%2C%20Delhi",
        "phone": "",
        "addnote": "",
        "photos": [],
@@ -7971,6 +8141,14 @@
    "addr": "Greater Noida",
    "area": "Greater Noida",
    "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, for hotel-department roles aboard. NCR, not Delhi. STCW certification is separate and the candidate's own.",
+   "worth": ""
+  },
+  {
+   "category": "cruise",
+   "name": "Visan Hospitality",
+   "addr": "Gurgaon",
+   "area": "Gurgaon",
+   "note": "Cruise-line course inside a hospitality college: F&B service, food production, front office, kitchen operations and interview preparation for ship jobs. NCR, not Delhi.",
    "worth": ""
   },
   {
