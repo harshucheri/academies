@@ -1302,6 +1302,7 @@ DROPPED_PHOTOS = {
     'frankfinn-institute-of-air-hostess-training--shakti-nagar': [3],
     'iforever-international-academy--preet-vihar': [2],
     'igia-india--janakpuri': [1],
+    'kalakriti-academy--vishnu-garden': [1],
     'lakme-academy-powered-by-aptech--preet-vihar': [1],
     'lakme-academy-powered-by-aptech--lajpat-nagar': [1],
     'lakme-academy-powered-by-aptech--kamla-nagar': [2, 3],
