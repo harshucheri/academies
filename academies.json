@@ -2612,7 +2612,7 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Tilak Nagar",
+        "station": "Janakpuri West",
         "km": null,
         "basis": "address"
        },
@@ -7639,9 +7639,9 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Karol Bagh",
+        "station": "Kohat Enclave",
         "km": null,
-        "basis": "address"
+        "basis": "area"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20Of%20Aesthetics%2C%20Nutrition%20%26%20Wellness%20Lok%20Vihar%20Pitampura",
        "phone": "",

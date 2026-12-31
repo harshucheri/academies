@@ -408,6 +408,7 @@ CABIN = [
     e("Flying Queen Air Hostess Academy", "kohat-enclave", "Pitampura",
       note="Its site is keyword-stuffed with Rohini, Shalimar Bagh, Karol Bagh and Laxmi Nagar; those are search bait, not branches."),
     e("IGIA India", "janakpuri", "A-1/175, Janakpuri West, Najafgarh Road, opposite metro pillar 612",
+      station="Janakpuri West", basis="address",
       note="Cabin crew, airport ground management, air ticketing and pilot ground classes. Publishes its next cabin crew batch start date."),
     e("CEA Aviation", "laxmi-nagar", "H-58, upper ground floor, Main Vikas Marg, near metro pillar 37"),
 
@@ -2706,6 +2707,14 @@ def build():
             # distance is left empty either way, because the point measured from is a centroid and
             # not this venue's door.
             _slug = addr_slug(r)
+            # 1 Jan, main's rule: a verified area is not overridden by an address that names somewhere
+            # else. Pachouli's area was corrected to Pitampura on 31 Dec evidence while its address line
+            # still carries the Karol Bagh branch; where the two disagree the address is the suspect, so
+            # the station comes from the area and the row does not end up naming two neighbourhoods.
+            if _slug and r["id"] in AREA_LABEL_FIX and not (
+                    _slug == r["area"] or _slug.startswith(r["area"] + "-")
+                    or r["area"].startswith(_slug + "-")):
+                _slug = None
             _src = _slug or r["area"]
             lat, lon = AREAS[_src][1], AREAS[_src][2]
             st, _centroid_km = nearest(lat, lon)
