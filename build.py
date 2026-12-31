@@ -119,6 +119,10 @@ AREAS = {
     "chhatarpur": ("Chhatarpur", 28.5020, 77.1770),
     "tagore-garden": ("Tagore Garden", 28.6410, 77.1140),
     "noida-sector-16a": ("Noida Sector 16A", 28.5720, 77.3560),
+    "pitampura": ("Pitampura", 28.6940, 77.1310),
+    "daya-basti": ("Daya Basti", 28.6680, 77.1830),
+    "jhandewalan": ("Jhandewalan", 28.6446, 77.1998),
+    "west-patel-nagar": ("West Patel Nagar", 28.6512, 77.1690),
     "delhi-city": ("Delhi", 28.6448, 77.2167),
     "raja-garden": ("Raja Garden", 28.6640, 77.1250),
 }
@@ -620,32 +624,48 @@ EXTRA = [
 
 
 MODELLING = [
-    e("FIMA - Frankfinn Institute of Modelling and Acting", "tagore-garden",
-      "DE-84, 2nd and 3rd floor, opposite Metro Pillar 422, Tagore Garden",
-      note="Modelling, 8 weeks, 80 hours, age below 30, Rs 70,000 plus tax. Posing for high fashion, catalogue and editorial, stage presence, pageant preparation for Ms and Mr India, backstage preparation, self-promotion, and a mock shoot with a photographer whose pictures the student keeps.",
-      worth="FIMA's own certificate. A grooming institute that added modelling; it does not place models through an agency of its own.",
-      worth_kind="own", kind="Grooming school"),
-    e("FIMA - Frankfinn Institute of Modelling and Acting", "janakpuri",
-      "201, Suneja Tower II, District Centre, Janakpuri",
-      note="Second Delhi centre. A third is in Gurugram, at Plot 21A, Sector 18.",
-      worth="Own certificate.", worth_kind="own", kind="Grooming school"),
-    e("Studio 19 Modeling Academy", "lajpat-nagar",
-      "B-113, Lajpat Nagar 1, 1st floor. Visits by prior confirmation.",
-      note="Professional Modeling Course, 45 days, from Rs 35,000; Fashion, Modeling and Event Management, 3 months, from Rs 55,000; nine courses in all including acting, eligibility from 10th or 12th pass depending on the course. Ramp walk, posing, grooming, body language, portfolio, plus real fashion-show and pageant practice. The modelling arm of the Alroz group, which also runs Alroz Aviation and an events arm.",
-      worth="Its own certificate. Its '100% placement support' is a claim, not a placement report.",
-      worth_kind="own", kind="Agency that runs classes"),
-    e("Gleamdiva Academy", "dwarka-sector-7",
-      "E-1082, 2nd floor, Ramphal Chowk Road, Road No. 224, Block F, Sector 7, Dwarka",
-      note="Prints its prices: Modelling, Rs 55,460 marked down from Rs 95,000; Pageant Training, Rs 55,460 from Rs 95,000; Personality Development, Rs 35,400 from Rs 45,000. Run by Preeti Vashisht Joshi. Course length is not published on the course pages, so it is left blank here rather than inferred. Pageant coaching first and modelling second: the pitch is Miss India and Mrs India preparation.",
-      worth="Its own certificate.", worth_kind="own", kind="Grooming school"),
-    e("G&G Modeling Academy", "delhi-city", "",
-      note="The academy side of GNG Models, run by the photographer Praveen Bhat and the editor Reema Bhat. Neither the agency site nor the academy page publishes a street address, only the city, so there is nothing to pin. Duration and fee are not published either. The clearest case of an agency that runs classes: what is being sold is access to the agency's own shoots and bookings, which is worth something only if the bookings are real.",
-      worth="None beyond its own name.", worth_kind="own", kind="Agency that runs classes", nometro=True),
-    e("AAFT - Asian Academy of Film & Television", "noida-sector-16a",
-      "FC-14/15, Sector 16A, Noida Film City, Noida",
-      note="NCR, not Delhi. Certificate in Modelling, 3 months, five days a week, 80:20 practical to theory: runway walking and posing, camera confidence, grooming and styling, portfolio development, fitness and diet, body language and stage presence. EMI available. The same film school also runs the photography and videography programmes, so it carries both trades.",
-      worth="AAFT's own certificate, from a film school rather than an agency.", worth_kind="own",
-      kind="Grooming school", nometro=True, ncr=True),
+    e("FIMA - Frankfinn Institute of Modelling and Acting (Tagore Garden)", "tagore-garden", "DE-84, 2nd & 3rd Floor, opposite Metro Pillar 422, Tagore Garden, New Delhi 110064",
+      note="Modelling course of 8 weeks and 80 hours, fee Rs 70,000 plus tax, age below 30: posing across high fashion, catalogue and editorial, stage presence, pageant preparation for Ms/Mr India, backstage work, self-promotion and a mock shoot whose pictures the student keeps. Faculty includes Swareena Singh, a Femina Miss India 1999 finalist. Certificate is FIMA's own.",
+      station="Tagore Garden", km=None, basis="area"),
+    e("FIMA - Frankfinn Institute of Modelling and Acting (Janakpuri)", "janakpuri", "201, Suneja Tower II, District Centre, Janakpuri, New Delhi 110058",
+      note="The same 8-week, 80-hour modelling course at FIMA's second Delhi centre; Rs 70,000 plus tax, age below 30. Certificate is FIMA's own.",
+      station="Janakpuri West", km=None, basis="area"),
+    e("Studio 19 Modeling Academy", "lajpat-nagar", "B-113, Lajpat Nagar 1, 1st Floor, New Delhi 110024",
+      note="Professional Modeling Course, 45 days, from Rs 35,000, and a 3-month Fashion, Modeling & Event Management course from Rs 55,000: ramp walk, posing, grooming, body language, portfolio, plus real show and pageant practice. The modelling arm of the Alroz training group. Certificate is its own.",
+      station="Lajpat Nagar", km=None, basis="area"),
+    e("Gleamdiva Academy", "dwarka-sector-7", "E-1082, 2nd Floor, Ramphal Chowk Road, Road No. 224, Block F, Sector 7 Dwarka, Delhi 110075",
+      note="Pageant-led coaching: Modelling Rs 55,460 (marked down from Rs 95,000), Pageant Training Rs 55,460 (from Rs 95,000), Personality Development Rs 35,400 (from Rs 45,000). Run by Preeti Vashisht Joshi, aimed at Miss India and Mrs India aspirants. Course length is not published. Certificate is its own.",
+      station="Dwarka Sector 9", km=None, basis="area"),
+    e("HKMT Models - Hemant Kaila Model Trainer", "malviya-nagar", "C-15, Basement, Malviya Nagar Main Market, near Haldiram, New Delhi 110017",
+      note="Modelling training, grooming, portfolio shoots and fashion-show choreography for adults and children, running since 2014; ramp walk, posing and body language coaching. It is a trainer-led agency that runs classes, so the classes are the entry. Fee and course length are not published. Certificate is its own.",
+      station="Malviya Nagar", km=None, basis="area"),
+    e("New Talent Models Grooming School", "rajouri-garden", "G-28/1A, Basement, near Sai Baba Mandir, Main Market, Rajouri Garden, Delhi 110027",
+      note="Grooming and modelling training in a single module: personality work, catwalk, posing and camera sessions, run by a small team that also casts. Fee and length are not published. Certificate is its own.",
+      station="Rajouri Garden", km=None, basis="area"),
+    e("RKAAD - R.K. Academy of Art and Design", "punjabi-bagh", "21 NWA, Third Floor, Club Road, Punjabi Bagh West, New Delhi 110026",
+      note="Modelling courses of 3 months and 6 months: personal grooming, hair care and styling, speech enhancement, practical make-up, deportment, posture and body language, beauty sessions, ramp walk and mock question rounds. A fashion-design college that also runs modelling. Fee is not published. Certificate is its own.",
+      station="Punjabi Bagh West", km=None, basis="area"),
+    e("JDVC - Janki Devi Vocational Centre", "karol-bagh", "Janki Devi Memorial College, Sir Ganga Ram Hospital Marg, near Karol Bagh Metro Station, New Delhi 110060",
+      note="Two-month modelling course: high fashion modelling, poise and posture, personality development, health and fitness, runway technique and basic make-up, taught by working industry names. Part of Janki Devi Memorial College's vocational centre, so the certificate carries a Delhi University college's name rather than an awarding body.",
+      station="Karol Bagh", km=None, basis="area"),
+    e("Balajee Academy of Talents", "west-patel-nagar", "Cottage No. 5, Basement, West Patel Nagar, opposite J-Block Mother Dairy, New Delhi 110008",
+      note="3-month Certificate in Acting and Fashion Modelling, alternate days, 2 hours a session, with acting and camera work alongside runway and print modelling. Fee is not published. Certificate is the academy's own.",
+      station="Shadipur", km=None, basis="area"),
+    e("Padarpan Films and Theatre Institute", "jhandewalan", "1011, Faiz Road, near Karol Bagh Metro Station, Jhandewalan, New Delhi",
+      note="3-month Certificate in Fashion and Modeling, part-time classroom, from a film and theatre institute that added modelling. Fee is quoted on application. Certificate is the institute's own.",
+      station="Jhandewalan", km=None, basis="area"),
+    e("WIGP - model training", "karol-bagh", "3345-46, Pyarelal Road, near R C Jewellers and Karol Bagh Police Station, Block 44Q, Christian Colony, Karol Bagh, New Delhi 110005",
+      note="Model training split into runway and print: strategic ramp walk, visual poise, stills posing and facial-expression work, plus grooming. Runs from Karol Bagh with NCR centres in Noida and Gurugram. Fee and course length are not published. Certificate is its own.",
+      station="Karol Bagh", km=None, basis="area"),
+    e("Roxy Models", "daya-basti", "C-3/4, opposite Shastri Nagar metro station, Subhadra Colony, Daya Basti, New Delhi 110035",
+      note="A model agency that runs a modelling course from its own address rather than a separate school; the training is the entry, its casting work is not. Fee and course length are not published. Certificate is its own.",
+      station="Shastri Nagar", km=None, basis="area"),
+    e("G&G Modeling Academy (GNG Models)", "delhi-city", "",
+      note="The academy side of GNG Models, run by the photographer Praveen Bhat and the editor Reema Bhat: a modelling and grooming course, with the agency's own shoots and bookings as the draw. No street address is published on either site, so this row has no map link. Fee and length are not published.",
+      station=None, km=None, basis="area", nometro=True),
+    e("Sky Academy - modelling certificate", "pitampura", "",
+      note="Six-month modelling certificate training listed at Pitampura, with personality-development classes for business students alongside it. Only a directory listing carries it, and no street address is published, so this row has no map link.",
+      station="North Pitampura - Prashant Vihar", km=None, basis="area"),
 ]
 
 
@@ -664,7 +684,7 @@ CATEGORIES = [
          note="3,456 seats a year. Seats come from the Delhi Nursing Council's recognised-institutes list dated 8 September 2026, except AIIMS, which the list omits: its 152 seats come from its 2026 prospectus and the Indian Nursing Council listing. Metro distances here are Google Maps walking routes, so they are walking km, unlike the other categories."),
     dict(slug="travel-and-tourism", line="IATA ticketing, GDS, airport handling", name="Travel", entries=TRAVEL,
          blurb="IATA ticketing, GDS, airport handling and travel management.",
-         note="Two are on IATA's own authorised training centre register, TMI with code TMI and Bird Education Society with code QEV; the rest issue their own certificates. Only The Tourism School prints its fees. Delhi has no public-sector travel institute: IITTM at Noida is the region's government option and it is degree level, so it is not listed here."),
+         note="Two are on IATA's own authorised training centre register, TMI with code TMI and Bird Education Society with code QEV; the rest issue their own certificates. Delhi has no public-sector travel institute: IITTM at Noida is the region's government option and it is degree level, so it is not listed here."),
     dict(slug="bakery-and-culinary", line="Bakery, pastry and culinary arts", name="Bakery", entries=BAKERY,
          blurb="Bakery, pastry and culinary arts, from hobby courses to Level 3 diplomas.",
          note="All private, all in the west, south or centre. There is no government bakery diploma in Delhi: DSEU's diplomas are engineering-only and the ITI system runs no bakery trade. Seats are not published anywhere; what is printed instead is named in the entry, such as Delhi Bakery School's dated batch windows and Cook & Bake's 1:10 chef-to-student ratio."),
@@ -672,8 +692,8 @@ CATEGORIES = [
          blurb="Event management, wedding planning, and trade fair and convention management.",
          note="Clustered in South Extension, Greater Kailash II and Patel Nagar. Delhi itself has no MICE school: both trade-fair programmes are in Noida and Greater Noida. Wedding planning is a certificate inside these institutes rather than a school of its own. Seats are not published anywhere."),
     dict(slug="modelling", line="Modelling and pageant training", name="Modelling", entries=MODELLING,
-         blurb="Modelling and pageant training, and the agencies that run classes.",
-         note="None is on an awarding body's register and not one publishes an intake number, so every certificate here is the institute's own. The category splits in two: grooming schools, which teach the craft, and agencies that run classes, where what is being sold is access to the agency's own shoots and bookings. Kept out on purpose: agencies selling portfolio shoots as courses, which are photography packages rather than training."),
+         blurb="Academies that teach modelling, grooming and pageant work in Delhi.",
+         note="14 entries, and the honest caveat is that no awarding body covers modelling in Delhi: every certificate here is the institute's own, and no academy publishes a seat or intake figure. Agencies that only sell portfolio shoots or charge for representation are left out; where the school is the training arm of an agency, the entry says so."),
     dict(slug="spa-and-wellness", line="Spa therapy, massage, body therapy", name="Spa", entries=SPA,
          blurb="Spa therapy, massage and body therapy, from short certificates to CIDESCO levels.",
          note="Blossom Kochhar is the only one confirmed on an international awarding body's register, CIDESCO school IN464. The rest issue their own certificates, and Sandhya Ramanadhar's is a Bharat Sevak Samaj diploma, which is a government-promoted society rather than a regulator and a low-weight certificate. Seats are not published anywhere."),
@@ -823,7 +843,7 @@ WORTH_NOTE = ("Checkable means the awarding body's own register confirms it. Cla
               "bad school: hotels and salons hire on the interview and the practical test.")
 
 # ---- trades added from the hospitality research, merged 31 Dec ----
-NEW_NCR = [{"category": "cruise", "name": "MSC Training Academy", "addr": "Greater Noida", "area": "Greater Noida", "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, for hotel-department roles aboard. NCR, not Delhi. STCW certification is separate and the candidate's own."}, {"category": "cruise", "name": "Visan Hospitality", "addr": "Gurgaon", "area": "Gurgaon", "note": "Cruise-line course inside a hospitality college: F&B service, food production, front office, kitchen operations and interview preparation for ship jobs. NCR, not Delhi."}, {"category": "guides", "name": "IITTM - Indian Institute of Tourism and Travel Management", "addr": "Noida campus", "area": "Noida", "note": "Autonomous body under the Ministry of Tourism; runs guide training and the Regional Level Guide programme, and hosts the Ministry's Incredible India Tourist Facilitator/Guide (IITF/IITG) online certification. NCR, not Delhi."}]
+NEW_NCR = [{"category": "cruise", "name": "MSC Training Academy", "addr": "Greater Noida", "area": "Greater Noida", "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, for hotel-department roles aboard. NCR, not Delhi. STCW certification is separate and the candidate's own."}, {"category": "cruise", "name": "Visan Hospitality", "addr": "Gurgaon", "area": "Gurgaon", "note": "Cruise-line course inside a hospitality college: F&B service, food production, front office, kitchen operations and interview preparation for ship jobs. NCR, not Delhi."}, {"category": "guides", "name": "IITTM - Indian Institute of Tourism and Travel Management", "addr": "Noida campus", "area": "Noida", "note": "Autonomous body under the Ministry of Tourism; runs guide training and the Regional Level Guide programme, and hosts the Ministry's Incredible India Tourist Facilitator/Guide (IITF/IITG) online certification. NCR, not Delhi."}, {"category": "modelling", "name": "AAFT - Asian Academy of Film and Television", "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301", "area": "Noida", "note": "Certificate in Modelling, 3 months, 5 days a week, 80:20 practical to theory; runway, posing, camera confidence, grooming, portfolio, fitness and body language. NCR, not Delhi. Certificate is the school's own."}]
 
 NEW_CATEGORIES = [
     dict(slug="bar", name="Bar", line="Bartending and bar service", blurb="The schools that teach bartending and bar service in Delhi.", note="Two academies in the whole city, both in Ghitorni. No seat or intake figure is published by either. Hotel-school bartending modules are not listed separately because they sit inside hotel courses, not as a bar school.", entries=[
@@ -853,10 +873,6 @@ NEW_CATEGORIES = [
         e("DCOP - Delhi College of Photography", "kingsway-camp", "1st Floor, 57-58 Outram Lines, Kingsway Camp, New Delhi 110009", seats="", note="12-month, four-semester Creator's Pro across photography, commercial image-making, filmmaking and post-production, plus weekend and specialist short courses. Certificate is the college's own.", station="GTB Nagar", km=None, basis="area"),
         e("Pixel Photography Institute", "paschim-vihar", "Building No 84, 2nd Floor, Avtar Enclave, Paschim Vihar, New Delhi 110063", seats="", note="Photography and videography taught together: camera craft, lighting, editing and content production for freelance and commercial work. Certificate is the institute's own.", station="Paschim Vihar East", km=None, basis="area"),
         e("Delhi School of Photography - Patparganj", "ip-extension", "Mayo International School, I.P. Extension, Patparganj, New Delhi 110092", seats="", note="Runs its Foundation course, 10 classes over five weekends, from a school venue in IP Extension, with advanced and specialist courses above it. Certificate is the school's own.", station="IP Extension", km=None, basis="area"),
-        e("AAFT - Asian Academy of Film & Television", "noida-sector-16a",
-          "FC-14/15, Sector 16A, Noida Film City, Noida 201301",
-          note="", worth="AAFT's own certificate, from a film school rather than an agency.", worth_kind="own",
-          kind="Film school", nometro=True, ncr=True),
         e("Delhi School of Photography - Vasant Kunj", "vasant-kunj", "Aadyant School, 10-11 Nelson Mandela Marg, near Vasant Kunj Gurudwara, New Delhi 110070", seats="", note="The second Delhi venue for the same school's Foundation and advanced photography courses. Certificate is the school's own. Its third venue, Museo Camera in Gurugram, is NCR and not listed.", station="Vasant Vihar", km=None, basis="area"),
     ]),
     dict(slug="food-safety", name="Food Safety", line="FSSAI FoSTaC and hygiene", blurb="Food safety and hygiene training, including FSSAI's FoSTaC.", note="Four entries, all on FSSAI's own FoSTaC empanelled-partner list for Delhi, which is the only register in this category; the FoSTaC certificate is FSSAI's, not the trainer's. FoSTaC modules run 8 to 12 hours over one or two days. No seats published; the partner list gives no intake figures.", entries=[
@@ -882,7 +898,6 @@ STATION_LABEL = {
     "Barakhambha Road": "Barakhamba Road",
     "Mayur Vihar - I": "Mayur Vihar Phase 1",
     "Peera Garhi": "Peeragarhi",
-    "North Pitampura - Prashant Vihar": "Uttari Pitampura-Prashant Vihar",
     "Trilokpuri-Sanjay Lake": "Trilokpuri Sanjay Lake",
 }
 
@@ -1001,16 +1016,178 @@ self.addEventListener('fetch', (event) => {
 """
 
 
+SHELL_FILES = [
+    "index.html", "styles.css", "app.js", "academies.json", "manifest.webmanifest",
+    "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png",
+    "icons/apple-touch-icon-180.png",
+    "newsreader-400.woff2", "inter-400.woff2", "inter-500.woff2", "inter-600.woff2",
+]
+
+
 def write_service_worker():
-    """Write sw.js with a cache version hashed from the files it caches."""
+    """Write sw.js with a cache version hashed from every file in the shell list.
+
+    One hash over all of them, so any change to any file - a font, an icon, a
+    line of CSS - produces a new cache name and the old cache is thrown away.
+    A missing file is a hard error here rather than a worker that installs and
+    then 404s.
+    """
     h = hashlib.sha256()
-    for name in ("index.html", "app.js", "styles.css", "academies.json"):
-        with open(os.path.join(HERE, name), "rb") as f:
+    for name in SHELL_FILES:
+        path = os.path.join(HERE, name)
+        if not os.path.exists(path):
+            raise SystemExit("sw.js shell file missing: " + name)
+        with open(path, "rb") as f:
+            h.update(name.encode())
             h.update(f.read())
     version = h.hexdigest()[:10]
     with open(os.path.join(HERE, "sw.js"), "w") as f:
         f.write(SW_TEMPLATE % {"version": version})
     print("wrote sw.js cache version", version)
+
+
+# ---- no money, no schedules -------------------------------------------------
+# The owner does not want fees, prices or course lengths in the app: an entry
+# says what the place teaches and whose certificate it is. This runs at build
+# time over every note and every worth line, so a rebuild cannot put them back.
+
+MONEY_RE = re.compile(r"""
+    (?:\brs\.?\s*[\d,]+) | (?:[\d,]{4,}\s*(?:rs|rupees)) | (?:\u20b9) |
+    \b(?:lakh|lakhs|crore|crores)\b | \b(?:fee|fees)\b | \bprice[ds]?\b |
+    \b(?:cost|costs)\b | \b(?:emi|emis)\b | \binstal?ments?\b |
+    \b(?:tax|gst)\b | \bmarked down\b | \bdiscount(?:ed)?\b |
+    \bscholarships?\b | \brefund(?:able|s)?\b | \bdeposit\b | \bfree of cost\b
+""", re.I | re.X)
+
+MONTHS = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*"
+
+DURATION_RE = re.compile(r"""
+    \b\d+(?:\.\d+)?\s*(?:-|to)?\s*(?:week|weeks|month|months|day|days|hour|hours|
+        year|years|semester|semesters|session|sessions|class|classes|weekend|weekends)\b |
+    \b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|eighteen|twenty)
+        [-\s](?:week|month|day|hour|year|semester|session|class|weekend)s?\b |
+    \b(?:a|per)\s(?:year|month|week|day)\b | \bdays?\s(?:a|per)\sweek\b |
+    \bhours?\s(?:a|per)\sday\b | \b(?:part|full)[-\s]time\b | \bsemester\b |
+    \b\d{1,2}\s""" + MONTHS + r"""\s?\d{4}?(?:\s*(?:to|-|\u2013)\s*\d{1,2}\s""" + MONTHS + r"""\s?\d{4}?)? |
+    \b\d{1,2}\s*(?:to|-|\u2013)\s*\d{1,2}\s""" + MONTHS + r"""\s?\d{4}?
+""", re.I | re.X)
+
+LEAD_JUNK = re.compile(r"^(?:and|from|plus|at|of|for|costing|around|about|roughly|"
+                       r"approximately|approx\.?|starting|just|only|then|with|to|until|till)\s+", re.I)
+TAIL_JUNK = re.compile(r"\s+(?:and|from|plus|at|of|for|with|in|the|to|until|till|a|an)$", re.I)
+FILLER = {"a", "an", "the", "and", "or", "of", "in", "at", "to", "for", "with", "is",
+          "are", "was", "were", "not", "published", "listed", "disclosed", "stated",
+          "session", "sessions", "class", "classes", "course", "courses", "plus",
+          "from", "on", "by", "it", "its", "only", "roughly", "about", "approximately",
+          "approx", "around", "each", "per", "day", "days", "week", "weeks", "month",
+          "months", "hour", "hours", "year", "years"}
+
+
+def _contentful(clause):
+    words = re.findall(r"[A-Za-z]{2,}", clause.lower())
+    return any(w not in FILLER for w in words)
+
+
+def strip_commercial(text):
+    """Take the money and the course lengths out of a note, keep the subject.
+
+    Clause by clause: the fee, the schedule and the batch dates are cut out of
+    the clause rather than the whole clause thrown away, so "3-month
+    Certificate in Fashion and Modeling" keeps its name. A clause left with
+    nothing but filler, or one that only ever said what the fee or the length
+    was, disappears.
+    """
+    if not text:
+        return ""
+    out = []
+    for sentence in re.split(r"(?<=[.;!?])\s+", text):
+        kept = []
+        for clause in re.split(r"(?<!\d)[;,]\s*|(?<!\d):(?!\d)\s*", sentence):
+            had_money = bool(MONEY_RE.search(clause))
+            c = MONEY_RE.sub(" ", clause)
+            c = DURATION_RE.sub(" ", c)
+            c = re.sub(r"\(\s*(?:from|of|at)?\s*\)", " ", c)          # empty brackets
+            c = re.sub(r"\bthe\s+(?:roughly|about|approximately|approx\.?|around)\b", " ", c, flags=re.I)
+            c = re.sub(r"\band\s+(?:over|above|up|more|onwards)\b", " ", c, flags=re.I)
+            c = re.sub(r"\b(?:of|from|and|with|in|to|at|per)\s*(?=[,;:.\)])", " ", c)
+            for _ in range(3):                                        # "of and" leaves "of"
+                c = re.sub(r"\s+", " ", c).strip(" ,;:-\u2013()")
+                c = LEAD_JUNK.sub("", c).strip(" ,;:-\u2013()")
+                c = TAIL_JUNK.sub("", c).strip(" ,;:-\u2013()")
+            if re.search(r"\b(?:length|duration|fee|price|cost)\b", c, re.I):
+                continue
+            if len(c) < 4 or not _contentful(c):
+                continue
+            # "Fee is quoted on application" must not become "is quoted on application".
+            if had_money and re.match(r"^(?:is|are|was|were|it|they|quoted|published|charged|not)\b", c, re.I):
+                continue
+            kept.append(c)
+        if kept:
+            s = ", ".join(kept)
+            s = re.sub(r"\s+", " ", s)
+            s = re.sub(r",\s*,", ",", s).strip(" ,;:")
+            s = re.sub(r"\s+([.,;:])", r"\1", s)
+            if s and s[0].islower():
+                s = s[0].upper() + s[1:]
+            if s:
+                out.append(s + ".")
+    res = " ".join(out)
+    res = re.sub(r"\s+", " ", res).strip()
+    res = re.sub(r"\s+([.,;:])", r"\1", res)
+    res = re.sub(r"\.{2,}", ".", res)
+    res = re.sub(r"\s*\(\s*\)", "", res)
+    res = re.sub(r",\s+and\s+", ", ", res)
+    res = re.sub(r",\s+", ", ", res)
+    if res.count("(") != res.count(")"):                              # unbalanced bracket
+        res = res.replace("(", "") if res.count("(") > res.count(")") else res.replace(")", "")
+    return res.strip(" ,;")
+
+# Notes the strip left reading badly: the sentence was built around a fee or a
+# schedule, so the remainder needs a hand. Keyed by (name, area slug). These
+# are the final text, subject only - no fee, no course length.
+NOTE_FIX = {
+    ("Lakme Academy powered by Aptech", "lajpat-nagar"):
+        "Certificate and International Pathway Program. B&WSSC job-role courses. CIDESCO-approved at select centres.",
+    ("DSEU, Sir CV Raman campus", "dheerpur"):
+        "UG Diploma in Beauty and Wellness, Delhi government state university. Seat count comes from an aggregator, so treat it as reported, not official.",
+    ("Pachouli School of Aesthetics, Nutrition and Wellness", "shivalik"):
+        "Beauty, aesthetics, nutrition and advanced makeup artistry. Publishes its syllabus, credits and class structure for each programme.",
+    ("Vision Institute of Aviation", "dwarka-sector-7"):
+        "Cabin crew, DGCA CAR-66 AME, which is genuinely regulated. The only published intake number on this list.",
+    ("Kalakriti Academy", "vishnu-garden"):
+        "Diploma covering food production, F&B service, front office and housekeeping, with industrial training.",
+    ("Delhi Institute of Hotel Management & Catering Technology (DIHM&CT)", "lajpat-nagar"):
+        "Delhi government's own institute, the old Food Craft Institute. Trade diplomas affiliated to Delhi's Board of Technical Education, with industrial training. Also runs the JNU B.Sc from 2023-24.",
+    ("IIHM Delhi", "mohan-cooperative"):
+        "Private, since 1994, own entrance test (eCHAT). Degree, diploma and certificate routes.",
+    ("Institute of Bakery & Culinary Arts (IBCA)", "new-krishna-park"):
+        "The bakery specialist: bakery and pastry diplomas plus culinary. Approved CTH (UK) teaching centre, City & Guilds certification claimed.",
+    ("IHM Pusa", "pusa"):
+        "Ministry of Tourism's flagship, NCHMCT-affiliated, certificate issued by NCHMCT. Diplomas plus craft certificates. Its brochure is the only placement document on this whole list that can be checked: it names the hotels that took its students for industrial training.",
+    ("The Tourism School", "connaught-place"):
+        "GDS Practical Amadeus for IATA air ticketing. Tourism, Air Ticketing and Air Hostess Foundational Diploma.",
+    ("TGCA - Tedco Global Chefs Academy", "connaught-place"):
+        "Diploma in Culinary Arts. Diploma in Bakery and Pastry Arts. Certificate in Bakery and Pastry Arts. Certificate in Culinary Arts. Hobby chef programmes.",
+    ("Delhi Bakery School", "kohat-enclave"):
+        "Prints its batch dates. Professional Advanced Diploma, Professional Diploma, a short course and Fondant Master. Eggless baking is the house specialism.",
+    ("Gleamdiva Academy", "dwarka-sector-7"):
+        "Pageant-led coaching: Modelling, Pageant Training, Personality Development. Run by Preeti Vashisht Joshi, aimed at Miss India and Mrs India aspirants. Certificate is its own.",
+    ("FIMA - Frankfinn Institute of Modelling and Acting (Janakpuri)", "janakpuri"):
+        "The same modelling course at FIMA's second Delhi centre. Age below 30. Certificate is FIMA's own.",
+    ("Studio 19 Modeling Academy", "lajpat-nagar"):
+        "Professional Modeling Course and a Fashion, Modeling & Event Management course: ramp walk, posing, grooming, body language, portfolio, real show and pageant practice. The modelling arm of the Alroz training group. Certificate is its own.",
+    ("Aarya Beauty & Wellness Academy", "chhatarpur"):
+        "Certificate in Spa Therapy, basic and advanced, and a Diploma in Spa Therapy. Swedish, deep tissue, Balinese, sports, hot stone and shiatsu massage, foot reflexology, body polish and scrubs, aromatherapy, Ayurvedic massage, facials.",
+    ("iForever International Academy", "preet-vihar"):
+        "50-plus courses across makeup, hair, beauty therapy, lashes, nails. Training on paying clients.",
+    ("Blossom Kochhar College of Creative Arts & Design", "greater-kailash"):
+        "CIDESCO Level 2 Aesthetic, Level 3 Skin Care, Level 4 Manual, Level 5 Body Therapy. BKCCAD Body Therapy Course aimed at body therapist, spa service expert and massage therapist.",
+}
+
+WORTH_FIX = {
+    ("VLCC School of Beauty", "lajpat-nagar"):
+        "VLCC's own certificate. The chain claims 25-plus years of teaching and a large alumni count.",
+}
 
 
 def _norm_name(s):
@@ -1157,10 +1334,12 @@ def build():
             a = areas.setdefault(r["area"], {"slug": r["area"], "name": r["areaName"], "institutes": []})
             a["institutes"].append({
                 "id": r["id"], "name": r["name"], "addr": r["addrs"][0] if r["addrs"] else "",
-                "addrs": r["addrs"], "seats": c["seats"], "note": " ".join(c["notes"]),
-                "worth": c["worth"], "worthKind": c["worth_kind"],
+                "addrs": r["addrs"], "seats": c["seats"],
+                "note": NOTE_FIX.get((r["name"], r["area"]), strip_commercial(" ".join(c["notes"]))),
+                "worth": WORTH_FIX.get((r["name"], r["area"]), strip_commercial(c["worth"])),
+                "worthKind": c["worth_kind"],
                 "metro": r["metro"], "maps": r["maps"],
-                "phone": r.get("phone", ""), "addnote": r.get("addnote", ""),
+                "phone": r.get("phone", ""), "addnote": strip_commercial(r.get("addnote", "")),
                 "photos": (PHOTOS.get(r["id"]) or carry.get(r["id"]) or [])[:3],
                 "cats": [{"slug": s, "name": cat_names[s]} for s in cat_names if s in r["cats"]],
             })
@@ -1203,6 +1382,8 @@ def build():
     # their category field.
     for r in out["outsideDelhi"]:
         r["cats"] = [c for c in r.get("cats", [r["category"]]) if c in kept_slugs]
+        r["note"] = strip_commercial(r.get("note", ""))
+        r["worth"] = strip_commercial(r.get("worth", ""))
 
     path = os.path.join(HERE, "academies.json")
     json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)

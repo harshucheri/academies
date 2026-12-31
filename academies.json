@@ -27,7 +27,7 @@
         "A-47, 2nd floor, A Block, Veer Savarkar Marg, above Kotak Mahindra Bank"
        ],
        "seats": "",
-       "note": "Certificate to 1-year, plus an International Pathway Program. B&WSSC job-role courses; CIDESCO-approved at select centres.",
+       "note": "Certificate and International Pathway Program. B&WSSC job-role courses. CIDESCO-approved at select centres.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -54,7 +54,7 @@
         "A-22, 1st and 2nd floor, Lajpat Nagar II"
        ],
        "seats": "",
-       "note": "3-week makeup certificate up to a 2-year Masters in Cosmetology. B&WSSC-aligned, CIDESCO-endorsed, NSDC partner.",
+       "note": "Makeup certificate up to a Masters in Cosmetology. B&WSSC-aligned, CIDESCO-endorsed, NSDC partner.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -84,7 +84,7 @@
         "Lajpat Nagar-1"
        ],
        "seats": "",
-       "note": "Basic to advanced makeup, 10-day intensives. Says it is affiliated to the International Business School of Washington.",
+       "note": "Basic to advanced makeup, intensives. Says it is affiliated to the International Business School of Washington.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -177,7 +177,7 @@
         "Lower Ground Floor, B-70, Block B, Lajpat Nagar II, New Delhi 110024"
        ],
        "seats": "6-8 per batch",
-       "note": "Studio classes in basic-to-advanced makeup and hair, bridal, glam, business. From Rs 12,000. The only private one in Lajpat Nagar that gives a real batch number.",
+       "note": "Studio classes in basic-to-advanced makeup and hair, bridal, glam, business. The only private one in Lajpat Nagar that gives a real batch number.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -208,7 +208,7 @@
         "2nd Floor, B-6, Block B, Lajpat Nagar II, New Delhi 110024"
        ],
        "seats": "",
-       "note": "Makeup, beauty, hairdressing, plus a 3-year B.Voc in Beauty and Wellness. The B.Voc names no awarding university, which it has to, so treat that degree as unverified.",
+       "note": "Makeup, beauty, hairdressing, a B.Voc in Beauty and Wellness. The B.Voc names no awarding university, which it has, so treat that degree as unverified.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -238,7 +238,7 @@
        ],
        "seats": "",
        "note": "Makeup artistry including media and special-effect makeup, hairdressing, aesthetics. Lists IAO, NSDC, B&WSSC and CIDESCO as certification partners.",
-       "worth": "",
+       "worth": "VLCC's own certificate. The chain claims 25-plus years of teaching and a large alumni count.",
        "worthKind": "",
        "metro": {
         "station": "Lajpat Nagar",
@@ -341,7 +341,7 @@
        "addr": "",
        "addrs": [],
        "seats": "",
-       "note": "Two centres: Rajouri Garden and Vikaspuri. On B&WSSC's empanelled list.",
+       "note": "Two centres, Rajouri Garden and Vikaspuri. On B&WSSC's empanelled list.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -519,7 +519,7 @@
         "G85, Preet Vihar, near Preet Vihar metro"
        ],
        "seats": "8 per batch",
-       "note": "50-plus courses across makeup, hair, beauty therapy, lashes, nails. Training on paying clients from week two.",
+       "note": "50-plus courses across makeup, hair, beauty therapy, lashes, nails. Training on paying clients.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -564,7 +564,7 @@
        },
        "maps": null,
        "phone": "",
-       "addnote": "No street address. Its own site publishes no address; a wedding directory lists it at Sector 7, Dwarka, with no building or plot. Phone published on its site.",
+       "addnote": "No street address. Its own site publishes no address. A wedding directory lists it at Sector 7, Dwarka, no building or plot. Phone published on its site.",
        "photos": [],
        "cats": [
         {
@@ -850,7 +850,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=K2N%20Beauty%20Lounge%20%26%20Academy%2C%201st%20Floor%2C%20Pocket%202%2C%20180%2C%20Sector%2022%2C%20Rohini%2C%20Delhi%20110086%2C%20Rohini%2C%20Delhi",
        "phone": "",
-       "addnote": "Its own site prints two addresses: this Pocket 2 one, shown as the teaching address, and C-99/5, near Radha Krishna Mandir, Rajiv Nagar Extension, Sector 37/22, Rohini, Delhi 110086. Both are printed because the site does not say which is the classroom.",
+       "addnote": "Its own site prints two addresses, this Pocket 2 one, shown as the teaching address, C-99/5, near Radha Krishna Mandir, Rajiv Nagar Extension, Sector 37/22, Rohini, Delhi 110086. Both are printed because the site does not say which is the classroom.",
        "photos": [
         "photos/k2n-beauty-lounge-academy--rohini-1.jpg",
         "photos/k2n-beauty-lounge-academy--rohini-2.jpg",
@@ -869,7 +869,7 @@
        "addr": "",
        "addrs": [],
        "seats": "",
-       "note": "1-month and 3-month makeup courses plus beauty courses, run inside a working salon.",
+       "note": "Makeup courses plus beauty courses, run inside a working salon.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -1003,7 +1003,7 @@
         "R-67, Hansraj Gupta Road, Greater Kailash Part 1"
        ],
        "seats": "",
-       "note": "Trains for CIDESCO, IMA London, VTCT and ITEC. The strongest recognition claim of any independent on the list.",
+       "note": "CIDESCO Level 2 Aesthetic, Level 3 Skin Care, Level 4 Manual, Level 5 Body Therapy. BKCCAD Body Therapy Course aimed at body therapist, spa service expert and massage therapist.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -1240,7 +1240,7 @@
        },
        "maps": null,
        "phone": "",
-       "addnote": "Same: Vikaspuri, West Delhi, area only.",
+       "addnote": "Same, Vikaspuri, West Delhi, area only.",
        "photos": [],
        "cats": [
         {
@@ -1302,7 +1302,7 @@
         "Building 63, 1st floor"
        ],
        "seats": "",
-       "note": "Makeup levels 1-2, hair, nails; courses from 2 days to 1 year, weekend batches. The street address was cut off on the page the research read.",
+       "note": "Makeup levels 1-2, hair, nails. Weekend batches. The street address was cut off on the page the research read.",
        "worth": "",
        "worthKind": "",
        "metro": null,
@@ -1336,7 +1336,7 @@
         "566, Nanak Bhawan, Chanderlok, Shahdara"
        ],
        "seats": "",
-       "note": "A general vocational institute, not a beauty specialist: beauty culture and wellness plus a makeup artist programme alongside computer and tailoring courses.",
+       "note": "A general vocational institute, not a beauty specialist, beauty culture and wellness plus a makeup artist programme alongside computer and tailoring courses.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -1374,7 +1374,7 @@
         "1, Jai Singh Road, New Delhi 110001"
        ],
        "seats": "",
-       "note": "3-month Art of Make Up certificate and 6-month Make Up Artistry certificate, 10th pass, roughly Rs 17,000 to 29,000.",
+       "note": "Art of Make Up certificate and Make Up Artistry certificate, 10th pass.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -1408,7 +1408,7 @@
         "Dheerpur campus"
        ],
        "seats": "60",
-       "note": "UG Diploma in Beauty and Wellness, 2 years, Delhi government state university. Seat count and the roughly Rs 4 lakh fee come from an aggregator, so treat them as reported, not official.",
+       "note": "UG Diploma in Beauty and Wellness, Delhi government state university. Seat count comes from an aggregator, so treat it as reported, not official.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -1444,7 +1444,7 @@
        "addr": "",
        "addrs": [],
        "seats": "48",
-       "note": "Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only.",
+       "note": "Cosmetology trade, NCVT-affiliated, 10th pass, girls only.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -1476,7 +1476,7 @@
        "addr": "",
        "addrs": [],
        "seats": "48",
-       "note": "Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only.",
+       "note": "Cosmetology trade, NCVT-affiliated, 10th pass, girls only.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -1620,7 +1620,7 @@
        "addr": "",
        "addrs": [],
        "seats": "48",
-       "note": "Cosmetology trade, 1 year, NSQF Level 3.5, NCVT-affiliated, 10th pass, girls only. Published intake for 2025-26.",
+       "note": "Cosmetology trade, NSQF Level 3.5, NCVT-affiliated, 10th pass, girls only. Published intake for 2025-26.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -1652,7 +1652,7 @@
        "addr": "",
        "addrs": [],
        "seats": "48",
-       "note": "Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only.",
+       "note": "Cosmetology trade, NCVT-affiliated, 10th pass, girls only.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -1722,7 +1722,7 @@
        "addr": "",
        "addrs": [],
        "seats": "72",
-       "note": "Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only.",
+       "note": "Cosmetology trade, NCVT-affiliated, 10th pass, girls only.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -1754,13 +1754,13 @@
        "addr": "",
        "addrs": [],
        "seats": "",
-       "note": "20-class professional makeup and hair, Rs 50,000 with kit. Listings put the Delhi studio at Moti Bagh or Anand Niketan, but the academy's own contact page gives only its Gurgaon address, so the Delhi address is unpinned.",
+       "note": "Professional makeup and hair, kit. Listings put the Delhi studio at Moti Bagh or Anand Niketan, but the academy's own contact page gives only its Gurgaon address, so the Delhi address is unpinned.",
        "worth": "",
        "worthKind": "",
        "metro": null,
        "maps": null,
        "phone": "",
-       "addnote": "No street address found. A directory lists \"Moti Bagh, Delhi 110021\"; her own site publishes no address. This is the one-room-studio case - area and phone only.",
+       "addnote": "No street address found. A directory lists \"Moti Bagh, Delhi 110021\". Her own site publishes no address. This is the one-room-studio case - area and phone only.",
        "photos": [],
        "cats": [
         {
@@ -1819,7 +1819,7 @@
        "addr": "",
        "addrs": [],
        "seats": "",
-       "note": "Makeup, hairstyling, nail art; short-term and diploma formats, bridal and editorial.",
+       "note": "Makeup, hairstyling, nail art. Short-term and diploma formats, bridal and editorial.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -1829,7 +1829,7 @@
        },
        "maps": null,
        "phone": "",
-       "addnote": "No address found on its own site or in any register; the site publishes a phone and a Nangloi area only.",
+       "addnote": "No address found on its own site or in any register. The site publishes a phone and a Nangloi area only.",
        "photos": [],
        "cats": [
         {
@@ -1962,7 +1962,7 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Uttari Pitampura-Prashant Vihar",
+        "station": "North Pitampura - Prashant Vihar",
         "km": 0.3,
         "basis": "area"
        },
@@ -2102,7 +2102,7 @@
         "A-13, Geetanjali Marg, Shivalik"
        ],
        "seats": "",
-       "note": "Beauty, aesthetics, nutrition, advanced makeup artistry. Publishes syllabus, credits, class structure and fees per programme.",
+       "note": "Beauty, aesthetics, nutrition and advanced makeup artistry. Publishes its syllabus, credits and class structure for each programme.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -2140,7 +2140,7 @@
        "addr": "",
        "addrs": [],
        "seats": "48",
-       "note": "Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only.",
+       "note": "Cosmetology trade, NCVT-affiliated, 10th pass, girls only.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -2150,7 +2150,7 @@
        },
        "maps": null,
        "phone": "011-26491842",
-       "addnote": "DTE lists \"ITI Siri Fort (W), New Delhi\" with phones 011-26491842 and 011-26494358. No street.",
+       "addnote": "DTE lists \"ITI Siri Fort W, New Delhi\" with phones 011-26491842 and 011-26494358. No street.",
        "photos": [],
        "cats": [
         {
@@ -2212,7 +2212,7 @@
        "metro": null,
        "maps": null,
        "phone": "",
-       "addnote": "No address. B&WSSC lists the franchise as South East Delhi only, and the Orane Delhi-NCR location list does not carry it. Nothing to pin.",
+       "addnote": "No address. B&WSSC lists the franchise as South East Delhi only, the Orane Delhi-NCR location list does not carry it. Nothing to pin.",
        "photos": [],
        "cats": [
         {
@@ -2399,7 +2399,7 @@
         "E-549, 2nd floor, Ramphal Chowk, Sector 7"
        ],
        "seats": "",
-       "note": "Cabin crew 12 weeks, Rs 54,000 published, Class 12 any stream. Its own material states there is no DGCA exam for cabin crew, which is the most honest page in this sector.",
+       "note": "Cabin crew, Class 12 any stream. Its own material states there is no DGCA exam for cabin crew, which is the most honest page in this sector.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -2518,7 +2518,7 @@
         "F-647, Palam Extension, Sector 7"
        ],
        "seats": "30 per track per year",
-       "note": "Cabin crew 1 year over 2 semesters, plus DGCA CAR-66 AME, which is genuinely regulated. The only published intake number on this list.",
+       "note": "Cabin crew, DGCA CAR-66 AME, which is genuinely regulated. The only published intake number on this list.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -2556,7 +2556,7 @@
         "B1/637, near Janakpuri East metro, pillar 563"
        ],
        "seats": "",
-       "note": "Certified Professional in Cabin Crew Services, plus a separate ground staff certification.",
+       "note": "Certified Professional in Cabin Crew Services, a separate ground staff certification.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -2648,7 +2648,7 @@
         "B-113, Lajpat Nagar 1, 1st floor"
        ],
        "seats": "",
-       "note": "Unusually straight on its own site: says batch dates and a placement report are not published, and that employment depends on the employer's selection.",
+       "note": "Unusually straight on its own site, says batch dates and a placement report are not published, that employment depends on the employer's selection.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -2675,7 +2675,7 @@
         "O-13, 3rd floor, Lajpat Nagar II"
        ],
        "seats": "",
-       "note": "Air hostess 11 months, cabin crew 18 months, ground staff 5 months.",
+       "note": "Air hostess, cabin crew, ground staff.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -2702,7 +2702,7 @@
         "C-1/108, Lajpat Nagar 1"
        ],
        "seats": "",
-       "note": "Air hostess and cabin crew, airfares and ticketing, travel and tourism, hospitality. 4-month aviation and tourism course, 5 days a week, 12th pass.",
+       "note": "Air hostess and cabin crew, airfares and ticketing, travel and tourism, hospitality. Aviation and tourism course, 12th pass.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -2740,7 +2740,7 @@
         "G-10, South Extension Part 1"
        ],
        "seats": "",
-       "note": "Certificate 11 months, advanced certificate 6 months, ground services 6 months.",
+       "note": "Certificate, advanced certificate, ground services.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -2798,7 +2798,7 @@
         "G-5, South Extension Part 1, opposite South Ex metro gate 2"
        ],
        "seats": "",
-       "note": "The address on the academy's own site. See the Lajpat Nagar entry: one of the two is the teaching address and the research could not settle which.",
+       "note": "The address on the academy's own site. See the Lajpat Nagar entry, one of the two is the teaching address and the research could not settle which.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -2859,7 +2859,7 @@
         "RZ-9, 2nd floor, Palam Vihar, Sector 6, Dwarka"
        ],
        "seats": "",
-       "note": "IATA-aligned courses; claims to be an IATA Authorised Training Centre, which is checkable on IATA's own centre list and was not checked.",
+       "note": "IATA-aligned courses. Claims to be an IATA Authorised Training Centre, which is checkable on IATA's own centre list and was not checked.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -2988,7 +2988,7 @@
         "514, 5th floor and 208, 2nd floor, New Delhi House, Barakhamba Road, near metro gate 6"
        ],
        "seats": "",
-       "note": "Mostly ticketing and travel: Amadeus and Galileo, IATA fares and BSP, visa, travel and tourism, plus air hostess training.",
+       "note": "Mostly ticketing and travel, Amadeus and Galileo, IATA fares and BSP, visa, travel and tourism, air hostess training.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3128,7 +3128,7 @@
         "Pitampura"
        ],
        "seats": "",
-       "note": "Its site is keyword-stuffed with Rohini, Shalimar Bagh, Karol Bagh and Laxmi Nagar; those are search bait, not branches.",
+       "note": "Its site is keyword-stuffed with Rohini, Shalimar Bagh, Karol Bagh and Laxmi Nagar. Those are search bait, not branches.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3196,7 +3196,7 @@
         "75, Link Road, Lajpat Nagar III, 2nd and 3rd floor"
        ],
        "seats": "",
-       "note": "Cabin crew, air hostess, ground staff, airport and aviation management, travel and tourism. Its own site also gives G-5, South Ex Part 1, opposite South Ex metro gate 2; the Lajpat Nagar address comes from directory listings, so confirm which one is teaching.",
+       "note": "Cabin crew, air hostess, ground staff, airport and aviation management, travel and tourism. Its own site also gives G-5, South Ex Part 1, opposite South Ex metro gate 2. The Lajpat Nagar address comes from directory listings, so confirm which one is teaching.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3298,7 +3298,7 @@
         "E-354, near Nirman Vihar metro gate 2"
        ],
        "seats": "",
-       "note": "Older listings showing a Laxmi Nagar centre are stale; this is the current one.",
+       "note": "Older listings showing a Laxmi Nagar centre are stale. This is the current one.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3405,7 +3405,7 @@
         "Building No-25, Second Floor, Raja Garden, opposite Metro Pillar 377, Delhi 110015 (own contact page, listed as its Delhi head office). Note the area should change: this is Raja Garden, West Delhi, not Central Delhi."
        ],
        "seats": "",
-       "note": "A different brand from Airborne Aviation. No Delhi address on its site at all, only 'Delhi NCR', and its 250 figure is classroom capacity, not intake. Listed so it is not confused with the Dwarka one, not as a place to send anyone.",
+       "note": "A different brand from Airborne Aviation. No Delhi address on its site at all, 'Delhi NCR', its 250 figure is classroom capacity, not intake. Listed so it is not confused with the Dwarka one, not as a place to send anyone.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3545,7 +3545,7 @@
         "A-16, Vishal Enclave, Rajouri Garden"
        ],
        "seats": "",
-       "note": "Aviation and hospitality services, cabin crew, ground services. 11 months typical, 2 hours a day. Trading since 1993.",
+       "note": "Aviation and hospitality services, cabin crew, ground services. Typical. Trading since 1993.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3618,7 +3618,7 @@
         "Rohini"
        ],
        "seats": "",
-       "note": "A management college that also runs BHM, a one-year diploma and a six-month certificate; lists IHG Academy as its education partner.",
+       "note": "A management college that also runs BHM, a diploma and a certificate. Lists IHG Academy as its education partner.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3645,7 +3645,7 @@
         "Rohini"
        ],
        "seats": "",
-       "note": "Degree and diploma in hotel management; culinary competition results on its record.",
+       "note": "Degree and diploma in hotel management. Culinary competition results on its record.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3679,7 +3679,7 @@
         "Delhi delivery at ITC Maurya, Chanakyapuri"
        ],
        "seats": "",
-       "note": "CII with EHL Lausanne: 18-month Swiss VET professional diploma taught inside ITC, IHCL and Hyatt hotels. Main campus is Gurugram, so confirm the current Delhi batch before treating it as a Delhi seat.",
+       "note": "CII with EHL Lausanne, Swiss VET professional diploma taught inside ITC, IHCL and Hyatt hotels. Main campus is Gurugram, so confirm the current Delhi batch before treating it as a Delhi seat.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3706,7 +3706,7 @@
         "Inside Hotel Samrat, Chanakyapuri"
        ],
        "seats": "",
-       "note": "The only PSU institute, under ITDC and the Ministry of Tourism. B.Sc through NCHMCT-JEE; one-year diplomas in food production and in bakery under NIOS. Training kitchen, model restaurant and front-office lab on site, inside a working hotel.",
+       "note": "The only PSU institute, under ITDC and the Ministry of Tourism. B.Sc through NCHMCT-JEE. Diplomas in food production and in bakery under NIOS. Training kitchen, model restaurant and front-office lab on site, inside a working hotel.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3767,7 +3767,7 @@
         "D-507 & 508, Ramphal Chowk, Sector 7, Block D, Palam Extension, Dwarka, Delhi 110075 (own site). Area should change to Dwarka."
        ],
        "seats": "",
-       "note": "Six-month and one-year certificates in front office, food production, bakery and cookery, F&B service and housekeeping. The Delhi address was never pinned, so no metro is given.",
+       "note": "Certificates in front office, food production, bakery and cookery, F&B service and housekeeping. The Delhi address was never pinned, so no metro is given.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3805,7 +3805,7 @@
        "metro": null,
        "maps": null,
        "phone": "",
-       "addnote": "No address. Its site carries no Delhi branch address at all, and the Delhi branch is a franchise of a chain that also runs outside Delhi. Phone or an enquiry form is all there is.",
+       "addnote": "No address. Its site carries no Delhi branch address at all, the Delhi branch is a franchise of a chain that also runs outside Delhi. Phone or an enquiry form is all there is.",
        "photos": [],
        "cats": [
         {
@@ -3829,7 +3829,7 @@
         "A-1/89, Raja Tower, Guru Nanak Pura, Laxmi Nagar"
        ],
        "seats": "",
-       "note": "Diploma in hotel management and catering technology, two-year advanced diploma after Class 10, separate diplomas in food production and F&B service.",
+       "note": "Diploma in hotel management and catering technology, advanced diploma after Class 10, separate diplomas in food production and F&B service.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3863,7 +3863,7 @@
         "Kalkaji"
        ],
        "seats": "",
-       "note": "A GGSIPU degree college, AICTE-approved and NAAC A+, that also runs short-term certificate courses. Included because it teaches the short courses; the degree side is a separate question.",
+       "note": "A GGSIPU degree college, AICTE-approved and NAAC A+, that also runs short-term certificate courses. Included because it teaches the short courses. The degree side is a separate question.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3897,7 +3897,7 @@
         "989, near Oberoi Farm, Kapashera"
        ],
        "seats": "",
-       "note": "Fifteen years in, next to the Aerocity hotel cluster. Diploma, degree and certificate levels.",
+       "note": "Fifteen years, next to the Aerocity hotel cluster. Diploma, degree and certificate levels.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3931,7 +3931,7 @@
         "Lajpat Nagar IV, near LSR"
        ],
        "seats": "48 food production, 48 bakery, 24 front office, 24 F&B service",
-       "note": "Delhi government's own institute, the old Food Craft Institute. 18-month trade diplomas affiliated to Delhi's Board of Technical Education; one year in the institute plus six months industrial training. Also runs the JNU B.Sc from 2023-24.",
+       "note": "Delhi government's own institute, the old Food Craft Institute. Trade diplomas affiliated to Delhi's Board of Technical Education, with industrial training. Also runs the JNU B.Sc from 2023-24.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3965,7 +3965,7 @@
         "15A, Main Vikas Marg, Metro Pillar 54-55, Laxmi Nagar, Delhi 110092, near Nirman Vihar metro station (own site). Area should change to Laxmi Nagar."
        ],
        "seats": "",
-       "note": "One-year hotel management, one-year food production, 1.5-year diploma, B.Voc. Advertises a 100% job guarantee, unverified. The Delhi address was never pinned.",
+       "note": "Hotel management, food production, diploma, B.Voc. Advertises a 100% job guarantee, unverified. The Delhi address was never pinned.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3999,7 +3999,7 @@
         "112A, Meenakshi Garden, Najafgarh Road, Subhash Nagar"
        ],
        "seats": "",
-       "note": "Three-year degree, one-year diploma, six-month and three-month courses. NSDC training partner and THSC-affiliated, so its certificate carries a sector skill council name.",
+       "note": "Degree, diploma. NSDC training partner and THSC-affiliated, so its certificate carries a sector skill council name.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -4033,7 +4033,7 @@
         "B-2/70, Mohan Cooperative Industrial Estate, Mathura Road"
        ],
        "seats": "",
-       "note": "Private, since 1994, own entrance test (eCHAT). Degree, diploma and certificate routes from six months up.",
+       "note": "Private, since 1994, own entrance test (eCHAT). Degree, diploma and certificate routes.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -4067,7 +4067,7 @@
         "C-6 and 7, Ground Floor, New Krishna Park, Vikaspuri, near Janakpuri West metro"
        ],
        "seats": "",
-       "note": "The bakery specialist: 4, 9, 12 and 18-month bakery and pastry diplomas plus culinary. Approved CTH (UK) teaching centre, City & Guilds certification claimed.",
+       "note": "The bakery specialist: bakery and pastry diplomas plus culinary. Approved CTH (UK) teaching centre, City & Guilds certification claimed.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -4105,7 +4105,7 @@
         "Nirman Vihar centre"
        ],
        "seats": "",
-       "note": "Diploma, degree and a six-month certificate in hotel operations. Advertises a 100% placement guarantee, unverified.",
+       "note": "Diploma, degree and a certificate in hotel operations. Advertises a 100% placement guarantee, unverified.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -4139,7 +4139,7 @@
         "A-13, FIEE Complex, Okhla Phase 2"
        ],
        "seats": "",
-       "note": "Mainly a design and media college that also runs a one-year diploma in bakery and patisserie and an international diploma in hospitality management.",
+       "note": "Mainly a design and media college that also runs a diploma in bakery and patisserie and an international diploma in hospitality management.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -4207,7 +4207,7 @@
         "Library Avenue, Pusa"
        ],
        "seats": "120 food production, 120 bakery, 60 F&B service",
-       "note": "Ministry of Tourism's flagship, NCHMCT-affiliated, certificate issued by NCHMCT. 18-month diplomas plus craft certificates. Its brochure is the only placement document on this whole list that can be checked: it names the hotels that took its students for industrial training, with student counts.",
+       "note": "Ministry of Tourism's flagship, NCHMCT-affiliated, certificate issued by NCHMCT. Diplomas plus craft certificates. Its brochure is the only placement document on this whole list that can be checked: it names the hotels that took its students for industrial training.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -4275,7 +4275,7 @@
         "7, Sham Nath Marg"
        ],
        "seats": "",
-       "note": "The Oberoi Group's own school. Three-year STEP for Class XII passers aged 18-20, with an IGNOU Bachelor's in Tourism Studies, the group paying IGNOU fees, accommodation, meals, uniform and a monthly allowance. Selection by assessment, applications February to April.",
+       "note": "The Oberoi Group's own school. STEP for Class XII passers aged 18-20, with an IGNOU Bachelor's in Tourism Studies, the group paying IGNOU, accommodation, meals, uniform and a monthly allowance. Selection by assessment, applications February to April.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -4381,7 +4381,7 @@
         "M-5 and 6, Shayam Nagar, Vishnu Garden, near Subhash Nagar metro"
        ],
        "seats": "",
-       "note": "One-year diploma covering food production, F&B service, front office and housekeeping, five months of it industrial training.",
+       "note": "Diploma covering food production, F&B service, front office and housekeeping, with industrial training.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -4515,7 +4515,7 @@
         "AIIMS, Sri Aurobindo Marg, Ansari Nagar, New Delhi 110029"
        ],
        "seats": "152",
-       "note": "101 B.Sc plus 51 Post Basic seats, from its 2026 prospectus. The Delhi Nursing Council list has no AIIMS row, so this figure comes from the prospectus and the Indian Nursing Council listing. Walking route not pinned: Maps resolved the origin to the adjacent VMMC/Safdarjung pin.",
+       "note": "101 B.Sc plus 51 Post Basic seats, its 2026 prospectus. The Delhi Nursing Council list has no AIIMS row, so this figure comes from the prospectus and the Indian Nursing Council listing. Walking route not pinned, Maps resolved the origin to the adjacent VMMC/Safdarjung pin.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -6019,7 +6019,7 @@
    "name": "Travel",
    "line": "IATA ticketing, GDS, airport handling",
    "blurb": "IATA ticketing, GDS, airport handling and travel management.",
-   "note": "Two are on IATA's own authorised training centre register, TMI with code TMI and Bird Education Society with code QEV; the rest issue their own certificates. Only The Tourism School prints its fees. Delhi has no public-sector travel institute: IITTM at Noida is the region's government option and it is degree level, so it is not listed here.",
+   "note": "Two are on IATA's own authorised training centre register, TMI with code TMI and Bird Education Society with code QEV; the rest issue their own certificates. Delhi has no public-sector travel institute: IITTM at Noida is the region's government option and it is degree level, so it is not listed here.",
    "count": 10,
    "academies": 6,
    "institutions": 10,
@@ -6036,8 +6036,8 @@
         "L-40, Connaught Circus, Connaught Place"
        ],
        "seats": "",
-       "note": "IATA courses on IATA's register, centre code QEV: Foundation in Travel & Tourism with Amadeus, GDS Fares and Ticketing, Cargo Introductory Diploma, Passenger Ground Services. Its own portfolio covers aviation, travel, tourism and hospitality diplomas. It also calls itself India's first and only IATA Regional Training Partner, which is the institute's claim and not something IATA's training-centre page states.",
-       "worth": "IATA Authorised Training Centre, code QEV, on IATA's register",
+       "note": "IATA courses on IATA's register, centre code QEV, Foundation in Travel & Tourism with Amadeus, GDS Fares and Ticketing, Cargo Introductory Diploma, Passenger Ground Services. Its own portfolio covers aviation, travel, tourism and hospitality diplomas. It also calls itself India's first and only IATA Regional Training Partner, which is the institute's claim and not something IATA's training-centre page states.",
+       "worth": "IATA Authorised Training Centre, code QEV, on IATA's register.",
        "worthKind": "checkable",
        "metro": {
         "station": "Rajiv Chowk",
@@ -6063,7 +6063,7 @@
         "801, Rohit House, 3 Tolstoy Marg, near Barakhamba Road metro gate 4"
        ],
        "seats": "",
-       "note": "Prints its 2026 fees: GDS Practical Amadeus for IATA air ticketing, 1 month, Rs 16,000 plus 18% GST (Rs 18,880); Tourism, Air Ticketing and Air Hostess Foundational Diploma, 6 months, Rs 30,000; GDS practical Amadeus, 2 months, Rs 60,000; GDS, 4 months, Rs 1,60,000.",
+       "note": "GDS Practical Amadeus for IATA air ticketing. Tourism, Air Ticketing and Air Hostess Foundational Diploma.",
        "worth": "Not on IATA's authorised training centre register. Its 'IATA recognition' wording is the school's own and could not be verified.",
        "worthKind": "own",
        "metro": {
@@ -6097,7 +6097,7 @@
         "514, 5th floor and 208, 2nd floor, New Delhi House, Barakhamba Road, near metro gate 6"
        ],
        "seats": "",
-       "note": "Diploma and advanced diploma in Air Ticketing, Travel and Tourism Management: airport handling, IATA world geography, BSP remittance, visa filing, MICE management, tour guide management, plus Amadeus, Galileo and Sabre GDS modules. It also guides toward IATA agency accreditation, which is travel-agency accreditation and not a training qualification.",
+       "note": "Diploma and advanced diploma in Air Ticketing, Travel and Tourism Management, airport handling, IATA world geography, BSP remittance, visa filing, MICE management, tour guide management, Amadeus, Galileo and Sabre GDS modules. It also guides toward IATA agency accreditation, which is travel-agency accreditation and not a training qualification.",
        "worth": "Nothing beyond its own certificate.",
        "worthKind": "own",
        "metro": {
@@ -6135,8 +6135,8 @@
         "E-4, Defence Colony, Ring Road"
        ],
        "seats": "",
-       "note": "IATA programmes on IATA's own register, centre code TMI: Foundation in Travel & Tourism with Amadeus, the same with Travelport+, Cargo Introductory Diploma, Ground Operations Management with AHM, Passenger Ground Services, Airline Cabin Crew Training. Own programmes include a 1-year Professional Diploma in Aviation, Travel and Hospitality Management, a 4-month Diploma in Travel and Tourism Management covering MICE with Galileo and Amadeus, a 6-month Diploma in Travel Management and Airport Handling, and a 3-month Weddings, Event and MICE Management course.",
-       "worth": "IATA Authorised Training Centre, code TMI, on IATA's register",
+       "note": "IATA programmes on IATA's own register, centre code TMI, Foundation in Travel & Tourism with Amadeus, the same with Travelport+, Cargo Introductory Diploma, Ground Operations Management with AHM, Passenger Ground Services, Airline Cabin Crew Training. Own programmes include a Professional Diploma in Aviation, Travel and Hospitality Management, a Diploma in Travel and Tourism Management covering MICE with Galileo and Amadeus, a Diploma in Travel Management and Airport Handling, a Weddings, Event and MICE Management course.",
+       "worth": "IATA Authorised Training Centre, code TMI, on IATA's register.",
        "worthKind": "checkable",
        "metro": {
         "station": "South Extension",
@@ -6169,7 +6169,7 @@
         "721, Suneja Tower-2, Janakpuri"
        ],
        "seats": "",
-       "note": "Travel and tourism is one strand of the 11-month Hospitality, Travel and Customer Service programme.",
+       "note": "Travel and tourism is one strand of the Hospitality, Travel and Customer Service programme.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -6207,8 +6207,8 @@
         "C-1/108, Lajpat Nagar 1"
        ],
        "seats": "",
-       "note": "Air Ticketing and Tourism Management, 4 months, five days a week, 12th pass minimum, plus air hostess and cabin crew and corporate training. Claims 95% placement, which is marketing.",
-       "worth": "No awarding-body registration found; certificates are the institute's own.",
+       "note": "Air Ticketing and Tourism Management, 12th pass minimum, air hostess and cabin crew and corporate training. Claims 95% placement, which is marketing.",
+       "worth": "No awarding-body registration found. Certificates are the institute's own.",
        "worthKind": "own",
        "metro": {
         "station": "Lajpat Nagar",
@@ -6355,7 +6355,7 @@
         "M-3, 2nd floor, South Extension Part 2, above Kotak"
        ],
        "seats": "",
-       "note": "Hospitality, Travel and Customer Service, 11 months, 3 to 5 days a week, 2 hours a day, plus air hostess and ground staff programmes. Mostly a cabin crew institute with travel as one strand, so it is listed once and cross-linked.",
+       "note": "Hospitality, Travel and Customer Service, air hostess and ground staff programmes. Mostly a cabin crew institute with travel as one strand, so it is listed once and cross-linked.",
        "worth": "Own certificate.",
        "worthKind": "own",
        "metro": {
@@ -6405,7 +6405,7 @@
         "M-72, Connaught Circus, Block M, Connaught Place"
        ],
        "seats": "",
-       "note": "Diploma in Culinary Arts; Diploma in Bakery and Pastry Arts; Certificate in Bakery and Pastry Arts; Certificate in Culinary Arts; 8-weekend bakery and pastry programme; hobby chef programmes. Diplomas run 6 months to a year.",
+       "note": "Diploma in Culinary Arts. Diploma in Bakery and Pastry Arts. Certificate in Bakery and Pastry Arts. Certificate in Culinary Arts. Hobby chef programmes.",
        "worth": "States City and Guilds IVQ, delivered in India with Manipal Global Education.",
        "worthKind": "claim",
        "metro": {
@@ -6439,8 +6439,8 @@
         "Daryacha, 39 Hauz Khas Village Road, Hauz Khas Village"
        ],
        "seats": "",
-       "note": "Founded 2005. Diploma in Culinary Arts Level 2, 1 year; Diploma in Bakery and Patisserie Level 2, 6 months; Pastry and Hospitality Management Programme Level 3/5, 12 months; Culinary and Hospitality Management Programme Level 3/5, 2 years; Dual Diploma in Culinary Arts and Hotel Management; Advanced Diploma in Culinary Arts; Diploma in Bakery (Eggless); hobby chef programmes.",
-       "worth": "States accreditation by City and Guilds, plus ProChef certification from the Culinary Institute of America.",
+       "note": "Founded 2005. Diploma in Culinary Arts Level 2. Diploma in Bakery and Patisserie Level 2. Pastry and Hospitality Management Programme Level 3/5. Culinary and Hospitality Management Programme Level 3/5. Dual Diploma in Culinary Arts and Hotel Management. Advanced Diploma in Culinary Arts. Diploma in Bakery Eggless. Hobby chef programmes.",
+       "worth": "States accreditation by City and Guilds, ProChef certification from the Culinary Institute of America.",
        "worthKind": "claim",
        "metro": {
         "station": "IIT Delhi",
@@ -6473,8 +6473,8 @@
         "370, Kohat Enclave, Pitampura, opposite metro pillar 342"
        ],
        "seats": "",
-       "note": "Prints its dates: Professional Advanced Diploma, 5 months, 3 Dec 2026 to 30 Apr 2027; Professional Diploma, 4 months, 3 Dec 2026 to 31 Mar 2027; one-month course, 2 to 31 Dec 2026; six-week programme, 3 Dec 2026 to 15 Jan 2027; Fondant Master, 8 to 18 Dec 2026. Eggless baking is the house specialism.",
-       "worth": "States a FICSI training partnership, which is checkable; its 'internationally accredited' line names no body.",
+       "note": "Prints its batch dates. Professional Advanced Diploma, Professional Diploma, a short course and Fondant Master. Eggless baking is the house specialism.",
+       "worth": "States a FICSI training partnership, which is checkable. Its 'internationally accredited' line names no body.",
        "worthKind": "claim",
        "metro": {
         "station": "Kohat Enclave",
@@ -6507,7 +6507,7 @@
         "C-6 and 7, Ground Floor, New Krishna Park, Vikaspuri, near Janakpuri West metro"
        ],
        "seats": "",
-       "note": "Bakery and pastry campus. Advanced Diploma in Bakery and Pastry Arts Level 3, 9 months; Diploma Level 2, 6 months (City and Guilds 8064-02); Bakery and Pastry Arts, 4 months (THSC Commis Chef Level 1); Advanced Diploma in Culinary Arts Level 3, 9 months; Diploma in Culinary Arts Level 2, 6 months (City and Guilds 8064-01); Veg Culinary Certificate, 4 months; baking hobby course, 10 sessions. January 2027 batch open.",
+       "note": "The bakery specialist: bakery and pastry diplomas plus culinary. Approved CTH (UK) teaching centre, City & Guilds certification claimed.",
        "worth": "States accreditation by City and Guilds London, CTH and THSC.",
        "worthKind": "claim",
        "metro": {
@@ -6545,7 +6545,7 @@
         "27, Shiv Market, A-4 Block, Paschim Vihar, near Paschim Vihar West metro"
        ],
        "seats": "",
-       "note": "Diploma in Bakery and Patisserie against City and Guilds Level 2, qualification 8064-02: 6 months intensive practicals, 4 months of five-star hotel industrial training, 2 months assessment and placement support. Culinary diplomas on the same pattern.",
+       "note": "Diploma in Bakery and Patisserie against City and Guilds Level 2, qualification 8064-02: intensive practicals, five-star hotel industrial training, assessment and placement support. Culinary diplomas on the same pattern.",
        "worth": "States City and Guilds Level 2 (8064-02) and Worldchefs-aligned certification.",
        "worthKind": "claim",
        "metro": {
@@ -6611,29 +6611,124 @@
    "slug": "modelling",
    "name": "Modelling",
    "line": "Modelling and pageant training",
-   "blurb": "Modelling and pageant training, and the agencies that run classes.",
-   "note": "None is on an awarding body's register and not one publishes an intake number, so every certificate here is the institute's own. The category splits in two: grooming schools, which teach the craft, and agencies that run classes, where what is being sold is access to the agency's own shoots and bookings. Kept out on purpose: agencies selling portfolio shoots as courses, which are photography packages rather than training.",
-   "count": 5,
-   "academies": 4,
-   "institutions": 5,
+   "blurb": "Academies that teach modelling, grooming and pageant work in Delhi.",
+   "note": "14 entries, and the honest caveat is that no awarding body covers modelling in Delhi: every certificate here is the institute's own, and no academy publishes a seat or intake figure. Agencies that only sell portfolio shoots or charge for representation are left out; where the school is the training arm of an agency, the entry says so.",
+   "count": 14,
+   "academies": 14,
+   "institutions": 14,
    "areas": [
+    {
+     "slug": "karol-bagh",
+     "name": "Karol Bagh",
+     "institutes": [
+      {
+       "id": "jdvc-janki-devi-vocational-centre--karol-bagh",
+       "name": "JDVC - Janki Devi Vocational Centre",
+       "addr": "Janki Devi Memorial College, Sir Ganga Ram Hospital Marg, near Karol Bagh Metro Station, New Delhi 110060",
+       "addrs": [
+        "Janki Devi Memorial College, Sir Ganga Ram Hospital Marg, near Karol Bagh Metro Station, New Delhi 110060"
+       ],
+       "seats": "",
+       "note": "Modelling course, high fashion modelling, poise and posture, personality development, health and fitness, runway technique and basic make-up, taught by working industry names. Part of Janki Devi Memorial College's vocational centre, so the certificate carries a Delhi University college's name rather than an awarding body.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Karol Bagh",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=JDVC%20-%20Janki%20Devi%20Vocational%20Centre%2C%20Janki%20Devi%20Memorial%20College%2C%20Sir%20Ganga%20Ram%20Hospital%20Marg%2C%20near%20Karol%20Bagh%20Metro%20Station%2C%20New%20Delhi%20110060%2C%20Karol%20Bagh%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      },
+      {
+       "id": "wigp-model-training--karol-bagh",
+       "name": "WIGP - model training",
+       "addr": "3345-46, Pyarelal Road, near R C Jewellers and Karol Bagh Police Station, Block 44Q, Christian Colony, Karol Bagh, New Delhi 110005",
+       "addrs": [
+        "3345-46, Pyarelal Road, near R C Jewellers and Karol Bagh Police Station, Block 44Q, Christian Colony, Karol Bagh, New Delhi 110005"
+       ],
+       "seats": "",
+       "note": "Model training split into runway and print, strategic ramp walk, visual poise, stills posing and facial-expression work, grooming. Runs from Karol Bagh with NCR centres in Noida and Gurugram. Certificate is its own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Karol Bagh",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=WIGP%20-%20model%20training%2C%203345-46%2C%20Pyarelal%20Road%2C%20near%20R%20C%20Jewellers%20and%20Karol%20Bagh%20Police%20Station%2C%20Block%2044Q%2C%20Christian%20Colony%2C%20Karol%20Bagh%2C%20New%20Delhi%20110005%2C%20Karol%20Bagh%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "daya-basti",
+     "name": "Daya Basti",
+     "institutes": [
+      {
+       "id": "roxy-models--daya-basti",
+       "name": "Roxy Models",
+       "addr": "C-3/4, opposite Shastri Nagar metro station, Subhadra Colony, Daya Basti, New Delhi 110035",
+       "addrs": [
+        "C-3/4, opposite Shastri Nagar metro station, Subhadra Colony, Daya Basti, New Delhi 110035"
+       ],
+       "seats": "",
+       "note": "A model agency that runs a modelling course from its own address rather than a separate school. The training is the entry, its casting work is not. Certificate is its own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Shastri Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Roxy%20Models%2C%20C-3/4%2C%20opposite%20Shastri%20Nagar%20metro%20station%2C%20Subhadra%20Colony%2C%20Daya%20Basti%2C%20New%20Delhi%20110035%2C%20Daya%20Basti%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
     {
      "slug": "delhi-city",
      "name": "Delhi",
      "institutes": [
       {
-       "id": "g-g-modeling-academy--delhi-city",
-       "name": "G&G Modeling Academy",
+       "id": "g-g-modeling-academy-gng-models--delhi-city",
+       "name": "G&G Modeling Academy (GNG Models)",
        "addr": "",
        "addrs": [],
        "seats": "",
-       "note": "The academy side of GNG Models, run by the photographer Praveen Bhat and the editor Reema Bhat. Neither the agency site nor the academy page publishes a street address, only the city, so there is nothing to pin. Duration and fee are not published either. The clearest case of an agency that runs classes: what is being sold is access to the agency's own shoots and bookings, which is worth something only if the bookings are real.",
-       "worth": "None beyond its own name.",
-       "worthKind": "own",
+       "note": "The academy side of GNG Models, run by the photographer Praveen Bhat and the editor Reema Bhat, a modelling and grooming course, the agency's own shoots and bookings as the draw. No street address is published on either site, so this row has no map link.",
+       "worth": "",
+       "worthKind": "",
        "metro": null,
        "maps": null,
        "phone": "",
-       "addnote": "No address. Both the agency site and the academy page give \"Delhi\" only, no area even. This row cannot carry a map link or a metro without a phone call.",
+       "addnote": "",
        "photos": [],
        "cats": [
         {
@@ -6652,20 +6747,20 @@
       {
        "id": "gleamdiva-academy--dwarka-sector-7",
        "name": "Gleamdiva Academy",
-       "addr": "E-1082, 2nd floor, Ramphal Chowk Road, Road No. 224, Block F, Sector 7, Dwarka",
+       "addr": "E-1082, 2nd Floor, Ramphal Chowk Road, Road No. 224, Block F, Sector 7 Dwarka, Delhi 110075",
        "addrs": [
-        "E-1082, 2nd floor, Ramphal Chowk Road, Road No. 224, Block F, Sector 7, Dwarka"
+        "E-1082, 2nd Floor, Ramphal Chowk Road, Road No. 224, Block F, Sector 7 Dwarka, Delhi 110075"
        ],
        "seats": "",
-       "note": "Prints its prices: Modelling, Rs 55,460 marked down from Rs 95,000; Pageant Training, Rs 55,460 from Rs 95,000; Personality Development, Rs 35,400 from Rs 45,000. Run by Preeti Vashisht Joshi. Course length is not published on the course pages, so it is left blank here rather than inferred. Pageant coaching first and modelling second: the pitch is Miss India and Mrs India preparation.",
-       "worth": "Its own certificate.",
-       "worthKind": "own",
+       "note": "Pageant-led coaching: Modelling, Pageant Training, Personality Development. Run by Preeti Vashisht Joshi, aimed at Miss India and Mrs India aspirants. Certificate is its own.",
+       "worth": "",
+       "worthKind": "",
        "metro": {
-        "station": "Palam",
-        "km": 1.2,
+        "station": "Dwarka Sector 9",
+        "km": null,
         "basis": "area"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Gleamdiva%20Academy%2C%20E-1082%2C%202nd%20floor%2C%20Ramphal%20Chowk%20Road%2C%20Road%20No.%20224%2C%20Block%20F%2C%20Sector%207%2C%20Dwarka%2C%20Dwarka%20Sector%207%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Gleamdiva%20Academy%2C%20E-1082%2C%202nd%20Floor%2C%20Ramphal%20Chowk%20Road%2C%20Road%20No.%20224%2C%20Block%20F%2C%20Sector%207%20Dwarka%2C%20Delhi%20110075%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
        "addnote": "",
        "photos": [],
@@ -6684,22 +6779,56 @@
      "name": "Janakpuri",
      "institutes": [
       {
-       "id": "fima-frankfinn-institute-of-modelling-and-acting--janakpuri",
-       "name": "FIMA - Frankfinn Institute of Modelling and Acting",
-       "addr": "201, Suneja Tower II, District Centre, Janakpuri",
+       "id": "fima-frankfinn-institute-of-modelling-and-acting-janakpuri--janakpuri",
+       "name": "FIMA - Frankfinn Institute of Modelling and Acting (Janakpuri)",
+       "addr": "201, Suneja Tower II, District Centre, Janakpuri, New Delhi 110058",
        "addrs": [
-        "201, Suneja Tower II, District Centre, Janakpuri"
+        "201, Suneja Tower II, District Centre, Janakpuri, New Delhi 110058"
        ],
        "seats": "",
-       "note": "Second Delhi centre. A third is in Gurugram, at Plot 21A, Sector 18.",
-       "worth": "Own certificate.",
-       "worthKind": "own",
+       "note": "The same modelling course at FIMA's second Delhi centre. Age below 30. Certificate is FIMA's own.",
+       "worth": "",
+       "worthKind": "",
        "metro": {
-        "station": "Dabri Mor - Janakpuri South",
-        "km": 0.7,
+        "station": "Janakpuri West",
+        "km": null,
         "basis": "area"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=FIMA%20-%20Frankfinn%20Institute%20of%20Modelling%20and%20Acting%2C%20201%2C%20Suneja%20Tower%20II%2C%20District%20Centre%2C%20Janakpuri%2C%20Janakpuri%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=FIMA%20-%20Frankfinn%20Institute%20of%20Modelling%20and%20Acting%20%28Janakpuri%29%2C%20201%2C%20Suneja%20Tower%20II%2C%20District%20Centre%2C%20Janakpuri%2C%20New%20Delhi%20110058%2C%20Janakpuri%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "jhandewalan",
+     "name": "Jhandewalan",
+     "institutes": [
+      {
+       "id": "padarpan-films-and-theatre-institute--jhandewalan",
+       "name": "Padarpan Films and Theatre Institute",
+       "addr": "1011, Faiz Road, near Karol Bagh Metro Station, Jhandewalan, New Delhi",
+       "addrs": [
+        "1011, Faiz Road, near Karol Bagh Metro Station, Jhandewalan, New Delhi"
+       ],
+       "seats": "",
+       "note": "Certificate in Fashion and Modeling, classroom, a film and theatre institute that added modelling. Certificate is the institute's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Jhandewalan",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Padarpan%20Films%20and%20Theatre%20Institute%2C%201011%2C%20Faiz%20Road%2C%20near%20Karol%20Bagh%20Metro%20Station%2C%20Jhandewalan%2C%20New%20Delhi%2C%20Jhandewalan%2C%20Delhi",
        "phone": "",
        "addnote": "",
        "photos": [],
@@ -6720,20 +6849,154 @@
       {
        "id": "studio-19-modeling-academy--lajpat-nagar",
        "name": "Studio 19 Modeling Academy",
-       "addr": "B-113, Lajpat Nagar 1, 1st floor. Visits by prior confirmation.",
+       "addr": "B-113, Lajpat Nagar 1, 1st Floor, New Delhi 110024",
        "addrs": [
-        "B-113, Lajpat Nagar 1, 1st floor. Visits by prior confirmation."
+        "B-113, Lajpat Nagar 1, 1st Floor, New Delhi 110024"
        ],
        "seats": "",
-       "note": "Professional Modeling Course, 45 days, from Rs 35,000; Fashion, Modeling and Event Management, 3 months, from Rs 55,000; nine courses in all including acting, eligibility from 10th or 12th pass depending on the course. Ramp walk, posing, grooming, body language, portfolio, plus real fashion-show and pageant practice. The modelling arm of the Alroz group, which also runs Alroz Aviation and an events arm.",
-       "worth": "Its own certificate. Its '100% placement support' is a claim, not a placement report.",
-       "worthKind": "own",
+       "note": "Professional Modeling Course and a Fashion, Modeling & Event Management course: ramp walk, posing, grooming, body language, portfolio, real show and pageant practice. The modelling arm of the Alroz training group. Certificate is its own.",
+       "worth": "",
+       "worthKind": "",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": 0.3,
+        "km": null,
         "basis": "area"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Studio%2019%20Modeling%20Academy%2C%20B-113%2C%20Lajpat%20Nagar%201%2C%201st%20floor.%20Visits%20by%20prior%20confirmation.%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Studio%2019%20Modeling%20Academy%2C%20B-113%2C%20Lajpat%20Nagar%201%2C%201st%20Floor%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "malviya-nagar",
+     "name": "Malviya Nagar",
+     "institutes": [
+      {
+       "id": "hkmt-models-hemant-kaila-model-trainer--malviya-nagar",
+       "name": "HKMT Models - Hemant Kaila Model Trainer",
+       "addr": "C-15, Basement, Malviya Nagar Main Market, near Haldiram, New Delhi 110017",
+       "addrs": [
+        "C-15, Basement, Malviya Nagar Main Market, near Haldiram, New Delhi 110017"
+       ],
+       "seats": "",
+       "note": "Modelling training, grooming, portfolio shoots and fashion-show choreography for adults and children, running since 2014. Ramp walk, posing and body language coaching. It is a trainer-led agency that runs classes, so the classes are the entry. Certificate is its own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Malviya Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=HKMT%20Models%20-%20Hemant%20Kaila%20Model%20Trainer%2C%20C-15%2C%20Basement%2C%20Malviya%20Nagar%20Main%20Market%2C%20near%20Haldiram%2C%20New%20Delhi%20110017%2C%20Malviya%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "pitampura",
+     "name": "Pitampura",
+     "institutes": [
+      {
+       "id": "sky-academy-modelling-certificate--pitampura",
+       "name": "Sky Academy - modelling certificate",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Modelling certificate training listed at Pitampura, personality-development classes for business students alongside it. A directory listing carries it, no street address is published, so this row has no map link.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "North Pitampura - Prashant Vihar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": null,
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "punjabi-bagh",
+     "name": "Punjabi Bagh",
+     "institutes": [
+      {
+       "id": "rkaad-r-k-academy-of-art-and-design--punjabi-bagh",
+       "name": "RKAAD - R.K. Academy of Art and Design",
+       "addr": "21 NWA, Third Floor, Club Road, Punjabi Bagh West, New Delhi 110026",
+       "addrs": [
+        "21 NWA, Third Floor, Club Road, Punjabi Bagh West, New Delhi 110026"
+       ],
+       "seats": "",
+       "note": "Modelling courses, personal grooming, hair care and styling, speech enhancement, practical make-up, deportment, posture and body language, beauty sessions, ramp walk and mock question rounds. A fashion-design college that also runs modelling. Certificate is its own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Punjabi Bagh West",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=RKAAD%20-%20R.K.%20Academy%20of%20Art%20and%20Design%2C%2021%20NWA%2C%20Third%20Floor%2C%20Club%20Road%2C%20Punjabi%20Bagh%20West%2C%20New%20Delhi%20110026%2C%20Punjabi%20Bagh%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rajouri-garden",
+     "name": "Rajouri Garden",
+     "institutes": [
+      {
+       "id": "new-talent-models-grooming-school--rajouri-garden",
+       "name": "New Talent Models Grooming School",
+       "addr": "G-28/1A, Basement, near Sai Baba Mandir, Main Market, Rajouri Garden, Delhi 110027",
+       "addrs": [
+        "G-28/1A, Basement, near Sai Baba Mandir, Main Market, Rajouri Garden, Delhi 110027"
+       ],
+       "seats": "",
+       "note": "Grooming and modelling training in a single module, personality work, catwalk, posing and camera sessions, run by a small team that also casts. Certificate is its own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajouri Garden",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=New%20Talent%20Models%20Grooming%20School%2C%20G-28/1A%2C%20Basement%2C%20near%20Sai%20Baba%20Mandir%2C%20Main%20Market%2C%20Rajouri%20Garden%2C%20Delhi%20110027%2C%20Rajouri%20Garden%2C%20Delhi",
        "phone": "",
        "addnote": "",
        "photos": [],
@@ -6752,22 +7015,56 @@
      "name": "Tagore Garden",
      "institutes": [
       {
-       "id": "fima-frankfinn-institute-of-modelling-and-acting--tagore-garden",
-       "name": "FIMA - Frankfinn Institute of Modelling and Acting",
-       "addr": "DE-84, 2nd and 3rd floor, opposite Metro Pillar 422, Tagore Garden",
+       "id": "fima-frankfinn-institute-of-modelling-and-acting-tagore-gard--tagore-garden",
+       "name": "FIMA - Frankfinn Institute of Modelling and Acting (Tagore Garden)",
+       "addr": "DE-84, 2nd & 3rd Floor, opposite Metro Pillar 422, Tagore Garden, New Delhi 110064",
        "addrs": [
-        "DE-84, 2nd and 3rd floor, opposite Metro Pillar 422, Tagore Garden"
+        "DE-84, 2nd & 3rd Floor, opposite Metro Pillar 422, Tagore Garden, New Delhi 110064"
        ],
        "seats": "",
-       "note": "Modelling, 8 weeks, 80 hours, age below 30, Rs 70,000 plus tax. Posing for high fashion, catalogue and editorial, stage presence, pageant preparation for Ms and Mr India, backstage preparation, self-promotion, and a mock shoot with a photographer whose pictures the student keeps.",
-       "worth": "FIMA's own certificate. A grooming institute that added modelling; it does not place models through an agency of its own.",
-       "worthKind": "own",
+       "note": "Modelling course, age below 30: posing across high fashion, catalogue and editorial, stage presence, pageant preparation for Ms/Mr India, backstage work, self-promotion and a mock shoot whose pictures the student keeps. Faculty includes Swareena Singh, a Femina Miss India 1999 finalist. Certificate is FIMA's own.",
+       "worth": "",
+       "worthKind": "",
        "metro": {
         "station": "Tagore Garden",
-        "km": 0.3,
+        "km": null,
         "basis": "area"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=FIMA%20-%20Frankfinn%20Institute%20of%20Modelling%20and%20Acting%2C%20DE-84%2C%202nd%20and%203rd%20floor%2C%20opposite%20Metro%20Pillar%20422%2C%20Tagore%20Garden%2C%20Tagore%20Garden%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=FIMA%20-%20Frankfinn%20Institute%20of%20Modelling%20and%20Acting%20%28Tagore%20Garden%29%2C%20DE-84%2C%202nd%20%26%203rd%20Floor%2C%20opposite%20Metro%20Pillar%20422%2C%20Tagore%20Garden%2C%20New%20Delhi%20110064%2C%20Tagore%20Garden%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "west-patel-nagar",
+     "name": "West Patel Nagar",
+     "institutes": [
+      {
+       "id": "balajee-academy-of-talents--west-patel-nagar",
+       "name": "Balajee Academy of Talents",
+       "addr": "Cottage No. 5, Basement, West Patel Nagar, opposite J-Block Mother Dairy, New Delhi 110008",
+       "addrs": [
+        "Cottage No. 5, Basement, West Patel Nagar, opposite J-Block Mother Dairy, New Delhi 110008"
+       ],
+       "seats": "",
+       "note": "Certificate in Acting and Fashion Modelling, alternate days, acting and camera work alongside runway and print modelling. Certificate is the academy's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Shadipur",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Balajee%20Academy%20of%20Talents%2C%20Cottage%20No.%205%2C%20Basement%2C%20West%20Patel%20Nagar%2C%20opposite%20J-Block%20Mother%20Dairy%2C%20New%20Delhi%20110008%2C%20West%20Patel%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
        "photos": [],
@@ -6805,7 +7102,7 @@
         "B-48, Sector 5, Bawana Industrial Area"
        ],
        "seats": "",
-       "note": "BSS Diploma in Spa Management, 6 months, Rs 12,500; BSS Diploma in Panchakarma and Massage Therapy, 1 year, Rs 35,000, covering anatomy and physiology, Ayurvedic history, Keraliya panchakarma and Ayurveda panchakarma and massage, with five practical papers.",
+       "note": "BSS Diploma in Spa Management. BSS Diploma in Panchakarma and Massage Therapy, covering anatomy and physiology, Ayurvedic history, Keraliya panchakarma and Ayurveda panchakarma and massage, five practical papers.",
        "worth": "Certificates are issued under Bharat Sevak Samaj, a government-promoted society rather than a regulator, so it is a low-weight certificate.",
        "worthKind": "own",
        "metro": {
@@ -6839,7 +7136,7 @@
         "D-35, Building No. 711, 100ft Road, near Jal Board, Chhatarpur"
        ],
        "seats": "",
-       "note": "Certificate in Spa Therapy (Basic), 2 weeks, 30 hours; (Advanced), 6 weeks, 80 hours; Diploma in Spa Therapy, 12 weeks, 300 hours. Swedish, deep tissue, Balinese, sports, hot stone and shiatsu massage, foot reflexology, body polish and scrubs, aromatherapy, Ayurvedic massage, facials.",
+       "note": "Certificate in Spa Therapy, basic and advanced, and a Diploma in Spa Therapy. Swedish, deep tissue, Balinese, sports, hot stone and shiatsu massage, foot reflexology, body polish and scrubs, aromatherapy, Ayurvedic massage, facials.",
        "worth": "Claims government affiliation supported by Skill India, NSDC and CPISD. It is not on the Beauty and Wellness Sector Skill Council's empanelled list, so the claim is unverified and the certificate is its own.",
        "worthKind": "claim",
        "metro": {
@@ -6915,7 +7212,7 @@
         "R-67, Hansraj Gupta Road, Greater Kailash Part 1"
        ],
        "seats": "",
-       "note": "CIDESCO Level 2 Aesthetic, Level 3 Skin Care, Level 4 Manual, Level 5 Body Therapy; BKCCAD Body Therapy Course, 25 working days, aimed at body therapist, spa service expert and massage therapist.",
+       "note": "CIDESCO Level 2 Aesthetic, Level 3 Skin Care, Level 4 Manual, Level 5 Body Therapy. BKCCAD Body Therapy Course aimed at body therapist, spa service expert and massage therapist.",
        "worth": "On CIDESCO's own school register as school IN464, certified by CIDESCO Zurich. The only Delhi school confirmed on an international awarding body's register for body and spa therapy.",
        "worthKind": "checkable",
        "metro": {
@@ -6987,8 +7284,8 @@
         "Plot No 2, Block B, Veer Savarkar Marg, near Axis Bank, Lajpat Nagar II"
        ],
        "seats": "",
-       "note": "Spa therapy at beginner, intermediate and advanced levels: Certificate in Oriental Spa Therapies; the Western stream covers Swedish, aromatherapy, body polish and wraps, Lomi Lomi; the Oriental stream covers reflexology, Thai and Balinese; the advanced level adds spa facials, spa manicure and pedicure, spa cuisine.",
-       "worth": "VLCC School's own certificate. The chain claims 25-plus years and 1.5 lakh students trained.",
+       "note": "Spa therapy at beginner, intermediate and advanced levels, Certificate in Oriental Spa Therapies. The Western stream covers Swedish, aromatherapy, body polish and wraps, Lomi Lomi. The Oriental stream covers reflexology, Thai and Balinese. The advanced level adds spa facials, spa manicure and pedicure, spa cuisine.",
+       "worth": "VLCC's own certificate. The chain claims 25-plus years of teaching and a large alumni count.",
        "worthKind": "own",
        "metro": {
         "station": "Lajpat Nagar",
@@ -7173,7 +7470,7 @@
         "A-13, Geetanjali Marg, Shivalik"
        ],
        "seats": "",
-       "note": "Spa and aesthetics training inside the group's own working clinics, so the teaching address and the clinic address are the same. Four sites: Shivalik, 30 NWA Club Road West Punjabi Bagh, B-7 Model Town Phase 2, and 39 Samyak Tower Pusa Road Karol Bagh. Course lengths and fees are left blank because it publishes neither.",
+       "note": "Beauty, aesthetics, nutrition and advanced makeup artistry. Publishes its syllabus, credits and class structure for each programme.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -7213,7 +7510,7 @@
         "F-38, 2nd floor, South Extension Part-1"
        ],
        "seats": "",
-       "note": "Makeup, hair, skin, nails, nutrition, salon management, hair and lash extensions; content revised to March 2025.",
+       "note": "Makeup, hair, skin, nails, nutrition, salon management, hair and lash extensions. Content revised to March 2025.",
        "worth": "On the Beauty and Wellness Sector Skill Council's empanelled list for South Delhi, valid to Feb 2027. Endorsement by QUALIFI, HABIA and BPRO is the academy's claim and was not confirmed on those bodies' lists.",
        "worthKind": "checkable",
        "metro": {
@@ -7290,13 +7587,13 @@
        "addr": "",
        "addrs": [],
        "seats": "",
-       "note": "200-hour therapist training, 100 hours theory and 100 hours practical, leading to SIBW certification, plus shorter at-your-pace spa and beauty courses. The site gives the area only: the institute records that its Aerocity spa closed in 2017 and the physical institute moved to West Delhi, so there is no address to pin.",
+       "note": "Therapist training, theory and practical, leading to SIBW certification, shorter at-your-pace spa and beauty courses. The site gives the area only, the institute records that its Aerocity spa closed in 2017 and the physical institute moved to West Delhi, so there is no address to pin.",
        "worth": "Faculty hold CIBTAC, HABIA and CIDESCO certifications, but the institute itself is on neither register, so the certificate is SIBW's own.",
        "worthKind": "own",
        "metro": null,
        "maps": null,
        "phone": "",
-       "addnote": "No address. Its own page says the institute moved to West Delhi and gives no street; it also says the original Aerocity spa closed in 2017. Area-level only, as the app already shows.",
+       "addnote": "No address. Its own page says the institute moved to West Delhi and gives no street. It also says the original Aerocity spa closed in 2017. Area-level only, as the app already shows.",
        "photos": [],
        "cats": [
         {
@@ -7317,8 +7614,8 @@
    "name": "ACTERM - India Exposition Mart",
    "addr": "India Expo Centre and Mart, Plot 23-25 and 27-29, Knowledge Park II, Greater Noida; Delhi office at 210 Atlantic Plaza, Mayur Vihar Phase I",
    "area": "Greater Noida",
-   "note": "NCR, not Delhi: the teaching happens at the venue. Diploma in Trade Fair, Event and Convention Management, and a Professional Certificate Programme in the same, 11 months, 3 to 5 days a week, 2 hours a day. Venue-side curriculum: venue management, logistics and freight, site management, fabrication and stand design, audio-visual, finance and budgeting. The only genuinely MICE-specific programme in the region.",
-   "worth": "Run by the exhibition venue operator itself; the certificate is IEML's own.",
+   "note": "Not Delhi, the teaching happens at the venue. Diploma in Trade Fair, Event and Convention Management, a Professional Certificate Programme in the same. Venue-side curriculum, venue management, logistics and freight, site management, fabrication and stand design, audio-visual, finance and budgeting. The only genuinely MICE-specific programme in the region.",
+   "worth": "Run by the exhibition venue operator itself. The certificate is IEML's own.",
    "cats": []
   },
   {
@@ -7326,27 +7623,16 @@
    "name": "ITFA - Indian Trade Fair Academy",
    "addr": "611-612, 6th floor, Tower B, Noida One IT Park, Sushil Marg, Sector 62, Noida",
    "area": "Noida Sector 62",
-   "note": "NCR, not Delhi. Certificate in Trade Fair Management, 6 months, any graduate; Diploma, 12 months, BA/B.Sc/BBA; Advanced Diploma, 12 months plus a year of industry experience; Diploma in 3D Design. Advertises a 100% job guarantee, which is marketing.",
-   "worth": "A registered non-profit education and trade-promotion body; certificates are its own.",
+   "note": "Not Delhi. Certificate in Trade Fair Management, any graduate. Diploma, BA/B.Sc/BBA. Advanced Diploma, industry experience. Diploma in 3D Design. Advertises a 100% job guarantee, which is marketing.",
+   "worth": "A registered non-profit education and trade-promotion body. Certificates are its own.",
    "cats": []
-  },
-  {
-   "category": "modelling",
-   "name": "AAFT - Asian Academy of Film & Television",
-   "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301",
-   "area": "Noida Sector 16A",
-   "note": "NCR, not Delhi. Certificate in Modelling, 3 months, five days a week, 80:20 practical to theory: runway walking and posing, camera confidence, grooming and styling, portfolio development, fitness and diet, body language and stage presence. EMI available. The same film school also runs the photography and videography programmes, so it carries both trades.",
-   "worth": "AAFT's own certificate, from a film school rather than an agency.",
-   "cats": [
-    "modelling"
-   ]
   },
   {
    "category": "cruise",
    "name": "MSC Training Academy",
    "addr": "Greater Noida",
    "area": "Greater Noida",
-   "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, for hotel-department roles aboard. NCR, not Delhi. STCW certification is separate and the candidate's own.",
+   "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, hotel-department roles aboard. Not Delhi. STCW certification is separate and the candidate's own.",
    "worth": "",
    "cats": []
   },
@@ -7355,7 +7641,7 @@
    "name": "Visan Hospitality",
    "addr": "Gurgaon",
    "area": "Gurgaon",
-   "note": "Cruise-line course inside a hospitality college: F&B service, food production, front office, kitchen operations and interview preparation for ship jobs. NCR, not Delhi.",
+   "note": "Cruise-line course inside a hospitality college, F&B service, food production, front office, kitchen operations and interview preparation for ship jobs. Not Delhi.",
    "worth": "",
    "cats": []
   },
@@ -7364,9 +7650,20 @@
    "name": "IITTM - Indian Institute of Tourism and Travel Management",
    "addr": "Noida campus",
    "area": "Noida",
-   "note": "Autonomous body under the Ministry of Tourism; runs guide training and the Regional Level Guide programme, and hosts the Ministry's Incredible India Tourist Facilitator/Guide (IITF/IITG) online certification. NCR, not Delhi.",
+   "note": "Autonomous body under the Ministry of Tourism. Runs guide training and the Regional Level Guide programme, hosts the Ministry's Incredible India Tourist Facilitator/Guide (IITF/IITG) online certification. Not Delhi.",
    "worth": "",
    "cats": []
+  },
+  {
+   "category": "modelling",
+   "name": "AAFT - Asian Academy of Film and Television",
+   "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301",
+   "area": "Noida",
+   "note": "Certificate in Modelling, 80:20 practical to theory. Runway, posing, camera confidence, grooming, portfolio, fitness and body language. Not Delhi. Certificate is the school's own.",
+   "worth": "",
+   "cats": [
+    "modelling"
+   ]
   }
  ]
 }
