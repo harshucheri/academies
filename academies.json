@@ -541,103 +541,6 @@
      "count": 4
     },
     {
-     "slug": "dwarka",
-     "name": "Dwarka",
-     "institutes": [
-      {
-       "id": "shivani-makeovers--dwarka",
-       "name": "Shivani Makeovers",
-       "addr": "",
-       "addrs": [],
-       "seats": "",
-       "note": "Professional makeup, hair styling, self-makeup, bridal.",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Dwarka Sector 12",
-        "km": 1.0,
-        "basis": "area"
-       },
-       "maps": null,
-       "phone": "",
-       "addnote": "Two Maps listings are named Shivani Makeovers and neither states Dwarka. No photograph that can be tied to this branch.",
-       "photos": [],
-       "cats": [
-        {
-         "slug": "makeup-and-beauty",
-         "name": "Makeup"
-        }
-       ]
-      },
-      {
-       "id": "swiss-school-of-beauty--dwarka",
-       "name": "Swiss School of Beauty",
-       "addr": "Plot No 15, 2nd Floor, Palam Extension, Sector 7, Dwarka, New Delhi",
-       "addrs": [
-        "Plot No 15, 2nd Floor, Palam Extension, Sector 7, Dwarka, New Delhi"
-       ],
-       "seats": "",
-       "note": "Second branch.",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Dwarka Sector 12",
-        "km": 1.0,
-        "basis": "area"
-       },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Swiss%20School%20of%20Beauty%2C%20Plot%20No%2015%2C%202nd%20Floor%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%2C%20New%20Delhi%2C%20Dwarka%2C%20Delhi",
-       "phone": "",
-       "addnote": "",
-       "photos": [
-        "photos/swiss-school-of-beauty--dwarka-1.jpg",
-        "photos/swiss-school-of-beauty--dwarka-2.jpg",
-        "photos/swiss-school-of-beauty--dwarka-3.jpg"
-       ],
-       "cats": [
-        {
-         "slug": "makeup-and-beauty",
-         "name": "Makeup"
-        }
-       ]
-      },
-      {
-       "id": "vlcc-school-of-beauty--dwarka",
-       "name": "VLCC School of Beauty",
-       "addr": "C1/713E, Palam Extension, Sector 7, Shiksha Bharti School Road, above Yes Bank",
-       "addrs": [
-        "C1/713E, Palam Extension, Sector 7, Shiksha Bharti School Road, above Yes Bank"
-       ],
-       "seats": "",
-       "note": "",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Dwarka Sector 12",
-        "km": 1.0,
-        "basis": "area"
-       },
-       "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20C1/713E%2C%20Palam%20Extension%2C%20Sector%207%2C%20Shiksha%20Bharti%20School%20Road%2C%20above%20Yes%20Bank%2C%20Dwarka%2C%20Delhi",
-       "phone": "",
-       "addnote": "",
-       "photos": [
-        "photos/vlcc-school-of-beauty--dwarka-2.jpg",
-        "photos/vlcc-school-of-beauty--dwarka-3.jpg"
-       ],
-       "cats": [
-        {
-         "slug": "makeup-and-beauty",
-         "name": "Makeup"
-        },
-        {
-         "slug": "spa-and-wellness",
-         "name": "Spa"
-        }
-       ]
-      }
-     ],
-     "count": 3
-    },
-    {
      "slug": "kamla-nagar",
      "name": "Kamla Nagar",
      "institutes": [
@@ -830,98 +733,76 @@
      "count": 3
     },
     {
-     "slug": "rohini",
-     "name": "Rohini",
+     "slug": "dwarka-sector-7",
+     "name": "Dwarka Sector 7",
      "institutes": [
       {
-       "id": "k2n-beauty-lounge-academy--rohini",
-       "name": "K2N Beauty Lounge & Academy",
-       "addr": "1st Floor, Pocket 2, 180, Sector 22, Rohini, Delhi 110086",
-       "addrs": [
-        "1st Floor, Pocket 2, 180, Sector 22, Rohini, Delhi 110086"
-       ],
-       "seats": "",
-       "note": "A salon that also teaches. Thin web presence.",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Rohini West",
-        "km": 0.2,
-        "basis": "area"
-       },
-       "maps": "https://www.google.com/maps/search/?api=1&query=K2N%20Beauty%20Lounge%20%26%20Academy%2C%201st%20Floor%2C%20Pocket%202%2C%20180%2C%20Sector%2022%2C%20Rohini%2C%20Delhi%20110086%2C%20Rohini%2C%20Delhi",
-       "phone": "",
-       "addnote": "Its own site prints two addresses, this Pocket 2 one, shown as the teaching address, C-99/5, near Radha Krishna Mandir, Rajiv Nagar Extension, Sector 37/22, Rohini, Delhi 110086. Both are printed because the site does not say which is the classroom.",
-       "photos": [
-        "photos/k2n-beauty-lounge-academy--rohini-1.jpg"
-       ],
-       "cats": [
-        {
-         "slug": "makeup-and-beauty",
-         "name": "Makeup"
-        }
-       ]
-      },
-      {
-       "id": "pd-beauty-academy--rohini",
-       "name": "PD Beauty Academy",
-       "addr": "",
-       "addrs": [],
-       "seats": "",
-       "note": "Makeup courses plus beauty courses, run inside a working salon.",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Rohini West",
-        "km": 0.2,
-        "basis": "area"
-       },
-       "maps": null,
-       "phone": "8130616206",
-       "addnote": "No street address. Its own site names two salons, Rohini Sector 7 and Sector 8, with phones 81306 16206 and 85878 71230 and no building address. Teaching happens inside the salons.",
-       "photos": [
-        "photos/pd-beauty-academy--rohini-1.jpg",
-        "photos/pd-beauty-academy--rohini-3.jpg"
-       ],
-       "cats": [
-        {
-         "slug": "makeup-and-beauty",
-         "name": "Makeup"
-        }
-       ]
-      },
-      {
-       "id": "swiss-school-of-beauty--rohini",
+       "id": "swiss-school-of-beauty--dwarka",
        "name": "Swiss School of Beauty",
-       "addr": "240, Second Floor, Sector 7, Rohini, Delhi 110085",
+       "addr": "Plot No 15, 2nd Floor, Palam Extension, Sector 7, Dwarka, New Delhi",
        "addrs": [
-        "240, Second Floor, Sector 7, Rohini, Delhi 110085"
+        "Plot No 15, 2nd Floor, Palam Extension, Sector 7, Dwarka, New Delhi"
        ],
        "seats": "",
-       "note": "Small chain with a Rohini and a Dwarka branch. Markets 'recognised courses' without saying recognised by whom.",
+       "note": "Second branch.",
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Rohini West",
-        "km": 0.2,
+        "station": "Palam",
+        "km": 1.2,
         "basis": "area"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Swiss%20School%20of%20Beauty%2C%20240%2C%20Second%20Floor%2C%20Sector%207%2C%20Rohini%2C%20Delhi%20110085%2C%20Rohini%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Swiss%20School%20of%20Beauty%2C%20Plot%20No%2015%2C%202nd%20Floor%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%2C%20New%20Delhi%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/swiss-school-of-beauty--rohini-1.jpg",
-        "photos/swiss-school-of-beauty--rohini-2.jpg"
+        "photos/swiss-school-of-beauty--dwarka-1.jpg",
+        "photos/swiss-school-of-beauty--dwarka-2.jpg",
+        "photos/swiss-school-of-beauty--dwarka-3.jpg"
        ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
          "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "vlcc-school-of-beauty--dwarka",
+       "name": "VLCC School of Beauty",
+       "addr": "C1/713E, Palam Extension, Sector 7, Shiksha Bharti School Road, above Yes Bank",
+       "addrs": [
+        "C1/713E, Palam Extension, Sector 7, Shiksha Bharti School Road, above Yes Bank"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Palam",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20C1/713E%2C%20Palam%20Extension%2C%20Sector%207%2C%20Shiksha%20Bharti%20School%20Road%2C%20above%20Yes%20Bank%2C%20Dwarka%20Sector%207%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [
+        "photos/vlcc-school-of-beauty--dwarka-2.jpg",
+        "photos/vlcc-school-of-beauty--dwarka-3.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
         }
        ]
       }
      ],
-     "count": 3
+     "count": 2
     },
     {
      "slug": "greater-kailash",
@@ -1349,6 +1230,38 @@
         "photos/dseu-sir-cv-raman-campus--dheerpur-1.jpg",
         "photos/dseu-sir-cv-raman-campus--dheerpur-2.jpg"
        ],
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka",
+     "name": "Dwarka",
+     "institutes": [
+      {
+       "id": "shivani-makeovers--dwarka",
+       "name": "Shivani Makeovers",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Professional makeup, hair styling, self-makeup, bridal.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": 1.0,
+        "basis": "area"
+       },
+       "maps": null,
+       "phone": "",
+       "addnote": "Two Maps listings are named Shivani Makeovers and neither states Dwarka. No photograph that can be tied to this branch.",
+       "photos": [],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -2017,6 +1930,41 @@
      "count": 1
     },
     {
+     "slug": "rohini",
+     "name": "Rohini",
+     "institutes": [
+      {
+       "id": "pd-beauty-academy--rohini",
+       "name": "PD Beauty Academy",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Makeup courses plus beauty courses, run inside a working salon.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rohini West",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": null,
+       "phone": "8130616206",
+       "addnote": "No street address. Its own site names two salons, Rohini Sector 7 and Sector 8, with phones 81306 16206 and 85878 71230 and no building address. Teaching happens inside the salons.",
+       "photos": [
+        "photos/pd-beauty-academy--rohini-1.jpg",
+        "photos/pd-beauty-academy--rohini-3.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
      "slug": "rohini-sector-10",
      "name": "Rohini Sector 10",
      "institutes": [
@@ -2043,6 +1991,79 @@
         "photos/lakme-academy-powered-by-aptech--rohini-sector-10-1.jpg",
         "photos/lakme-academy-powered-by-aptech--rohini-sector-10-2.jpg",
         "photos/lakme-academy-powered-by-aptech--rohini-sector-10-3.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rohini-sector-22",
+     "name": "Rohini Sector 22",
+     "institutes": [
+      {
+       "id": "k2n-beauty-lounge-academy--rohini",
+       "name": "K2N Beauty Lounge & Academy",
+       "addr": "1st Floor, Pocket 2, 180, Sector 22, Rohini, Delhi 110086",
+       "addrs": [
+        "1st Floor, Pocket 2, 180, Sector 22, Rohini, Delhi 110086"
+       ],
+       "seats": "",
+       "note": "A salon that also teaches. Thin web presence.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Nangloi",
+        "km": 3.9,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=K2N%20Beauty%20Lounge%20%26%20Academy%2C%201st%20Floor%2C%20Pocket%202%2C%20180%2C%20Sector%2022%2C%20Rohini%2C%20Delhi%20110086%2C%20Rohini%20Sector%2022%2C%20Delhi",
+       "phone": "",
+       "addnote": "Its own site prints two addresses, this Pocket 2 one, shown as the teaching address, C-99/5, near Radha Krishna Mandir, Rajiv Nagar Extension, Sector 37/22, Rohini, Delhi 110086. Both are printed because the site does not say which is the classroom.",
+       "photos": [
+        "photos/k2n-beauty-lounge-academy--rohini-1.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rohini-sector-7",
+     "name": "Rohini Sector 7",
+     "institutes": [
+      {
+       "id": "swiss-school-of-beauty--rohini",
+       "name": "Swiss School of Beauty",
+       "addr": "240, Second Floor, Sector 7, Rohini, Delhi 110085",
+       "addrs": [
+        "240, Second Floor, Sector 7, Rohini, Delhi 110085"
+       ],
+       "seats": "",
+       "note": "Small chain with a Rohini and a Dwarka branch. Markets 'recognised courses' without saying recognised by whom.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rohini West",
+        "km": 0.8,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Swiss%20School%20of%20Beauty%2C%20240%2C%20Second%20Floor%2C%20Sector%207%2C%20Rohini%2C%20Delhi%20110085%2C%20Rohini%20Sector%207%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [
+        "photos/swiss-school-of-beauty--rohini-1.jpg",
+        "photos/swiss-school-of-beauty--rohini-2.jpg"
        ],
        "cats": [
         {
@@ -3572,101 +3593,6 @@
    "institutions": 25,
    "areas": [
     {
-     "slug": "rohini",
-     "name": "Rohini",
-     "institutes": [
-      {
-       "id": "british-ihm--rohini",
-       "name": "British IHM",
-       "addr": "C-9/8, Bhagwan Mahavir Marg, Pocket 9, Sector 8C, Rohini, Delhi 110085",
-       "addrs": [
-        "C-9/8, Bhagwan Mahavir Marg, Pocket 9, Sector 8C, Rohini, Delhi 110085"
-       ],
-       "seats": "",
-       "note": "",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Rohini East",
-        "km": 0.4,
-        "basis": "walk"
-       },
-       "maps": "https://www.google.com/maps/place/C-9%2F8,+Bhagwan+Mahavir+Marg,+Pocket+9,+Sector+8C,+Rohini,+Delhi,+110085/@28.704823,77.128458,17z/data=!3m1!4b1!4m6!3m5!1s0x390d03df0a170e21:0xb4187f89e2b3f7e5!8m2!3d28.704823!4d77.128458!16s%2Fg%2F11w8krwhfk",
-       "phone": "",
-       "addnote": "Maps has no listing for the school, so the button opens its address. The operator also runs a site at Hotel City Park, KP Block, Poorvi Pitampura 110034, where it says classes are held inside the hotel. It lists that address under this Rohini branch, so confirm which site you would attend before paying. Photos left out on purpose, the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, no sign, board or landmark in either that ties it to this building, so neither is used here.",
-       "photos": [],
-       "cats": [
-        {
-         "slug": "hotel-training",
-         "name": "Hotel"
-        }
-       ]
-      },
-      {
-       "id": "jims-jagan-institute--rohini",
-       "name": "JIMS (Jagan Institute)",
-       "addr": "Rohini",
-       "addrs": [
-        "Rohini"
-       ],
-       "seats": "",
-       "note": "A management college that also runs BHM, a diploma and a certificate. Lists IHG Academy as its education partner.",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Rohini West",
-        "km": 0.2,
-        "basis": "area"
-       },
-       "maps": "https://www.google.com/maps/search/?api=1&query=JIMS%20%28Jagan%20Institute%29%2C%20Rohini%2C%20Rohini%2C%20Delhi",
-       "phone": "",
-       "addnote": "",
-       "photos": [
-        "photos/jims-jagan-institute--rohini-1.jpg",
-        "photos/jims-jagan-institute--rohini-2.jpg",
-        "photos/jims-jagan-institute--rohini-3.jpg"
-       ],
-       "cats": [
-        {
-         "slug": "hotel-training",
-         "name": "Hotel"
-        }
-       ]
-      },
-      {
-       "id": "lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini",
-       "name": "LBIIHM (Lakshya Bhartee Institute of International Hotel Management)",
-       "addr": "Rohini",
-       "addrs": [
-        "Rohini"
-       ],
-       "seats": "",
-       "note": "Degree and diploma in hotel management. Culinary competition results on its record.",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Rohini West",
-        "km": 0.2,
-        "basis": "area"
-       },
-       "maps": "https://www.google.com/maps/search/?api=1&query=LBIIHM%20%28Lakshya%20Bhartee%20Institute%20of%20International%20Hotel%20Management%29%2C%20Rohini%2C%20Rohini%2C%20Delhi",
-       "phone": "",
-       "addnote": "",
-       "photos": [
-        "photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-1.jpg",
-        "photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-3.jpg"
-       ],
-       "cats": [
-        {
-         "slug": "hotel-training",
-         "name": "Hotel"
-        }
-       ]
-      }
-     ],
-     "count": 3
-    },
-    {
      "slug": "chanakyapuri",
      "name": "Chanakyapuri",
      "institutes": [
@@ -3786,6 +3712,74 @@
         "photos/ipsm-institute-of-hotel-management--dwarka-sector-7-1.jpg",
         "photos/ipsm-institute-of-hotel-management--dwarka-sector-7-2.jpg",
         "photos/ipsm-institute-of-hotel-management--dwarka-sector-7-3.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "rohini",
+     "name": "Rohini",
+     "institutes": [
+      {
+       "id": "jims-jagan-institute--rohini",
+       "name": "JIMS (Jagan Institute)",
+       "addr": "Rohini",
+       "addrs": [
+        "Rohini"
+       ],
+       "seats": "",
+       "note": "A management college that also runs BHM, a diploma and a certificate. Lists IHG Academy as its education partner.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rohini West",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=JIMS%20%28Jagan%20Institute%29%2C%20Rohini%2C%20Rohini%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [
+        "photos/jims-jagan-institute--rohini-1.jpg",
+        "photos/jims-jagan-institute--rohini-2.jpg",
+        "photos/jims-jagan-institute--rohini-3.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      },
+      {
+       "id": "lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini",
+       "name": "LBIIHM (Lakshya Bhartee Institute of International Hotel Management)",
+       "addr": "Rohini",
+       "addrs": [
+        "Rohini"
+       ],
+       "seats": "",
+       "note": "Degree and diploma in hotel management. Culinary competition results on its record.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rohini West",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=LBIIHM%20%28Lakshya%20Bhartee%20Institute%20of%20International%20Hotel%20Management%29%2C%20Rohini%2C%20Rohini%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [
+        "photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-1.jpg",
+        "photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-3.jpg"
        ],
        "cats": [
         {
@@ -4299,6 +4293,40 @@
         "photos/edu-brain-academy--ramesh-nagar-1.jpg",
         "photos/edu-brain-academy--ramesh-nagar-2.jpg"
        ],
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rohini-sector-8c",
+     "name": "Rohini Sector 8C",
+     "institutes": [
+      {
+       "id": "british-ihm--rohini",
+       "name": "British IHM",
+       "addr": "C-9/8, Bhagwan Mahavir Marg, Pocket 9, Sector 8C, Rohini, Delhi 110085",
+       "addrs": [
+        "C-9/8, Bhagwan Mahavir Marg, Pocket 9, Sector 8C, Rohini, Delhi 110085"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rohini East",
+        "km": 0.4,
+        "basis": "walk"
+       },
+       "maps": "https://www.google.com/maps/place/C-9%2F8,+Bhagwan+Mahavir+Marg,+Pocket+9,+Sector+8C,+Rohini,+Delhi,+110085/@28.704823,77.128458,17z/data=!3m1!4b1!4m6!3m5!1s0x390d03df0a170e21:0xb4187f89e2b3f7e5!8m2!3d28.704823!4d77.128458!16s%2Fg%2F11w8krwhfk",
+       "phone": "",
+       "addnote": "Maps has no listing for the school, so the button opens its address. The operator also runs a site at Hotel City Park, KP Block, Poorvi Pitampura 110034, where it says classes are held inside the hotel. It lists that address under this Rohini branch, so confirm which site you would attend before paying. Photos left out on purpose, the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, no sign, board or landmark in either that ties it to this building, so neither is used here.",
+       "photos": [],
        "cats": [
         {
          "slug": "hotel-training",
@@ -7402,8 +7430,8 @@
      "count": 1
     },
     {
-     "slug": "dwarka",
-     "name": "Dwarka",
+     "slug": "dwarka-sector-7",
+     "name": "Dwarka Sector 7",
      "institutes": [
       {
        "id": "vlcc-school-of-beauty--dwarka",
@@ -7417,11 +7445,11 @@
        "worth": "Own certificate.",
        "worthKind": "own",
        "metro": {
-        "station": "Dwarka Sector 12",
-        "km": 1.0,
+        "station": "Palam",
+        "km": 1.2,
         "basis": "area"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20C1/713E%2C%20Palam%20Extension%2C%20Sector%207%2C%20Shiksha%20Bharti%20School%20Road%2C%20above%20Yes%20Bank%2C%20Dwarka%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20C1/713E%2C%20Palam%20Extension%2C%20Sector%207%2C%20Shiksha%20Bharti%20School%20Road%2C%20above%20Yes%20Bank%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
        "addnote": "",
        "photos": [
@@ -9423,8 +9451,8 @@
      "count": 1
     },
     {
-     "slug": "rohini",
-     "name": "Rohini",
+     "slug": "rohini-sector-15",
+     "name": "Rohini Sector 15",
      "institutes": [
       {
        "id": "phoenix-theatre-in-education-company--rohini",
@@ -9442,7 +9470,7 @@
         "km": null,
         "basis": "area"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Phoenix%20Theatre-in-Education%20Company%2C%20G-18/36%2C%203rd%20Floor%2C%20Sector%2015%2C%20Rohini%2C%20Delhi%20110089%2C%20Rohini%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Phoenix%20Theatre-in-Education%20Company%2C%20G-18/36%2C%203rd%20Floor%2C%20Sector%2015%2C%20Rohini%2C%20Delhi%20110089%2C%20Rohini%20Sector%2015%2C%20Delhi",
        "phone": "",
        "addnote": "Photos left out on purpose, every image in the gallery carries the company's logo across it, so none are used here.",
        "photos": [],

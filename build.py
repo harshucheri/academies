@@ -109,6 +109,10 @@ AREAS = {
     "central-delhi": ("Central Delhi", 28.6448, 77.2167),
     "rohini-sector-10": ("Rohini Sector 10", 28.7200, 77.1130),
     "rohini-sector-5": ("Rohini Sector 5", 28.7186, 77.1090),
+    "rohini-sector-7": ("Rohini Sector 7", 28.7076, 77.1172),
+    "rohini-sector-8c": ("Rohini Sector 8C", 28.7076, 77.1260),
+    "rohini-sector-15": ("Rohini Sector 15", 28.7368, 77.1292),
+    "rohini-sector-22": ("Rohini Sector 22", 28.7177, 77.0642),
     "mayur-vihar-it": ("Mayur Vihar", 28.6099, 77.2926),
     "defence-colony": ("Defence Colony", 28.5720, 77.2280),
     "hauz-khas": ("Hauz Khas", 28.5490, 77.2000),
@@ -1168,6 +1172,15 @@ AREA_FIX = {'airborne-airhostess-academy--central-delhi': 'raja-garden', 'hope-i
 AREA_LABEL_FIX = {
     'lakme-academy-powered-by-aptech--dwarka-sector-12': 'dwarka-sector-6',
     'pachouli-school-of-aesthetics-nutrition-and-wellness--karol-bagh': 'pitampura',
+    # 1 Jan: six rows whose own address names a sector, moved out of plain Dwarka and plain Rohini.
+    # They go here rather than in AREA_FIX because AREA_FIX also rebuilds the id from name+area,
+    # which would rename all six - and the frames are filed against the ids they carry now.
+    'swiss-school-of-beauty--dwarka': 'dwarka-sector-7',
+    'vlcc-school-of-beauty--dwarka': 'dwarka-sector-7',
+    'k2n-beauty-lounge-academy--rohini': 'rohini-sector-22',
+    'swiss-school-of-beauty--rohini': 'rohini-sector-7',
+    'british-ihm--rohini': 'rohini-sector-8c',
+    'phoenix-theatre-in-education-company--rohini': 'rohini-sector-15',
 }
 NAME_FIX = {'delhi-govt-iti-mayur-vihar--mayur-vihar': 'Delhi Govt ITI, Khichripur (Mayur Vihar)'}
 # Display name only: the id stays as it is, because photos.json and every
