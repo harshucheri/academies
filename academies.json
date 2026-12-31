@@ -569,7 +569,7 @@
        },
        "maps": null,
        "phone": "",
-       "addnote": "No street address. Its own site publishes no address. A wedding directory lists it at Sector 7, Dwarka, no building or plot. Phone published on its site.",
+       "addnote": "Two Maps listings are named Shivani Makeovers and neither states Dwarka. No photograph that can be tied to this branch.",
        "photos": [],
        "cats": [
         {
@@ -5723,7 +5723,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Ginni%20Devi%20Action%20College%20of%20Nursing%2C%20FC-34-A-4%2C%20Paschim%20Vihar%2C%20New%20Delhi%20110063%2C%20Paschim%20Vihar%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "No Maps listing carries this name. The Paschim Vihar entries are Action Nursing Institute and Sri Balaji Action Medical Institute, a different name, so no photograph can be tied to this college.",
        "photos": [],
        "cats": [
         {
@@ -5985,7 +5985,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Max%20College%20of%20Nursing%2C%20Max%20Super%20Speciality%20Hospital%2C%201%20Press%20Enclave%20Road%2C%20Saket%2C%20New%20Delhi%2C%20Saket%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "No Maps listing carries this name. The Saket entries are the Max hospitals and Max Institute of Allied and Paramedical Education, a different institution, so no photograph can be tied to this college.",
        "photos": [],
        "cats": [
         {
@@ -6133,7 +6133,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=St%20Stephen%27s%20College%20of%20Nursing%2C%20St%20Stephen%27s%20Hospital%2C%20near%20Tis%20Hazari%2C%20Delhi%20110054%2C%20Tis%20Hazari%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/st-stephen-s-college-of-nursing--tis-hazari-1.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -7548,40 +7550,6 @@
      "count": 1
     },
     {
-     "slug": "karol-bagh",
-     "name": "Karol Bagh",
-     "institutes": [
-      {
-       "id": "pachouli-school-of-aesthetics-nutrition-and-wellness--karol-bagh",
-       "name": "Pachouli School of Aesthetics, Nutrition and Wellness",
-       "addr": "39, Samyak Tower, Pusa Road, Karol Bagh",
-       "addrs": [
-        "39, Samyak Tower, Pusa Road, Karol Bagh"
-       ],
-       "seats": "",
-       "note": "",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Karol Bagh",
-        "km": 1.0,
-        "basis": "area"
-       },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%2039%2C%20Samyak%20Tower%2C%20Pusa%20Road%2C%20Karol%20Bagh%2C%20Karol%20Bagh%2C%20Delhi",
-       "phone": "",
-       "addnote": "",
-       "photos": [],
-       "cats": [
-        {
-         "slug": "spa-and-wellness",
-         "name": "Spa"
-        }
-       ]
-      }
-     ],
-     "count": 1
-    },
-    {
      "slug": "lajpat-nagar",
      "name": "Lajpat Nagar",
      "institutes": [
@@ -7644,7 +7612,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%20B-7%2C%20Model%20Town%20Phase%202%2C%20Model%20Town%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Maps holds the Pachouli Aesthetics & Wellness Clinic at B-7 Model Town Phase 2 for this address, a clinic rather than the school, and a treatment room is not a training floor.",
        "photos": [
         "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--model-town-1.jpg",
         "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--model-town-2.jpg",
@@ -7697,6 +7665,40 @@
      "count": 1
     },
     {
+     "slug": "pitampura",
+     "name": "Pitampura",
+     "institutes": [
+      {
+       "id": "pachouli-school-of-aesthetics-nutrition-and-wellness--karol-bagh",
+       "name": "Pachouli School of Aesthetics, Nutrition and Wellness",
+       "addr": "39, Samyak Tower, Pusa Road, Karol Bagh",
+       "addrs": [
+        "39, Samyak Tower, Pusa Road, Karol Bagh"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Kohat Enclave",
+        "km": 1.0,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20Of%20Aesthetics%2C%20Nutrition%20%26%20Wellness%20Lok%20Vihar%20Pitampura",
+       "phone": "",
+       "addnote": "The only listing for the school is Pachouli School Of Aesthetics, Nutrition & Wellness at Lok Vihar, Pitampura, and its single photo is 500 by 500 pixels, below the size this app uses.",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
      "slug": "punjabi-bagh",
      "name": "Punjabi Bagh",
      "institutes": [
@@ -7718,7 +7720,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%2030%2C%20NWA%20Club%20Road%20West%2C%20Punjabi%20Bagh%2C%20Punjabi%20Bagh%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Maps holds the Pachouli Aesthetics and Wellness Clinic at 30 NWA, Club Road, West Punjabi Bagh for this address, a clinic rather than the school.",
        "photos": [
         "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh-1.jpg",
         "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh-2.jpg",
@@ -8569,7 +8571,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20School%20of%20Photography%20-%20Patparganj%2C%20Mayo%20International%20School%2C%20I.P.%20Extension%2C%20Patparganj%2C%20New%20Delhi%20110092%2C%20Ip%20Extension%2C%20Delhi",
        "phone": "",
-       "addnote": "Classes run at Mayo International School, the school's office is E-6 Kalkaji, not a teaching venue.",
+       "addnote": "Maps serves one listing for Delhi School of Photography, covering both areas, and its gallery is student work, graduation groups and admission graphics, with no photograph of the premises.",
        "photos": [],
        "cats": [
         {
@@ -9064,7 +9066,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20School%20of%20Photography%20-%20Vasant%20Kunj%2C%20Aadyant%20School%2C%2010-11%20Nelson%20Mandela%20Marg%2C%20near%20Vasant%20Kunj%20Gurudwara%2C%20New%20Delhi%20110070%2C%20Vasant%20Kunj%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Maps serves one listing for Delhi School of Photography, covering both areas, and its gallery is student work, graduation groups and admission graphics, with no photograph of the premises.",
        "photos": [],
        "cats": [
         {

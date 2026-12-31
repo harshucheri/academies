@@ -1005,6 +1005,14 @@ NOTE_RAW = {
     'panna-dai-college-of-nursing-ddu-hospital--hari-nagar': "The photograph is Deen Dayal Upadhyay Hospital, the hospital the college sits in.",
     'sir-ganga-ram-college-of-nursing--rajinder-nagar': "The photographs are Sir Ganga Ram Hospital, the hospital the college sits in, not the college building.",
     'shakuntla-college-of-nursing--jaunti': "Maps lists this institute twice under the same name and neither listing carries any photos.",
+    'delhi-school-of-photography-patparganj--ip-extension': "Maps serves one listing for Delhi School of Photography, covering both areas, and its gallery is student work, graduation groups and admission graphics, with no photograph of the premises.",
+    'delhi-school-of-photography-vasant-kunj--vasant-kunj': "Maps serves one listing for Delhi School of Photography, covering both areas, and its gallery is student work, graduation groups and admission graphics, with no photograph of the premises.",
+    'shivani-makeovers--dwarka': "Two Maps listings are named Shivani Makeovers and neither states Dwarka. No photograph that can be tied to this branch.",
+    'ginni-devi-action-college-of-nursing--paschim-vihar': "No Maps listing carries this name. The Paschim Vihar entries are Action Nursing Institute and Sri Balaji Action Medical Institute, a different name, so no photograph can be tied to this college.",
+    'max-college-of-nursing--saket': "No Maps listing carries this name. The Saket entries are the Max hospitals and Max Institute of Allied and Paramedical Education, a different institution, so no photograph can be tied to this college.",
+    'pachouli-school-of-aesthetics-nutrition-and-wellness--karol-bagh': "The only listing for the school is Pachouli School Of Aesthetics, Nutrition & Wellness at Lok Vihar, Pitampura, and its single photo is 500 by 500 pixels, below the size this app uses.",
+    'pachouli-school-of-aesthetics-nutrition-and-wellness--model-town': "Maps holds the Pachouli Aesthetics & Wellness Clinic at B-7 Model Town Phase 2 for this address, a clinic rather than the school, and a treatment room is not a training floor.",
+    'pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh': "Maps holds the Pachouli Aesthetics and Wellness Clinic at 30 NWA, Club Road, West Punjabi Bagh for this address, a clinic rather than the school.",
 }
 
 MAPS_FIX = {
@@ -1019,6 +1027,7 @@ MAPS_FIX = {
     'british-ihm--nirman-vihar': "https://www.google.com/maps/search/?api=1&query=British+IHM",
     # No place pin exists for this school; Maps only carries the newer school at the
     # same address, so the button searches the name we mean and nothing else.
+    'pachouli-school-of-aesthetics-nutrition-and-wellness--karol-bagh': "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20Of%20Aesthetics%2C%20Nutrition%20%26%20Wellness%20Lok%20Vihar%20Pitampura",
     'lakme-academy-powered-by-aptech--dwarka-sector-12': "https://www.google.com/maps/search/?api=1&query=Lakm%C3%A9%20Academy%20Dwarka%20Pankaj%20Plaza%20Sector%206",
     'future-aviation-institute--dwarka-sector-18': "https://www.google.com/maps/search/?api=1&query=Future+Aviation+Institute",
     # An exact place pin, where the search query would land somewhere else.
@@ -1147,6 +1156,7 @@ AREA_FIX = {'airborne-airhostess-academy--central-delhi': 'raja-garden', 'hope-i
 # which renames a live row, so this one sets the area and its label only.
 AREA_LABEL_FIX = {
     'lakme-academy-powered-by-aptech--dwarka-sector-12': 'dwarka-sector-6',
+    'pachouli-school-of-aesthetics-nutrition-and-wellness--karol-bagh': 'pitampura',
 }
 NAME_FIX = {'delhi-govt-iti-mayur-vihar--mayur-vihar': 'Delhi Govt ITI, Khichripur (Mayur Vihar)'}
 # Display name only: the id stays as it is, because photos.json and every
@@ -1309,6 +1319,9 @@ PHOTOS = {
         'photos/sir-ganga-ram-college-of-nursing--rajinder-nagar-1.jpg',
         'photos/sir-ganga-ram-college-of-nursing--rajinder-nagar-2.jpg',
         'photos/sir-ganga-ram-college-of-nursing--rajinder-nagar-3.jpg'
+    ],
+    'st-stephen-s-college-of-nursing--tis-hazari': [
+        'photos/st-stephen-s-college-of-nursing--tis-hazari-1.jpg'
     ],
     'tarang-global-music-academy--dwarka-sector-12': [
         'photos/tarang-global-music-academy--dwarka-sector-12-1.jpg',
