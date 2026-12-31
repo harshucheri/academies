@@ -1989,6 +1989,18 @@ PHOTOS = {
 }
 
 
+# 31 Dec: this file is the publisher's. The photo state of record is also kept in
+# tools/photo-state.json and read back here, so the state survives even if this
+# file is replaced: a build.py that arrives from the lane is refused outright, and
+# the JSON is the copy that puts the frames back if one ever slips through.
+_PHOTO_STATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools', 'photo-state.json')
+if os.path.exists(_PHOTO_STATE):
+    with open(_PHOTO_STATE, encoding='utf-8') as _fh:
+        _st = json.load(_fh)
+    PHOTOS.update(_st.get('photos') or {})
+    DROPPED_PHOTOS.update(_st.get('dropped') or {})
+
+
 def carried_photos():
     path = os.path.join(HERE, "academies.json")
     out = {}

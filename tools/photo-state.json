@@ -1,0 +1,762 @@
+{
+ "dropped": {
+  "actor-prepares-delhi--safdarjung-enclave": [
+   3
+  ],
+  "aptech-aviation-academy--rajouri-garden": [
+   3
+  ],
+  "fly-aia--sadh-nagar": [
+   2
+  ],
+  "hawk-tattoo-school--hauz-khas": [
+   2
+  ],
+  "institute-of-bakery-culinary-arts-ibca--new-krishna-park": [
+   1,
+   3
+  ],
+  "k2n-beauty-lounge-academy--rohini": [
+   3
+  ],
+  "lakme-academy-powered-by-aptech--kamla-nagar": [
+   3
+  ],
+  "lakme-academy-powered-by-aptech--lajpat-nagar": [
+   1
+  ],
+  "lakme-academy-powered-by-aptech--preet-vihar": [
+   1
+  ],
+  "m-clap-hair-beauty-makeup-academy--tejab-mill": [
+   2,
+   3
+  ],
+  "new-talent-models-grooming-school--rajouri-garden": [
+   2
+  ],
+  "orane-international--vikaspuri": [
+   1
+  ],
+  "the-ink-boy-tattoo-piercing-studio--lajpat-nagar": [
+   1
+  ]
+ },
+ "photos": {
+  "abhi-institute-of-hotel-management--dwarka-sector-7": [
+   "photos/abhi-institute-of-hotel-management--dwarka-sector-7-1.jpg",
+   "photos/abhi-institute-of-hotel-management--dwarka-sector-7-2.jpg",
+   "photos/abhi-institute-of-hotel-management--dwarka-sector-7-3.jpg"
+  ],
+  "actor-prepares-delhi--safdarjung-enclave": [
+   "photos/actor-prepares-delhi--safdarjung-enclave-1.jpg",
+   "photos/actor-prepares-delhi--safdarjung-enclave-2.jpg",
+   "photos/actor-prepares-delhi--safdarjung-enclave-3.jpg"
+  ],
+  "ahilya-bai-college-of-nursing--lok-nayak": [
+   "photos/ahilya-bai-college-of-nursing--lok-nayak-1.jpg",
+   "photos/ahilya-bai-college-of-nursing--lok-nayak-2.jpg",
+   "photos/ahilya-bai-college-of-nursing--lok-nayak-3.jpg"
+  ],
+  "aim-s-college-of-nursing--jwalapuri": [
+   "photos/aim-s-college-of-nursing--jwalapuri-1.jpg",
+   "photos/aim-s-college-of-nursing--jwalapuri-2.jpg"
+  ],
+  "air-grace-aviation-academy--barakhamba-road": [
+   "photos/air-grace-aviation-academy--barakhamba-road-1.jpg",
+   "photos/air-grace-aviation-academy--barakhamba-road-2.jpg",
+   "photos/air-grace-aviation-academy--barakhamba-road-3.jpg"
+  ],
+  "airborne-airhostess-academy--raja-garden": [
+   "photos/airborne-airhostess-academy--raja-garden-1.jpg",
+   "photos/airborne-airhostess-academy--raja-garden-2.jpg"
+  ],
+  "airborne-aviation-academy--dwarka-sector-7": [
+   "photos/airborne-aviation-academy--dwarka-sector-7-1.jpg",
+   "photos/airborne-aviation-academy--dwarka-sector-7-2.jpg",
+   "photos/airborne-aviation-academy--dwarka-sector-7-3.jpg"
+  ],
+  "airolus-academy--dwarka-sector-8": [
+   "photos/airolus-academy--dwarka-sector-8-1.jpg",
+   "photos/airolus-academy--dwarka-sector-8-2.jpg",
+   "photos/airolus-academy--dwarka-sector-8-3.jpg"
+  ],
+  "akanksha-college-of-nursing--gopal-nagar": [
+   "photos/akanksha-college-of-nursing--gopal-nagar-1.jpg",
+   "photos/akanksha-college-of-nursing--gopal-nagar-2.jpg"
+  ],
+  "alroz-aviation--lajpat-nagar": [
+   "photos/alroz-aviation--lajpat-nagar-1.jpg",
+   "photos/alroz-aviation--lajpat-nagar-2.jpg"
+  ],
+  "ambiance-fly-institute--dwarka-sector-7": [
+   "photos/ambiance-fly-institute--dwarka-sector-7-1.jpg",
+   "photos/ambiance-fly-institute--dwarka-sector-7-2.jpg"
+  ],
+  "apeejay-institute-of-mass-communication-aimc--dwarka-sector-8": [
+   "photos/apeejay-institute-of-mass-communication-aimc--dwarka-sector-8-1.jpg",
+   "photos/apeejay-institute-of-mass-communication-aimc--dwarka-sector-8-2.jpg",
+   "photos/apeejay-institute-of-mass-communication-aimc--dwarka-sector-8-3.jpg"
+  ],
+  "aptech-aviation-academy--janakpuri": [
+   "photos/aptech-aviation-academy--janakpuri-1.jpg"
+  ],
+  "aptech-aviation-academy--rajouri-garden": [
+   "photos/aptech-aviation-academy--rajouri-garden-1.jpg",
+   "photos/aptech-aviation-academy--rajouri-garden-2.jpg",
+   "photos/aptech-aviation-academy--rajouri-garden-3.jpg"
+  ],
+  "army-hospital-research-and-referral--delhi-cantt": [
+   "photos/army-hospital-research-and-referral--delhi-cantt-1.jpg",
+   "photos/army-hospital-research-and-referral--delhi-cantt-2.jpg",
+   "photos/army-hospital-research-and-referral--delhi-cantt-3.jpg"
+  ],
+  "baba-haridass-college-of-nursing--jharoda-kalan": [
+   "photos/baba-haridass-college-of-nursing--jharoda-kalan-1.jpg",
+   "photos/baba-haridass-college-of-nursing--jharoda-kalan-2.jpg"
+  ],
+  "balajee-academy-of-talents--west-patel-nagar": [
+   "photos/balajee-academy-of-talents--west-patel-nagar-1.jpg",
+   "photos/balajee-academy-of-talents--west-patel-nagar-2.jpg",
+   "photos/balajee-academy-of-talents--west-patel-nagar-3.jpg"
+  ],
+  "banarsidas-chandiwala-institute-of-hotel-management--kalkaji": [
+   "photos/banarsidas-chandiwala-institute-of-hotel-management--kalkaji-1.jpg",
+   "photos/banarsidas-chandiwala-institute-of-hotel-management--kalkaji-2.jpg",
+   "photos/banarsidas-chandiwala-institute-of-hotel-management--kalkaji-3.jpg"
+  ],
+  "barry-john-acting-studio-delhi--lajpat-nagar": [
+   "photos/barry-john-acting-studio-delhi--lajpat-nagar-1.jpg",
+   "photos/barry-john-acting-studio-delhi--lajpat-nagar-2.jpg",
+   "photos/barry-john-acting-studio-delhi--lajpat-nagar-3.jpg"
+  ],
+  "brahm-shakti-college-of-nursing--kanjhawala": [
+   "photos/brahm-shakti-college-of-nursing--kanjhawala-1.jpg",
+   "photos/brahm-shakti-college-of-nursing--kanjhawala-2.jpg"
+  ],
+  "british-ihm--nirman-vihar": [
+   "photos/british-ihm--nirman-vihar-1.jpg"
+  ],
+  "cea-aviation--laxmi-nagar": [
+   "photos/cea-aviation--laxmi-nagar-1.jpg",
+   "photos/cea-aviation--laxmi-nagar-2.jpg"
+  ],
+  "cii-institute-of-hospitality--chanakyapuri": [
+   "photos/cii-institute-of-hospitality--chanakyapuri-1.jpg"
+  ],
+  "delhi-air-hostess-academy--dwarka-sector-7": [
+   "photos/delhi-air-hostess-academy--dwarka-sector-7-1.jpg",
+   "photos/delhi-air-hostess-academy--dwarka-sector-7-2.jpg",
+   "photos/delhi-air-hostess-academy--dwarka-sector-7-3.jpg"
+  ],
+  "delhi-air-hostess-academy--lajpat-nagar": [
+   "photos/delhi-air-hostess-academy--lajpat-nagar-1.jpg",
+   "photos/delhi-air-hostess-academy--lajpat-nagar-2.jpg",
+   "photos/delhi-air-hostess-academy--lajpat-nagar-3.jpg"
+  ],
+  "delhi-college-of-nursing--shyam-vihar": [
+   "photos/delhi-college-of-nursing--shyam-vihar-1.jpg",
+   "photos/delhi-college-of-nursing--shyam-vihar-2.jpg",
+   "photos/delhi-college-of-nursing--shyam-vihar-3.jpg"
+  ],
+  "delhi-govt-iti-jahangirpuri--jahangirpuri": [
+   "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-1.jpg"
+  ],
+  "delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar": [
+   "photos/delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar-1.jpg",
+   "photos/delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar-2.jpg"
+  ],
+  "delhi-institute-of-hotel-management-tourism-dihmt--guru-nanak-pura": [
+   "photos/delhi-institute-of-hotel-management-tourism-dihmt--guru-nanak-pura-1.jpg",
+   "photos/delhi-institute-of-hotel-management-tourism-dihmt--guru-nanak-pura-2.jpg",
+   "photos/delhi-institute-of-hotel-management-tourism-dihmt--guru-nanak-pura-3.jpg"
+  ],
+  "dhmi-run-by-dpmi-vocational-institute--central-delhi": [
+   "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-1.jpg",
+   "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-2.jpg",
+   "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-3.jpg"
+  ],
+  "dpmi-vocational-institute--new-ashok-nagar": [
+   "photos/dpmi-vocational-institute--new-ashok-nagar-1.jpg",
+   "photos/dpmi-vocational-institute--new-ashok-nagar-2.jpg",
+   "photos/dpmi-vocational-institute--new-ashok-nagar-3.jpg"
+  ],
+  "dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate": [
+   "photos/dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate-1.jpg",
+   "photos/dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate-2.jpg",
+   "photos/dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate-3.jpg"
+  ],
+  "dr-rml-hospital--baba-kharak-singh-marg": [
+   "photos/dr-rml-hospital--baba-kharak-singh-marg-1.jpg",
+   "photos/dr-rml-hospital--baba-kharak-singh-marg-2.jpg",
+   "photos/dr-rml-hospital--baba-kharak-singh-marg-3.jpg"
+  ],
+  "dseu-sir-cv-raman-campus--dheerpur": [
+   "photos/dseu-sir-cv-raman-campus--dheerpur-1.jpg",
+   "photos/dseu-sir-cv-raman-campus--dheerpur-2.jpg"
+  ],
+  "edu-brain-academy--okhla-phase-2": [
+   "photos/edu-brain-academy--okhla-phase-2-1.jpg",
+   "photos/edu-brain-academy--okhla-phase-2-2.jpg",
+   "photos/edu-brain-academy--okhla-phase-2-3.jpg"
+  ],
+  "edu-brain-academy--ramesh-nagar": [
+   "photos/edu-brain-academy--ramesh-nagar-1.jpg",
+   "photos/edu-brain-academy--ramesh-nagar-2.jpg",
+   "photos/edu-brain-academy--ramesh-nagar-3.jpg"
+  ],
+  "faculty-of-music-university-of-delhi--north-campus": [
+   "photos/faculty-of-music-university-of-delhi--north-campus-1.jpg",
+   "photos/faculty-of-music-university-of-delhi--north-campus-2.jpg",
+   "photos/faculty-of-music-university-of-delhi--north-campus-3.jpg"
+  ],
+  "florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden": [
+   "photos/florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden-1.jpg",
+   "photos/florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden-2.jpg"
+  ],
+  "fly-aia--sadh-nagar": [
+   "photos/fly-aia--sadh-nagar-1.jpg",
+   "photos/fly-aia--sadh-nagar-2.jpg",
+   "photos/fly-aia--sadh-nagar-3.jpg"
+  ],
+  "flying-queen-air-hostess-academy--kohat-enclave": [
+   "photos/flying-queen-air-hostess-academy--kohat-enclave-1.jpg",
+   "photos/flying-queen-air-hostess-academy--kohat-enclave-2.jpg"
+  ],
+  "flywings-fwstc--dwarka": [
+   "photos/flywings-fwstc--dwarka-1.jpg",
+   "photos/flywings-fwstc--dwarka-2.jpg"
+  ],
+  "frankfinn-institute-of-air-hostess-training--janakpuri": [
+   "photos/frankfinn-institute-of-air-hostess-training--janakpuri-1.jpg"
+  ],
+  "frankfinn-institute-of-air-hostess-training--nirman-vihar": [
+   "photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-1.jpg",
+   "photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-2.jpg",
+   "photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-3.jpg"
+  ],
+  "frankfinn-institute-of-air-hostess-training--shakti-nagar": [
+   "photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-1.jpg",
+   "photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-2.jpg",
+   "photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-3.jpg"
+  ],
+  "frankfinn-institute-of-air-hostess-training--south-extension": [
+   "photos/frankfinn-institute-of-air-hostess-training--south-extension-1.jpg",
+   "photos/frankfinn-institute-of-air-hostess-training--south-extension-2.jpg"
+  ],
+  "frankfinn-institute-of-air-hostess-training--vishal-enclave": [
+   "photos/frankfinn-institute-of-air-hostess-training--vishal-enclave-1.jpg",
+   "photos/frankfinn-institute-of-air-hostess-training--vishal-enclave-2.jpg",
+   "photos/frankfinn-institute-of-air-hostess-training--vishal-enclave-3.jpg"
+  ],
+  "gandharva-mahavidyalaya-new-delhi--ito": [
+   "photos/gandharva-mahavidyalaya-new-delhi--ito-1.jpg",
+   "photos/gandharva-mahavidyalaya-new-delhi--ito-2.jpg",
+   "photos/gandharva-mahavidyalaya-new-delhi--ito-3.jpg"
+  ],
+  "hawk-tattoo-school--hauz-khas": [
+   "photos/hawk-tattoo-school--hauz-khas-1.jpg",
+   "photos/hawk-tattoo-school--hauz-khas-2.jpg"
+  ],
+  "hindu-rao-college-of-nursing--malka-ganj": [
+   "photos/hindu-rao-college-of-nursing--malka-ganj-1.jpg",
+   "photos/hindu-rao-college-of-nursing--malka-ganj-2.jpg",
+   "photos/hindu-rao-college-of-nursing--malka-ganj-3.jpg"
+  ],
+  "hkmt-models-hemant-kaila-model-trainer--malviya-nagar": [
+   "photos/hkmt-models-hemant-kaila-model-trainer--malviya-nagar-1.jpg",
+   "photos/hkmt-models-hemant-kaila-model-trainer--malviya-nagar-2.jpg"
+  ],
+  "holy-family-college-of-nursing--okhla": [
+   "photos/holy-family-college-of-nursing--okhla-1.jpg",
+   "photos/holy-family-college-of-nursing--okhla-2.jpg",
+   "photos/holy-family-college-of-nursing--okhla-3.jpg"
+  ],
+  "hope-institute-of-hospitality-management--laxmi-nagar": [
+   "photos/hope-institute-of-hospitality-management--laxmi-nagar-1.jpg",
+   "photos/hope-institute-of-hospitality-management--laxmi-nagar-2.jpg",
+   "photos/hope-institute-of-hospitality-management--laxmi-nagar-3.jpg"
+  ],
+  "iforever-international-academy--preet-vihar": [
+   "photos/iforever-international-academy--preet-vihar-1.jpg",
+   "photos/iforever-international-academy--preet-vihar-2.jpg"
+  ],
+  "igia-india--janakpuri": [
+   "photos/igia-india--janakpuri-1.jpg",
+   "photos/igia-india--janakpuri-2.jpg",
+   "photos/igia-india--janakpuri-3.jpg"
+  ],
+  "ihm-pusa--pusa": [
+   "photos/ihm-pusa--pusa-1.jpg",
+   "photos/ihm-pusa--pusa-2.jpg",
+   "photos/ihm-pusa--pusa-3.jpg"
+  ],
+  "iics-indian-institute-of-creative-skills--lajpat-nagar": [
+   "photos/iics-indian-institute-of-creative-skills--lajpat-nagar-1.jpg",
+   "photos/iics-indian-institute-of-creative-skills--lajpat-nagar-2.jpg",
+   "photos/iics-indian-institute-of-creative-skills--lajpat-nagar-3.jpg"
+  ],
+  "iihm-delhi--mohan-cooperative": [
+   "photos/iihm-delhi--mohan-cooperative-1.jpg",
+   "photos/iihm-delhi--mohan-cooperative-2.jpg"
+  ],
+  "impact-paramedical-and-health-institute--nangloi": [
+   "photos/impact-paramedical-and-health-institute--nangloi-1.jpg",
+   "photos/impact-paramedical-and-health-institute--nangloi-2.jpg",
+   "photos/impact-paramedical-and-health-institute--nangloi-3.jpg"
+  ],
+  "indian-hotel-academy-iha--meenakshi-garden": [
+   "photos/indian-hotel-academy-iha--meenakshi-garden-2.jpg"
+  ],
+  "indraprastha-apollo-college-of-nursing--sarita-vihar": [
+   "photos/indraprastha-apollo-college-of-nursing--sarita-vihar-1.jpg",
+   "photos/indraprastha-apollo-college-of-nursing--sarita-vihar-2.jpg"
+  ],
+  "inkinn-tattoo-studio-academy--south-extension": [
+   "photos/inkinn-tattoo-studio-academy--south-extension-1.jpg",
+   "photos/inkinn-tattoo-studio-academy--south-extension-2.jpg",
+   "photos/inkinn-tattoo-studio-academy--south-extension-3.jpg"
+  ],
+  "institute-of-bakery-culinary-arts-ibca--new-krishna-park": [
+   "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-1.jpg",
+   "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-2.jpg",
+   "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-3.jpg"
+  ],
+  "institute-of-liver-and-biliary-sciences--vasant-kunj": [
+   "photos/institute-of-liver-and-biliary-sciences--vasant-kunj-1.jpg",
+   "photos/institute-of-liver-and-biliary-sciences--vasant-kunj-2.jpg",
+   "photos/institute-of-liver-and-biliary-sciences--vasant-kunj-3.jpg"
+  ],
+  "institute-of-para-medical-technology--chhatarpur": [
+   "photos/institute-of-para-medical-technology--chhatarpur-1.jpg",
+   "photos/institute-of-para-medical-technology--chhatarpur-2.jpg",
+   "photos/institute-of-para-medical-technology--chhatarpur-3.jpg"
+  ],
+  "institute-of-paramedical-sciences-and-research--asola": [
+   "photos/institute-of-paramedical-sciences-and-research--asola-1.jpg",
+   "photos/institute-of-paramedical-sciences-and-research--asola-2.jpg",
+   "photos/institute-of-paramedical-sciences-and-research--asola-3.jpg"
+  ],
+  "institute-of-public-health-and-hygiene--mahipalpur": [
+   "photos/institute-of-public-health-and-hygiene--mahipalpur-1.jpg",
+   "photos/institute-of-public-health-and-hygiene--mahipalpur-2.jpg",
+   "photos/institute-of-public-health-and-hygiene--mahipalpur-3.jpg"
+  ],
+  "ipsm-institute-of-hotel-management--dwarka-sector-7": [
+   "photos/ipsm-institute-of-hotel-management--dwarka-sector-7-1.jpg",
+   "photos/ipsm-institute-of-hotel-management--dwarka-sector-7-2.jpg",
+   "photos/ipsm-institute-of-hotel-management--dwarka-sector-7-3.jpg"
+  ],
+  "jawed-habib-academy--laxmi-nagar": [
+   "photos/jawed-habib-academy--laxmi-nagar-1.jpg"
+  ],
+  "jims-jagan-institute--rohini": [
+   "photos/jims-jagan-institute--rohini-1.jpg",
+   "photos/jims-jagan-institute--rohini-2.jpg",
+   "photos/jims-jagan-institute--rohini-3.jpg"
+  ],
+  "k2n-beauty-lounge-academy--rohini": [
+   "photos/k2n-beauty-lounge-academy--rohini-1.jpg"
+  ],
+  "kalakriti-academy--vishnu-garden": [
+   "photos/kalakriti-academy--vishnu-garden-1.jpg"
+  ],
+  "kalari-kendram-delhi--netaji-subhash-place": [
+   "photos/kalari-kendram-delhi--netaji-subhash-place-1.jpg",
+   "photos/kalari-kendram-delhi--netaji-subhash-place-2.jpg",
+   "photos/kalari-kendram-delhi--netaji-subhash-place-3.jpg"
+  ],
+  "kasturba-college-of-nursing--darya-ganj": [
+   "photos/kasturba-college-of-nursing--darya-ganj-1.jpg",
+   "photos/kasturba-college-of-nursing--darya-ganj-2.jpg",
+   "photos/kasturba-college-of-nursing--darya-ganj-3.jpg"
+  ],
+  "kathak-kendra--chanakyapuri": [
+   "photos/kathak-kendra--chanakyapuri-1.jpg",
+   "photos/kathak-kendra--chanakyapuri-2.jpg",
+   "photos/kathak-kendra--chanakyapuri-3.jpg"
+  ],
+  "keywest-academy--central-delhi": [
+   "photos/keywest-academy--central-delhi-1.jpg"
+  ],
+  "la-international-makeup-academy--vishal-enclave": [
+   "photos/la-international-makeup-academy--vishal-enclave-1.jpg",
+   "photos/la-international-makeup-academy--vishal-enclave-2.jpg",
+   "photos/la-international-makeup-academy--vishal-enclave-3.jpg"
+  ],
+  "lady-hardinge-medical-college--connaught-place": [
+   "photos/lady-hardinge-medical-college--connaught-place-1.jpg",
+   "photos/lady-hardinge-medical-college--connaught-place-2.jpg",
+   "photos/lady-hardinge-medical-college--connaught-place-3.jpg"
+  ],
+  "lady-reading-health-school--bara-hindu-rao": [
+   "photos/lady-reading-health-school--bara-hindu-rao-1.jpg"
+  ],
+  "lakme-academy-powered-by-aptech--kamla-nagar": [
+   "photos/lakme-academy-powered-by-aptech--kamla-nagar-1.jpg",
+   "photos/lakme-academy-powered-by-aptech--kamla-nagar-2.jpg",
+   "photos/lakme-academy-powered-by-aptech--kamla-nagar-3.jpg"
+  ],
+  "lakme-academy-powered-by-aptech--kohat-enclave": [
+   "photos/lakme-academy-powered-by-aptech--kohat-enclave-1.jpg"
+  ],
+  "lakme-academy-powered-by-aptech--lajpat-nagar": [
+   "photos/lakme-academy-powered-by-aptech--lajpat-nagar-1.jpg"
+  ],
+  "lakme-academy-powered-by-aptech--preet-vihar": [
+   "photos/lakme-academy-powered-by-aptech--preet-vihar-1.jpg"
+  ],
+  "lakme-academy-powered-by-aptech--rajouri-garden": [
+   "photos/lakme-academy-powered-by-aptech--rajouri-garden-1.jpg"
+  ],
+  "lakme-academy-powered-by-aptech--rohini-sector-10": [
+   "photos/lakme-academy-powered-by-aptech--rohini-sector-10-1.jpg",
+   "photos/lakme-academy-powered-by-aptech--rohini-sector-10-2.jpg",
+   "photos/lakme-academy-powered-by-aptech--rohini-sector-10-3.jpg"
+  ],
+  "lakshmi-bai-batra-college-of-nursing--tughlakabad": [
+   "photos/lakshmi-bai-batra-college-of-nursing--tughlakabad-1.jpg",
+   "photos/lakshmi-bai-batra-college-of-nursing--tughlakabad-2.jpg"
+  ],
+  "lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini": [
+   "photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-1.jpg",
+   "photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-2.jpg",
+   "photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-3.jpg"
+  ],
+  "london-beauty-academy--south-extension": [
+   "photos/london-beauty-academy--south-extension-1.jpg",
+   "photos/london-beauty-academy--south-extension-2.jpg"
+  ],
+  "m-clap-hair-beauty-makeup-academy--tejab-mill": [
+   "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-1.jpg",
+   "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-2.jpg",
+   "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-3.jpg"
+  ],
+  "m-r-bharti-college-of-nursing--mundka": [
+   "photos/m-r-bharti-college-of-nursing--mundka-1.jpg",
+   "photos/m-r-bharti-college-of-nursing--mundka-2.jpg",
+   "photos/m-r-bharti-college-of-nursing--mundka-3.jpg"
+  ],
+  "manjeet-tattooz-academy--tilak-nagar": [
+   "photos/manjeet-tattooz-academy--tilak-nagar-1.jpg"
+  ],
+  "mata-risalo-devi-college-of-nursing--narela": [
+   "photos/mata-risalo-devi-college-of-nursing--narela-1.jpg"
+  ],
+  "mbj-makeup-studio-and-salon--janakpuri": [
+   "photos/mbj-makeup-studio-and-salon--janakpuri-1.jpg",
+   "photos/mbj-makeup-studio-and-salon--janakpuri-2.jpg",
+   "photos/mbj-makeup-studio-and-salon--janakpuri-3.jpg"
+  ],
+  "nanak-training-institute--chanderlok": [
+   "photos/nanak-training-institute--chanderlok-1.jpg",
+   "photos/nanak-training-institute--chanderlok-2.jpg"
+  ],
+  "national-school-of-drama-nsd--mandi-house": [
+   "photos/national-school-of-drama-nsd--mandi-house-1.jpg",
+   "photos/national-school-of-drama-nsd--mandi-house-2.jpg",
+   "photos/national-school-of-drama-nsd--mandi-house-3.jpg"
+  ],
+  "new-talent-models-grooming-school--rajouri-garden": [
+   "photos/new-talent-models-grooming-school--rajouri-garden-2.jpg"
+  ],
+  "nrai-school-of-mass-communication--gautam-nagar": [
+   "photos/nrai-school-of-mass-communication--gautam-nagar-1.jpg"
+  ],
+  "orane-international--aya-nagar": [
+   "photos/orane-international--aya-nagar-1.jpg",
+   "photos/orane-international--aya-nagar-2.jpg"
+  ],
+  "orane-international--dwarka-sector-12": [
+   "photos/orane-international--dwarka-sector-12-1.jpg",
+   "photos/orane-international--dwarka-sector-12-2.jpg",
+   "photos/orane-international--dwarka-sector-12-3.jpg"
+  ],
+  "orane-international--kamla-nagar": [
+   "photos/orane-international--kamla-nagar-1.jpg",
+   "photos/orane-international--kamla-nagar-2.jpg",
+   "photos/orane-international--kamla-nagar-3.jpg"
+  ],
+  "orane-international--kingsway-camp": [
+   "photos/orane-international--kingsway-camp-1.jpg",
+   "photos/orane-international--kingsway-camp-2.jpg",
+   "photos/orane-international--kingsway-camp-3.jpg"
+  ],
+  "orane-international--kohat-enclave": [
+   "photos/orane-international--kohat-enclave-1.jpg"
+  ],
+  "orane-international--lajpat-nagar": [
+   "photos/orane-international--lajpat-nagar-1.jpg",
+   "photos/orane-international--lajpat-nagar-2.jpg",
+   "photos/orane-international--lajpat-nagar-3.jpg"
+  ],
+  "orane-international--malviya-nagar": [
+   "photos/orane-international--malviya-nagar-1.jpg",
+   "photos/orane-international--malviya-nagar-2.jpg"
+  ],
+  "orane-international--najafgarh": [
+   "photos/orane-international--najafgarh-1.jpg"
+  ],
+  "orane-international--patel-nagar": [
+   "photos/orane-international--patel-nagar-1.jpg"
+  ],
+  "orane-international--preet-vihar": [
+   "photos/orane-international--preet-vihar-1.jpg",
+   "photos/orane-international--preet-vihar-2.jpg",
+   "photos/orane-international--preet-vihar-3.jpg"
+  ],
+  "orane-international--rajouri-garden": [
+   "photos/orane-international--rajouri-garden-1.jpg",
+   "photos/orane-international--rajouri-garden-2.jpg"
+  ],
+  "orane-international--vasant-kunj": [
+   "photos/orane-international--vasant-kunj-1.jpg",
+   "photos/orane-international--vasant-kunj-2.jpg",
+   "photos/orane-international--vasant-kunj-3.jpg"
+  ],
+  "orane-international--vikaspuri": [
+   "photos/orane-international--vikaspuri-1.jpg"
+  ],
+  "pachouli-school-of-aesthetics--karol-bagh": [
+   "photos/pachouli-school-of-aesthetics--karol-bagh-1.jpg",
+   "photos/pachouli-school-of-aesthetics--karol-bagh-2.jpg"
+  ],
+  "pachouli-school-of-aesthetics--model-town": [
+   "photos/pachouli-school-of-aesthetics--model-town-1.jpg",
+   "photos/pachouli-school-of-aesthetics--model-town-2.jpg"
+  ],
+  "pachouli-school-of-aesthetics--punjabi-bagh": [
+   "photos/pachouli-school-of-aesthetics--punjabi-bagh-1.jpg",
+   "photos/pachouli-school-of-aesthetics--punjabi-bagh-2.jpg"
+  ],
+  "pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik": [
+   "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik-1.jpg"
+  ],
+  "padarpan-films-and-theatre-institute--jhandewalan": [
+   "photos/padarpan-films-and-theatre-institute--jhandewalan-1.jpg"
+  ],
+  "pancham-acting-academy--dwarka-sector-7": [
+   "photos/pancham-acting-academy--dwarka-sector-7-1.jpg",
+   "photos/pancham-acting-academy--dwarka-sector-7-2.jpg",
+   "photos/pancham-acting-academy--dwarka-sector-7-3.jpg"
+  ],
+  "pd-beauty-academy--rohini": [
+   "photos/pd-beauty-academy--rohini-1.jpg",
+   "photos/pd-beauty-academy--rohini-2.jpg",
+   "photos/pd-beauty-academy--rohini-3.jpg"
+  ],
+  "pixel-photography-institute--paschim-vihar": [
+   "photos/pixel-photography-institute--paschim-vihar-1.jpg",
+   "photos/pixel-photography-institute--paschim-vihar-2.jpg",
+   "photos/pixel-photography-institute--paschim-vihar-3.jpg"
+  ],
+  "preste-beauty-aesthetics-institute--lajpat-nagar": [
+   "photos/preste-beauty-aesthetics-institute--lajpat-nagar-1.jpg",
+   "photos/preste-beauty-aesthetics-institute--lajpat-nagar-2.jpg",
+   "photos/preste-beauty-aesthetics-institute--lajpat-nagar-3.jpg"
+  ],
+  "pure-ink-tattoo-studio-training--vishnu-garden": [
+   "photos/pure-ink-tattoo-studio-training--vishnu-garden-1.jpg",
+   "photos/pure-ink-tattoo-studio-training--vishnu-garden-2.jpg",
+   "photos/pure-ink-tattoo-studio-training--vishnu-garden-3.jpg"
+  ],
+  "ragini-makeovers-rk--nangloi": [
+   "photos/ragini-makeovers-rk--nangloi-1.jpg"
+  ],
+  "rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5": [
+   "photos/rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5-1.jpg",
+   "photos/rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5-2.jpg",
+   "photos/rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5-3.jpg"
+  ],
+  "rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar": [
+   "photos/rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar-1.jpg",
+   "photos/rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar-2.jpg",
+   "photos/rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar-3.jpg"
+  ],
+  "rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand": [
+   "photos/rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand-1.jpg",
+   "photos/rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand-2.jpg",
+   "photos/rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand-3.jpg"
+  ],
+  "rkaad-r-k-academy-of-art-and-design--punjabi-bagh": [
+   "photos/rkaad-r-k-academy-of-art-and-design--punjabi-bagh-1.jpg",
+   "photos/rkaad-r-k-academy-of-art-and-design--punjabi-bagh-2.jpg",
+   "photos/rkaad-r-k-academy-of-art-and-design--punjabi-bagh-3.jpg"
+  ],
+  "rufaida-college-of-nursing--jamia-hamdard": [
+   "photos/rufaida-college-of-nursing--jamia-hamdard-1.jpg",
+   "photos/rufaida-college-of-nursing--jamia-hamdard-2.jpg",
+   "photos/rufaida-college-of-nursing--jamia-hamdard-3.jpg"
+  ],
+  "rural-health-training-centre-najafgarh--najafgarh": [
+   "photos/rural-health-training-centre-najafgarh--najafgarh-1.jpg",
+   "photos/rural-health-training-centre-najafgarh--najafgarh-2.jpg",
+   "photos/rural-health-training-centre-najafgarh--najafgarh-3.jpg"
+  ],
+  "sai-academy-makeup-hair-studio--lajpat-nagar": [
+   "photos/sai-academy-makeup-hair-studio--lajpat-nagar-1.jpg",
+   "photos/sai-academy-makeup-hair-studio--lajpat-nagar-2.jpg"
+  ],
+  "salokaya-college-of-nursing--rithala": [
+   "photos/salokaya-college-of-nursing--rithala-1.jpg",
+   "photos/salokaya-college-of-nursing--rithala-2.jpg",
+   "photos/salokaya-college-of-nursing--rithala-3.jpg"
+  ],
+  "sant-parmanand-college-of-nursing--burari": [
+   "photos/sant-parmanand-college-of-nursing--burari-1.jpg"
+  ],
+  "sarah-college-of-nursing--budhpur": [
+   "photos/sarah-college-of-nursing--budhpur-1.jpg",
+   "photos/sarah-college-of-nursing--budhpur-2.jpg",
+   "photos/sarah-college-of-nursing--budhpur-3.jpg"
+  ],
+  "saviour-college-of-nursing--ranhola": [
+   "photos/saviour-college-of-nursing--ranhola-1.jpg",
+   "photos/saviour-college-of-nursing--ranhola-2.jpg",
+   "photos/saviour-college-of-nursing--ranhola-3.jpg"
+  ],
+  "sea-of-ink-tattoos-academy--punjabi-bagh": [
+   "photos/sea-of-ink-tattoos-academy--punjabi-bagh-1.jpg",
+   "photos/sea-of-ink-tattoos-academy--punjabi-bagh-2.jpg",
+   "photos/sea-of-ink-tattoos-academy--punjabi-bagh-3.jpg"
+  ],
+  "shreem-college-of-nursing--roshanpura": [
+   "photos/shreem-college-of-nursing--roshanpura-1.jpg",
+   "photos/shreem-college-of-nursing--roshanpura-2.jpg",
+   "photos/shreem-college-of-nursing--roshanpura-3.jpg"
+  ],
+  "shri-ram-centre-for-performing-arts-srcpa--mandi-house": [
+   "photos/shri-ram-centre-for-performing-arts-srcpa--mandi-house-1.jpg",
+   "photos/shri-ram-centre-for-performing-arts-srcpa--mandi-house-2.jpg",
+   "photos/shri-ram-centre-for-performing-arts-srcpa--mandi-house-3.jpg"
+  ],
+  "shriram-bharatiya-kala-kendra-kendra-training-institute--mandi-house": [
+   "photos/shriram-bharatiya-kala-kendra-kendra-training-institute--mandi-house-1.jpg",
+   "photos/shriram-bharatiya-kala-kendra-kendra-training-institute--mandi-house-2.jpg",
+   "photos/shriram-bharatiya-kala-kendra-kendra-training-institute--mandi-house-3.jpg"
+  ],
+  "shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar": [
+   "photos/shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar-1.jpg",
+   "photos/shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar-2.jpg",
+   "photos/shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar-3.jpg"
+  ],
+  "skylark-institute-of-travel--lajpat-nagar": [
+   "photos/skylark-institute-of-travel--lajpat-nagar-1.jpg",
+   "photos/skylark-institute-of-travel--lajpat-nagar-2.jpg"
+  ],
+  "skylynn-aviation--mahavir-enclave": [
+   "photos/skylynn-aviation--mahavir-enclave-1.jpg",
+   "photos/skylynn-aviation--mahavir-enclave-2.jpg",
+   "photos/skylynn-aviation--mahavir-enclave-3.jpg"
+  ],
+  "sushila-college-of-nursing--narela": [
+   "photos/sushila-college-of-nursing--narela-1.jpg",
+   "photos/sushila-college-of-nursing--narela-2.jpg",
+   "photos/sushila-college-of-nursing--narela-3.jpg"
+  ],
+  "swiss-school-of-beauty--dwarka": [
+   "photos/swiss-school-of-beauty--dwarka-1.jpg",
+   "photos/swiss-school-of-beauty--dwarka-2.jpg",
+   "photos/swiss-school-of-beauty--dwarka-3.jpg"
+  ],
+  "swiss-school-of-beauty--rohini": [
+   "photos/swiss-school-of-beauty--rohini-1.jpg",
+   "photos/swiss-school-of-beauty--rohini-2.jpg"
+  ],
+  "taran-virdi--lajpat-nagar": [
+   "photos/taran-virdi--lajpat-nagar-1.jpg",
+   "photos/taran-virdi--lajpat-nagar-2.jpg",
+   "photos/taran-virdi--lajpat-nagar-3.jpg"
+  ],
+  "tarang-global-music-academy--dwarka-sector-12": [
+   "photos/tarang-global-music-academy--dwarka-sector-12-1.jpg",
+   "photos/tarang-global-music-academy--dwarka-sector-12-2.jpg"
+  ],
+  "tattoosphere-tattoo-piercing-academy--surajmal-vihar": [
+   "photos/tattoosphere-tattoo-piercing-academy--surajmal-vihar-1.jpg"
+  ],
+  "the-hotel-school-ths--kapashera": [
+   "photos/the-hotel-school-ths--kapashera-1.jpg",
+   "photos/the-hotel-school-ths--kapashera-2.jpg",
+   "photos/the-hotel-school-ths--kapashera-3.jpg"
+  ],
+  "the-ink-boy-tattoo-piercing-studio--lajpat-nagar": [
+   "photos/the-ink-boy-tattoo-piercing-studio--lajpat-nagar-1.jpg",
+   "photos/the-ink-boy-tattoo-piercing-studio--lajpat-nagar-2.jpg"
+  ],
+  "the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg": [
+   "photos/the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg-1.jpg",
+   "photos/the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg-2.jpg",
+   "photos/the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg-3.jpg"
+  ],
+  "the-red-fox-makeup-academy--rajouri-garden": [
+   "photos/the-red-fox-makeup-academy--rajouri-garden-1.jpg",
+   "photos/the-red-fox-makeup-academy--rajouri-garden-2.jpg",
+   "photos/the-red-fox-makeup-academy--rajouri-garden-3.jpg"
+  ],
+  "tirath-ram-shah-college-of-nursing--rajpur-road": [
+   "photos/tirath-ram-shah-college-of-nursing--rajpur-road-1.jpg",
+   "photos/tirath-ram-shah-college-of-nursing--rajpur-road-2.jpg",
+   "photos/tirath-ram-shah-college-of-nursing--rajpur-road-3.jpg"
+  ],
+  "tnc-aviation--nehru-place": [
+   "photos/tnc-aviation--nehru-place-1.jpg"
+  ],
+  "toni-guy-academy--greater-kailash": [
+   "photos/toni-guy-academy--greater-kailash-1.jpg",
+   "photos/toni-guy-academy--greater-kailash-2.jpg"
+  ],
+  "tritya-air-hostess-academy-taha--south-extension": [
+   "photos/tritya-air-hostess-academy-taha--south-extension-1.jpg",
+   "photos/tritya-air-hostess-academy-taha--south-extension-2.jpg",
+   "photos/tritya-air-hostess-academy-taha--south-extension-3.jpg"
+  ],
+  "triveni-kala-sangam-music-department--mandi-house": [
+   "photos/triveni-kala-sangam-music-department--mandi-house-1.jpg",
+   "photos/triveni-kala-sangam-music-department--mandi-house-2.jpg",
+   "photos/triveni-kala-sangam-music-department--mandi-house-3.jpg"
+  ],
+  "triveni-kala-sangam-theatre-department--mandi-house": [
+   "photos/triveni-kala-sangam-theatre-department--mandi-house-1.jpg",
+   "photos/triveni-kala-sangam-theatre-department--mandi-house-2.jpg",
+   "photos/triveni-kala-sangam-theatre-department--mandi-house-3.jpg"
+  ],
+  "uk-international-london-beauty-school--lajpat-nagar": [
+   "photos/uk-international-london-beauty-school--lajpat-nagar-1.jpg"
+  ],
+  "vision-institute-of-aviation--dwarka-sector-7": [
+   "photos/vision-institute-of-aviation--dwarka-sector-7-1.jpg",
+   "photos/vision-institute-of-aviation--dwarka-sector-7-2.jpg",
+   "photos/vision-institute-of-aviation--dwarka-sector-7-3.jpg"
+  ],
+  "vlcc-school-of-beauty--dwarka": [
+   "photos/vlcc-school-of-beauty--dwarka-1.jpg",
+   "photos/vlcc-school-of-beauty--dwarka-2.jpg",
+   "photos/vlcc-school-of-beauty--dwarka-3.jpg"
+  ],
+  "vlcc-school-of-beauty--kamla-nagar": [
+   "photos/vlcc-school-of-beauty--kamla-nagar-1.jpg",
+   "photos/vlcc-school-of-beauty--kamla-nagar-2.jpg"
+  ],
+  "vlcc-school-of-beauty--kohat-enclave": [
+   "photos/vlcc-school-of-beauty--kohat-enclave-1.jpg",
+   "photos/vlcc-school-of-beauty--kohat-enclave-2.jpg"
+  ],
+  "vlcc-school-of-beauty--lajpat-nagar": [
+   "photos/vlcc-school-of-beauty--lajpat-nagar-1.jpg",
+   "photos/vlcc-school-of-beauty--lajpat-nagar-2.jpg"
+  ],
+  "vlcc-school-of-beauty--preet-vihar": [
+   "photos/vlcc-school-of-beauty--preet-vihar-1.jpg"
+  ],
+  "vmmc-and-safdarjung-hospital--ansari-nagar": [
+   "photos/vmmc-and-safdarjung-hospital--ansari-nagar-1.jpg",
+   "photos/vmmc-and-safdarjung-hospital--ansari-nagar-2.jpg",
+   "photos/vmmc-and-safdarjung-hospital--ansari-nagar-3.jpg"
+  ],
+  "ykg-aviation-academy--dwarka-sector-1": [
+   "photos/ykg-aviation-academy--dwarka-sector-1-1.jpg",
+   "photos/ykg-aviation-academy--dwarka-sector-1-2.jpg"
+  ]
+ }
+}
