@@ -411,9 +411,9 @@
         "km": 0.7,
         "basis": "area"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=US%20International%20Beauty%20School%2C%201st%20Floor%2C%20J1/162A%2C%20Rajouri%20Garden%2C%20New%20Delhi%20110027%2C%20Rajouri%20Garden%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=US+International+Beauty+School",
        "phone": "",
-       "addnote": "Photos left out on purpose, no Maps listing resolves under this name, so there is no picture of this address to use.",
+       "addnote": "Maps has no listing for this school at this address, so the button searches its name. Photos left out on purpose, no Maps listing resolves under this name, so there is no picture of this address to use.",
        "photos": [],
        "cats": [
         {
@@ -3633,7 +3633,7 @@
        },
        "maps": "https://www.google.com/maps/place/C-9%2F8,+Bhagwan+Mahavir+Marg,+Pocket+9,+Sector+8C,+Rohini,+Delhi,+110085/@28.704823,77.128458,17z/data=!3m1!4b1!4m6!3m5!1s0x390d03df0a170e21:0xb4187f89e2b3f7e5!8m2!3d28.704823!4d77.128458!16s%2Fg%2F11w8krwhfk",
        "phone": "",
-       "addnote": "The operator also runs a site at Hotel City Park, KP Block, Poorvi Pitampura 110034, where it says classes are held inside the hotel. It lists that address under this Rohini branch, so confirm which site you would attend before paying. Photos left out on purpose, the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, no sign, board or landmark in either that ties it to this building, so neither is used here.",
+       "addnote": "Maps has no listing for the school, so the button opens its address. The operator also runs a site at Hotel City Park, KP Block, Poorvi Pitampura 110034, where it says classes are held inside the hotel. It lists that address under this Rohini branch, so confirm which site you would attend before paying. Photos left out on purpose, the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, no sign, board or landmark in either that ties it to this building, so neither is used here.",
        "photos": [],
        "cats": [
         {
@@ -4793,9 +4793,9 @@
         "km": 0.5,
         "basis": "walk"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Smt%20J%20R%20T%20Moolchand%20College%20of%20Nursing%2C%20MCKR%20Hospital%2C%20Lajpat%20Nagar%20III%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Smt+J+R+T+Moolchand+College+of+Nursing",
        "phone": "",
-       "addnote": "Photos left out on purpose, no Maps listing resolves for this college, the only name match was Rajkumari Amrit Kaur College of Nursing's page, a different college, so none are used here.",
+       "addnote": "Maps ranks two other places above this college at this address and carries it under a longer name, so the button searches its name. Photos left out on purpose, no Maps listing resolves for this college, the only name match was Rajkumari Amrit Kaur College of Nursing's page, a different college, so none are used here.",
        "photos": [],
        "cats": [
         {

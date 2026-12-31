@@ -971,6 +971,8 @@ CROSS_CAT = {
 }
 
 ADDNOTE = {
+    'us-international-beauty-school--rajouri-garden': "Maps has no listing for this school at this address, so the button searches its name.",
+    'smt-j-r-t-moolchand-college-of-nursing--lajpat-nagar': "Maps ranks two other places above this college at this address and carries it under a longer name, so the button searches its name.",
     # Maps has no place for the school at this address: the row says so plainly.
     'lakme-academy-powered-by-aptech--lajpat-nagar': "Maps has no listing for this school at this address, so the button searches its name.",
     'frankfinn-institute-of-air-hostess-training--south-extension': "Maps has no listing for this school at this address, so the button searches its name.",
@@ -981,7 +983,7 @@ ADDNOTE = {
     'delhi-school-of-photography-patparganj--ip-extension': "Classes run at Mayo International School, and the school's office is E-6 Kalkaji, not a teaching venue.",
     'apeejay-institute-of-mass-communication-aimc--dwarka-sector-8': "The pictures here are of the Apeejay campus, not of the institute's own frontage, so they place the school without showing the AIMC name.",
     # A caution that has to sit on the row itself, above the photo reason.
-    'british-ihm--rohini': "The operator also runs a site at Hotel City Park, KP Block, Poorvi Pitampura 110034, where it says classes are held inside the hotel. It lists that address under this Rohini branch, so confirm which site you would attend before paying.",
+    'british-ihm--rohini': "Maps has no listing for the school, so the button opens its address. The operator also runs a site at Hotel City Park, KP Block, Poorvi Pitampura 110034, where it says classes are held inside the hotel. It lists that address under this Rohini branch, so confirm which site you would attend before paying.",
 }
 
 # Notes that go on the row exactly as written: plain prose about pictures or a
@@ -991,6 +993,8 @@ NOTE_RAW = {
 }
 
 MAPS_FIX = {
+    'us-international-beauty-school--rajouri-garden': "https://www.google.com/maps/search/?api=1&query=US+International+Beauty+School",
+    'smt-j-r-t-moolchand-college-of-nursing--lajpat-nagar': "https://www.google.com/maps/search/?api=1&query=Smt+J+R+T+Moolchand+College+of+Nursing",
     # Maps carries no listing for the school at this address, so the button searches
     # the school's own name and nothing else; the row says so.
     'lakme-academy-powered-by-aptech--lajpat-nagar': "https://www.google.com/maps/search/?api=1&query=Lakme+Academy+powered+by+Aptech",
