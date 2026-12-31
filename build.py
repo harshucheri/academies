@@ -843,7 +843,35 @@ def slugify(s):
     return out.strip("-")
 
 
+# Photographs: up to three per institute, in order, files in photos/ at the repo
+# root. PHOTOS and an optional photos.json carry the lane's mapping; anything the
+# existing academies.json already holds is kept, so a rebuild can never wipe a
+# photo batch that has already been published.
+PHOTOS = {}
+
+
+def carried_photos():
+    path = os.path.join(HERE, "academies.json")
+    out = {}
+    if os.path.exists(path):
+        try:
+            old = json.load(open(path))
+        except Exception:
+            return out
+        for c in old.get("categories", []):
+            for a in c.get("areas", []):
+                for i in a.get("institutes", []):
+                    if i.get("photos"):
+                        out[i["id"]] = i["photos"]
+    pj = os.path.join(HERE, "photos.json")
+    if os.path.exists(pj):
+        for k, v in json.load(open(pj)).items():
+            out[k] = v
+    return out
+
+
 def build():
+    carry = carried_photos()
     pairs = []
     for cat in CATEGORIES:
         for ent in cat["entries"]:
@@ -953,6 +981,7 @@ def build():
                 "worth": c["worth"], "worthKind": c["worth_kind"],
                 "metro": r["metro"], "maps": r["maps"],
                 "phone": r.get("phone", ""), "addnote": r.get("addnote", ""),
+                "photos": (PHOTOS.get(r["id"]) or carry.get(r["id"]) or [])[:3],
                 "cats": [{"slug": s, "name": cat_names[s]} for s in cat_names if s in r["cats"]],
             })
         alist = sorted(areas.values(), key=lambda a: (-len(a["institutes"]), a["name"]))

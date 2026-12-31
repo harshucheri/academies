@@ -42,7 +42,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "orane-international--lajpat-nagar",
@@ -68,6 +69,10 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
+       ],
+       "photos": [
+        "photos/orane-international--lajpat-nagar-1.jpg",
+        "photos/orane-international--lajpat-nagar-2.jpg"
        ]
       },
       {
@@ -94,6 +99,11 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
+       ],
+       "photos": [
+        "photos/preste-beauty-aesthetics-institute--lajpat-nagar-1.jpg",
+        "photos/preste-beauty-aesthetics-institute--lajpat-nagar-2.jpg",
+        "photos/preste-beauty-aesthetics-institute--lajpat-nagar-3.jpg"
        ]
       },
       {
@@ -120,6 +130,11 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
+       ],
+       "photos": [
+        "photos/sai-academy-makeup-hair-studio--lajpat-nagar-1.jpg",
+        "photos/sai-academy-makeup-hair-studio--lajpat-nagar-2.jpg",
+        "photos/sai-academy-makeup-hair-studio--lajpat-nagar-3.jpg"
        ]
       },
       {
@@ -146,6 +161,11 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
+       ],
+       "photos": [
+        "photos/shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar-1.jpg",
+        "photos/shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar-2.jpg",
+        "photos/shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar-3.jpg"
        ]
       },
       {
@@ -172,6 +192,11 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
+       ],
+       "photos": [
+        "photos/taran-virdi--lajpat-nagar-1.jpg",
+        "photos/taran-virdi--lajpat-nagar-2.jpg",
+        "photos/taran-virdi--lajpat-nagar-3.jpg"
        ]
       },
       {
@@ -198,6 +223,9 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
+       ],
+       "photos": [
+        "photos/uk-international-london-beauty-school--lajpat-nagar-1.jpg"
        ]
       },
       {
@@ -228,6 +256,10 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
+       ],
+       "photos": [
+        "photos/vlcc-school-of-beauty--lajpat-nagar-1.jpg",
+        "photos/vlcc-school-of-beauty--lajpat-nagar-2.jpg"
        ]
       }
      ],
@@ -261,6 +293,9 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
+       ],
+       "photos": [
+        "photos/lakme-academy-powered-by-aptech--rajouri-garden-1.jpg"
        ]
       },
       {
@@ -292,6 +327,11 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
+       ],
+       "photos": [
+        "photos/orane-international--rajouri-garden-1.jpg",
+        "photos/orane-international--rajouri-garden-2.jpg",
+        "photos/orane-international--rajouri-garden-3.jpg"
        ]
       },
       {
@@ -316,7 +356,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "the-red-fox-makeup-academy--rajouri-garden",
@@ -342,6 +383,10 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
+       ],
+       "photos": [
+        "photos/the-red-fox-makeup-academy--rajouri-garden-1.jpg",
+        "photos/the-red-fox-makeup-academy--rajouri-garden-2.jpg"
        ]
       },
       {
@@ -368,7 +413,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 5
@@ -401,7 +447,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "orane-international--preet-vihar",
@@ -427,6 +474,11 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
+       ],
+       "photos": [
+        "photos/orane-international--preet-vihar-1.jpg",
+        "photos/orane-international--preet-vihar-2.jpg",
+        "photos/orane-international--preet-vihar-3.jpg"
        ]
       },
       {
@@ -453,6 +505,9 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
+       ],
+       "photos": [
+        "photos/vlcc-school-of-beauty--preet-vihar-1.jpg"
        ]
       },
       {
@@ -479,6 +534,10 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
+       ],
+       "photos": [
+        "photos/iforever-international-academy--preet-vihar-1.jpg",
+        "photos/iforever-international-academy--preet-vihar-2.jpg"
        ]
       }
      ],
@@ -510,7 +569,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "swiss-school-of-beauty--dwarka",
@@ -536,6 +596,11 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
+       ],
+       "photos": [
+        "photos/swiss-school-of-beauty--dwarka-1.jpg",
+        "photos/swiss-school-of-beauty--dwarka-2.jpg",
+        "photos/swiss-school-of-beauty--dwarka-3.jpg"
        ]
       },
       {
@@ -566,6 +631,11 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
+       ],
+       "photos": [
+        "photos/vlcc-school-of-beauty--dwarka-1.jpg",
+        "photos/vlcc-school-of-beauty--dwarka-2.jpg",
+        "photos/vlcc-school-of-beauty--dwarka-3.jpg"
        ]
       }
      ],
@@ -599,7 +669,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "orane-international--kamla-nagar",
@@ -625,7 +696,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "vlcc-school-of-beauty--kamla-nagar",
@@ -651,7 +723,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 3
@@ -684,7 +757,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "orane-international--kohat-enclave",
@@ -710,7 +784,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "vlcc-school-of-beauty--kohat-enclave",
@@ -736,7 +811,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 3
@@ -769,7 +845,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "pd-beauty-academy--rohini",
@@ -793,7 +870,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "swiss-school-of-beauty--rohini",
@@ -819,7 +897,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 3
@@ -852,7 +931,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "orane-international--dwarka-sector-12",
@@ -878,7 +958,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -915,7 +996,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "toni-guy-academy--greater-kailash",
@@ -941,7 +1023,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -974,7 +1057,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "pachouli-school-of-aesthetics--karol-bagh",
@@ -1000,7 +1084,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -1033,7 +1118,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "vlcc-school-of-beauty--malviya-nagar",
@@ -1059,7 +1145,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -1096,7 +1183,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "skillup-pace--vikaspuri",
@@ -1120,7 +1208,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -1153,7 +1242,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1182,7 +1272,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1215,7 +1306,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1248,7 +1340,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1281,7 +1374,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1312,7 +1406,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1343,7 +1438,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1376,7 +1472,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1409,7 +1506,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1442,7 +1540,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1473,7 +1572,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1504,7 +1604,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1537,7 +1638,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1568,7 +1670,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1595,7 +1698,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1628,7 +1732,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1659,7 +1764,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1692,7 +1798,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1725,7 +1832,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1758,7 +1866,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1791,7 +1900,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1824,7 +1934,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1857,7 +1968,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1890,7 +2002,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1927,7 +2040,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1958,7 +2072,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -1991,7 +2106,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2018,7 +2134,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2055,7 +2172,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2088,7 +2206,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2121,7 +2240,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2154,7 +2274,8 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2198,7 +2319,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "alaska-aviation-academy--dwarka-sector-7",
@@ -2224,7 +2346,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "ambiance-fly-institute--dwarka-sector-7",
@@ -2250,7 +2373,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "delhi-air-hostess-academy--dwarka-sector-7",
@@ -2276,7 +2400,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "vision-institute-of-aviation--dwarka-sector-7",
@@ -2302,7 +2427,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 5
@@ -2335,7 +2461,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "frankfinn-institute-of-air-hostess-training--janakpuri",
@@ -2365,7 +2492,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "igia-india--janakpuri",
@@ -2391,7 +2519,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 3
@@ -2424,7 +2553,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "delhi-air-hostess-academy--lajpat-nagar",
@@ -2450,7 +2580,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "skylark-institute-of-travel--lajpat-nagar",
@@ -2480,7 +2611,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 3
@@ -2513,7 +2645,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "frankfinn-institute-of-air-hostess-training--south-extension",
@@ -2543,7 +2676,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "tritya-air-hostess-academy-taha--south-extension",
@@ -2569,7 +2703,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 3
@@ -2602,7 +2737,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "ykg-aviation-academy--dwarka-sector-1",
@@ -2628,7 +2764,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -2661,7 +2798,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "international-cabin-crew-academy-itnl--dwarka-sector-8",
@@ -2687,7 +2825,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -2720,7 +2859,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2757,7 +2897,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2790,7 +2931,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2823,7 +2965,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2856,7 +2999,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2889,7 +3033,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2922,7 +3067,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2955,7 +3101,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -2988,7 +3135,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3021,7 +3169,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3058,7 +3207,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3092,7 +3242,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3125,7 +3276,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3158,7 +3310,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3191,7 +3344,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3224,7 +3378,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3261,7 +3416,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3294,7 +3450,8 @@
          "slug": "cabin-crew",
          "name": "Flight"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3338,7 +3495,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "jims-jagan-institute--rohini",
@@ -3364,7 +3522,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini",
@@ -3390,7 +3549,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 3
@@ -3423,7 +3583,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "ihm-ashok--chanakyapuri",
@@ -3449,7 +3610,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -3482,7 +3644,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "ipsm-institute-of-hotel-management--dwarka-sector-7",
@@ -3508,7 +3671,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -3535,7 +3699,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3568,7 +3733,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3601,7 +3767,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3634,7 +3801,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3667,7 +3835,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3700,7 +3869,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3733,7 +3903,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3766,7 +3937,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3803,7 +3975,8 @@
          "slug": "bakery-and-culinary",
          "name": "Bakery"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3836,7 +4009,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3869,7 +4043,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3902,7 +4077,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3935,7 +4111,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -3968,7 +4145,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4001,7 +4179,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4034,7 +4213,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4071,7 +4251,8 @@
          "slug": "bakery-and-culinary",
          "name": "Bakery"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4104,7 +4285,8 @@
          "slug": "hotel-training",
          "name": "Hotel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4148,7 +4330,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "mata-risalo-devi-college-of-nursing--narela",
@@ -4174,7 +4357,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "sushila-college-of-nursing--narela",
@@ -4200,7 +4384,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 3
@@ -4233,7 +4418,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "vmmc-and-safdarjung-hospital--ansari-nagar",
@@ -4259,7 +4445,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -4292,7 +4479,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "ihbas-college-of-nursing--dilshad-garden",
@@ -4318,7 +4506,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -4351,7 +4540,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "smt-j-r-t-moolchand-college-of-nursing--lajpat-nagar",
@@ -4377,7 +4567,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -4410,7 +4601,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4443,7 +4635,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4476,7 +4669,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4509,7 +4703,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4542,7 +4737,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4575,7 +4771,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4608,7 +4805,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4641,7 +4839,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4674,7 +4873,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4707,7 +4907,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4740,7 +4941,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4773,7 +4975,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4806,7 +5009,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4839,7 +5043,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4872,7 +5077,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4905,7 +5111,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4938,7 +5145,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -4971,7 +5179,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5004,7 +5213,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5037,7 +5247,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5070,7 +5281,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5103,7 +5315,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5136,7 +5349,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5169,7 +5383,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5202,7 +5417,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5235,7 +5451,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5268,7 +5485,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5301,7 +5519,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5334,7 +5553,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5367,7 +5587,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5400,7 +5621,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5433,7 +5655,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5466,7 +5689,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5499,7 +5723,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5532,7 +5757,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5565,7 +5791,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5598,7 +5825,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5631,7 +5859,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5664,7 +5893,8 @@
          "slug": "nursing",
          "name": "Nursing"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5708,7 +5938,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "the-tourism-school--connaught-place",
@@ -5734,7 +5965,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -5771,7 +6003,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5804,7 +6037,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5841,7 +6075,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5878,7 +6113,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5915,7 +6151,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5948,7 +6185,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -5985,7 +6223,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6022,7 +6261,8 @@
          "slug": "travel-and-tourism",
          "name": "Travel"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6066,7 +6306,8 @@
          "slug": "bakery-and-culinary",
          "name": "Bakery"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6099,7 +6340,8 @@
          "slug": "bakery-and-culinary",
          "name": "Bakery"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6132,7 +6374,8 @@
          "slug": "bakery-and-culinary",
          "name": "Bakery"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6169,7 +6412,8 @@
          "slug": "bakery-and-culinary",
          "name": "Bakery"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6202,7 +6446,8 @@
          "slug": "bakery-and-culinary",
          "name": "Bakery"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6239,7 +6484,8 @@
          "slug": "bakery-and-culinary",
          "name": "Bakery"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6283,7 +6529,8 @@
          "slug": "events-and-mice",
          "name": "Events"
         }
-       ]
+       ],
+       "photos": []
       },
       {
        "id": "tiem-tritya-institute-of-event-management--south-extension",
@@ -6309,7 +6556,8 @@
          "slug": "events-and-mice",
          "name": "Events"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 2
@@ -6342,7 +6590,8 @@
          "slug": "events-and-mice",
          "name": "Events"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6375,7 +6624,8 @@
          "slug": "events-and-mice",
          "name": "Events"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6413,7 +6663,8 @@
          "slug": "modelling",
          "name": "Modelling"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6446,7 +6697,8 @@
          "slug": "modelling",
          "name": "Modelling"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6479,7 +6731,8 @@
          "slug": "modelling",
          "name": "Modelling"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6512,7 +6765,8 @@
          "slug": "modelling",
          "name": "Modelling"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6545,7 +6799,8 @@
          "slug": "modelling",
          "name": "Modelling"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6589,7 +6844,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6622,7 +6878,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6659,6 +6916,11 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
+       ],
+       "photos": [
+        "photos/vlcc-school-of-beauty--dwarka-1.jpg",
+        "photos/vlcc-school-of-beauty--dwarka-2.jpg",
+        "photos/vlcc-school-of-beauty--dwarka-3.jpg"
        ]
       }
      ],
@@ -6696,7 +6958,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6729,7 +6992,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6766,6 +7030,10 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
+       ],
+       "photos": [
+        "photos/vlcc-school-of-beauty--lajpat-nagar-1.jpg",
+        "photos/vlcc-school-of-beauty--lajpat-nagar-2.jpg"
        ]
       }
      ],
@@ -6799,7 +7067,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6832,7 +7101,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6865,7 +7135,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6903,6 +7174,11 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
+       ],
+       "photos": [
+        "photos/orane-international--rajouri-garden-1.jpg",
+        "photos/orane-international--rajouri-garden-2.jpg",
+        "photos/orane-international--rajouri-garden-3.jpg"
        ]
       }
      ],
@@ -6940,7 +7216,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -6977,7 +7254,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -7014,7 +7292,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
@@ -7041,7 +7320,8 @@
          "slug": "spa-and-wellness",
          "name": "Spa"
         }
-       ]
+       ],
+       "photos": []
       }
      ],
      "count": 1
