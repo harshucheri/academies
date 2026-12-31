@@ -7816,7 +7816,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Permanent%20Foundation%20-%20Madhulika%20Upadhyay%2C%20C-12%2C%20Lajpat%20Nagar%20Market%202%2C%20South%20Delhi%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, the two usable images are the artist's promotional portrait and a healed tattoo, no view of the studio, so neither is used here.",
        "photos": [],
        "cats": [
         {
@@ -7844,7 +7844,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=The%20Ink%20Boy%20Tattoo%20%26%20Piercing%20Studio%2C%20C-34%2C%201st%20Floor%2C%20above%20The%20Chick%20Choice%2C%20Main%20Market%2C%20Amar%20Colony%2C%20Lajpat%20Nagar%204%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/the-ink-boy-tattoo-piercing-studio--lajpat-nagar-1.jpg",
+        "photos/the-ink-boy-tattoo-piercing-studio--lajpat-nagar-2.jpg"
+       ],
        "cats": [
         {
          "slug": "tattoo",
@@ -7877,7 +7880,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Devil%27z%20Tattooz%20Academy%2C%20M-37%2C%202nd%20Floor%2C%20above%20CCD%2C%20Greater%20Kailash%20Part%201%2C%20New%20Delhi%20110048%2C%20Greater%20Kailash%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, no gallery of the academy came back for this address, so there is no picture of it to use.",
        "photos": [],
        "cats": [
         {
@@ -7912,7 +7915,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Hawk%20Tattoo%20School%2C%20Building%20Number%2012%2C%20First%20Floor%2C%20Hauz%20Khas%20Village%2C%20New%20Delhi%20110016%2C%20Hauz%20Khas%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/hawk-tattoo-school--hauz-khas-1.jpg",
+        "photos/hawk-tattoo-school--hauz-khas-2.jpg"
+       ],
        "cats": [
         {
          "slug": "tattoo",
@@ -7946,7 +7952,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Sea%20of%20Ink%20Tattoos%20Academy%2C%2023%2C%20N%20W%20Avenue%20Road%2C%20Club%20Road%2C%20Punjabi%20Bagh%2C%20New%20Delhi%20110026%2C%20Punjabi%20Bagh%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/sea-of-ink-tattoos-academy--punjabi-bagh-1.jpg",
+        "photos/sea-of-ink-tattoos-academy--punjabi-bagh-2.jpg",
+        "photos/sea-of-ink-tattoos-academy--punjabi-bagh-3.jpg"
+       ],
        "cats": [
         {
          "slug": "tattoo",
@@ -7980,7 +7990,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Inkinn%20Tattoo%20Studio%20%26%20Academy%2C%201497%2C%202nd%20Floor%2C%20Bhisham%20Pitamah%20Marg%2C%20Wazir%20Nagar%2C%20South%20Extension%20Part%201%2C%20New%20Delhi%20110049%2C%20South%20Extension%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/inkinn-tattoo-studio-academy--south-extension-1.jpg",
+        "photos/inkinn-tattoo-studio-academy--south-extension-2.jpg",
+        "photos/inkinn-tattoo-studio-academy--south-extension-3.jpg"
+       ],
        "cats": [
         {
          "slug": "tattoo",
@@ -8014,7 +8028,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Tattoosphere%20Tattoo%20%26%20Piercing%20Academy%2C%20101%2C%20Plot%20No.%201%2C%20LSC%20Market%2C%20Surajmal%20Vihar%2C%20New%20Delhi%20110092%2C%20Surajmal%20Vihar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/tattoosphere-tattoo-piercing-academy--surajmal-vihar-1.jpg"
+       ],
        "cats": [
         {
          "slug": "tattoo",

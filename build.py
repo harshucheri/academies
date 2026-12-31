@@ -1020,6 +1020,8 @@ PHOTO_NOTE = {
 # Reasons from the photo lane for rows that carry no picture. The note already on a
 # row wins over anything here.
 PHOTO_NOTE_LANE = {
+    'devil-z-tattooz-academy--greater-kailash': "Photos left out on purpose: no gallery of the academy came back for this address, so there is no picture of it to use.",
+    'permanent-foundation-madhulika-upadhyay--lajpat-nagar': "Photos left out on purpose: the two usable images are the artist's promotional portrait and a healed tattoo, with no view of the studio, so neither is used here.",
     'phoenix-theatre-in-education-company--rohini': "Photos left out on purpose: every image in the gallery carries the company's logo across it, so none are used here.",
     'shiamak-davar-institute-for-the-performing-arts-sdipa-delhi--pitampura': "Photos left out on purpose: the gallery on this listing is a personal motorcycle and family photographs, not the studio, so none are used here.",
     'delhi-film-academy--mehrauli': "Photos left out on purpose: the frames show the academy's crew at work on a rooftop and on a set elsewhere, and none shows the building or a sign at this address, so none are used here.",
@@ -1775,6 +1777,27 @@ PHOTOS = {
         'photos/balajee-academy-of-talents--west-patel-nagar-1.jpg',
         'photos/balajee-academy-of-talents--west-patel-nagar-2.jpg',
         'photos/balajee-academy-of-talents--west-patel-nagar-3.jpg',
+    ],
+    'hawk-tattoo-school--hauz-khas': [
+        'photos/hawk-tattoo-school--hauz-khas-1.jpg',
+        'photos/hawk-tattoo-school--hauz-khas-2.jpg',
+    ],
+    'inkinn-tattoo-studio-academy--south-extension': [
+        'photos/inkinn-tattoo-studio-academy--south-extension-1.jpg',
+        'photos/inkinn-tattoo-studio-academy--south-extension-2.jpg',
+        'photos/inkinn-tattoo-studio-academy--south-extension-3.jpg',
+    ],
+    'sea-of-ink-tattoos-academy--punjabi-bagh': [
+        'photos/sea-of-ink-tattoos-academy--punjabi-bagh-1.jpg',
+        'photos/sea-of-ink-tattoos-academy--punjabi-bagh-2.jpg',
+        'photos/sea-of-ink-tattoos-academy--punjabi-bagh-3.jpg',
+    ],
+    'tattoosphere-tattoo-piercing-academy--surajmal-vihar': [
+        'photos/tattoosphere-tattoo-piercing-academy--surajmal-vihar-1.jpg',
+    ],
+    'the-ink-boy-tattoo-piercing-studio--lajpat-nagar': [
+        'photos/the-ink-boy-tattoo-piercing-studio--lajpat-nagar-1.jpg',
+        'photos/the-ink-boy-tattoo-piercing-studio--lajpat-nagar-2.jpg',
     ],
 }
 
