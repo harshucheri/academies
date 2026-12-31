@@ -1258,8 +1258,6 @@ DROPPED_PHOTOS = {
     'lakme-academy-powered-by-aptech--lajpat-nagar': [1],
     'lakme-academy-powered-by-aptech--kamla-nagar': [3],
     'orane-international--vikaspuri': [1],
-    'orane-international--patel-nagar': [1],
-    'lakme-academy-powered-by-aptech--rohini-sector-10': [2],
     'm-clap-hair-beauty-makeup-academy--tejab-mill': [2, 3],
     'aptech-aviation-academy--rajouri-garden': [3],
     'fly-aia--sadh-nagar': [2],
@@ -1399,7 +1397,6 @@ PHOTOS = {
     'dseu-sir-cv-raman-campus--dheerpur': [
         'photos/dseu-sir-cv-raman-campus--dheerpur-1.jpg',
         'photos/dseu-sir-cv-raman-campus--dheerpur-2.jpg',
-        'photos/dseu-sir-cv-raman-campus--dheerpur-3.jpg',
     ],
     'edu-brain-academy--okhla-phase-2': [
         'photos/edu-brain-academy--okhla-phase-2-1.jpg',
@@ -1582,11 +1579,9 @@ PHOTOS = {
     ],
     'orane-international--najafgarh': [
         'photos/orane-international--najafgarh-1.jpg',
-        'photos/orane-international--najafgarh-2.jpg',
     ],
     'orane-international--patel-nagar': [
         'photos/orane-international--patel-nagar-1.jpg',
-        'photos/orane-international--patel-nagar-2.jpg',
     ],
     'orane-international--preet-vihar': [
         'photos/orane-international--preet-vihar-1.jpg',
@@ -1609,12 +1604,10 @@ PHOTOS = {
     'pachouli-school-of-aesthetics--model-town': [
         'photos/pachouli-school-of-aesthetics--model-town-1.jpg',
         'photos/pachouli-school-of-aesthetics--model-town-2.jpg',
-        'photos/pachouli-school-of-aesthetics--model-town-3.jpg',
     ],
     'pachouli-school-of-aesthetics--punjabi-bagh': [
         'photos/pachouli-school-of-aesthetics--punjabi-bagh-1.jpg',
         'photos/pachouli-school-of-aesthetics--punjabi-bagh-2.jpg',
-        'photos/pachouli-school-of-aesthetics--punjabi-bagh-3.jpg',
     ],
     'pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik': [
         'photos/pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik-1.jpg',
