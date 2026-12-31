@@ -956,6 +956,7 @@ FILLS = {
     'uk-international-london-beauty-school--lajpat-nagar': {'addr': '2nd Floor, B-6, Block B, Lajpat Nagar II, New Delhi 110024', 'phone': '', 'note': 'own site'},
     'us-international-beauty-school--rajouri-garden': {'addr': '1st Floor, J1/162A, Rajouri Garden, New Delhi 110027', 'phone': '', 'note': 'own site'},
     'vmmc-and-safdarjung-hospital--ansari-nagar': {'addr': 'VMMC & Safdarjung Hospital, Ansari Nagar West, New Delhi 110029', 'phone': '', 'note': "hospital's own site"},
+    'lakme-academy-powered-by-aptech--dwarka-sector-12': {'addr': '301-304 Pankaj Plaza, Plot-9, Sector 6 Main Market, Dwarka', 'phone': '8510827999', 'note': ''},
 }
 CROSS = {
     # A pointer between trades where one campus teaches in two of them. No
