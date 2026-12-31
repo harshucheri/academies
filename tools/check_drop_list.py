@@ -61,10 +61,15 @@ def main(argv):
             already.append((rid, n)); continue
         live.append((rid, n))
 
-    will_zero = {}
+    # every drop a row takes counts, not one at a time: a row with three frames and three drops in the
+    # list empties, and checking each drop on its own would never see that.
+    per_row = {}
     for rid, n in live:
+        per_row.setdefault(rid, set()).add(n)
+    will_zero = {}
+    for rid, nums in per_row.items():
         left = [p for p in photos[rid]
-                if int(p.rsplit('-', 1)[-1].split('.')[0]) not in (dropped.get(rid, set()) | {n})]
+                if int(p.rsplit('-', 1)[-1].split('.')[0]) not in (dropped.get(rid, set()) | nums)]
         if not left:
             will_zero[rid] = rid
     print('names in the list      %d' % len(d.get('drops') or []))
