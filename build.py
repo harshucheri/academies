@@ -1941,6 +1941,50 @@ PHOTOS = {
         'photos/m-r-bharti-college-of-nursing--mundka-2.jpg',
         'photos/m-r-bharti-college-of-nursing--mundka-3.jpg',
     ],
+    'rural-health-training-centre-najafgarh--najafgarh': [
+        'photos/rural-health-training-centre-najafgarh--najafgarh-1.jpg',
+        'photos/rural-health-training-centre-najafgarh--najafgarh-2.jpg',
+        'photos/rural-health-training-centre-najafgarh--najafgarh-3.jpg',
+    ],
+    'impact-paramedical-and-health-institute--nangloi': [
+        'photos/impact-paramedical-and-health-institute--nangloi-1.jpg',
+        'photos/impact-paramedical-and-health-institute--nangloi-2.jpg',
+        'photos/impact-paramedical-and-health-institute--nangloi-3.jpg',
+    ],
+    'holy-family-college-of-nursing--okhla': [
+        'photos/holy-family-college-of-nursing--okhla-1.jpg',
+        'photos/holy-family-college-of-nursing--okhla-2.jpg',
+        'photos/holy-family-college-of-nursing--okhla-3.jpg',
+    ],
+    'tirath-ram-shah-college-of-nursing--rajpur-road': [
+        'photos/tirath-ram-shah-college-of-nursing--rajpur-road-1.jpg',
+        'photos/tirath-ram-shah-college-of-nursing--rajpur-road-2.jpg',
+        'photos/tirath-ram-shah-college-of-nursing--rajpur-road-3.jpg',
+    ],
+    'saviour-college-of-nursing--ranhola': [
+        'photos/saviour-college-of-nursing--ranhola-1.jpg',
+        'photos/saviour-college-of-nursing--ranhola-2.jpg',
+        'photos/saviour-college-of-nursing--ranhola-3.jpg',
+    ],
+    'salokaya-college-of-nursing--rithala': [
+        'photos/salokaya-college-of-nursing--rithala-1.jpg',
+        'photos/salokaya-college-of-nursing--rithala-2.jpg',
+        'photos/salokaya-college-of-nursing--rithala-3.jpg',
+    ],
+    'shreem-college-of-nursing--roshanpura': [
+        'photos/shreem-college-of-nursing--roshanpura-1.jpg',
+        'photos/shreem-college-of-nursing--roshanpura-2.jpg',
+        'photos/shreem-college-of-nursing--roshanpura-3.jpg',
+    ],
+    'indraprastha-apollo-college-of-nursing--sarita-vihar': [
+        'photos/indraprastha-apollo-college-of-nursing--sarita-vihar-1.jpg',
+        'photos/indraprastha-apollo-college-of-nursing--sarita-vihar-2.jpg',
+    ],
+    'rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand': [
+        'photos/rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand-1.jpg',
+        'photos/rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand-2.jpg',
+        'photos/rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand-3.jpg',
+    ],
 }
 
 
