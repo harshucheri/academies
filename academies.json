@@ -7630,9 +7630,9 @@
       {
        "id": "pachouli-school-of-aesthetics-nutrition-and-wellness--karol-bagh",
        "name": "Pachouli School of Aesthetics, Nutrition and Wellness",
-       "addr": "39, Samyak Tower, Pusa Road, Karol Bagh",
+       "addr": "1st Floor, B-163, Block B, Lok Vihar, Pitampura, Delhi 110034",
        "addrs": [
-        "39, Samyak Tower, Pusa Road, Karol Bagh"
+        "1st Floor, B-163, Block B, Lok Vihar, Pitampura, Delhi 110034"
        ],
        "seats": "",
        "note": "",
@@ -7641,7 +7641,7 @@
        "metro": {
         "station": "Kohat Enclave",
         "km": null,
-        "basis": "area"
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20Of%20Aesthetics%2C%20Nutrition%20%26%20Wellness%20Lok%20Vihar%20Pitampura",
        "phone": "",

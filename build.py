@@ -674,7 +674,13 @@ EXTRA = [
                            note="Spa and aesthetics training inside the group's own working clinics, so the teaching address and the clinic address are the same. Four sites: Shivalik, 30 NWA Club Road West Punjabi Bagh, B-7 Model Town Phase 2, and 39 Samyak Tower Pusa Road Karol Bagh. Course lengths and fees are left blank because it publishes neither.")),
     ("spa-and-wellness", e("Pachouli School of Aesthetics, Nutrition and Wellness", "punjabi-bagh", "30, NWA Club Road West, Punjabi Bagh")),
     ("spa-and-wellness", e("Pachouli School of Aesthetics, Nutrition and Wellness", "model-town", "B-7, Model Town Phase 2")),
-    ("spa-and-wellness", e("Pachouli School of Aesthetics, Nutrition and Wellness", "karol-bagh", "39, Samyak Tower, Pusa Road, Karol Bagh")),
+    # 1 Jan: this row's area was corrected to Pitampura on 31 Dec evidence, and the school's own site
+    # lists Pitampura as one of its four NCR campuses - so the address had to be the Pitampura one, not
+    # the Karol Bagh branch's. The address is the group's own locations page (pachouli.in/locations),
+    # which lists the same Shivalik, Karol Bagh, Punjabi Bagh and Model Town addresses this file carries,
+    # and gives Pitampura as "1st Floor, B-163, Block B, Lok Vihar, Pitampura, Delhi- 110034". The Karol
+    # Bagh branch keeps its own row and its own address.
+    ("spa-and-wellness", e("Pachouli School of Aesthetics, Nutrition and Wellness", "karol-bagh", "1st Floor, B-163, Block B, Lok Vihar, Pitampura, Delhi 110034")),
 ]
 
 
