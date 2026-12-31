@@ -3482,7 +3482,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Aptech%20Aviation%20Academy%2C%20A-1%2C%20Ring%20Road%2C%20Rajouri%20Garden%2C%20Rajouri%20Garden%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/aptech-aviation-academy--rajouri-garden-1.jpg",
+        "photos/aptech-aviation-academy--rajouri-garden-2.jpg",
+        "photos/aptech-aviation-academy--rajouri-garden-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -3516,7 +3520,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Fly%20AIA%2C%20WZ-194%2C%20Sadh%20Nagar%2C%20Palam%20Colony%2C%20Sadh%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/fly-aia--sadh-nagar-1.jpg",
+        "photos/fly-aia--sadh-nagar-2.jpg",
+        "photos/fly-aia--sadh-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -3550,7 +3558,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%2028/6%2C%20Nangia%20Park%20Chowk%2C%20Shakti%20Nagar%2C%20Shakti%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-1.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-2.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -3588,7 +3600,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20A-16%2C%20Vishal%20Enclave%2C%20Rajouri%20Garden%2C%20Vishal%20Enclave%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/frankfinn-institute-of-air-hostess-training--vishal-enclave-1.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--vishal-enclave-2.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--vishal-enclave-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -3634,7 +3650,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=British%20IHM%2C%20Rohini%20centre%2C%20Rohini%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/british-ihm--rohini-1.jpg",
+        "photos/british-ihm--rohini-2.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -3661,7 +3680,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=JIMS%20%28Jagan%20Institute%29%2C%20Rohini%2C%20Rohini%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/jims-jagan-institute--rohini-1.jpg",
+        "photos/jims-jagan-institute--rohini-2.jpg",
+        "photos/jims-jagan-institute--rohini-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -3688,7 +3711,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=LBIIHM%20%28Lakshya%20Bhartee%20Institute%20of%20International%20Hotel%20Management%29%2C%20Rohini%2C%20Rohini%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-1.jpg",
+        "photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-2.jpg",
+        "photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -3810,7 +3837,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=IPSM%20Institute%20of%20Hotel%20Management%2C%20D-507%20%26%20508%2C%20Ramphal%20Chowk%2C%20Sector%207%2C%20Block%20D%2C%20Palam%20Extension%2C%20Dwarka%2C%20Delhi%20110075%20%28own%20site%29.%20Area%20should%20change%20to%20Dwarka.%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/ipsm-institute-of-hotel-management--dwarka-sector-7-1.jpg",
+        "photos/ipsm-institute-of-hotel-management--dwarka-sector-7-2.jpg",
+        "photos/ipsm-institute-of-hotel-management--dwarka-sector-7-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -3838,7 +3869,11 @@
        "maps": null,
        "phone": "",
        "addnote": "No address. Its site carries no Delhi branch address at all, the Delhi branch is a franchise of a chain that also runs outside Delhi. Phone or an enquiry form is all there is.",
-       "photos": [],
+       "photos": [
+        "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-1.jpg",
+        "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-2.jpg",
+        "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -4008,7 +4043,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Hope%20Institute%20of%20Hospitality%20Management%2C%2015A%2C%20Main%20Vikas%20Marg%2C%20Metro%20Pillar%2054-55%2C%20Laxmi%20Nagar%2C%20Delhi%20110092%2C%20near%20Nirman%20Vihar%20metro%20station%20%28own%20site%29.%20Area%20should%20change%20to%20Laxmi%20Nagar.%2C%20Laxmi%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/hope-institute-of-hospitality-management--laxmi-nagar-1.jpg",
+        "photos/hope-institute-of-hospitality-management--laxmi-nagar-2.jpg",
+        "photos/hope-institute-of-hospitality-management--laxmi-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -6373,7 +6412,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%2028/6%2C%20Nangia%20Park%20Chowk%2C%20Shakti%20Nagar%2C%20Shakti%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-1.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-2.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
