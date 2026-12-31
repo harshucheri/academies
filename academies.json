@@ -1932,7 +1932,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20West%20Patel%20Road%2C%20Patel%20Nagar%2C%20Patel%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/orane-international--patel-nagar-1.jpg",
+        "photos/orane-international--patel-nagar-2.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -2000,7 +2003,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%2030%20NWA%2C%20Club%20Road%2C%20West%20Punjabi%20Bagh%2C%20New%20Delhi%20110026%2C%20Punjabi%20Bagh%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/pachouli-school-of-aesthetics--punjabi-bagh-1.jpg",
+        "photos/pachouli-school-of-aesthetics--punjabi-bagh-2.jpg",
+        "photos/pachouli-school-of-aesthetics--punjabi-bagh-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -2034,7 +2041,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20Sector%2010%2C%20Rohini%2C%20Rohini%20Sector%2010%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/lakme-academy-powered-by-aptech--rohini-sector-10-1.jpg",
+        "photos/lakme-academy-powered-by-aptech--rohini-sector-10-2.jpg",
+        "photos/lakme-academy-powered-by-aptech--rohini-sector-10-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -2102,7 +2113,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%20A-13%2C%20Geetanjali%20Marg%2C%20Shivalik%2C%20Shivalik%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -2234,7 +2247,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=London%20Beauty%20Academy%2C%20F-38%2C%202nd%20floor%2C%20South%20Extension%20Part-1%2C%20South%20Extension%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/london-beauty-academy--south-extension-1.jpg",
+        "photos/london-beauty-academy--south-extension-2.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -2306,7 +2322,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Masoodpur%2C%20Vasant%20Kunj%2C%20Vasant%20Kunj%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/orane-international--vasant-kunj-1.jpg",
+        "photos/orane-international--vasant-kunj-2.jpg",
+        "photos/orane-international--vasant-kunj-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -7145,7 +7165,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%20A-13%2C%20Geetanjali%20Marg%2C%20Shivalik%2C%20Shivalik%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -7183,7 +7205,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=London%20Beauty%20Academy%2C%20F-38%2C%202nd%20floor%2C%20South%20Extension%20Part-1%2C%20South%20Extension%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/london-beauty-academy--south-extension-1.jpg",
+        "photos/london-beauty-academy--south-extension-2.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
