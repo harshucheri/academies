@@ -39,10 +39,9 @@ function alsoLine(cats, selfSlug) {
 
 function shotsHTML(e) {
   const photos = (e.photos || []).slice(0, 3);
-  const tiles = [0, 1, 2].map((i) => photos[i]
-    ? `<img class="shot" src="${esc(photos[i])}" alt="" loading="lazy">`
-    : `<span class="shot empty" aria-hidden="true"></span>`).join('');
-  return `<div class="shots${photos.length ? '' : ' bare'}">${tiles}</div>`;
+  if (!photos.length) return '';
+  const tiles = photos.map((p) => `<img class="shot" src="${esc(p)}" alt="" loading="lazy">`).join('');
+  return `<div class="shots">${tiles}</div>`;
 }
 
 function detailHTML(e, catSlug) {

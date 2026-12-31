@@ -7236,7 +7236,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Balajee%20Academy%20of%20Talents%2C%20Cottage%20No.%205%2C%20Basement%2C%20West%20Patel%20Nagar%2C%20opposite%20J-Block%20Mother%20Dairy%2C%20New%20Delhi%20110008%2C%20West%20Patel%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/balajee-academy-of-talents--west-patel-nagar-1.jpg",
+        "photos/balajee-academy-of-talents--west-patel-nagar-2.jpg",
+        "photos/balajee-academy-of-talents--west-patel-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "modelling",
@@ -9328,7 +9332,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Phoenix%20Theatre-in-Education%20Company%2C%20G-18/36%2C%203rd%20Floor%2C%20Sector%2015%2C%20Rohini%2C%20Delhi%20110089%2C%20Rohini%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, every image in the gallery carries the company's logo across it, so none are used here.",
        "photos": [],
        "cats": [
         {
@@ -9363,7 +9367,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Actor%20Prepares%20-%20Delhi%2C%20Saraswati%20Music%20College%20building%2C%20A-1/226%2C%20Block%20A1%2C%20Nauroji%20Nagar%2C%20Safdarjung%20Enclave%2C%20New%20Delhi%2C%20Safdarjung%20Enclave%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/actor-prepares-delhi--safdarjung-enclave-1.jpg",
+        "photos/actor-prepares-delhi--safdarjung-enclave-2.jpg",
+        "photos/actor-prepares-delhi--safdarjung-enclave-3.jpg"
+       ],
        "cats": [
         {
          "slug": "acting",
@@ -9397,7 +9405,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Balajee%20Academy%20of%20Talents%2C%20Cottage%20No.%205%2C%20Basement%2C%20West%20Patel%20Nagar%2C%20opposite%20J-Block%20Mother%20Dairy%2C%20New%20Delhi%20110008%2C%20West%20Patel%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/balajee-academy-of-talents--west-patel-nagar-1.jpg",
+        "photos/balajee-academy-of-talents--west-patel-nagar-2.jpg",
+        "photos/balajee-academy-of-talents--west-patel-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "modelling",

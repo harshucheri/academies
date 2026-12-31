@@ -1002,6 +1002,7 @@ PHOTO_NOTE = {
 # Reasons from the photo lane for rows that carry no picture. The note already on a
 # row wins over anything here.
 PHOTO_NOTE_LANE = {
+    'phoenix-theatre-in-education-company--rohini': "Photos left out on purpose: every image in the gallery carries the company's logo across it, so none are used here.",
     'shiamak-davar-institute-for-the-performing-arts-sdipa-delhi--pitampura': "Photos left out on purpose: the gallery on this listing is a personal motorcycle and family photographs, not the studio, so none are used here.",
     'delhi-film-academy--mehrauli': "Photos left out on purpose: the frames show the academy's crew at work on a rooftop and on a set elsewhere, and none shows the building or a sign at this address, so none are used here.",
     'camrin-airhostess--south-extension': "Photos left out on purpose: the Maps listing for this address has no gallery, so there is no picture of it to use.",
@@ -1746,6 +1747,16 @@ PHOTOS = {
         'photos/triveni-kala-sangam-theatre-department--mandi-house-1.jpg',
         'photos/triveni-kala-sangam-theatre-department--mandi-house-2.jpg',
         'photos/triveni-kala-sangam-theatre-department--mandi-house-3.jpg',
+    ],
+    'actor-prepares-delhi--safdarjung-enclave': [
+        'photos/actor-prepares-delhi--safdarjung-enclave-1.jpg',
+        'photos/actor-prepares-delhi--safdarjung-enclave-2.jpg',
+        'photos/actor-prepares-delhi--safdarjung-enclave-3.jpg',
+    ],
+    'balajee-academy-of-talents--west-patel-nagar': [
+        'photos/balajee-academy-of-talents--west-patel-nagar-1.jpg',
+        'photos/balajee-academy-of-talents--west-patel-nagar-2.jpg',
+        'photos/balajee-academy-of-talents--west-patel-nagar-3.jpg',
     ],
 }
 
