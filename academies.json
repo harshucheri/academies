@@ -2391,9 +2391,9 @@
    "line": "Cabin crew and air hostess",
    "blurb": "Cabin crew and air hostess training, not pilot schools.",
    "note": "Two chains run multi-centre here. There is no DGCA licence, exam or approval for cabin crew: airlines select crew themselves and train them after hiring, so an academy certificate is preparation for a selection day, not a qualification airlines require. Three on this list carry a 'DGCA recognised' badge and none of them can be. Only one publishes an intake number (Vision, 30 per track per year).",
-   "count": 36,
+   "count": 35,
    "academies": 25,
-   "institutions": 36,
+   "institutions": 35,
    "areas": [
     {
      "slug": "dwarka-sector-7",
@@ -2827,7 +2827,7 @@
         "G-5, South Extension Part 1, opposite South Ex metro gate 2"
        ],
        "seats": "",
-       "note": "The address on the academy's own site. See the Lajpat Nagar entry, one of the two is the teaching address and the research could not settle which.",
+       "note": "Cabin crew, air hostess, ground staff, airport and aviation management, travel and tourism. This is the address the academy publishes on both its home page and its contact page, opposite South Ex metro gate 2. A Lajpat Nagar address carried in directory listings was checked against those pages and dropped, the academy never mentions it.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3117,7 +3117,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Future%20Aviation%20Institute%2C%20Sector%2018%2C%20Dwarka%2C%20Dwarka%20Sector%2018%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, the gallery that came back for this address belongs to Bright Future Aviation Institute, a different name, so none of those pictures are used here.",
        "photos": [],
        "cats": [
         {
@@ -3186,7 +3186,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Flying%20Queen%20Air%20Hostess%20Academy%2C%20Pitampura%2C%20Kohat%20Enclave%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/flying-queen-air-hostess-academy--kohat-enclave-1.jpg",
+        "photos/flying-queen-air-hostess-academy--kohat-enclave-2.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -3220,41 +3223,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=CEA%20Aviation%2C%20H-58%2C%20upper%20ground%20floor%2C%20Main%20Vikas%20Marg%2C%20near%20metro%20pillar%2037%2C%20Laxmi%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
-       "cats": [
-        {
-         "slug": "cabin-crew",
-         "name": "Flight"
-        }
-       ]
-      }
-     ],
-     "count": 1
-    },
-    {
-     "slug": "link-road",
-     "name": "Link Road",
-     "institutes": [
-      {
-       "id": "tritya-air-hostess-academy-taha--link-road",
-       "name": "Tritya Air Hostess Academy (TAHA)",
-       "addr": "75, Link Road, Lajpat Nagar III, 2nd and 3rd floor",
-       "addrs": [
-        "75, Link Road, Lajpat Nagar III, 2nd and 3rd floor"
+       "photos": [
+        "photos/cea-aviation--laxmi-nagar-1.jpg",
+        "photos/cea-aviation--laxmi-nagar-2.jpg"
        ],
-       "seats": "",
-       "note": "Cabin crew, air hostess, ground staff, airport and aviation management, travel and tourism. Its own site also gives G-5, South Ex Part 1, opposite South Ex metro gate 2. The Lajpat Nagar address comes from directory listings, so confirm which one is teaching.",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Lajpat Nagar",
-        "km": 0.2,
-        "basis": "area"
-       },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Tritya%20Air%20Hostess%20Academy%20%28TAHA%29%2C%2075%2C%20Link%20Road%2C%20Lajpat%20Nagar%20III%2C%202nd%20and%203rd%20floor%2C%20Link%20Road%2C%20Delhi",
-       "phone": "",
-       "addnote": "",
-       "photos": [],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -3288,7 +3260,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Skylynn%20Aviation%2C%20E-9%2C%20Mahavir%20Enclave%20Part%201%2C%20Mahavir%20Enclave%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/skylynn-aviation--mahavir-enclave-1.jpg",
+        "photos/skylynn-aviation--mahavir-enclave-2.jpg",
+        "photos/skylynn-aviation--mahavir-enclave-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -3322,7 +3298,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=TNC%20Aviation%2C%20Nehru%20Place%20office%2C%20Nehru%20Place%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/tnc-aviation--nehru-place-1.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -3356,7 +3334,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20E-354%2C%20near%20Nirman%20Vihar%20metro%20gate%202%2C%20Nirman%20Vihar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-1.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-2.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -3447,12 +3429,12 @@
       {
        "id": "airborne-airhostess-academy--raja-garden",
        "name": "Airborne Airhostess Academy",
-       "addr": "Building No-25, Second Floor, Raja Garden, opposite Metro Pillar 377, Delhi 110015 (own contact page, listed as its Delhi head office). Note the area should change: this is Raja Garden, West Delhi, not Central Delhi.",
+       "addr": "Building No-25, Second Floor, Raja Garden, opposite Metro Pillar 377, Delhi 110015 (own contact page, listed as its Delhi head office).",
        "addrs": [
-        "Building No-25, Second Floor, Raja Garden, opposite Metro Pillar 377, Delhi 110015 (own contact page, listed as its Delhi head office). Note the area should change: this is Raja Garden, West Delhi, not Central Delhi."
+        "Building No-25, Second Floor, Raja Garden, opposite Metro Pillar 377, Delhi 110015 (own contact page, listed as its Delhi head office)."
        ],
        "seats": "",
-       "note": "A different brand from Airborne Aviation. No Delhi address on its site at all, 'Delhi NCR', its 250 figure is classroom capacity, not intake. Listed so it is not confused with the Dwarka one, not as a place to send anyone.",
+       "note": "A different brand from Airborne Aviation. Its 250 figure is classroom capacity, not intake. Listed so it is not confused with the Dwarka one, not as a place to send anyone.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3460,7 +3442,7 @@
         "km": 0.7,
         "basis": "area"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Airborne%20Airhostess%20Academy%2C%20Building%20No-25%2C%20Second%20Floor%2C%20Raja%20Garden%2C%20opposite%20Metro%20Pillar%20377%2C%20Delhi%20110015%20%28own%20contact%20page%2C%20listed%20as%20its%20Delhi%20head%20office%29.%20Note%20the%20area%20should%20change%3A%20this%20is%20Raja%20Garden%2C%20West%20Delhi%2C%20not%20Central%20Delhi.%2C%20Raja%20Garden%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Airborne%20Airhostess%20Academy%2C%20Building%20No-25%2C%20Second%20Floor%2C%20Raja%20Garden%2C%20opposite%20Metro%20Pillar%20377%2C%20Delhi%20110015%20%28own%20contact%20page%2C%20listed%20as%20its%20Delhi%20head%20office%29.%2C%20Raja%20Garden%2C%20Delhi",
        "phone": "",
        "addnote": "",
        "photos": [
@@ -6315,7 +6297,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20E-354%2C%20near%20Nirman%20Vihar%20metro%20gate%202%2C%20Nirman%20Vihar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-1.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-2.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
