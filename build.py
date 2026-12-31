@@ -1015,6 +1015,9 @@ NOTE_RAW = {
     'pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh': "Maps holds the Pachouli Aesthetics and Wellness Clinic at 30 NWA, Club Road, West Punjabi Bagh for this address, a clinic rather than the school.",
     'shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar': "The gallery is a makeup artist at work on clients, a table of products and a mannequin hair style. No photograph of the premises.",
     'orane-international--najafgarh': "The gallery is a dark salon interior and a group photograph. Nothing that reads as the academy at page size.",
+    'camrin-airhostess--south-extension': "The gallery is students posing inside the cabin mock-up, a group at a classroom table and a group outdoors. The mock cabin is never shown without people filling it.",
+    'frankfinn-institute-of-air-hostess-training--janakpuri': "The gallery is a single wall poster, an Emirates cabin-crew poster with cartoon figures. No photograph of the premises.",
+    'tnc-aviation--nehru-place': "The gallery is a student standing against a wall of framed photographs, a group outdoors and the airport sculpture. No photograph of the premises.",
 }
 
 MAPS_FIX = {
@@ -1283,11 +1286,21 @@ def slugify(s):
 DROPPED_PHOTOS = {
     'abhi-institute-of-hotel-management--dwarka-sector-7': [2],
     'ahilya-bai-college-of-nursing--lok-nayak': [1],
+    'air-grace-aviation-academy--barakhamba-road': [3],
+    'airolus-academy--dwarka-sector-8': [3],
+    'alroz-aviation--lajpat-nagar': [1],
+    'ambiance-fly-institute--dwarka-sector-7': [2],
     'banarsidas-chandiwala-institute-of-hotel-management--kalkaji': [3],
     'brahm-shakti-college-of-nursing--kanjhawala': [1],
+    'camrin-airhostess--south-extension': [1],
     'edu-brain-academy--okhla-phase-2': [3],
     'edu-brain-academy--ramesh-nagar': [3],
+    'flying-queen-air-hostess-academy--kohat-enclave': [2],
+    'frankfinn-institute-of-air-hostess-training--janakpuri': [1],
+    'frankfinn-institute-of-air-hostess-training--nirman-vihar': [2, 3],
+    'frankfinn-institute-of-air-hostess-training--shakti-nagar': [3],
     'iforever-international-academy--preet-vihar': [2],
+    'igia-india--janakpuri': [1],
     'lakme-academy-powered-by-aptech--preet-vihar': [1],
     'lakme-academy-powered-by-aptech--lajpat-nagar': [1],
     'lakme-academy-powered-by-aptech--kamla-nagar': [2, 3],
@@ -1297,8 +1310,8 @@ DROPPED_PHOTOS = {
     'orane-international--rajouri-garden': [1],
     'orane-international--vikaspuri': [1],
     'm-clap-hair-beauty-makeup-academy--tejab-mill': [2, 3],
-    'aptech-aviation-academy--rajouri-garden': [3],
-    'fly-aia--sadh-nagar': [2],
+    'aptech-aviation-academy--rajouri-garden': [2, 3],
+    'fly-aia--sadh-nagar': [2, 3],
     'institute-of-bakery-culinary-arts-ibca--new-krishna-park': [1, 3],
     'hawk-tattoo-school--hauz-khas': [2],
     'k2n-beauty-lounge-academy--rohini': [3],
@@ -1307,12 +1320,15 @@ DROPPED_PHOTOS = {
     'rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar': [2],
     'rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand': [3],
     'shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar': [1, 2, 3],
+    'skylynn-aviation--mahavir-enclave': [1, 3],
     'the-hotel-school-ths--kapashera': [2],
     'the-ink-boy-tattoo-piercing-studio--lajpat-nagar': [1],
     'actor-prepares-delhi--safdarjung-enclave': [3],
     'the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg': [2, 3],
     'the-red-fox-makeup-academy--rajouri-garden': [2, 3],
     'tirath-ram-shah-college-of-nursing--rajpur-road': [3],
+    'tnc-aviation--nehru-place': [1],
+    'tritya-air-hostess-academy-taha--south-extension': [1],
 }
 
 
