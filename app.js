@@ -226,6 +226,16 @@ fetch('./academies.json')
 // service worker support, or the page is opened from a file, nothing changes.
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
+    navigator.serviceWorker.register('./sw.js').then((reg) => {
+      const worker = reg.installing || reg.waiting;
+      if (!worker) return;
+      worker.addEventListener('statechange', () => {
+        if (worker.state === 'redundant') {
+          console.error('BULLSEYE: the service worker failed to install, so the app will not work offline or install to the home screen. A file in the shell list in sw.js is probably missing.');
+        }
+      });
+    }).catch((err) => {
+      console.error('BULLSEYE: service worker registration failed, so the app will not work offline or install to the home screen.', err);
+    });
   });
 }
