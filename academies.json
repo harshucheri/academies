@@ -8,6 +8,7 @@
   {
    "slug": "makeup-and-beauty",
    "name": "Makeup",
+   "line": "Makeup, hair, skin and nails",
    "blurb": "Academies and institutes for makeup, hair, skin and nails, from the Lajpat Nagar market out to the far colonies.",
    "note": "Only four publish any seat or intake number, and two of those four are government: the Delhi government ITIs, 456 Cosmetology seats across nine institutes, and DSEU's 60-seat diploma. Where nothing is published the entry says so rather than carrying a guess.",
    "count": 71,
@@ -2285,6 +2286,7 @@
   {
    "slug": "cabin-crew",
    "name": "Flight",
+   "line": "Cabin crew and air hostess",
    "blurb": "Cabin crew and air hostess training, not pilot schools.",
    "note": "Two chains run multi-centre here. There is no DGCA licence, exam or approval for cabin crew: airlines select crew themselves and train them after hiring, so an academy certificate is preparation for a selection day, not a qualification airlines require. Three on this list carry a 'DGCA recognised' badge and none of them can be. Only one publishes an intake number (Vision, 30 per track per year).",
    "count": 36,
@@ -3461,6 +3463,7 @@
   {
    "slug": "hotel-training",
    "name": "Hotel",
+   "line": "Food production, service, housekeeping",
    "blurb": "Craft and diploma training in food production, F&B service, housekeeping and front office.",
    "note": "Two publish an intake number: IHM Pusa and DIHM&CT. NCHMCT's own affiliated lists confirm only three Delhi institutes, Pusa, DIHM&CT and IHM Ashok; everything else in the independent list issues its own certificate.",
    "count": 25,
@@ -4296,6 +4299,7 @@
   {
    "slug": "nursing",
    "name": "Nursing",
+   "line": "Council-recognised colleges, with seats",
    "blurb": "Every institution the Delhi Nursing Council recognises, with its sanctioned seats.",
    "note": "3,456 seats a year. Seats come from the Delhi Nursing Council's recognised-institutes list dated 8 September 2026, except AIIMS, which the list omits: its 152 seats come from its 2026 prospectus and the Indian Nursing Council listing. Metro distances here are Google Maps walking routes, so they are walking km, unlike the other categories.",
    "count": 48,
@@ -5904,6 +5908,7 @@
   {
    "slug": "travel-and-tourism",
    "name": "Travel",
+   "line": "IATA ticketing, GDS, airport handling",
    "blurb": "IATA ticketing, GDS, airport handling and travel management.",
    "note": "Two are on IATA's own authorised training centre register, TMI with code TMI and Bird Education Society with code QEV; the rest issue their own certificates. Only The Tourism School prints its fees. Delhi has no public-sector travel institute: IITTM at Noida is the region's government option and it is degree level, so it is not listed here.",
    "count": 10,
@@ -6272,6 +6277,7 @@
   {
    "slug": "bakery-and-culinary",
    "name": "Bakery",
+   "line": "Bakery, pastry and culinary arts",
    "blurb": "Bakery, pastry and culinary arts, from hobby courses to Level 3 diplomas.",
    "note": "All private, all in the west, south or centre. There is no government bakery diploma in Delhi: DSEU's diplomas are engineering-only and the ITI system runs no bakery trade. Seats are not published anywhere; what is printed instead is named in the entry, such as Delhi Bakery School's dated batch windows and Cook & Bake's 1:10 chef-to-student ratio.",
    "count": 6,
@@ -6495,6 +6501,7 @@
   {
    "slug": "events-and-mice",
    "name": "Events",
+   "line": "Events, weddings and MICE",
    "blurb": "Event management, wedding planning, and trade fair and convention management.",
    "note": "Clustered in South Extension, Greater Kailash II and Patel Nagar. Delhi itself has no MICE school: both trade-fair programmes are in Noida and Greater Noida. Wedding planning is a certificate inside these institutes rather than a school of its own. Seats are not published anywhere.",
    "count": 4,
@@ -6635,6 +6642,7 @@
   {
    "slug": "modelling",
    "name": "Modelling",
+   "line": "Modelling and pageant training",
    "blurb": "Modelling and pageant training, and the agencies that run classes.",
    "note": "None is on an awarding body's register and not one publishes an intake number, so every certificate here is the institute's own. The category splits in two: grooming schools, which teach the craft, and agencies that run classes, where what is being sold is access to the agency's own shoots and bookings. Kept out on purpose: agencies selling portfolio shoots as courses, which are photography packages rather than training.",
    "count": 5,
@@ -6810,6 +6818,7 @@
   {
    "slug": "spa-and-wellness",
    "name": "Spa",
+   "line": "Spa therapy, massage, body therapy",
    "blurb": "Spa therapy, massage and body therapy, from short certificates to CIDESCO levels.",
    "note": "Blossom Kochhar is the only one confirmed on an international awarding body's register, CIDESCO school IN464. The rest issue their own certificates, and Sandhya Ramanadhar's is a Bharat Sevak Samaj diploma, which is a government-promoted society rather than a regulator and a low-weight certificate. Seats are not published anywhere.",
    "count": 14,

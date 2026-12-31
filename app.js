@@ -73,16 +73,43 @@ function entryHTML(e, catSlug) {
   </article>`;
 }
 
+const MARK = `<svg class="mark" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+        <circle cx="12" cy="12" r="2.4" fill="currentColor"/>
+        <circle cx="12" cy="12" r="6.1" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="12" cy="12" r="9.6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="55.3 5"/>
+      </svg>`;
+
 function home() {
-  const cards = DATA.categories.map((c, i) => `<a class="card" href="#/c/${esc(c.slug)}">
-      <span class="card-idx">${String(i + 1).padStart(2, '0')}</span>
-      <span class="card-name">${esc(c.name)}</span>
-      <span class="card-count"><b>${c.count}</b> ${c.count === 1 ? 'centre' : 'centres'} &middot; ${c.areas.length} ${c.areas.length === 1 ? 'area' : 'areas'}</span>
+  const entries = DATA.categories.reduce((n, c) => n + c.count, 0);
+  const areas = new Set();
+  DATA.categories.forEach((c) => c.areas.forEach((a) => areas.add(a.name)));
+  const trades = DATA.categories.length;
+
+  const cards = DATA.categories.map((c, i) => `<a class="trade" href="#/c/${esc(c.slug)}">
+      <span class="trade-idx">${String(i + 1).padStart(2, '0')}</span>
+      <span class="trade-name">${esc(c.name)}</span>
+      <span class="trade-line">${esc(c.line || '')}</span>
+      <span class="trade-counts"><b>${c.count}</b> ${c.count === 1 ? 'centre' : 'centres'} &middot; ${c.areas.length} ${c.areas.length === 1 ? 'area' : 'areas'}</span>
     </a>`).join('');
+
   view.innerHTML = `<div class="wrap fade">
-    <h1 class="display">Where the training is</h1>
-    <p class="stand">Every academy in Delhi, by trade and by area. Each entry carries the nearest metro station, how far it is, and a map link.</p>
-    <nav class="cards" aria-label="Categories">${cards}</nav>
+    <section class="masthead">
+      <span class="masthead-mark">${MARK}</span>
+      <h1 class="masthead-word">BULLSEYE</h1>
+      <p class="masthead-line">Every training academy in Delhi, by trade and by area. The nearest metro station and a map link for each.</p>
+    </section>
+    <dl class="figures">
+      <div class="figure"><dt>Centres</dt><dd>${entries}</dd></div>
+      <div class="figure"><dt>Areas</dt><dd>${areas.size}</dd></div>
+      <div class="figure"><dt>Trades</dt><dd>${trades}</dd></div>
+    </dl>
+    <section class="trades">
+      <div class="trades-head">
+        <h2>The ${['','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'][trades] || trades} trades</h2>
+        <span class="micro">Delhi, ${DATA.built.split('-')[2]} Dec ${DATA.built.slice(0, 4)}</span>
+      </div>
+      <nav class="tradegrid" aria-label="Trades">${cards}</nav>
+    </section>
   </div>`;
 }
 
@@ -91,7 +118,7 @@ function categoryPage(slug) {
   if (!c) return notFound();
   const rows = c.areas.map((a) => `<a class="row" href="#/c/${esc(c.slug)}/a/${esc(a.slug)}">
       <span class="name">${esc(a.name)}</span><span class="lead" aria-hidden="true"></span>
-      <span class="count"><b>${a.count}</b> ${a.count === 1 ? 'academy' : 'academies'}</span>
+      <span class="count"><b>${a.count}</b> ${a.count === 1 ? 'centre' : 'centres'}</span>
     </a>`).join('');
   view.innerHTML = `<div class="wrap fade">
     <a class="back" href="#/">${arrow}All nine</a>
@@ -111,7 +138,7 @@ function areaPage(slug, areaSlug) {
   view.innerHTML = `<div class="wrap fade">
     <a class="back" href="#/c/${esc(c.slug)}">${arrow}${esc(c.name)}</a>
     <h1 class="group">${esc(a.name)}</h1>
-    <p class="meta"><b>${plural(a.count, 'academy', 'academies')}</b> &middot; ${esc(c.name)}</p>
+    <p class="meta"><b>${plural(a.count, 'centre', 'centres')}</b> &middot; ${esc(c.name)}</p>
     <div class="entries">${a.institutes.map((e) => entryHTML(e, c.slug)).join('')}</div>
   </div>`;
 
@@ -156,6 +183,7 @@ function search(q) {
 
 /* ---------- router ---------- */
 function route() {
+  document.body.classList.toggle('on-home', !location.hash || location.hash === '#/');
   const h = location.hash.replace(/^#\/?/, '');
   const parts = h.split('/').filter(Boolean);
   if (parts[0] === 'c' && parts[1] && parts[2] === 'a' && parts[3]) areaPage(parts[1], parts[3]);
@@ -169,7 +197,7 @@ function footer() {
   const entries = DATA.categories.reduce((n, c) => n + c.count, 0);
   const areas = new Set();
   DATA.categories.forEach((c) => c.areas.forEach((a) => areas.add(a.name)));
-  footCounts.textContent = `${DATA.categories.length} categories \u00b7 ${entries} entries \u00b7 ${areas.size} areas`;
+  footCounts.textContent = `${DATA.categories.length} trades \u00b7 ${entries} centres \u00b7 ${areas.size} areas`;
 }
 
 qin.addEventListener('input', (ev) => search(ev.target.value));
