@@ -1002,6 +1002,7 @@ PHOTO_NOTE = {
 # Reasons from the photo lane for rows that carry no picture. The note already on a
 # row wins over anything here.
 PHOTO_NOTE_LANE = {
+    'shiamak-davar-institute-for-the-performing-arts-sdipa-delhi--pitampura': "Photos left out on purpose: the gallery on this listing is a personal motorcycle and family photographs, not the studio, so none are used here.",
     'delhi-film-academy--mehrauli': "Photos left out on purpose: the frames show the academy's crew at work on a rooftop and on a set elsewhere, and none shows the building or a sign at this address, so none are used here.",
     'camrin-airhostess--south-extension': "Photos left out on purpose: the Maps listing for this address has no gallery, so there is no picture of it to use.",
     'fly-aia--dwarka-sector-1': "Photos left out on purpose: the gallery is selfies and letter tiles, and the one room frame is 700px, under the 800px floor, so none are used here.",
@@ -1712,6 +1713,39 @@ PHOTOS = {
         'photos/pixel-photography-institute--paschim-vihar-1.jpg',
         'photos/pixel-photography-institute--paschim-vihar-2.jpg',
         'photos/pixel-photography-institute--paschim-vihar-3.jpg',
+    ],
+    'pancham-acting-academy--dwarka-sector-7': [
+        'photos/pancham-acting-academy--dwarka-sector-7-1.jpg',
+        'photos/pancham-acting-academy--dwarka-sector-7-2.jpg',
+        'photos/pancham-acting-academy--dwarka-sector-7-3.jpg',
+    ],
+    'padarpan-films-and-theatre-institute--jhandewalan': [
+        'photos/padarpan-films-and-theatre-institute--jhandewalan-1.jpg',
+    ],
+    'dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate': [
+        'photos/dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate-1.jpg',
+        'photos/dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate-2.jpg',
+        'photos/dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate-3.jpg',
+    ],
+    'barry-john-acting-studio-delhi--lajpat-nagar': [
+        'photos/barry-john-acting-studio-delhi--lajpat-nagar-1.jpg',
+        'photos/barry-john-acting-studio-delhi--lajpat-nagar-2.jpg',
+        'photos/barry-john-acting-studio-delhi--lajpat-nagar-3.jpg',
+    ],
+    'national-school-of-drama-nsd--mandi-house': [
+        'photos/national-school-of-drama-nsd--mandi-house-1.jpg',
+        'photos/national-school-of-drama-nsd--mandi-house-2.jpg',
+        'photos/national-school-of-drama-nsd--mandi-house-3.jpg',
+    ],
+    'shri-ram-centre-for-performing-arts-srcpa--mandi-house': [
+        'photos/shri-ram-centre-for-performing-arts-srcpa--mandi-house-1.jpg',
+        'photos/shri-ram-centre-for-performing-arts-srcpa--mandi-house-2.jpg',
+        'photos/shri-ram-centre-for-performing-arts-srcpa--mandi-house-3.jpg',
+    ],
+    'triveni-kala-sangam-theatre-department--mandi-house': [
+        'photos/triveni-kala-sangam-theatre-department--mandi-house-1.jpg',
+        'photos/triveni-kala-sangam-theatre-department--mandi-house-2.jpg',
+        'photos/triveni-kala-sangam-theatre-department--mandi-house-3.jpg',
     ],
 }
 
