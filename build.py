@@ -163,6 +163,46 @@ def nearest(lat, lon):
     return best[0], round(best[1], 1)
 
 
+# 1 Jan, main's rule: a distance is only honest when the point it was measured from is the row's own
+# address. Until now a row without its own station took the nearest station to its AREA centroid and
+# printed that centroid's distance beside it, so two different addresses in one sector both read
+# "Palam ~1.2 km". The address itself says more than the area does, so this reads the finest locality
+# the address names - a sector when it names one, else the area - and picks the station from there.
+# The distance goes only where something was actually measured to the row; a station whose distance
+# was invented reads as a claim about walking time that nobody made.
+_SECTOR = re.compile(r'sector[\s-]*([0-9]{1,2}[a-z]?)\b', re.I)
+_SECTOR_OWNERS = ('rohini', 'dwarka')
+
+def addr_slug(r):
+    """The finest area in AREAS that the row's own address names, or None."""
+    addr = " ".join(x for x in (r.get("addrs") or [r.get("addr") or ""]) if x)
+    if not addr:
+        return None
+    low = addr.lower()
+    # The sector first: "Sector 7, Dwarka" names Dwarka Sector 7, and a plain "Dwarka" match on the
+    # same address would throw that away and read the district centroid instead.
+    m = _SECTOR.search(low)
+    if m:
+        num = m.group(1)
+        for own in _SECTOR_OWNERS:
+            if own in low:
+                slug = "%s-sector-%s" % (own, num)
+                if slug in AREAS:
+                    return slug
+    area = r.get("area") or ""
+    for lab, slug in _LOC_LABELS:
+        if lab and re.search(r'\b' + re.escape(lab) + r'\b', low):
+            # An address naming the district the row already sits inside must not pull the row back
+            # out of its sector: the row's own area is the finer statement of the two.
+            if area.startswith(slug + "-"):
+                return area
+            return slug
+    return None
+
+
+_LOC_LABELS = sorted(((v[0].lower(), k) for k, v in AREAS.items()), key=lambda t: -len(t[0]))
+
+
 def maps_url(name, addr, area):
     q = ", ".join(x for x in [name, addr, area, "Delhi"] if x)
     return "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(q)
@@ -2662,9 +2702,15 @@ def build():
             r["metro"] = {"station": STATION_LABEL.get(r["station"], r["station"]),
                           "km": r["km"], "basis": r["basis"] or "walk"}
         else:
-            lat, lon = AREAS[r["area"]][1], AREAS[r["area"]][2]
-            st, km = nearest(lat, lon)
-            r["metro"] = {"station": STATION_LABEL.get(st, st), "km": km, "basis": "area"}
+            # The station comes from the address's own locality where the address names one; the
+            # distance is left empty either way, because the point measured from is a centroid and
+            # not this venue's door.
+            _slug = addr_slug(r)
+            _src = _slug or r["area"]
+            lat, lon = AREAS[_src][1], AREAS[_src][2]
+            st, _centroid_km = nearest(lat, lon)
+            r["metro"] = {"station": STATION_LABEL.get(st, st), "km": None,
+                          "basis": "address" if _slug else "area"}
         r["maps"] = maps_url(r["name"], r["addrs"][0] if r["addrs"] else "", r["areaName"]) if r["addrs"] else None
         if r["id"] in MAPS_FIX:
             r["maps"] = MAPS_FIX[r["id"]]
