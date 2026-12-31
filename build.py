@@ -272,8 +272,6 @@ MAKEUP = [
       note="On B&WSSC's empanelled list, active to June 2028."),
     e("SkillUp Pace", "rajouri-garden", "", note="Two centres: Rajouri Garden and Vikaspuri. On B&WSSC's empanelled list."),
     e("SkillUp Pace", "vikaspuri", "", note="Second centre."),
-    e("Glam by Jyo Beauty & Academy", "south-east-delhi", "", nometro=True,
-      note="Orane-linked franchise in South East Delhi, on B&WSSC's empanelled list. No street address published."),
     e("Keywest Academy", "central-delhi", "Building 63, 1st floor", nometro=True,
       note="Makeup levels 1-2, hair, nails; courses from 2 days to 1 year, weekend batches. The street address was cut off on the page the research read."),
     e("Pachouli School of Aesthetics, Nutrition and Wellness", "shivalik",
@@ -873,7 +871,7 @@ FILLS = {
     'british-ihm--patel-nagar': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the operator publishes one set of images across its centres, and the two frames that came back for this address are the same files as the Rohini listing's, a hotel bar and a kitchen, with no sign, board or landmark in either that ties it to this building, so neither is used here."},
     'british-ihm--rohini': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, with no sign, board or landmark in either that ties it to this building, so neither is used here."},
     'ihm-ashok--chanakyapuri': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the gallery that came back for this address is Hotel Samrat's lobby, banquet hall and gardens, with no classroom, training restaurant or lab and no institute signage, so none of it is used here."},
-    'future-aviation-institute--dwarka-sector-18': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the gallery that came back for this address belongs to Bright Future Aviation Institute, a different name, so none of those pictures are used here."},
+    'future-aviation-institute--dwarka-sector-18': {'addr': '', 'phone': '', 'note': "The Maps page at this address belongs to Bright Future Aviation Institute Pvt. Ltd., a different school registered in 2024, and all twelve pictures on it are Bright Future's, so the row has no photos."},
     'ahilya-bai-college-of-nursing--lok-nayak': {'addr': 'Lok Nayak Hospital, New Delhi 110002', 'phone': '', 'note': ''},
     'aiims-college-of-nursing--ansari-nagar': {'addr': 'AIIMS, Sri Aurobindo Marg, Ansari Nagar, New Delhi 110029', 'phone': '', 'note': "AIIMS's own contact page; the college sits on the campus"},
     'aim-s-college-of-nursing--jwalapuri': {'addr': 'A-589-90, Jwalapuri, 4 Number, New Delhi 110087', 'phone': '', 'note': ''},
@@ -886,7 +884,7 @@ FILLS = {
     'delhi-govt-iti-hastsal--hastsal': {'addr': '', 'phone': '011-28121086', 'note': 'No street address in the government directory. DTE lists "ITI (W) Hastsal, Delhi" with phones 011-28121086 and 011-28122402.'},
     'delhi-govt-iti-jahangirpuri--jahangirpuri': {'addr': '', 'phone': '011-27637928', 'note': 'DTE lists "ITI Jahangirpuri" with phones 011-27637928 and 011-27634888. No street.'},
     'delhi-govt-iti-mangolpuri--mangolpuri': {'addr': '', 'phone': '011-27291812', 'note': 'DTE lists "ITI, Mangolpuri, Delhi" with phones 011-272918121 and 011-272918122. No street.'},
-    'delhi-govt-iti-mayur-vihar--mayur-vihar': {'addr': '', 'phone': '011-22753998', 'note': 'DTE lists it as "ITI Khichripur, Mayur Vihar, Delhi" with phones 011-22753998 and 011-22750621. No street number - worth also correcting the name in the data, since the government calls it ITI Khichripur.'},
+    'delhi-govt-iti-mayur-vihar--mayur-vihar': {'addr': '', 'phone': '011-22753998', 'note': 'DTE lists it as "ITI Khichripur, Mayur Vihar, Delhi" with phones 011-22753998 and 011-22750621. No street number.'},
     'delhi-govt-iti-mori-gate--mori-gate': {'addr': '', 'phone': '011-23967449', 'note': 'DTE lists "ITI (W) Mori Gate, Gokhle Road, Delhi" with phones 011-23967449 and 011-23929889. A road, no number.'},
     'delhi-govt-iti-siri-fort--siri-fort': {'addr': '', 'phone': '011-26491842', 'note': 'DTE lists "ITI Siri Fort (W), New Delhi" with phones 011-26491842 and 011-26494358. No street.'},
     'dharamshila-narayana-college-of-nursing--vasundhara-enclave': {'addr': 'Vasundhara Enclave, New Delhi 110096', 'phone': '', 'note': ''},
@@ -896,7 +894,6 @@ FILLS = {
     'florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden': {'addr': 'G.T.B. Hospital, Dilshad Garden, Delhi 110095', 'phone': '', 'note': ''},
     'g-g-modeling-academy--delhi-city': {'addr': '', 'phone': '', 'note': 'No address. Both the agency site and the academy page give "Delhi" only, no area even. This row cannot carry a map link or a metro without a phone call.'},
     'ginni-devi-action-college-of-nursing--paschim-vihar': {'addr': 'FC-34-A-4, Paschim Vihar, New Delhi 110063', 'phone': '', 'note': ''},
-    'glam-by-jyo-beauty-academy--south-east-delhi': {'addr': '', 'phone': '', 'note': 'No address. B&WSSC lists the franchise as South East Delhi only, and the Orane Delhi-NCR location list does not carry it. Nothing to pin.'},
     'hindu-rao-college-of-nursing--malka-ganj': {'addr': 'Hindu Rao Hospital, Bara Hindu Rao, Delhi 110007', 'phone': '', 'note': ''},
     'holy-family-college-of-nursing--okhla': {'addr': 'Okhla Road, New Delhi 110025', 'phone': '', 'note': ''},
     'hope-institute-of-hospitality-management--central-delhi': {'addr': '15A, Main Vikas Marg, Metro Pillar 54-55, Laxmi Nagar, Delhi 110092, near Nirman Vihar metro station (own site). Area should change to Laxmi Nagar.', 'phone': '', 'note': ''},
@@ -974,11 +971,21 @@ CROSS_CAT = {
 }
 
 ADDNOTE = {
+    'apeejay-institute-of-mass-communication-aimc--dwarka-sector-8': "The pictures here are of the Apeejay campus, not of the institute's own frontage, so they place the school without showing the AIMC name.",
     # A caution that has to sit on the row itself, above the photo reason.
     'british-ihm--rohini': "The operator also runs a site at Hotel City Park, KP Block, Poorvi Pitampura 110034, where it says classes are held inside the hotel. It lists that address under this Rohini branch, so confirm which site you would attend before paying.",
 }
 
+# Notes that go on the row exactly as written: plain prose about pictures or a
+# listing, with no fee or course length for the commercial strip to take out.
+NOTE_RAW = {
+    'future-aviation-institute--dwarka-sector-18': "The Maps page at this address belongs to Bright Future Aviation Institute Pvt. Ltd., a different school registered in 2024, and all twelve pictures on it are Bright Future's, so the row has no photos.",
+}
+
 MAPS_FIX = {
+    # No place pin exists for this school; Maps only carries the newer school at the
+    # same address, so the button searches the name we mean and nothing else.
+    'future-aviation-institute--dwarka-sector-18': "https://www.google.com/maps/search/?api=1&query=Future+Aviation+Institute%2C+Sector+18%2C+Dwarka%2C+Delhi",
     # An exact place pin, where the search query would land somewhere else.
     'british-ihm--rohini': "https://www.google.com/maps/place/C-9%2F8,+Bhagwan+Mahavir+Marg,+Pocket+9,+Sector+8C,+Rohini,+Delhi,+110085/@28.704823,77.128458,17z/data=!3m1!4b1!4m6!3m5!1s0x390d03df0a170e21:0xb4187f89e2b3f7e5!8m2!3d28.704823!4d77.128458!16s%2Fg%2F11w8krwhfk",
 }
@@ -990,6 +997,53 @@ PHOTO_NOTE = {
     'sant-parmanand-college-of-nursing--burari': "Photos left out on purpose: the three images that come back for this address are two admission creatives and a street view, none of them the building, so none are used here.",
     'florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden': "Photos left out on purpose: the listing has a map page and no gallery, so there is no picture of this address to use.",
 }
+
+# Reasons from the photo lane for rows that carry no picture. The note already on a
+# row wins over anything here.
+PHOTO_NOTE_LANE = {
+    'camrin-airhostess--south-extension': "Photos left out on purpose: the Maps listing for this address has no gallery, so there is no picture of it to use.",
+    'fly-aia--dwarka-sector-1': "Photos left out on purpose: the gallery is selfies and letter tiles, and the one room frame is 700px, under the 800px floor, so none are used here.",
+    'cita-aviation-academy--dwarka-sector-23': "Photos left out on purpose: the Maps gallery is a portrait headshot and a Costa Coffee panorama, neither of them this academy, so none are used here.",
+    'alaska-aviation-academy--palam-village': "Photos left out on purpose: the Maps gallery is two letter tiles, with no photograph of the venue, so none are used here.",
+    'aptech-aviation-academy--preet-vihar': "Photos left out on purpose: the Maps listing has no gallery, so there is no picture of this address to use.",
+    'indian-hotel-academy-iha--vasant-kunj': "Photos left out on purpose: the gallery is award ceremonies and event photographs, a car advertisement and the logo, with no frame of the venue, so none are used here.",
+    'lakme-academy-powered-by-aptech--lajpat-nagar': "Photos left out on purpose: the gallery is Instagram reel frames and advertisement creatives with the academy's handle and captions burnt into every frame, including the two that show the salon studio, so no frame is clean.",
+    'lakme-academy-powered-by-aptech--karol-bagh': "Photos left out on purpose: the gallery is nail-art close-ups, a student poster and certificate photographs, with no room or building, so none are used here.",
+    'lakme-academy-powered-by-aptech--dwarka-sector-12': "Photos left out on purpose: the gallery is model portraits, nail-art close-ups and an academy poster, with no frame of the venue, so none are used here.",
+    'lakme-academy-powered-by-aptech--saket': "Photos left out on purpose: the gallery is make-up and nail-art close-ups and bridal portraits, with no room or building, so none are used here.",
+    'lakme-academy-powered-by-aptech--new-krishna-park': "Photos left out on purpose: the gallery is Instagram reel frames and advertisement creatives for the Janakpuri branch, with no frame of this venue, so none are used here.",
+    'lakme-academy-powered-by-aptech--satya-niketan': "Photos left out on purpose: the gallery is reel frames, an admission creative and bridal portraits, with no room or building, so none are used here.",
+    'orane-international--vikaspuri': "Photos left out on purpose: the gallery is pageant and graduation event photographs plus nail art, with no frame of the venue, so none are used here.",
+    'international-beauty-academy--pandav-nagar': "Photos left out on purpose: the only image is a bridal model portrait, not this academy, so none is used here.",
+    'jawed-habib-academy--prashant-vihar': "Photos left out on purpose: the gallery shows other businesses, the Affinity Luxe Salon and The Nail Studio shopfronts, and make-up portraits, nothing carrying this academy's signage, so none are used here.",
+    'blossom-kochhar-college-of-creative-arts-design--greater-kailash': "Photos left out on purpose: the two images are a lit-up tent walkway at night and a selfie in a car, neither of them the school, so none are used here.",
+    'us-international-beauty-school--rajouri-garden': "Photos left out on purpose: no Maps listing resolves under this name, so there is no picture of this address to use.",
+    'vlcc-school-of-beauty--malviya-nagar': "Photos left out on purpose: no Maps listing resolves under this name, so there is no picture of this address to use.",
+    'new-delhi-ymca-iftd--connaught-place': "Photos left out on purpose: the Maps place page has no photo gallery, so there is no picture of this address to use.",
+    'alaska-aviation-academy--dwarka-sector-7': "Photos left out on purpose: the gallery holds two placeholder tiles and no photographs, so none are used here.",
+    'international-cabin-crew-academy-itnl--dwarka-sector-8': "Photos left out on purpose: the single image is a logo card for Ellan Cabin Crew Academy, a different school, so none is used here.",
+    'tnc-aviation--aerocity': "Photos left out on purpose: the gallery is placeholder letter tiles, stock portraits and students photographed by another school's aircraft, with no frame of this venue, so none are used here.",
+    'ihbas-college-of-nursing--dilshad-garden': "Photos left out on purpose: the Maps place page for the college has no photo gallery, so there is no picture of this address to use.",
+    'smt-j-r-t-moolchand-college-of-nursing--lajpat-nagar': "Photos left out on purpose: no Maps listing resolves for this college, and the only name match was Rajkumari Amrit Kaur College of Nursing's page, a different college, so none are used here.",
+}
+for _k, _v in PHOTO_NOTE_LANE.items():
+    PHOTO_NOTE.setdefault(_k, _v)
+
+# Rows that already carry an address or phone note: the photo reason is a second
+# sentence in the same note, address first, because a row with no picture and no
+# explanation reads as an oversight.
+PHOTO_APPEND = {
+    'delhi-govt-iti-mangolpuri--mangolpuri': "Photos left out on purpose: the official gallery is event photographs only, with no frame of the venue, so none are used here.",
+    'delhi-govt-iti-hastsal--hastsal': "Photos left out on purpose: no Maps listing resolves under this name and no official site with a gallery was found, so there is no picture of this address to use.",
+    'delhi-govt-iti-mori-gate--mori-gate': "Photos left out on purpose: no Maps listing resolves under this name and the official site has no photo gallery, so there is no picture of this address to use.",
+    'delhi-govt-iti-siri-fort--siri-fort': "Photos left out on purpose: no Maps listing resolves under this name, so there is no picture of this address to use.",
+    # keyed on the pre-rename id: NAME_FIX recomputes the slug later in the build
+    'delhi-govt-iti-mayur-vihar--mayur-vihar': "Photos left out on purpose: the official gallery is event photographs only, with no frame of the venue, so none are used here.",
+    'skillup-pace--rajouri-garden': "Photos left out on purpose: the single image is a digital-marketing course poster for the Rohini branch, so none is used here.",
+    'skillup-pace--vikaspuri': "Photos left out on purpose: the single image is a course-list signboard photographed on a shutter, so none is used here.",
+    'parul-garg-makeup-academy--moti-bagh': "Photos left out on purpose: the gallery is bridal model portfolio shots and a logo card, with no studio or building, so none are used here.",
+}
+
 
 SEATS = {
     'ahilya-bai-college-of-nursing--lok-nayak': 'B.Sc (Hons) Nursing 40',
@@ -1104,6 +1158,18 @@ ACTING_ENABLED = True
 # Wellness trades the owner asked to take out on 31 Dec; kept as data, excluded here.
 DROPPED_TRADES = {"yoga-ayurveda", "nutrition", "fitness"}
 
+# Rows taken out of the app, with the reason. The data is gone from the lists
+# above; the id stays here so a row that later turns up with a real address can
+# be put back instead of being researched again from nothing.
+DROPPED_ROWS = {
+    'glam-by-jyo-beauty-academy--south-east-delhi': (
+        "Glam by Jyo Beauty & Academy, South East Delhi. One record names it anywhere, B&WSSC's "
+        "empanelled register, which gives a district and no street, no phone and no contact. No Maps "
+        "listing, no site, no Instagram, no Justdial, no Sulekha. A row with no address and no map link "
+        "cannot be used by anyone looking for a class, so it was removed on 31 Dec 2026. It comes back "
+        "if a real address ever appears."),
+}
+
 # A trade earns its place with at least this many Delhi centres. Below it the
 # trade is held back but its data stays, so a trade that later grows past the
 # floor comes back on its own and one that shrinks below it drops. Change the
@@ -1144,7 +1210,483 @@ def slugify(s):
 # root. PHOTOS and an optional photos.json carry the lane's mapping; anything the
 # existing academies.json already holds is kept, so a rebuild can never wipe a
 # photo batch that has already been published.
-PHOTOS = {}
+# The photo state of record: id -> frames under photos/. Filled from the lane's
+# merges, so build.py reproduces every row's pictures without any side file.
+PHOTOS = {
+    'kathak-kendra--chanakyapuri': [
+        'photos/kathak-kendra--chanakyapuri-1.jpg',
+        'photos/kathak-kendra--chanakyapuri-2.jpg',
+        'photos/kathak-kendra--chanakyapuri-3.jpg',
+    ],
+    'tarang-global-music-academy--dwarka-sector-12': [
+        'photos/tarang-global-music-academy--dwarka-sector-12-1.jpg',
+        'photos/tarang-global-music-academy--dwarka-sector-12-2.jpg',
+    ],
+    'apeejay-institute-of-mass-communication-aimc--dwarka-sector-8': [
+        'photos/apeejay-institute-of-mass-communication-aimc--dwarka-sector-8-1.jpg',
+        'photos/apeejay-institute-of-mass-communication-aimc--dwarka-sector-8-2.jpg',
+        'photos/apeejay-institute-of-mass-communication-aimc--dwarka-sector-8-3.jpg',
+    ],
+    'nrai-school-of-mass-communication--gautam-nagar': [
+        'photos/nrai-school-of-mass-communication--gautam-nagar-1.jpg',
+    ],
+    'gandharva-mahavidyalaya-new-delhi--ito': [
+        'photos/gandharva-mahavidyalaya-new-delhi--ito-1.jpg',
+        'photos/gandharva-mahavidyalaya-new-delhi--ito-2.jpg',
+        'photos/gandharva-mahavidyalaya-new-delhi--ito-3.jpg',
+    ],
+    'orane-international--kamla-nagar': [
+        'photos/orane-international--kamla-nagar-1.jpg',
+        'photos/orane-international--kamla-nagar-2.jpg',
+        'photos/orane-international--kamla-nagar-3.jpg',
+    ],
+    'vlcc-school-of-beauty--kamla-nagar': [
+        'photos/vlcc-school-of-beauty--kamla-nagar-1.jpg',
+        'photos/vlcc-school-of-beauty--kamla-nagar-2.jpg',
+    ],
+    'rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar': [
+        'photos/rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar-1.jpg',
+        'photos/rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar-2.jpg',
+        'photos/rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar-3.jpg',
+    ],
+    'abhi-institute-of-hotel-management--dwarka-sector-7': [
+        'photos/abhi-institute-of-hotel-management--dwarka-sector-7-1.jpg',
+        'photos/abhi-institute-of-hotel-management--dwarka-sector-7-2.jpg',
+        'photos/abhi-institute-of-hotel-management--dwarka-sector-7-3.jpg',
+    ],
+    'air-grace-aviation-academy--barakhamba-road': [
+        'photos/air-grace-aviation-academy--barakhamba-road-1.jpg',
+        'photos/air-grace-aviation-academy--barakhamba-road-2.jpg',
+        'photos/air-grace-aviation-academy--barakhamba-road-3.jpg',
+    ],
+    'airborne-airhostess-academy--raja-garden': [
+        'photos/airborne-airhostess-academy--raja-garden-1.jpg',
+        'photos/airborne-airhostess-academy--raja-garden-2.jpg',
+    ],
+    'airborne-aviation-academy--dwarka-sector-7': [
+        'photos/airborne-aviation-academy--dwarka-sector-7-1.jpg',
+        'photos/airborne-aviation-academy--dwarka-sector-7-2.jpg',
+        'photos/airborne-aviation-academy--dwarka-sector-7-3.jpg',
+    ],
+    'airolus-academy--dwarka-sector-8': [
+        'photos/airolus-academy--dwarka-sector-8-1.jpg',
+        'photos/airolus-academy--dwarka-sector-8-2.jpg',
+        'photos/airolus-academy--dwarka-sector-8-3.jpg',
+    ],
+    'alroz-aviation--lajpat-nagar': [
+        'photos/alroz-aviation--lajpat-nagar-1.jpg',
+        'photos/alroz-aviation--lajpat-nagar-2.jpg',
+    ],
+    'ambiance-fly-institute--dwarka-sector-7': [
+        'photos/ambiance-fly-institute--dwarka-sector-7-1.jpg',
+        'photos/ambiance-fly-institute--dwarka-sector-7-2.jpg',
+    ],
+    'aptech-aviation-academy--janakpuri': [
+        'photos/aptech-aviation-academy--janakpuri-1.jpg',
+    ],
+    'aptech-aviation-academy--rajouri-garden': [
+        'photos/aptech-aviation-academy--rajouri-garden-1.jpg',
+        'photos/aptech-aviation-academy--rajouri-garden-2.jpg',
+        'photos/aptech-aviation-academy--rajouri-garden-3.jpg',
+    ],
+    'banarsidas-chandiwala-institute-of-hotel-management--kalkaji': [
+        'photos/banarsidas-chandiwala-institute-of-hotel-management--kalkaji-1.jpg',
+        'photos/banarsidas-chandiwala-institute-of-hotel-management--kalkaji-2.jpg',
+        'photos/banarsidas-chandiwala-institute-of-hotel-management--kalkaji-3.jpg',
+    ],
+    'british-ihm--nirman-vihar': [
+        'photos/british-ihm--nirman-vihar-1.jpg',
+    ],
+    'cea-aviation--laxmi-nagar': [
+        'photos/cea-aviation--laxmi-nagar-1.jpg',
+        'photos/cea-aviation--laxmi-nagar-2.jpg',
+    ],
+    'cii-institute-of-hospitality--chanakyapuri': [
+        'photos/cii-institute-of-hospitality--chanakyapuri-1.jpg',
+    ],
+    'delhi-air-hostess-academy--dwarka-sector-7': [
+        'photos/delhi-air-hostess-academy--dwarka-sector-7-1.jpg',
+        'photos/delhi-air-hostess-academy--dwarka-sector-7-2.jpg',
+        'photos/delhi-air-hostess-academy--dwarka-sector-7-3.jpg',
+    ],
+    'delhi-air-hostess-academy--lajpat-nagar': [
+        'photos/delhi-air-hostess-academy--lajpat-nagar-1.jpg',
+        'photos/delhi-air-hostess-academy--lajpat-nagar-2.jpg',
+        'photos/delhi-air-hostess-academy--lajpat-nagar-3.jpg',
+    ],
+    'delhi-govt-iti-jahangirpuri--jahangirpuri': [
+        'photos/delhi-govt-iti-jahangirpuri--jahangirpuri-1.jpg',
+    ],
+    'delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar': [
+        'photos/delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar-1.jpg',
+        'photos/delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar-2.jpg',
+    ],
+    'delhi-institute-of-hotel-management-tourism-dihmt--guru-nanak-pura': [
+        'photos/delhi-institute-of-hotel-management-tourism-dihmt--guru-nanak-pura-1.jpg',
+        'photos/delhi-institute-of-hotel-management-tourism-dihmt--guru-nanak-pura-2.jpg',
+        'photos/delhi-institute-of-hotel-management-tourism-dihmt--guru-nanak-pura-3.jpg',
+    ],
+    'dhmi-run-by-dpmi-vocational-institute--central-delhi': [
+        'photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-1.jpg',
+        'photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-2.jpg',
+        'photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-3.jpg',
+    ],
+    'dr-rml-hospital--baba-kharak-singh-marg': [
+        'photos/dr-rml-hospital--baba-kharak-singh-marg-1.jpg',
+        'photos/dr-rml-hospital--baba-kharak-singh-marg-2.jpg',
+        'photos/dr-rml-hospital--baba-kharak-singh-marg-3.jpg',
+    ],
+    'dseu-sir-cv-raman-campus--dheerpur': [
+        'photos/dseu-sir-cv-raman-campus--dheerpur-1.jpg',
+        'photos/dseu-sir-cv-raman-campus--dheerpur-2.jpg',
+        'photos/dseu-sir-cv-raman-campus--dheerpur-3.jpg',
+    ],
+    'edu-brain-academy--okhla-phase-2': [
+        'photos/edu-brain-academy--okhla-phase-2-1.jpg',
+        'photos/edu-brain-academy--okhla-phase-2-2.jpg',
+        'photos/edu-brain-academy--okhla-phase-2-3.jpg',
+    ],
+    'edu-brain-academy--ramesh-nagar': [
+        'photos/edu-brain-academy--ramesh-nagar-1.jpg',
+        'photos/edu-brain-academy--ramesh-nagar-2.jpg',
+        'photos/edu-brain-academy--ramesh-nagar-3.jpg',
+    ],
+    'fly-aia--sadh-nagar': [
+        'photos/fly-aia--sadh-nagar-1.jpg',
+        'photos/fly-aia--sadh-nagar-2.jpg',
+        'photos/fly-aia--sadh-nagar-3.jpg',
+    ],
+    'flying-queen-air-hostess-academy--kohat-enclave': [
+        'photos/flying-queen-air-hostess-academy--kohat-enclave-1.jpg',
+        'photos/flying-queen-air-hostess-academy--kohat-enclave-2.jpg',
+    ],
+    'flywings-fwstc--dwarka': [
+        'photos/flywings-fwstc--dwarka-1.jpg',
+        'photos/flywings-fwstc--dwarka-2.jpg',
+    ],
+    'frankfinn-institute-of-air-hostess-training--janakpuri': [
+        'photos/frankfinn-institute-of-air-hostess-training--janakpuri-1.jpg',
+    ],
+    'frankfinn-institute-of-air-hostess-training--nirman-vihar': [
+        'photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-1.jpg',
+        'photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-2.jpg',
+        'photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-3.jpg',
+    ],
+    'frankfinn-institute-of-air-hostess-training--shakti-nagar': [
+        'photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-1.jpg',
+        'photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-2.jpg',
+        'photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-3.jpg',
+    ],
+    'frankfinn-institute-of-air-hostess-training--south-extension': [
+        'photos/frankfinn-institute-of-air-hostess-training--south-extension-1.jpg',
+        'photos/frankfinn-institute-of-air-hostess-training--south-extension-2.jpg',
+    ],
+    'frankfinn-institute-of-air-hostess-training--vishal-enclave': [
+        'photos/frankfinn-institute-of-air-hostess-training--vishal-enclave-1.jpg',
+        'photos/frankfinn-institute-of-air-hostess-training--vishal-enclave-2.jpg',
+        'photos/frankfinn-institute-of-air-hostess-training--vishal-enclave-3.jpg',
+    ],
+    'hope-institute-of-hospitality-management--laxmi-nagar': [
+        'photos/hope-institute-of-hospitality-management--laxmi-nagar-1.jpg',
+        'photos/hope-institute-of-hospitality-management--laxmi-nagar-2.jpg',
+        'photos/hope-institute-of-hospitality-management--laxmi-nagar-3.jpg',
+    ],
+    'iforever-international-academy--preet-vihar': [
+        'photos/iforever-international-academy--preet-vihar-1.jpg',
+        'photos/iforever-international-academy--preet-vihar-2.jpg',
+    ],
+    'igia-india--janakpuri': [
+        'photos/igia-india--janakpuri-1.jpg',
+        'photos/igia-india--janakpuri-2.jpg',
+        'photos/igia-india--janakpuri-3.jpg',
+    ],
+    'ihm-pusa--pusa': [
+        'photos/ihm-pusa--pusa-1.jpg',
+        'photos/ihm-pusa--pusa-2.jpg',
+        'photos/ihm-pusa--pusa-3.jpg',
+    ],
+    'iihm-delhi--mohan-cooperative': [
+        'photos/iihm-delhi--mohan-cooperative-1.jpg',
+        'photos/iihm-delhi--mohan-cooperative-2.jpg',
+    ],
+    'indian-hotel-academy-iha--meenakshi-garden': [
+        'photos/indian-hotel-academy-iha--meenakshi-garden-2.jpg',
+    ],
+    'institute-of-bakery-culinary-arts-ibca--new-krishna-park': [
+        'photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-1.jpg',
+        'photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-2.jpg',
+        'photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-3.jpg',
+    ],
+    'institute-of-para-medical-technology--chhatarpur': [
+        'photos/institute-of-para-medical-technology--chhatarpur-1.jpg',
+        'photos/institute-of-para-medical-technology--chhatarpur-2.jpg',
+        'photos/institute-of-para-medical-technology--chhatarpur-3.jpg',
+    ],
+    'institute-of-paramedical-sciences-and-research--asola': [
+        'photos/institute-of-paramedical-sciences-and-research--asola-1.jpg',
+        'photos/institute-of-paramedical-sciences-and-research--asola-2.jpg',
+        'photos/institute-of-paramedical-sciences-and-research--asola-3.jpg',
+    ],
+    'ipsm-institute-of-hotel-management--dwarka-sector-7': [
+        'photos/ipsm-institute-of-hotel-management--dwarka-sector-7-1.jpg',
+        'photos/ipsm-institute-of-hotel-management--dwarka-sector-7-2.jpg',
+        'photos/ipsm-institute-of-hotel-management--dwarka-sector-7-3.jpg',
+    ],
+    'jawed-habib-academy--laxmi-nagar': [
+        'photos/jawed-habib-academy--laxmi-nagar-1.jpg',
+    ],
+    'jims-jagan-institute--rohini': [
+        'photos/jims-jagan-institute--rohini-1.jpg',
+        'photos/jims-jagan-institute--rohini-2.jpg',
+        'photos/jims-jagan-institute--rohini-3.jpg',
+    ],
+    'k2n-beauty-lounge-academy--rohini': [
+        'photos/k2n-beauty-lounge-academy--rohini-1.jpg',
+        'photos/k2n-beauty-lounge-academy--rohini-2.jpg',
+        'photos/k2n-beauty-lounge-academy--rohini-3.jpg',
+    ],
+    'kalakriti-academy--vishnu-garden': [
+        'photos/kalakriti-academy--vishnu-garden-1.jpg',
+    ],
+    'keywest-academy--central-delhi': [
+        'photos/keywest-academy--central-delhi-1.jpg',
+        'photos/keywest-academy--central-delhi-2.jpg',
+        'photos/keywest-academy--central-delhi-3.jpg',
+    ],
+    'la-international-makeup-academy--vishal-enclave': [
+        'photos/la-international-makeup-academy--vishal-enclave-1.jpg',
+        'photos/la-international-makeup-academy--vishal-enclave-2.jpg',
+        'photos/la-international-makeup-academy--vishal-enclave-3.jpg',
+    ],
+    'lady-reading-health-school--bara-hindu-rao': [
+        'photos/lady-reading-health-school--bara-hindu-rao-1.jpg',
+    ],
+    'lakme-academy-powered-by-aptech--kohat-enclave': [
+        'photos/lakme-academy-powered-by-aptech--kohat-enclave-1.jpg',
+    ],
+    'lakme-academy-powered-by-aptech--rajouri-garden': [
+        'photos/lakme-academy-powered-by-aptech--rajouri-garden-1.jpg',
+    ],
+    'lakme-academy-powered-by-aptech--rohini-sector-10': [
+        'photos/lakme-academy-powered-by-aptech--rohini-sector-10-1.jpg',
+        'photos/lakme-academy-powered-by-aptech--rohini-sector-10-2.jpg',
+        'photos/lakme-academy-powered-by-aptech--rohini-sector-10-3.jpg',
+    ],
+    'lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini': [
+        'photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-1.jpg',
+        'photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-2.jpg',
+        'photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-3.jpg',
+    ],
+    'london-beauty-academy--south-extension': [
+        'photos/london-beauty-academy--south-extension-1.jpg',
+        'photos/london-beauty-academy--south-extension-2.jpg',
+    ],
+    'm-clap-hair-beauty-makeup-academy--tejab-mill': [
+        'photos/m-clap-hair-beauty-makeup-academy--tejab-mill-1.jpg',
+        'photos/m-clap-hair-beauty-makeup-academy--tejab-mill-2.jpg',
+        'photos/m-clap-hair-beauty-makeup-academy--tejab-mill-3.jpg',
+    ],
+    'mata-risalo-devi-college-of-nursing--narela': [
+        'photos/mata-risalo-devi-college-of-nursing--narela-1.jpg',
+    ],
+    'mbj-makeup-studio-and-salon--janakpuri': [
+        'photos/mbj-makeup-studio-and-salon--janakpuri-1.jpg',
+        'photos/mbj-makeup-studio-and-salon--janakpuri-2.jpg',
+        'photos/mbj-makeup-studio-and-salon--janakpuri-3.jpg',
+    ],
+    'nanak-training-institute--chanderlok': [
+        'photos/nanak-training-institute--chanderlok-1.jpg',
+        'photos/nanak-training-institute--chanderlok-2.jpg',
+        'photos/nanak-training-institute--chanderlok-3.jpg',
+    ],
+    'orane-international--aya-nagar': [
+        'photos/orane-international--aya-nagar-1.jpg',
+        'photos/orane-international--aya-nagar-2.jpg',
+        'photos/orane-international--aya-nagar-3.jpg',
+    ],
+    'orane-international--dwarka-sector-12': [
+        'photos/orane-international--dwarka-sector-12-1.jpg',
+        'photos/orane-international--dwarka-sector-12-2.jpg',
+        'photos/orane-international--dwarka-sector-12-3.jpg',
+    ],
+    'orane-international--kingsway-camp': [
+        'photos/orane-international--kingsway-camp-1.jpg',
+        'photos/orane-international--kingsway-camp-2.jpg',
+        'photos/orane-international--kingsway-camp-3.jpg',
+    ],
+    'orane-international--kohat-enclave': [
+        'photos/orane-international--kohat-enclave-1.jpg',
+        'photos/orane-international--kohat-enclave-2.jpg',
+        'photos/orane-international--kohat-enclave-3.jpg',
+    ],
+    'orane-international--lajpat-nagar': [
+        'photos/orane-international--lajpat-nagar-1.jpg',
+        'photos/orane-international--lajpat-nagar-2.jpg',
+    ],
+    'orane-international--malviya-nagar': [
+        'photos/orane-international--malviya-nagar-1.jpg',
+        'photos/orane-international--malviya-nagar-2.jpg',
+    ],
+    'orane-international--najafgarh': [
+        'photos/orane-international--najafgarh-1.jpg',
+        'photos/orane-international--najafgarh-2.jpg',
+    ],
+    'orane-international--patel-nagar': [
+        'photos/orane-international--patel-nagar-1.jpg',
+        'photos/orane-international--patel-nagar-2.jpg',
+    ],
+    'orane-international--preet-vihar': [
+        'photos/orane-international--preet-vihar-1.jpg',
+        'photos/orane-international--preet-vihar-2.jpg',
+        'photos/orane-international--preet-vihar-3.jpg',
+    ],
+    'orane-international--rajouri-garden': [
+        'photos/orane-international--rajouri-garden-1.jpg',
+        'photos/orane-international--rajouri-garden-2.jpg',
+        'photos/orane-international--rajouri-garden-3.jpg',
+    ],
+    'orane-international--vasant-kunj': [
+        'photos/orane-international--vasant-kunj-1.jpg',
+        'photos/orane-international--vasant-kunj-2.jpg',
+        'photos/orane-international--vasant-kunj-3.jpg',
+    ],
+    'pachouli-school-of-aesthetics--karol-bagh': [
+        'photos/pachouli-school-of-aesthetics--karol-bagh-1.jpg',
+        'photos/pachouli-school-of-aesthetics--karol-bagh-2.jpg',
+        'photos/pachouli-school-of-aesthetics--karol-bagh-3.jpg',
+    ],
+    'pachouli-school-of-aesthetics--model-town': [
+        'photos/pachouli-school-of-aesthetics--model-town-1.jpg',
+        'photos/pachouli-school-of-aesthetics--model-town-2.jpg',
+        'photos/pachouli-school-of-aesthetics--model-town-3.jpg',
+    ],
+    'pachouli-school-of-aesthetics--punjabi-bagh': [
+        'photos/pachouli-school-of-aesthetics--punjabi-bagh-1.jpg',
+        'photos/pachouli-school-of-aesthetics--punjabi-bagh-2.jpg',
+        'photos/pachouli-school-of-aesthetics--punjabi-bagh-3.jpg',
+    ],
+    'pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik': [
+        'photos/pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik-1.jpg',
+    ],
+    'pd-beauty-academy--rohini': [
+        'photos/pd-beauty-academy--rohini-1.jpg',
+        'photos/pd-beauty-academy--rohini-2.jpg',
+        'photos/pd-beauty-academy--rohini-3.jpg',
+    ],
+    'preste-beauty-aesthetics-institute--lajpat-nagar': [
+        'photos/preste-beauty-aesthetics-institute--lajpat-nagar-1.jpg',
+        'photos/preste-beauty-aesthetics-institute--lajpat-nagar-2.jpg',
+        'photos/preste-beauty-aesthetics-institute--lajpat-nagar-3.jpg',
+    ],
+    'ragini-makeovers-rk--nangloi': [
+        'photos/ragini-makeovers-rk--nangloi-1.jpg',
+    ],
+    'sai-academy-makeup-hair-studio--lajpat-nagar': [
+        'photos/sai-academy-makeup-hair-studio--lajpat-nagar-1.jpg',
+        'photos/sai-academy-makeup-hair-studio--lajpat-nagar-2.jpg',
+        'photos/sai-academy-makeup-hair-studio--lajpat-nagar-3.jpg',
+    ],
+    'sarah-college-of-nursing--budhpur': [
+        'photos/sarah-college-of-nursing--budhpur-1.jpg',
+        'photos/sarah-college-of-nursing--budhpur-2.jpg',
+        'photos/sarah-college-of-nursing--budhpur-3.jpg',
+    ],
+    'shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar': [
+        'photos/shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar-1.jpg',
+        'photos/shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar-2.jpg',
+        'photos/shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar-3.jpg',
+    ],
+    'skylark-institute-of-travel--lajpat-nagar': [
+        'photos/skylark-institute-of-travel--lajpat-nagar-1.jpg',
+        'photos/skylark-institute-of-travel--lajpat-nagar-2.jpg',
+    ],
+    'skylynn-aviation--mahavir-enclave': [
+        'photos/skylynn-aviation--mahavir-enclave-1.jpg',
+        'photos/skylynn-aviation--mahavir-enclave-2.jpg',
+        'photos/skylynn-aviation--mahavir-enclave-3.jpg',
+    ],
+    'sushila-college-of-nursing--narela': [
+        'photos/sushila-college-of-nursing--narela-1.jpg',
+        'photos/sushila-college-of-nursing--narela-2.jpg',
+        'photos/sushila-college-of-nursing--narela-3.jpg',
+    ],
+    'swiss-school-of-beauty--dwarka': [
+        'photos/swiss-school-of-beauty--dwarka-1.jpg',
+        'photos/swiss-school-of-beauty--dwarka-2.jpg',
+        'photos/swiss-school-of-beauty--dwarka-3.jpg',
+    ],
+    'swiss-school-of-beauty--rohini': [
+        'photos/swiss-school-of-beauty--rohini-1.jpg',
+        'photos/swiss-school-of-beauty--rohini-2.jpg',
+        'photos/swiss-school-of-beauty--rohini-3.jpg',
+    ],
+    'taran-virdi--lajpat-nagar': [
+        'photos/taran-virdi--lajpat-nagar-1.jpg',
+        'photos/taran-virdi--lajpat-nagar-2.jpg',
+        'photos/taran-virdi--lajpat-nagar-3.jpg',
+    ],
+    'the-hotel-school-ths--kapashera': [
+        'photos/the-hotel-school-ths--kapashera-1.jpg',
+        'photos/the-hotel-school-ths--kapashera-2.jpg',
+        'photos/the-hotel-school-ths--kapashera-3.jpg',
+    ],
+    'the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg': [
+        'photos/the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg-1.jpg',
+        'photos/the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg-2.jpg',
+        'photos/the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg-3.jpg',
+    ],
+    'the-red-fox-makeup-academy--rajouri-garden': [
+        'photos/the-red-fox-makeup-academy--rajouri-garden-1.jpg',
+        'photos/the-red-fox-makeup-academy--rajouri-garden-2.jpg',
+    ],
+    'tnc-aviation--nehru-place': [
+        'photos/tnc-aviation--nehru-place-1.jpg',
+    ],
+    'toni-guy-academy--greater-kailash': [
+        'photos/toni-guy-academy--greater-kailash-1.jpg',
+        'photos/toni-guy-academy--greater-kailash-2.jpg',
+        'photos/toni-guy-academy--greater-kailash-3.jpg',
+    ],
+    'tritya-air-hostess-academy-taha--south-extension': [
+        'photos/tritya-air-hostess-academy-taha--south-extension-1.jpg',
+        'photos/tritya-air-hostess-academy-taha--south-extension-2.jpg',
+        'photos/tritya-air-hostess-academy-taha--south-extension-3.jpg',
+    ],
+    'uk-international-london-beauty-school--lajpat-nagar': [
+        'photos/uk-international-london-beauty-school--lajpat-nagar-1.jpg',
+    ],
+    'vision-institute-of-aviation--dwarka-sector-7': [
+        'photos/vision-institute-of-aviation--dwarka-sector-7-1.jpg',
+        'photos/vision-institute-of-aviation--dwarka-sector-7-2.jpg',
+        'photos/vision-institute-of-aviation--dwarka-sector-7-3.jpg',
+    ],
+    'vlcc-school-of-beauty--dwarka': [
+        'photos/vlcc-school-of-beauty--dwarka-1.jpg',
+        'photos/vlcc-school-of-beauty--dwarka-2.jpg',
+        'photos/vlcc-school-of-beauty--dwarka-3.jpg',
+    ],
+    'vlcc-school-of-beauty--kohat-enclave': [
+        'photos/vlcc-school-of-beauty--kohat-enclave-1.jpg',
+        'photos/vlcc-school-of-beauty--kohat-enclave-2.jpg',
+        'photos/vlcc-school-of-beauty--kohat-enclave-3.jpg',
+    ],
+    'vlcc-school-of-beauty--lajpat-nagar': [
+        'photos/vlcc-school-of-beauty--lajpat-nagar-1.jpg',
+        'photos/vlcc-school-of-beauty--lajpat-nagar-2.jpg',
+    ],
+    'vlcc-school-of-beauty--preet-vihar': [
+        'photos/vlcc-school-of-beauty--preet-vihar-1.jpg',
+    ],
+    'vmmc-and-safdarjung-hospital--ansari-nagar': [
+        'photos/vmmc-and-safdarjung-hospital--ansari-nagar-1.jpg',
+        'photos/vmmc-and-safdarjung-hospital--ansari-nagar-2.jpg',
+        'photos/vmmc-and-safdarjung-hospital--ansari-nagar-3.jpg',
+    ],
+    'ykg-aviation-academy--dwarka-sector-1': [
+        'photos/ykg-aviation-academy--dwarka-sector-1-1.jpg',
+        'photos/ykg-aviation-academy--dwarka-sector-1-2.jpg',
+    ],
+}
 
 
 def carried_photos():
@@ -1160,10 +1702,9 @@ def carried_photos():
                 for i in a.get("institutes", []):
                     if i.get("photos"):
                         out[i["id"]] = i["photos"]
-    pj = os.path.join(HERE, "photos.json")
-    if os.path.exists(pj):
-        for k, v in json.load(open(pj)).items():
-            out[k] = v
+    # No photos.json read: the table above is the state of record. A stale copy
+    # of that file sitting next to build.py used to be able to put frames back on
+    # a row that had been emptied afterwards, which is not a risk worth carrying.
     return out
 
 
@@ -1549,6 +2090,8 @@ def build():
             r["addnote"] = PHOTO_NOTE[r["id"]]
         if r["id"] in ADDNOTE:
             r["addnote"] = (ADDNOTE[r["id"]] + " " + r.get("addnote", "")).strip()
+        if r["id"] in PHOTO_APPEND:
+            r["addnote"] = (r.get("addnote", "").rstrip() + " " + PHOTO_APPEND[r["id"]]).strip()
         if r["id"] in SEATS:
             c = r["cats"].setdefault("nursing", {"seats": "", "notes": [], "worth": "", "worth_kind": ""})
             c["seats"] = SEATS[r["id"]]
@@ -1599,7 +2142,8 @@ def build():
                 "worth": WORTH_FIX.get((r["name"], r["area"]), strip_commercial(c["worth"])),
                 "worthKind": c["worth_kind"],
                 "metro": r["metro"], "maps": r["maps"],
-                "phone": r.get("phone", ""), "addnote": strip_commercial(r.get("addnote", "")),
+                "phone": r.get("phone", ""),
+                "addnote": NOTE_RAW.get(r["id"], strip_commercial(r.get("addnote", ""))),
                 **({"cross": CROSS[r["id"]]} if r["id"] in CROSS else {}),
                 "photos": (PHOTOS.get(r["id"]) or carry.get(r["id"]) or [])[:3],
                 "cats": [{"slug": s, "name": cat_names[s]} for s in cat_names if s in r["cats"]],
