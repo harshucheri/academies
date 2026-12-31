@@ -82,7 +82,11 @@ const MARK = `<svg class="mark" viewBox="0 0 24 24" aria-hidden="true" fill="non
 function home() {
   const entries = DATA.categories.reduce((n, c) => n + c.count, 0);
   const areas = new Set();
-  DATA.categories.forEach((c) => c.areas.forEach((a) => areas.add(a.name)));
+  const names = new Set();
+  DATA.categories.forEach((c) => c.areas.forEach((a) => {
+    areas.add(a.name);
+    a.institutes.forEach((i) => names.add(i.name));
+  }));
   const trades = DATA.categories.length;
 
   const cards = DATA.categories.map((c, i) => `<a class="trade" href="#/c/${esc(c.slug)}">
@@ -100,6 +104,7 @@ function home() {
     </section>
     <dl class="figures">
       <div class="figure"><dt>Centres</dt><dd>${entries}</dd></div>
+      <div class="figure"><dt>Academies</dt><dd>${names.size}</dd></div>
       <div class="figure"><dt>Areas</dt><dd>${areas.size}</dd></div>
       <div class="figure"><dt>Trades</dt><dd>${trades}</dd></div>
     </dl>
