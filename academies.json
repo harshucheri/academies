@@ -42,8 +42,10 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme+Academy+powered+by+Aptech",
        "phone": "",
-       "addnote": "Maps has no listing for this school at this address, so the button searches its name. Photos left out on purpose, the gallery is Instagram reel frames and advertisement creatives with the academy's handle and captions burnt into every frame, including the two that show the salon studio, so no frame is clean.",
-       "photos": [],
+       "addnote": "Maps has no listing for this school at this address, so the button searches its name.",
+       "photos": [
+        "photos/lakme-academy-powered-by-aptech--lajpat-nagar-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -448,7 +450,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%204%2C%20Park%20End%2C%20Vikas%20Marg%2C%20Preet%20Vihar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/lakme-academy-powered-by-aptech--preet-vihar-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -670,7 +674,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20UA-38%2C%20Bungalow%20Road%2C%20above%20KFC%2C%20Kamla%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/lakme-academy-powered-by-aptech--kamla-nagar-1.jpg",
+        "photos/lakme-academy-powered-by-aptech--kamla-nagar-2.jpg",
+        "photos/lakme-academy-powered-by-aptech--kamla-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",

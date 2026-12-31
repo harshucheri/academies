@@ -1838,6 +1838,17 @@ PHOTOS = {
     'orane-international--vikaspuri': [
         'photos/orane-international--vikaspuri-1.jpg',
     ],
+    'lakme-academy-powered-by-aptech--kamla-nagar': [
+        'photos/lakme-academy-powered-by-aptech--kamla-nagar-1.jpg',
+        'photos/lakme-academy-powered-by-aptech--kamla-nagar-2.jpg',
+        'photos/lakme-academy-powered-by-aptech--kamla-nagar-3.jpg',
+    ],
+    'lakme-academy-powered-by-aptech--lajpat-nagar': [
+        'photos/lakme-academy-powered-by-aptech--lajpat-nagar-1.jpg',
+    ],
+    'lakme-academy-powered-by-aptech--preet-vihar': [
+        'photos/lakme-academy-powered-by-aptech--preet-vihar-1.jpg',
+    ],
 }
 
 
