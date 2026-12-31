@@ -869,7 +869,10 @@ NEW_CATEGORIES = [
         e("GFFI Fitness Academy", "punjabi-bagh", "35 NWA, Punjabi Bagh Club Road, New Delhi 110026", seats="", note="Personal trainer certification covering exercise science and functional anatomy, client screening and assessment, programme design, lifting technique, conditioning and nutrition basics. Certificate is the academy's own.", station="Shivaji Park", km=None, basis="area"),
     ]),
 ]
-CATEGORIES = CATEGORIES + NEW_CATEGORIES
+# Wellness trades the owner asked to take out on 31 Dec. Kept in NEW_CATEGORIES as
+# researched data; excluded from the app by this one line.
+DROPPED_TRADES = {"yoga-ayurveda", "nutrition", "fitness"}
+CATEGORIES = CATEGORIES + [c for c in NEW_CATEGORIES if c["slug"] not in DROPPED_TRADES]
 
 
 
