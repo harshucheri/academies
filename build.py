@@ -869,8 +869,8 @@ CATEGORIES = [
 ]
 # ---- merged from the address pass and the Delhi Nursing Council seat set ----
 FILLS = {
-    'british-ihm--patel-nagar': {'addr': '', 'phone': '', 'note': "Photographs on this page are the operator's own and are used across its centres, so they are not specific to this one."},
-    'british-ihm--rohini': {'addr': '', 'phone': '', 'note': "Photographs on this page are the operator's own and are used across its centres, so they are not specific to this one."},
+    'british-ihm--patel-nagar': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the operator publishes one set of images across its centres, and the two frames that came back for this address are the same files as the Rohini listing's, a hotel bar and a kitchen, with no sign, board or landmark in either that ties it to this building, so neither is used here."},
+    'british-ihm--rohini': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, with no sign, board or landmark in either that ties it to this building, so neither is used here."},
     'ihm-ashok--chanakyapuri': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the gallery that came back for this address is Hotel Samrat's lobby, banquet hall and gardens, with no classroom, training restaurant or lab and no institute signage, so none of it is used here."},
     'future-aviation-institute--dwarka-sector-18': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the gallery that came back for this address belongs to Bright Future Aviation Institute, a different name, so none of those pictures are used here."},
     'ahilya-bai-college-of-nursing--lok-nayak': {'addr': 'Lok Nayak Hospital, New Delhi 110002', 'phone': '', 'note': ''},
