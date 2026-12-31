@@ -14,9 +14,11 @@ institution's coordinate, and are labelled as such in the app.
 Where an entry has no street address in the source research, it carries the
 area only and no metro station at all, rather than a guessed one.
 """
+import hashlib
 import json
 import math
 import os
+import re
 import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -641,7 +643,7 @@ MODELLING = [
       worth="None beyond its own name.", worth_kind="own", kind="Agency that runs classes", nometro=True),
     e("AAFT - Asian Academy of Film & Television", "noida-sector-16a",
       "FC-14/15, Sector 16A, Noida Film City, Noida",
-      note="NCR, not Delhi. Certificate in Modelling, 3 months, five days a week, 80:20 practical to theory: runway walking and posing, camera confidence, grooming and styling, portfolio development, fitness and diet, body language and stage presence. EMI available.",
+      note="NCR, not Delhi. Certificate in Modelling, 3 months, five days a week, 80:20 practical to theory: runway walking and posing, camera confidence, grooming and styling, portfolio development, fitness and diet, body language and stage presence. EMI available. The same film school also runs the photography and videography programmes, so it carries both trades.",
       worth="AAFT's own certificate, from a film school rather than an agency.", worth_kind="own",
       kind="Grooming school", nometro=True, ncr=True),
 ]
@@ -821,7 +823,7 @@ WORTH_NOTE = ("Checkable means the awarding body's own register confirms it. Cla
               "bad school: hotels and salons hire on the interview and the practical test.")
 
 # ---- trades added from the hospitality research, merged 31 Dec ----
-NEW_NCR = [{"category": "cruise", "name": "MSC Training Academy", "addr": "Greater Noida", "area": "Greater Noida", "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, for hotel-department roles aboard. NCR, not Delhi. STCW certification is separate and the candidate's own."}, {"category": "cruise", "name": "Visan Hospitality", "addr": "Gurgaon", "area": "Gurgaon", "note": "Cruise-line course inside a hospitality college: F&B service, food production, front office, kitchen operations and interview preparation for ship jobs. NCR, not Delhi."}, {"category": "guides", "name": "IITTM - Indian Institute of Tourism and Travel Management", "addr": "Noida campus", "area": "Noida", "note": "Autonomous body under the Ministry of Tourism; runs guide training and the Regional Level Guide programme, and hosts the Ministry's Incredible India Tourist Facilitator/Guide (IITF/IITG) online certification. NCR, not Delhi."}, {"category": "photo-video", "name": "AAFT - Asian Academy of Film and Television", "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301", "area": "Noida", "note": "Film school with photography and videography programmes; certificates are the school's own. NCR, not Delhi."}]
+NEW_NCR = [{"category": "cruise", "name": "MSC Training Academy", "addr": "Greater Noida", "area": "Greater Noida", "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, for hotel-department roles aboard. NCR, not Delhi. STCW certification is separate and the candidate's own."}, {"category": "cruise", "name": "Visan Hospitality", "addr": "Gurgaon", "area": "Gurgaon", "note": "Cruise-line course inside a hospitality college: F&B service, food production, front office, kitchen operations and interview preparation for ship jobs. NCR, not Delhi."}, {"category": "guides", "name": "IITTM - Indian Institute of Tourism and Travel Management", "addr": "Noida campus", "area": "Noida", "note": "Autonomous body under the Ministry of Tourism; runs guide training and the Regional Level Guide programme, and hosts the Ministry's Incredible India Tourist Facilitator/Guide (IITF/IITG) online certification. NCR, not Delhi."}]
 
 NEW_CATEGORIES = [
     dict(slug="bar", name="Bar", line="Bartending and bar service", blurb="The schools that teach bartending and bar service in Delhi.", note="Two academies in the whole city, both in Ghitorni. No seat or intake figure is published by either. Hotel-school bartending modules are not listed separately because they sit inside hotel courses, not as a bar school.", entries=[
@@ -851,6 +853,10 @@ NEW_CATEGORIES = [
         e("DCOP - Delhi College of Photography", "kingsway-camp", "1st Floor, 57-58 Outram Lines, Kingsway Camp, New Delhi 110009", seats="", note="12-month, four-semester Creator's Pro across photography, commercial image-making, filmmaking and post-production, plus weekend and specialist short courses. Certificate is the college's own.", station="GTB Nagar", km=None, basis="area"),
         e("Pixel Photography Institute", "paschim-vihar", "Building No 84, 2nd Floor, Avtar Enclave, Paschim Vihar, New Delhi 110063", seats="", note="Photography and videography taught together: camera craft, lighting, editing and content production for freelance and commercial work. Certificate is the institute's own.", station="Paschim Vihar East", km=None, basis="area"),
         e("Delhi School of Photography - Patparganj", "ip-extension", "Mayo International School, I.P. Extension, Patparganj, New Delhi 110092", seats="", note="Runs its Foundation course, 10 classes over five weekends, from a school venue in IP Extension, with advanced and specialist courses above it. Certificate is the school's own.", station="IP Extension", km=None, basis="area"),
+        e("AAFT - Asian Academy of Film & Television", "noida-sector-16a",
+          "FC-14/15, Sector 16A, Noida Film City, Noida 201301",
+          note="", worth="AAFT's own certificate, from a film school rather than an agency.", worth_kind="own",
+          kind="Film school", nometro=True, ncr=True),
         e("Delhi School of Photography - Vasant Kunj", "vasant-kunj", "Aadyant School, 10-11 Nelson Mandela Marg, near Vasant Kunj Gurudwara, New Delhi 110070", seats="", note="The second Delhi venue for the same school's Foundation and advanced photography courses. Certificate is the school's own. Its third venue, Museo Camera in Gurugram, is NCR and not listed.", station="Vasant Vihar", km=None, basis="area"),
     ]),
     dict(slug="food-safety", name="Food Safety", line="FSSAI FoSTaC and hygiene", blurb="Food safety and hygiene training, including FSSAI's FoSTaC.", note="Four entries, all on FSSAI's own FoSTaC empanelled-partner list for Delhi, which is the only register in this category; the FoSTaC certificate is FSSAI's, not the trainer's. FoSTaC modules run 8 to 12 hours over one or two days. No seats published; the partner list gives no intake figures.", entries=[
@@ -907,6 +913,135 @@ def carried_photos():
         for k, v in json.load(open(pj)).items():
             out[k] = v
     return out
+
+
+SW_TEMPLATE = """/* Generated by build.py - do not edit by hand.
+   The version is a hash of the shell files, so every rebuild that changes
+   anything produces a new cache name and the old one is thrown away. */
+
+const VERSION = '%(version)s';
+const CACHE = 'bullseye-' + VERSION;
+
+const SHELL = [
+  './',
+  './index.html',
+  './styles.css',
+  './app.js',
+  './academies.json',
+  './manifest.webmanifest',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/icon-maskable-512.png',
+  './icons/apple-touch-icon-180.png',
+  './newsreader-400.woff2',
+  './inter-400.woff2',
+  './inter-500.woff2',
+  './inter-600.woff2'
+];
+
+self.addEventListener('install', (event) => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+    await cache.addAll(SHELL.map((url) => new Request(url, { cache: 'reload' })));
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys
+      .filter((k) => k.startsWith('bullseye-') && k !== CACHE)
+      .map((k) => caches.delete(k)));
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+
+  // Pages: always try the network first, so a new push shows up on the next
+  // visit; fall back to the cached shell when offline.
+  if (req.mode === 'navigate') {
+    event.respondWith((async () => {
+      try {
+        const fresh = await fetch(req);
+        if (fresh && fresh.ok) {
+          const cache = await caches.open(CACHE);
+          cache.put('./index.html', fresh.clone());
+        }
+        return fresh;
+      } catch (err) {
+        return (await caches.match('./index.html')) || (await caches.match('./')) || Response.error();
+      }
+    })());
+    return;
+  }
+
+  // Everything else: serve the cached copy at once and refresh it behind the
+  // scenes, so the next load has the newer file.
+  event.respondWith((async () => {
+    const cached = await caches.match(req);
+    const network = fetch(req).then((res) => {
+      if (res && res.ok) caches.open(CACHE).then((c) => c.put(req, res.clone()));
+      return res;
+    }).catch(() => null);
+    return cached || (await network) || Response.error();
+  })());
+});
+"""
+
+
+def write_service_worker():
+    """Write sw.js with a cache version hashed from the files it caches."""
+    h = hashlib.sha256()
+    for name in ("index.html", "app.js", "styles.css", "academies.json"):
+        with open(os.path.join(HERE, name), "rb") as f:
+            h.update(f.read())
+    version = h.hexdigest()[:10]
+    with open(os.path.join(HERE, "sw.js"), "w") as f:
+        f.write(SW_TEMPLATE % {"version": version})
+    print("wrote sw.js cache version", version)
+
+
+def _norm_name(s):
+    s = s.lower().replace("&", " and ")
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", s).split())
+
+
+def _dedupe_ncr(rows):
+    """One row per institute. Two trades at one NCR address are one record carrying both."""
+    kept = []
+    for r in rows:
+        r = dict(r)
+        r["cats"] = [r["category"]]
+        for m in kept:
+            a, b = _norm_name(m["addr"]), _norm_name(r["addr"])
+            same_addr = bool(a) and bool(b) and min(len(a), len(b)) >= 20 and (
+                a == b or a.startswith(b) or b.startswith(a))
+            if _norm_name(m["name"]) == _norm_name(r["name"]) or same_addr:
+                for c in r["cats"]:
+                    if c not in m["cats"]:
+                        m["cats"].append(c)
+                if len(r["addr"]) > len(m["addr"]):
+                    m["addr"] = r["addr"]
+                if len(r["area"]) > len(m["area"]):
+                    m["area"] = r["area"]
+                if not m.get("worth"):
+                    m["worth"] = r.get("worth", "")
+                extra = r["note"].replace("NCR, not Delhi.", "").strip()
+                if extra and extra not in m["note"]:
+                    m["note"] = (m["note"].rstrip() + " " + extra).strip()
+                print("NCR duplicate merged:", r["name"], "->", m["name"])
+                break
+        else:
+            kept.append(r)
+    for m in kept:
+        m["category"] = m["cats"][0]
+    return kept
 
 
 def build():
@@ -1036,12 +1171,11 @@ def build():
             "areas": alist,
         })
 
-    out["outsideDelhi"] = [{"category": slug, "name": ent["name"], "addr": ent["addr"],
+    out["outsideDelhi"] = _dedupe_ncr([{"category": slug, "name": ent["name"], "addr": ent["addr"],
                             "area": AREAS[ent["area"]][0], "note": ent["note"],
-                            "worth": ent["worth"]} for slug, ent in ncr]
-    out["outsideDelhi"] += [{"category": x["category"], "name": x["name"], "addr": x["addr"],
-                             "area": x.get("area", ""), "note": x.get("note", ""), "worth": ""}
-                            for x in NEW_NCR]
+                            "worth": ent["worth"]} for slug, ent in ncr] + [
+        {"category": x["category"], "name": x["name"], "addr": x["addr"],
+         "area": x.get("area", ""), "note": x.get("note", ""), "worth": ""} for x in NEW_NCR])
 
     path = os.path.join(HERE, "academies.json")
     json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
@@ -1051,6 +1185,7 @@ def build():
         print(f"{c['name']}: {c['count']} entries, {len(c['areas'])} areas")
     print("institute records:", len(recs), "entries total:", total, "| NCR held back:", len(out["outsideDelhi"]))
     print("written", path, os.path.getsize(path), "bytes")
+    write_service_worker()
 
 
 if __name__ == "__main__":

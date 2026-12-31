@@ -8117,7 +8117,10 @@
    "addr": "India Expo Centre and Mart, Plot 23-25 and 27-29, Knowledge Park II, Greater Noida; Delhi office at 210 Atlantic Plaza, Mayur Vihar Phase I",
    "area": "Greater Noida",
    "note": "NCR, not Delhi: the teaching happens at the venue. Diploma in Trade Fair, Event and Convention Management, and a Professional Certificate Programme in the same, 11 months, 3 to 5 days a week, 2 hours a day. Venue-side curriculum: venue management, logistics and freight, site management, fabrication and stand design, audio-visual, finance and budgeting. The only genuinely MICE-specific programme in the region.",
-   "worth": "Run by the exhibition venue operator itself; the certificate is IEML's own."
+   "worth": "Run by the exhibition venue operator itself; the certificate is IEML's own.",
+   "cats": [
+    "events-and-mice"
+   ]
   },
   {
    "category": "events-and-mice",
@@ -8125,15 +8128,22 @@
    "addr": "611-612, 6th floor, Tower B, Noida One IT Park, Sushil Marg, Sector 62, Noida",
    "area": "Noida Sector 62",
    "note": "NCR, not Delhi. Certificate in Trade Fair Management, 6 months, any graduate; Diploma, 12 months, BA/B.Sc/BBA; Advanced Diploma, 12 months plus a year of industry experience; Diploma in 3D Design. Advertises a 100% job guarantee, which is marketing.",
-   "worth": "A registered non-profit education and trade-promotion body; certificates are its own."
+   "worth": "A registered non-profit education and trade-promotion body; certificates are its own.",
+   "cats": [
+    "events-and-mice"
+   ]
   },
   {
    "category": "modelling",
    "name": "AAFT - Asian Academy of Film & Television",
-   "addr": "FC-14/15, Sector 16A, Noida Film City, Noida",
+   "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301",
    "area": "Noida Sector 16A",
-   "note": "NCR, not Delhi. Certificate in Modelling, 3 months, five days a week, 80:20 practical to theory: runway walking and posing, camera confidence, grooming and styling, portfolio development, fitness and diet, body language and stage presence. EMI available.",
-   "worth": "AAFT's own certificate, from a film school rather than an agency."
+   "note": "NCR, not Delhi. Certificate in Modelling, 3 months, five days a week, 80:20 practical to theory: runway walking and posing, camera confidence, grooming and styling, portfolio development, fitness and diet, body language and stage presence. EMI available. The same film school also runs the photography and videography programmes, so it carries both trades.",
+   "worth": "AAFT's own certificate, from a film school rather than an agency.",
+   "cats": [
+    "modelling",
+    "photo-video"
+   ]
   },
   {
    "category": "cruise",
@@ -8141,7 +8151,10 @@
    "addr": "Greater Noida",
    "area": "Greater Noida",
    "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, for hotel-department roles aboard. NCR, not Delhi. STCW certification is separate and the candidate's own.",
-   "worth": ""
+   "worth": "",
+   "cats": [
+    "cruise"
+   ]
   },
   {
    "category": "cruise",
@@ -8149,7 +8162,10 @@
    "addr": "Gurgaon",
    "area": "Gurgaon",
    "note": "Cruise-line course inside a hospitality college: F&B service, food production, front office, kitchen operations and interview preparation for ship jobs. NCR, not Delhi.",
-   "worth": ""
+   "worth": "",
+   "cats": [
+    "cruise"
+   ]
   },
   {
    "category": "guides",
@@ -8157,15 +8173,10 @@
    "addr": "Noida campus",
    "area": "Noida",
    "note": "Autonomous body under the Ministry of Tourism; runs guide training and the Regional Level Guide programme, and hosts the Ministry's Incredible India Tourist Facilitator/Guide (IITF/IITG) online certification. NCR, not Delhi.",
-   "worth": ""
-  },
-  {
-   "category": "photo-video",
-   "name": "AAFT - Asian Academy of Film and Television",
-   "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301",
-   "area": "Noida",
-   "note": "Film school with photography and videography programmes; certificates are the school's own. NCR, not Delhi.",
-   "worth": ""
+   "worth": "",
+   "cats": [
+    "guides"
+   ]
   }
  ]
 }

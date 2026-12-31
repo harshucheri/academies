@@ -221,3 +221,11 @@ fetch('./academies.json')
     route();
   })
   .catch(() => { view.innerHTML = '<div class="wrap"><p class="stand">The dataset did not load.</p></div>'; });
+
+// Installable app: cache the shell so it opens offline. If the browser has no
+// service worker support, or the page is opened from a file, nothing changes.
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
