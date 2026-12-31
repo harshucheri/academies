@@ -2360,7 +2360,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=LA%20International%20Makeup%20Academy%2C%202nd%20floor%2C%20A6%2C%20Vishal%20Enclave%2C%20Vishal%20Enclave%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/la-international-makeup-academy--vishal-enclave-1.jpg",
+        "photos/la-international-makeup-academy--vishal-enclave-2.jpg",
+        "photos/la-international-makeup-academy--vishal-enclave-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -2406,7 +2410,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Airborne%20Aviation%20Academy%2C%20E-549%2C%202nd%20floor%2C%20Ramphal%20Chowk%2C%20Sector%207%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/airborne-aviation-academy--dwarka-sector-7-1.jpg",
+        "photos/airborne-aviation-academy--dwarka-sector-7-2.jpg",
+        "photos/airborne-aviation-academy--dwarka-sector-7-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -2460,7 +2468,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Ambiance%20Fly%20Institute%2C%202nd%20floor%2C%20Plot%20160%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/ambiance-fly-institute--dwarka-sector-7-1.jpg",
+        "photos/ambiance-fly-institute--dwarka-sector-7-2.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -2487,7 +2498,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Air%20Hostess%20Academy%2C%20E-1081%2C%20Ramphal%20Chowk%2C%20Sector%207%2C%20Dwarka%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/delhi-air-hostess-academy--dwarka-sector-7-1.jpg",
+        "photos/delhi-air-hostess-academy--dwarka-sector-7-2.jpg",
+        "photos/delhi-air-hostess-academy--dwarka-sector-7-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -2514,7 +2529,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Vision%20Institute%20of%20Aviation%2C%20F-647%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/vision-institute-of-aviation--dwarka-sector-7-1.jpg",
+        "photos/vision-institute-of-aviation--dwarka-sector-7-2.jpg",
+        "photos/vision-institute-of-aviation--dwarka-sector-7-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
