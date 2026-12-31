@@ -2131,6 +2131,20 @@ def write_service_worker():
         with open(path, "rb") as f:
             h.update(name.encode())
             h.update(f.read())
+    # Photos are served by the same cache, and a frame can be replaced without
+    # any shell file changing, so their names and sizes go into the hash too.
+    try:
+        import json as _json
+        with open(os.path.join(HERE, "academies.json")) as _f:
+            _d = _json.load(_f)
+        _paths = sorted({p for c in _d["categories"] for a in c["areas"]
+                         for r in a["institutes"] for p in r.get("photos", [])})
+        for _p in _paths:
+            _full = os.path.join(HERE, _p)
+            h.update(_p.encode())
+            h.update(str(os.path.getsize(_full) if os.path.exists(_full) else 0).encode())
+    except Exception as _e:
+        print("sw.js photo hash skipped:", _e)
     version = h.hexdigest()[:10]
     with open(os.path.join(HERE, "sw.js"), "w") as f:
         f.write(SW_TEMPLATE % {"version": version})
