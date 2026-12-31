@@ -1,8 +1,22 @@
 {
+ "air-grace-aviation-academy--barakhamba-road": [
+  "photos/air-grace-aviation-academy--barakhamba-road-1.jpg",
+  "photos/air-grace-aviation-academy--barakhamba-road-2.jpg",
+  "photos/air-grace-aviation-academy--barakhamba-road-3.jpg"
+ ],
+ "airborne-airhostess-academy--raja-garden": [
+  "photos/airborne-airhostess-academy--raja-garden-1.jpg",
+  "photos/airborne-airhostess-academy--raja-garden-2.jpg"
+ ],
  "airborne-aviation-academy--dwarka-sector-7": [
   "photos/airborne-aviation-academy--dwarka-sector-7-1.jpg",
   "photos/airborne-aviation-academy--dwarka-sector-7-2.jpg",
   "photos/airborne-aviation-academy--dwarka-sector-7-3.jpg"
+ ],
+ "airolus-academy--dwarka-sector-8": [
+  "photos/airolus-academy--dwarka-sector-8-1.jpg",
+  "photos/airolus-academy--dwarka-sector-8-2.jpg",
+  "photos/airolus-academy--dwarka-sector-8-3.jpg"
  ],
  "alroz-aviation--lajpat-nagar": [
   "photos/alroz-aviation--lajpat-nagar-1.jpg",
@@ -32,6 +46,10 @@
   "photos/dseu-sir-cv-raman-campus--dheerpur-1.jpg",
   "photos/dseu-sir-cv-raman-campus--dheerpur-2.jpg",
   "photos/dseu-sir-cv-raman-campus--dheerpur-3.jpg"
+ ],
+ "flywings-fwstc--dwarka": [
+  "photos/flywings-fwstc--dwarka-1.jpg",
+  "photos/flywings-fwstc--dwarka-2.jpg"
  ],
  "frankfinn-institute-of-air-hostess-training--janakpuri": [
   "photos/frankfinn-institute-of-air-hostess-training--janakpuri-1.jpg"
@@ -217,6 +235,11 @@
   "photos/toni-guy-academy--greater-kailash-2.jpg",
   "photos/toni-guy-academy--greater-kailash-3.jpg"
  ],
+ "tritya-air-hostess-academy-taha--south-extension": [
+  "photos/tritya-air-hostess-academy-taha--south-extension-1.jpg",
+  "photos/tritya-air-hostess-academy-taha--south-extension-2.jpg",
+  "photos/tritya-air-hostess-academy-taha--south-extension-3.jpg"
+ ],
  "uk-international-london-beauty-school--lajpat-nagar": [
   "photos/uk-international-london-beauty-school--lajpat-nagar-1.jpg"
  ],
@@ -241,5 +264,9 @@
  ],
  "vlcc-school-of-beauty--preet-vihar": [
   "photos/vlcc-school-of-beauty--preet-vihar-1.jpg"
+ ],
+ "ykg-aviation-academy--dwarka-sector-1": [
+  "photos/ykg-aviation-academy--dwarka-sector-1-1.jpg",
+  "photos/ykg-aviation-academy--dwarka-sector-1-2.jpg"
  ]
 }

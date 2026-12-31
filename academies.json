@@ -2838,7 +2838,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Tritya%20Air%20Hostess%20Academy%20%28TAHA%29%2C%20G-5%2C%20South%20Extension%20Part%201%2C%20opposite%20South%20Ex%20metro%20gate%202%2C%20South%20Extension%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/tritya-air-hostess-academy-taha--south-extension-1.jpg",
+        "photos/tritya-air-hostess-academy-taha--south-extension-2.jpg",
+        "photos/tritya-air-hostess-academy-taha--south-extension-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -2899,7 +2903,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=YKG%20Aviation%20Academy%2C%20RZ-9%2C%202nd%20floor%2C%20Palam%20Vihar%2C%20Sector%206%2C%20Dwarka%2C%20Dwarka%20Sector%201%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/ykg-aviation-academy--dwarka-sector-1-1.jpg",
+        "photos/ykg-aviation-academy--dwarka-sector-1-2.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -2933,7 +2940,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Airolus%20Academy%2C%20Bagdola%2C%20Sector%208%2C%20Dwarka%2C%20Dwarka%20Sector%208%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/airolus-academy--dwarka-sector-8-1.jpg",
+        "photos/airolus-academy--dwarka-sector-8-2.jpg",
+        "photos/airolus-academy--dwarka-sector-8-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -3028,7 +3039,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Air%20Grace%20Aviation%20Academy%2C%20514%2C%205th%20floor%20and%20208%2C%202nd%20floor%2C%20New%20Delhi%20House%2C%20Barakhamba%20Road%2C%20near%20metro%20gate%206%2C%20Barakhamba%20Road%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/air-grace-aviation-academy--barakhamba-road-1.jpg",
+        "photos/air-grace-aviation-academy--barakhamba-road-2.jpg",
+        "photos/air-grace-aviation-academy--barakhamba-road-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -3066,7 +3081,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Flywings%20%28fwstc%29%2C%20Dwarka%20campus%2C%20Dwarka%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/flywings-fwstc--dwarka-1.jpg",
+        "photos/flywings-fwstc--dwarka-2.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -3445,7 +3463,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Airborne%20Airhostess%20Academy%2C%20Building%20No-25%2C%20Second%20Floor%2C%20Raja%20Garden%2C%20opposite%20Metro%20Pillar%20377%2C%20Delhi%20110015%20%28own%20contact%20page%2C%20listed%20as%20its%20Delhi%20head%20office%29.%20Note%20the%20area%20should%20change%3A%20this%20is%20Raja%20Garden%2C%20West%20Delhi%2C%20not%20Central%20Delhi.%2C%20Raja%20Garden%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/airborne-airhostess-academy--raja-garden-1.jpg",
+        "photos/airborne-airhostess-academy--raja-garden-2.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -6137,7 +6158,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Air%20Grace%20Aviation%20Academy%2C%20514%2C%205th%20floor%20and%20208%2C%202nd%20floor%2C%20New%20Delhi%20House%2C%20Barakhamba%20Road%2C%20near%20metro%20gate%206%2C%20Barakhamba%20Road%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/air-grace-aviation-academy--barakhamba-road-1.jpg",
+        "photos/air-grace-aviation-academy--barakhamba-road-2.jpg",
+        "photos/air-grace-aviation-academy--barakhamba-road-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
