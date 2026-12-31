@@ -1258,7 +1258,7 @@ DROPPED_PHOTOS = {
     'lakme-academy-powered-by-aptech--lajpat-nagar': [1],
     'lakme-academy-powered-by-aptech--kamla-nagar': [3],
     'orane-international--vikaspuri': [1],
-    'm-clap-hair-beauty-makeup-academy--tejab-mill': [2, 3],
+    'm-clap-hair-beauty-makeup-academy--tejab-mill': [3],
     'aptech-aviation-academy--rajouri-garden': [3],
     'fly-aia--sadh-nagar': [2],
     'institute-of-bakery-culinary-arts-ibca--new-krishna-park': [1, 3],
@@ -1374,6 +1374,8 @@ PHOTOS = {
     ],
     'delhi-govt-iti-jahangirpuri--jahangirpuri': [
         'photos/delhi-govt-iti-jahangirpuri--jahangirpuri-1.jpg',
+        'photos/delhi-govt-iti-jahangirpuri--jahangirpuri-2.jpg',
+        'photos/delhi-govt-iti-jahangirpuri--jahangirpuri-3.jpg',
     ],
     'delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar': [
         'photos/delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar-1.jpg',
@@ -1537,7 +1539,6 @@ PHOTOS = {
     'm-clap-hair-beauty-makeup-academy--tejab-mill': [
         'photos/m-clap-hair-beauty-makeup-academy--tejab-mill-1.jpg',
         'photos/m-clap-hair-beauty-makeup-academy--tejab-mill-2.jpg',
-        'photos/m-clap-hair-beauty-makeup-academy--tejab-mill-3.jpg',
     ],
     'mata-risalo-devi-college-of-nursing--narela': [
         'photos/mata-risalo-devi-college-of-nursing--narela-1.jpg',
@@ -1985,6 +1986,68 @@ PHOTOS = {
         'photos/institute-of-liver-and-biliary-sciences--vasant-kunj-1.jpg',
         'photos/institute-of-liver-and-biliary-sciences--vasant-kunj-2.jpg',
         'photos/institute-of-liver-and-biliary-sciences--vasant-kunj-3.jpg',
+    ],
+
+    'aarya-beauty-wellness-academy--chhatarpur': [
+        'photos/aarya-beauty-wellness-academy--chhatarpur-1.jpg',
+    ],
+
+    'bird-education-society-for-travel-tourism--connaught-place': [
+        'photos/bird-education-society-for-travel-tourism--connaught-place-1.jpg',
+        'photos/bird-education-society-for-travel-tourism--connaught-place-2.jpg',
+    ],
+
+    'cook-bake-academy--paschim-vihar': [
+        'photos/cook-bake-academy--paschim-vihar-1.jpg',
+    ],
+
+    'dcop-delhi-college-of-photography--kingsway-camp': [
+        'photos/dcop-delhi-college-of-photography--kingsway-camp-1.jpg',
+    ],
+
+    'delhi-bakery-school--kohat-enclave': [
+        'photos/delhi-bakery-school--kohat-enclave-1.jpg',
+    ],
+
+    'frankfinn-institute-of-air-hostess-training--rajouri-garden': [
+        'photos/frankfinn-institute-of-air-hostess-training--rajouri-garden-1.jpg',
+        'photos/frankfinn-institute-of-air-hostess-training--rajouri-garden-2.jpg',
+        'photos/frankfinn-institute-of-air-hostess-training--rajouri-garden-3.jpg',
+    ],
+
+    'ice-institute-institute-of-creative-excellence-delhi--janakpuri': [
+        'photos/ice-institute-institute-of-creative-excellence-delhi--janakpuri-1.jpg',
+        'photos/ice-institute-institute-of-creative-excellence-delhi--janakpuri-2.jpg',
+    ],
+
+    'iica-international-institute-of-culinary-arts--hauz-khas': [
+        'photos/iica-international-institute-of-culinary-arts--hauz-khas-1.jpg',
+    ],
+
+    'jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar': [
+        'photos/jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar-1.jpg',
+        'photos/jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar-2.jpg',
+        'photos/jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar-3.jpg',
+    ],
+
+    'london-beauty-academy--paschim-vihar': [
+        'photos/london-beauty-academy--paschim-vihar-1.jpg',
+    ],
+
+    'pachouli-school-of-aesthetics-nutrition-and-wellness--model-town': [
+        'photos/pachouli-school-of-aesthetics-nutrition-and-wellness--model-town-1.jpg',
+        'photos/pachouli-school-of-aesthetics-nutrition-and-wellness--model-town-2.jpg',
+        'photos/pachouli-school-of-aesthetics-nutrition-and-wellness--model-town-3.jpg',
+    ],
+
+    'pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh': [
+        'photos/pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh-1.jpg',
+        'photos/pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh-2.jpg',
+        'photos/pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh-3.jpg',
+    ],
+
+    'tgca-tedco-global-chefs-academy--connaught-place': [
+        'photos/tgca-tedco-global-chefs-academy--connaught-place-1.jpg',
     ],
 }
 

@@ -29,7 +29,6 @@
    1
   ],
   "m-clap-hair-beauty-makeup-academy--tejab-mill": [
-   2,
    3
   ],
   "new-talent-models-grooming-school--rajouri-garden": [
@@ -43,6 +42,9 @@
   ]
  },
  "photos": {
+  "aarya-beauty-wellness-academy--chhatarpur": [
+   "photos/aarya-beauty-wellness-academy--chhatarpur-1.jpg"
+  ],
   "abhi-institute-of-hotel-management--dwarka-sector-7": [
    "photos/abhi-institute-of-hotel-management--dwarka-sector-7-1.jpg",
    "photos/abhi-institute-of-hotel-management--dwarka-sector-7-2.jpg",
@@ -130,6 +132,10 @@
    "photos/barry-john-acting-studio-delhi--lajpat-nagar-2.jpg",
    "photos/barry-john-acting-studio-delhi--lajpat-nagar-3.jpg"
   ],
+  "bird-education-society-for-travel-tourism--connaught-place": [
+   "photos/bird-education-society-for-travel-tourism--connaught-place-1.jpg",
+   "photos/bird-education-society-for-travel-tourism--connaught-place-2.jpg"
+  ],
   "brahm-shakti-college-of-nursing--kanjhawala": [
    "photos/brahm-shakti-college-of-nursing--kanjhawala-1.jpg",
    "photos/brahm-shakti-college-of-nursing--kanjhawala-2.jpg"
@@ -144,6 +150,12 @@
   "cii-institute-of-hospitality--chanakyapuri": [
    "photos/cii-institute-of-hospitality--chanakyapuri-1.jpg"
   ],
+  "cook-bake-academy--paschim-vihar": [
+   "photos/cook-bake-academy--paschim-vihar-1.jpg"
+  ],
+  "dcop-delhi-college-of-photography--kingsway-camp": [
+   "photos/dcop-delhi-college-of-photography--kingsway-camp-1.jpg"
+  ],
   "delhi-air-hostess-academy--dwarka-sector-7": [
    "photos/delhi-air-hostess-academy--dwarka-sector-7-1.jpg",
    "photos/delhi-air-hostess-academy--dwarka-sector-7-2.jpg",
@@ -154,13 +166,18 @@
    "photos/delhi-air-hostess-academy--lajpat-nagar-2.jpg",
    "photos/delhi-air-hostess-academy--lajpat-nagar-3.jpg"
   ],
+  "delhi-bakery-school--kohat-enclave": [
+   "photos/delhi-bakery-school--kohat-enclave-1.jpg"
+  ],
   "delhi-college-of-nursing--shyam-vihar": [
    "photos/delhi-college-of-nursing--shyam-vihar-1.jpg",
    "photos/delhi-college-of-nursing--shyam-vihar-2.jpg",
    "photos/delhi-college-of-nursing--shyam-vihar-3.jpg"
   ],
   "delhi-govt-iti-jahangirpuri--jahangirpuri": [
-   "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-1.jpg"
+   "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-1.jpg",
+   "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-2.jpg",
+   "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-3.jpg"
   ],
   "delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar": [
    "photos/delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar-1.jpg",
@@ -235,6 +252,11 @@
    "photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-2.jpg",
    "photos/frankfinn-institute-of-air-hostess-training--nirman-vihar-3.jpg"
   ],
+  "frankfinn-institute-of-air-hostess-training--rajouri-garden": [
+   "photos/frankfinn-institute-of-air-hostess-training--rajouri-garden-1.jpg",
+   "photos/frankfinn-institute-of-air-hostess-training--rajouri-garden-2.jpg",
+   "photos/frankfinn-institute-of-air-hostess-training--rajouri-garden-3.jpg"
+  ],
   "frankfinn-institute-of-air-hostess-training--shakti-nagar": [
    "photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-1.jpg",
    "photos/frankfinn-institute-of-air-hostess-training--shakti-nagar-2.jpg",
@@ -277,6 +299,10 @@
    "photos/hope-institute-of-hospitality-management--laxmi-nagar-2.jpg",
    "photos/hope-institute-of-hospitality-management--laxmi-nagar-3.jpg"
   ],
+  "ice-institute-institute-of-creative-excellence-delhi--janakpuri": [
+   "photos/ice-institute-institute-of-creative-excellence-delhi--janakpuri-1.jpg",
+   "photos/ice-institute-institute-of-creative-excellence-delhi--janakpuri-2.jpg"
+  ],
   "iforever-international-academy--preet-vihar": [
    "photos/iforever-international-academy--preet-vihar-1.jpg",
    "photos/iforever-international-academy--preet-vihar-2.jpg"
@@ -290,6 +316,9 @@
    "photos/ihm-pusa--pusa-1.jpg",
    "photos/ihm-pusa--pusa-2.jpg",
    "photos/ihm-pusa--pusa-3.jpg"
+  ],
+  "iica-international-institute-of-culinary-arts--hauz-khas": [
+   "photos/iica-international-institute-of-culinary-arts--hauz-khas-1.jpg"
   ],
   "iics-indian-institute-of-creative-skills--lajpat-nagar": [
    "photos/iics-indian-institute-of-creative-skills--lajpat-nagar-1.jpg",
@@ -346,6 +375,11 @@
    "photos/ipsm-institute-of-hotel-management--dwarka-sector-7-1.jpg",
    "photos/ipsm-institute-of-hotel-management--dwarka-sector-7-2.jpg",
    "photos/ipsm-institute-of-hotel-management--dwarka-sector-7-3.jpg"
+  ],
+  "jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar": [
+   "photos/jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar-1.jpg",
+   "photos/jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar-2.jpg",
+   "photos/jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar-3.jpg"
   ],
   "jawed-habib-academy--laxmi-nagar": [
    "photos/jawed-habib-academy--laxmi-nagar-1.jpg"
@@ -423,14 +457,16 @@
    "photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-2.jpg",
    "photos/lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini-3.jpg"
   ],
+  "london-beauty-academy--paschim-vihar": [
+   "photos/london-beauty-academy--paschim-vihar-1.jpg"
+  ],
   "london-beauty-academy--south-extension": [
    "photos/london-beauty-academy--south-extension-1.jpg",
    "photos/london-beauty-academy--south-extension-2.jpg"
   ],
   "m-clap-hair-beauty-makeup-academy--tejab-mill": [
    "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-1.jpg",
-   "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-2.jpg",
-   "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-3.jpg"
+   "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-2.jpg"
   ],
   "m-r-bharti-college-of-nursing--mundka": [
    "photos/m-r-bharti-college-of-nursing--mundka-1.jpg",
@@ -528,6 +564,16 @@
   "pachouli-school-of-aesthetics--punjabi-bagh": [
    "photos/pachouli-school-of-aesthetics--punjabi-bagh-1.jpg",
    "photos/pachouli-school-of-aesthetics--punjabi-bagh-2.jpg"
+  ],
+  "pachouli-school-of-aesthetics-nutrition-and-wellness--model-town": [
+   "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--model-town-1.jpg",
+   "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--model-town-2.jpg",
+   "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--model-town-3.jpg"
+  ],
+  "pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh": [
+   "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh-1.jpg",
+   "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh-2.jpg",
+   "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh-3.jpg"
   ],
   "pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik": [
    "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik-1.jpg"
@@ -674,6 +720,9 @@
   ],
   "tattoosphere-tattoo-piercing-academy--surajmal-vihar": [
    "photos/tattoosphere-tattoo-piercing-academy--surajmal-vihar-1.jpg"
+  ],
+  "tgca-tedco-global-chefs-academy--connaught-place": [
+   "photos/tgca-tedco-global-chefs-academy--connaught-place-1.jpg"
   ],
   "the-hotel-school-ths--kapashera": [
    "photos/the-hotel-school-ths--kapashera-1.jpg",

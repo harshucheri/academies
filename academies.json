@@ -1490,7 +1490,9 @@
        "phone": "011-27637928",
        "addnote": "DTE lists \"ITI Jahangirpuri\" with phones 011-27637928 and 011-27634888. No street.",
        "photos": [
-        "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-1.jpg"
+        "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-1.jpg",
+        "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-2.jpg",
+        "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-3.jpg"
        ],
        "cats": [
         {
@@ -2263,7 +2265,8 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-1.jpg"
+        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-1.jpg",
+        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-2.jpg"
        ],
        "cats": [
         {
@@ -6269,7 +6272,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Bird%20Education%20Society%20for%20Travel%20%26%20Tourism%2C%20L-40%2C%20Connaught%20Circus%2C%20Connaught%20Place%2C%20Connaught%20Place%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/bird-education-society-for-travel-tourism--connaught-place-1.jpg",
+        "photos/bird-education-society-for-travel-tourism--connaught-place-2.jpg"
+       ],
        "cats": [
         {
          "slug": "travel-and-tourism",
@@ -6529,7 +6535,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20A-16%2C%202nd%20floor%2C%20Vishal%20Enclave%2C%20Rajouri%20Garden%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/frankfinn-institute-of-air-hostess-training--rajouri-garden-1.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--rajouri-garden-2.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--rajouri-garden-3.jpg"
+       ],
        "cats": [
         {
          "slug": "travel-and-tourism",
@@ -6658,7 +6668,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=TGCA%20-%20Tedco%20Global%20Chefs%20Academy%2C%20M-72%2C%20Connaught%20Circus%2C%20Block%20M%2C%20Connaught%20Place%2C%20Connaught%20Place%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/tgca-tedco-global-chefs-academy--connaught-place-1.jpg"
+       ],
        "cats": [
         {
          "slug": "bakery-and-culinary",
@@ -6692,7 +6704,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=IICA%20-%20International%20Institute%20of%20Culinary%20Arts%2C%20Daryacha%2C%2039%20Hauz%20Khas%20Village%20Road%2C%20Hauz%20Khas%20Village%2C%20Hauz%20Khas%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/iica-international-institute-of-culinary-arts--hauz-khas-1.jpg"
+       ],
        "cats": [
         {
          "slug": "bakery-and-culinary",
@@ -6726,7 +6740,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Bakery%20School%2C%20370%2C%20Kohat%20Enclave%2C%20Pitampura%2C%20opposite%20metro%20pillar%20342%2C%20Kohat%20Enclave%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/delhi-bakery-school--kohat-enclave-1.jpg"
+       ],
        "cats": [
         {
          "slug": "bakery-and-culinary",
@@ -6800,7 +6816,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Cook%20%26%20Bake%20Academy%2C%2027%2C%20Shiv%20Market%2C%20A-4%20Block%2C%20Paschim%20Vihar%2C%20near%20Paschim%20Vihar%20West%20metro%2C%20Paschim%20Vihar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/cook-bake-academy--paschim-vihar-1.jpg"
+       ],
        "cats": [
         {
          "slug": "bakery-and-culinary",
@@ -7412,7 +7430,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Aarya%20Beauty%20%26%20Wellness%20Academy%2C%20D-35%2C%20Building%20No.%20711%2C%20100ft%20Road%2C%20near%20Jal%20Board%2C%20Chhatarpur%2C%20Chhatarpur%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/aarya-beauty-wellness-academy--chhatarpur-1.jpg"
+       ],
        "cats": [
         {
          "slug": "spa-and-wellness",
@@ -7601,7 +7621,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%20B-7%2C%20Model%20Town%20Phase%202%2C%20Model%20Town%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--model-town-1.jpg",
+        "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--model-town-2.jpg",
+        "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--model-town-3.jpg"
+       ],
        "cats": [
         {
          "slug": "spa-and-wellness",
@@ -7635,7 +7659,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=London%20Beauty%20Academy%2C%20A-6/4%2C%20First%20Floor%2C%20Paschim%20Vihar%2C%20Paschim%20Vihar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/london-beauty-academy--paschim-vihar-1.jpg"
+       ],
        "cats": [
         {
          "slug": "spa-and-wellness",
@@ -7669,7 +7695,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%2030%2C%20NWA%20Club%20Road%20West%2C%20Punjabi%20Bagh%2C%20Punjabi%20Bagh%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh-1.jpg",
+        "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh-2.jpg",
+        "photos/pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh-3.jpg"
+       ],
        "cats": [
         {
          "slug": "spa-and-wellness",
@@ -8553,7 +8583,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Jamia%20Millia%20Islamia%20-%20A.J.K.%20Mass%20Communication%20Research%20Centre%2C%20Jamia%20Millia%20Islamia%2C%20Jamia%20Nagar%2C%20New%20Delhi%20110025%2C%20Jamia%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar-1.jpg",
+        "photos/jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar-2.jpg",
+        "photos/jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
@@ -8594,7 +8628,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=ICE%20Institute%20-%20Institute%20of%20Creative%20Excellence%2C%20Delhi%2C%20A-163%2C%201st%20Floor%2C%20opposite%20Metro%20Pillar%20621%2C%20Janakpuri%2C%20New%20Delhi%20110058%2C%20Janakpuri%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/ice-institute-institute-of-creative-excellence-delhi--janakpuri-1.jpg",
+        "photos/ice-institute-institute-of-creative-excellence-delhi--janakpuri-2.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
@@ -8716,7 +8753,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=DCOP%20-%20Delhi%20College%20of%20Photography%2C%201st%20Floor%2C%2057-58%20Outram%20Lines%2C%20Kingsway%20Camp%2C%20New%20Delhi%20110009%2C%20Kingsway%20Camp%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/dcop-delhi-college-of-photography--kingsway-camp-1.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
@@ -9256,7 +9295,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Jamia%20Millia%20Islamia%20-%20A.J.K.%20Mass%20Communication%20Research%20Centre%2C%20Jamia%20Millia%20Islamia%2C%20Jamia%20Nagar%2C%20New%20Delhi%20110025%2C%20Jamia%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar-1.jpg",
+        "photos/jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar-2.jpg",
+        "photos/jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
@@ -9294,7 +9337,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=ICE%20Institute%20-%20Institute%20of%20Creative%20Excellence%2C%20Delhi%2C%20A-163%2C%201st%20Floor%2C%20opposite%20Metro%20Pillar%20621%2C%20Janakpuri%2C%20New%20Delhi%20110058%2C%20Janakpuri%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/ice-institute-institute-of-creative-excellence-delhi--janakpuri-1.jpg",
+        "photos/ice-institute-institute-of-creative-excellence-delhi--janakpuri-2.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
