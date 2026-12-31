@@ -1286,6 +1286,11 @@ PHOTOS = {
         'photos/kathak-kendra--chanakyapuri-2.jpg',
         'photos/kathak-kendra--chanakyapuri-3.jpg',
     ],
+    'rkfma-r-k-films-and-media-academy--karol-bagh': [
+        'photos/rkfma-r-k-films-and-media-academy--karol-bagh-1.jpg',
+        'photos/rkfma-r-k-films-and-media-academy--karol-bagh-2.jpg',
+        'photos/rkfma-r-k-films-and-media-academy--karol-bagh-3.jpg'
+    ],
     'tarang-global-music-academy--dwarka-sector-12': [
         'photos/tarang-global-music-academy--dwarka-sector-12-1.jpg',
         'photos/tarang-global-music-academy--dwarka-sector-12-2.jpg',

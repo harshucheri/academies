@@ -8724,7 +8724,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=RKFMA%20-%20R%20K%20Films%20and%20Media%20Academy%2C%208A/8%2C%20W.E.A.%2C%20Karol%20Bagh%2C%20behind%20MTNL%20Telephone%20Exchange%20on%20Pusa%20Road%2C%20New%20Delhi%20110005%2C%20Karol%20Bagh%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/rkfma-r-k-films-and-media-academy--karol-bagh-1.jpg",
+        "photos/rkfma-r-k-films-and-media-academy--karol-bagh-2.jpg",
+        "photos/rkfma-r-k-films-and-media-academy--karol-bagh-3.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
@@ -9433,7 +9437,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=RKFMA%20-%20R%20K%20Films%20and%20Media%20Academy%2C%208A/8%2C%20W.E.A.%2C%20Karol%20Bagh%2C%20behind%20MTNL%20Telephone%20Exchange%20on%20Pusa%20Road%2C%20New%20Delhi%20110005%2C%20Karol%20Bagh%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/rkfma-r-k-films-and-media-academy--karol-bagh-1.jpg",
+        "photos/rkfma-r-k-films-and-media-academy--karol-bagh-2.jpg",
+        "photos/rkfma-r-k-films-and-media-academy--karol-bagh-3.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
