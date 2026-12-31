@@ -8064,7 +8064,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Manjeet%20Tattooz%20Academy%2C%20E-11%2C%201st%20Floor%2C%20Main%20Jail%20Road%2C%20Tilak%20Nagar%2C%20New%20Delhi%20110018%2C%20Tilak%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/manjeet-tattooz-academy--tilak-nagar-1.jpg"
+       ],
        "cats": [
         {
          "slug": "tattoo",
@@ -8098,7 +8100,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Pure%20Ink%20Tattoo%20Studio%20%26%20Training%2C%20WZ-283/30%2C%20Maddi%20Wali%20Gali%2C%20Vishnu%20Garden%2C%20New%20Delhi%20110018%2C%20Vishnu%20Garden%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/pure-ink-tattoo-studio-training--vishnu-garden-1.jpg",
+        "photos/pure-ink-tattoo-studio-training--vishnu-garden-2.jpg",
+        "photos/pure-ink-tattoo-studio-training--vishnu-garden-3.jpg"
+       ],
        "cats": [
         {
          "slug": "tattoo",

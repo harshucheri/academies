@@ -1799,6 +1799,14 @@ PHOTOS = {
         'photos/the-ink-boy-tattoo-piercing-studio--lajpat-nagar-1.jpg',
         'photos/the-ink-boy-tattoo-piercing-studio--lajpat-nagar-2.jpg',
     ],
+    'pure-ink-tattoo-studio-training--vishnu-garden': [
+        'photos/pure-ink-tattoo-studio-training--vishnu-garden-1.jpg',
+        'photos/pure-ink-tattoo-studio-training--vishnu-garden-2.jpg',
+        'photos/pure-ink-tattoo-studio-training--vishnu-garden-3.jpg',
+    ],
+    'manjeet-tattooz-academy--tilak-nagar': [
+        'photos/manjeet-tattooz-academy--tilak-nagar-1.jpg',
+    ],
 }
 
 
