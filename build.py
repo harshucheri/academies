@@ -1020,6 +1020,7 @@ PHOTO_NOTE = {
 # Reasons from the photo lane for rows that carry no picture. The note already on a
 # row wins over anything here.
 PHOTO_NOTE_LANE = {
+    'baba-haridass-college-of-nursing--jharoda-kalan': "Photos left out on purpose: the gallery that comes back for this campus is lawns, geese and a gate, with no building or sign that ties it to the college, so none are used here.",
     'jdvc-janki-devi-vocational-centre--karol-bagh': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
     'wigp-model-training--karol-bagh': "Photos left out on purpose: the listing that comes back for this name has no photos, so there is nothing to use here.",
     'g-g-modeling-academy-gng-models--delhi-city': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
@@ -1058,7 +1059,7 @@ PHOTO_NOTE_LANE = {
     'alaska-aviation-academy--dwarka-sector-7': "Photos left out on purpose: the gallery holds two placeholder tiles and no photographs, so none are used here.",
     'international-cabin-crew-academy-itnl--dwarka-sector-8': "Photos left out on purpose: the single image is a logo card for Ellan Cabin Crew Academy, a different school, so none is used here.",
     'tnc-aviation--aerocity': "Photos left out on purpose: the gallery is placeholder letter tiles, stock portraits and students photographed by another school's aircraft, with no frame of this venue, so none are used here.",
-    'ihbas-college-of-nursing--dilshad-garden': "Photos left out on purpose: the Maps place page for the college has no photo gallery, so there is no picture of this address to use.",
+    'ihbas-college-of-nursing--dilshad-garden': "Photos left out on purpose: the gallery that comes back for this address is a tree-lined road with nothing else in frame, no building, gate or sign, so none are used here.",
     'smt-j-r-t-moolchand-college-of-nursing--lajpat-nagar': "Photos left out on purpose: no Maps listing resolves for this college, and the only name match was Rajkumari Amrit Kaur College of Nursing's page, a different college, so none are used here.",
 }
 for _k, _v in PHOTO_NOTE_LANE.items():
@@ -1068,6 +1069,7 @@ for _k, _v in PHOTO_NOTE_LANE.items():
 # sentence in the same note, address first, because a row with no picture and no
 # explanation reads as an oversight.
 PHOTO_APPEND = {
+    'new-talent-models-grooming-school--rajouri-garden': 'Photos left out on purpose: the gallery that came back for this school is a student and a trainer holding a certificate against a backdrop, with none of the room, so none are used here.',
     'delhi-govt-iti-mangolpuri--mangolpuri': "Photos left out on purpose: the official gallery is event photographs only, with no frame of the venue, so none are used here.",
     'delhi-govt-iti-hastsal--hastsal': "Photos left out on purpose: no Maps listing resolves under this name and no official site with a gallery was found, so there is no picture of this address to use.",
     'delhi-govt-iti-mori-gate--mori-gate': "Photos left out on purpose: no Maps listing resolves under this name and the official site has no photo gallery, so there is no picture of this address to use.",
@@ -1247,6 +1249,27 @@ def slugify(s):
 # photo batch that has already been published.
 # The photo state of record: id -> frames under photos/. Filled from the lane's
 # merges, so build.py reproduces every row's pictures without any side file.
+# Frames that fail the tile-size test: at the size a tile shows on the page
+# they read as a person, a body part or a craft item, not as a place. Dropped
+# after the batch 26 review.
+DROPPED_PHOTOS = {
+    'lakme-academy-powered-by-aptech--lajpat-nagar': [1],
+    'lakme-academy-powered-by-aptech--kamla-nagar': [3],
+    'orane-international--vikaspuri': [1],
+    'orane-international--patel-nagar': [1],
+    'lakme-academy-powered-by-aptech--rohini-sector-10': [2],
+    'm-clap-hair-beauty-makeup-academy--tejab-mill': [2, 3],
+    'aptech-aviation-academy--rajouri-garden': [3],
+    'fly-aia--sadh-nagar': [2],
+    'institute-of-bakery-culinary-arts-ibca--new-krishna-park': [1, 3],
+    'hawk-tattoo-school--hauz-khas': [2],
+    'k2n-beauty-lounge-academy--rohini': [3],
+    'new-talent-models-grooming-school--rajouri-garden': [2],
+    'the-ink-boy-tattoo-piercing-studio--lajpat-nagar': [1],
+    'actor-prepares-delhi--safdarjung-enclave': [3],
+}
+
+
 PHOTOS = {
     'kathak-kendra--chanakyapuri': [
         'photos/kathak-kendra--chanakyapuri-1.jpg',
@@ -1849,6 +1872,75 @@ PHOTOS = {
     'lakme-academy-powered-by-aptech--preet-vihar': [
         'photos/lakme-academy-powered-by-aptech--preet-vihar-1.jpg',
     ],
+    'ahilya-bai-college-of-nursing--lok-nayak': [
+        'photos/ahilya-bai-college-of-nursing--lok-nayak-1.jpg',
+        'photos/ahilya-bai-college-of-nursing--lok-nayak-2.jpg',
+        'photos/ahilya-bai-college-of-nursing--lok-nayak-3.jpg',
+    ],
+    'aim-s-college-of-nursing--jwalapuri': [
+        'photos/aim-s-college-of-nursing--jwalapuri-1.jpg',
+        'photos/aim-s-college-of-nursing--jwalapuri-2.jpg',
+    ],
+    'akanksha-college-of-nursing--gopal-nagar': [
+        'photos/akanksha-college-of-nursing--gopal-nagar-1.jpg',
+        'photos/akanksha-college-of-nursing--gopal-nagar-2.jpg',
+    ],
+    'army-hospital-research-and-referral--delhi-cantt': [
+        'photos/army-hospital-research-and-referral--delhi-cantt-1.jpg',
+        'photos/army-hospital-research-and-referral--delhi-cantt-2.jpg',
+        'photos/army-hospital-research-and-referral--delhi-cantt-3.jpg',
+    ],
+    'brahm-shakti-college-of-nursing--kanjhawala': [
+        'photos/brahm-shakti-college-of-nursing--kanjhawala-1.jpg',
+        'photos/brahm-shakti-college-of-nursing--kanjhawala-2.jpg',
+    ],
+    'delhi-college-of-nursing--shyam-vihar': [
+        'photos/delhi-college-of-nursing--shyam-vihar-1.jpg',
+        'photos/delhi-college-of-nursing--shyam-vihar-2.jpg',
+        'photos/delhi-college-of-nursing--shyam-vihar-3.jpg',
+    ],
+    'dpmi-vocational-institute--new-ashok-nagar': [
+        'photos/dpmi-vocational-institute--new-ashok-nagar-1.jpg',
+        'photos/dpmi-vocational-institute--new-ashok-nagar-2.jpg',
+        'photos/dpmi-vocational-institute--new-ashok-nagar-3.jpg',
+    ],
+    'florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden': [
+        'photos/florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden-1.jpg',
+        'photos/florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden-2.jpg',
+    ],
+    'sant-parmanand-college-of-nursing--burari': [
+        'photos/sant-parmanand-college-of-nursing--burari-1.jpg',
+    ],
+    'lady-hardinge-medical-college--connaught-place': [
+        'photos/lady-hardinge-medical-college--connaught-place-1.jpg',
+        'photos/lady-hardinge-medical-college--connaught-place-2.jpg',
+        'photos/lady-hardinge-medical-college--connaught-place-3.jpg',
+    ],
+    'kasturba-college-of-nursing--darya-ganj': [
+        'photos/kasturba-college-of-nursing--darya-ganj-1.jpg',
+        'photos/kasturba-college-of-nursing--darya-ganj-2.jpg',
+        'photos/kasturba-college-of-nursing--darya-ganj-3.jpg',
+    ],
+    'rufaida-college-of-nursing--jamia-hamdard': [
+        'photos/rufaida-college-of-nursing--jamia-hamdard-1.jpg',
+        'photos/rufaida-college-of-nursing--jamia-hamdard-2.jpg',
+        'photos/rufaida-college-of-nursing--jamia-hamdard-3.jpg',
+    ],
+    'institute-of-public-health-and-hygiene--mahipalpur': [
+        'photos/institute-of-public-health-and-hygiene--mahipalpur-1.jpg',
+        'photos/institute-of-public-health-and-hygiene--mahipalpur-2.jpg',
+        'photos/institute-of-public-health-and-hygiene--mahipalpur-3.jpg',
+    ],
+    'hindu-rao-college-of-nursing--malka-ganj': [
+        'photos/hindu-rao-college-of-nursing--malka-ganj-1.jpg',
+        'photos/hindu-rao-college-of-nursing--malka-ganj-2.jpg',
+        'photos/hindu-rao-college-of-nursing--malka-ganj-3.jpg',
+    ],
+    'm-r-bharti-college-of-nursing--mundka': [
+        'photos/m-r-bharti-college-of-nursing--mundka-1.jpg',
+        'photos/m-r-bharti-college-of-nursing--mundka-2.jpg',
+        'photos/m-r-bharti-college-of-nursing--mundka-3.jpg',
+    ],
 }
 
 
@@ -2303,6 +2395,8 @@ def build():
                 continue
             c = r["cats"][cat["slug"]]
             a = areas.setdefault(r["area"], {"slug": r["area"], "name": r["areaName"], "institutes": []})
+            kept = [p for p in (PHOTOS.get(r["id"]) or carry.get(r["id"]) or [])
+                    if int(p.rsplit("-", 1)[-1].split(".")[0]) not in DROPPED_PHOTOS.get(r["id"], [])]
             a["institutes"].append({
                 "id": r["id"], "name": r["name"], "addr": r["addrs"][0] if r["addrs"] else "",
                 "addrs": r["addrs"], "seats": c["seats"],
@@ -2313,9 +2407,9 @@ def build():
                 "worthKind": c["worth_kind"],
                 "metro": r["metro"], "maps": r["maps"],
                 "phone": r.get("phone", ""),
-                "addnote": _drop_photo_reason(NOTE_RAW.get(r["id"], strip_commercial(r.get("addnote", ""))), PHOTOS.get(r["id"]) or carry.get(r["id"]) or []),
+                "addnote": _drop_photo_reason(NOTE_RAW.get(r["id"], strip_commercial(r.get("addnote", ""))), kept),
                 **({"cross": CROSS[r["id"]]} if r["id"] in CROSS else {}),
-                "photos": (PHOTOS.get(r["id"]) or carry.get(r["id"]) or [])[:3],
+                "photos": kept[:3],
                 "cats": [{"slug": s, "name": cat_names[s]} for s in cat_names if s in r["cats"]],
                 **({"sub": sorted(set(c.get("subs") or []))} if c.get("subs") else {}),
             })

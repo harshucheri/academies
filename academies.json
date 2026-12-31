@@ -42,10 +42,8 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme+Academy+powered+by+Aptech",
        "phone": "",
-       "addnote": "Maps has no listing for this school at this address, so the button searches its name.",
-       "photos": [
-        "photos/lakme-academy-powered-by-aptech--lajpat-nagar-1.jpg"
-       ],
+       "addnote": "Maps has no listing for this school at this address, so the button searches its name. Photos left out on purpose, the gallery is Instagram reel frames and advertisement creatives with the academy's handle and captions burnt into every frame, including the two that show the salon studio, so no frame is clean.",
+       "photos": [],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -676,8 +674,7 @@
        "addnote": "",
        "photos": [
         "photos/lakme-academy-powered-by-aptech--kamla-nagar-1.jpg",
-        "photos/lakme-academy-powered-by-aptech--kamla-nagar-2.jpg",
-        "photos/lakme-academy-powered-by-aptech--kamla-nagar-3.jpg"
+        "photos/lakme-academy-powered-by-aptech--kamla-nagar-2.jpg"
        ],
        "cats": [
         {
@@ -873,8 +870,7 @@
        "addnote": "Its own site prints two addresses, this Pocket 2 one, shown as the teaching address, C-99/5, near Radha Krishna Mandir, Rajiv Nagar Extension, Sector 37/22, Rohini, Delhi 110086. Both are printed because the site does not say which is the classroom.",
        "photos": [
         "photos/k2n-beauty-lounge-academy--rohini-1.jpg",
-        "photos/k2n-beauty-lounge-academy--rohini-2.jpg",
-        "photos/k2n-beauty-lounge-academy--rohini-3.jpg"
+        "photos/k2n-beauty-lounge-academy--rohini-2.jpg"
        ],
        "cats": [
         {
@@ -1231,10 +1227,8 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20C-6%2C%20First%20Floor%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
        "phone": "",
-       "addnote": "",
-       "photos": [
-        "photos/orane-international--vikaspuri-1.jpg"
-       ],
+       "addnote": "Photos left out on purpose, the gallery is pageant and graduation event photographs plus nail art, no frame of the venue, so none are used here.",
+       "photos": [],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1959,7 +1953,6 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/orane-international--patel-nagar-1.jpg",
         "photos/orane-international--patel-nagar-2.jpg"
        ],
        "cats": [
@@ -2069,7 +2062,6 @@
        "addnote": "",
        "photos": [
         "photos/lakme-academy-powered-by-aptech--rohini-sector-10-1.jpg",
-        "photos/lakme-academy-powered-by-aptech--rohini-sector-10-2.jpg",
         "photos/lakme-academy-powered-by-aptech--rohini-sector-10-3.jpg"
        ],
        "cats": [
@@ -2287,9 +2279,7 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-1.jpg",
-        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-2.jpg",
-        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-3.jpg"
+        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-1.jpg"
        ],
        "cats": [
         {
@@ -3478,8 +3468,7 @@
        "addnote": "",
        "photos": [
         "photos/aptech-aviation-academy--rajouri-garden-1.jpg",
-        "photos/aptech-aviation-academy--rajouri-garden-2.jpg",
-        "photos/aptech-aviation-academy--rajouri-garden-3.jpg"
+        "photos/aptech-aviation-academy--rajouri-garden-2.jpg"
        ],
        "cats": [
         {
@@ -3516,7 +3505,6 @@
        "addnote": "",
        "photos": [
         "photos/fly-aia--sadh-nagar-1.jpg",
-        "photos/fly-aia--sadh-nagar-2.jpg",
         "photos/fly-aia--sadh-nagar-3.jpg"
        ],
        "cats": [
@@ -4167,9 +4155,7 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-1.jpg",
-        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-2.jpg",
-        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-3.jpg"
+        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-2.jpg"
        ],
        "cats": [
         {
@@ -4713,8 +4699,11 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Florence%20Nightingale%20College%20of%20Nursing%2C%20GTB%20Hospital%2C%20G.T.B.%20Hospital%2C%20Dilshad%20Garden%2C%20Delhi%20110095%2C%20Dilshad%20Garden%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the listing has a map page and no gallery, so there is no picture of this address to use.",
-       "photos": [],
+       "addnote": "",
+       "photos": [
+        "photos/florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden-1.jpg",
+        "photos/florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden-2.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -4740,7 +4729,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=IHBAS%20College%20of%20Nursing%2C%20IHBAS%2C%20Tahirpur%20Road%2C%20Dilshad%20Garden%2C%20Delhi%20110095%2C%20Dilshad%20Garden%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the Maps place page for the college has no photo gallery, so there is no picture of this address to use.",
+       "addnote": "Photos left out on purpose, the gallery that comes back for this address is a tree-lined road with nothing else in frame, no building, gate or sign, so none are used here.",
        "photos": [],
        "cats": [
         {
@@ -4989,8 +4978,10 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Sant%20Parmanand%20School%20of%20Nursing%2C%20Sant%20Nagar%2C%20Burari%2C%20Delhi%20110084%2C%20Burari%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the three images that come back for this address are two admission creatives and a street view, none of them the building, so none are used here.",
-       "photos": [],
+       "addnote": "",
+       "photos": [
+        "photos/sant-parmanand-college-of-nursing--burari-1.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5062,7 +5053,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Lady%20Hardinge%20Medical%20College%2C%20Lady%20Hardinge%20Medical%20College%2C%20Connaught%20Place%2C%20New%20Delhi%20110001%2C%20Connaught%20Place%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/lady-hardinge-medical-college--connaught-place-1.jpg",
+        "photos/lady-hardinge-medical-college--connaught-place-2.jpg",
+        "photos/lady-hardinge-medical-college--connaught-place-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5096,7 +5091,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Kasturba%20College%20of%20Nursing%2C%20Kasturba%20Hospital%2C%20Darya%20Ganj%2C%20Delhi%20110002%2C%20Darya%20Ganj%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/kasturba-college-of-nursing--darya-ganj-1.jpg",
+        "photos/kasturba-college-of-nursing--darya-ganj-2.jpg",
+        "photos/kasturba-college-of-nursing--darya-ganj-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5130,7 +5129,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Army%20Hospital%20Research%20and%20Referral%2C%20Army%20Hospital%20%28R%26R%29%2C%20near%20Subroto%20Park%2C%20Delhi%20Cantt%2C%20New%20Delhi%2C%20Delhi%20Cantt%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/army-hospital-research-and-referral--delhi-cantt-1.jpg",
+        "photos/army-hospital-research-and-referral--delhi-cantt-2.jpg",
+        "photos/army-hospital-research-and-referral--delhi-cantt-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5164,7 +5167,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Akanksha%20College%20of%20Nursing%2C%20RZ-C-117%2C%20Gopal%20Nagar%2C%20Najafgarh%2C%20New%20Delhi%20110043%2C%20Gopal%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/akanksha-college-of-nursing--gopal-nagar-1.jpg",
+        "photos/akanksha-college-of-nursing--gopal-nagar-2.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5232,7 +5238,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Rufaida%20College%20of%20Nursing%2C%20Faculty%20of%20Nursing%2C%20Jamia%20Hamdard%2C%20Hamdard%20Nagar%2C%20New%20Delhi%20110062%2C%20Jamia%20Hamdard%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/rufaida-college-of-nursing--jamia-hamdard-1.jpg",
+        "photos/rufaida-college-of-nursing--jamia-hamdard-2.jpg",
+        "photos/rufaida-college-of-nursing--jamia-hamdard-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5299,7 +5309,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Baba%20Haridass%20College%20of%20Nursing%2C%20Jharoda%20Kalan%2C%20Najafgarh%2C%20New%20Delhi%20110072%2C%20Jharoda%20Kalan%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, the gallery that comes back for this campus is lawns, geese and a gate, no building or sign that ties it to the college, so none are used here.",
        "photos": [],
        "cats": [
         {
@@ -5334,7 +5344,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=AIM%27s%20College%20of%20Nursing%2C%20A-589-90%2C%20Jwalapuri%2C%204%20Number%2C%20New%20Delhi%20110087%2C%20Jwalapuri%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/aim-s-college-of-nursing--jwalapuri-1.jpg",
+        "photos/aim-s-college-of-nursing--jwalapuri-2.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5368,7 +5381,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Brahm%20Shakti%20College%20of%20Nursing%2C%20U-1/78%2C%20Budhi%20Vihar%2C%20Main%20Kanjhawala%20Road%2C%20Delhi%20110086%2C%20Kanjhawala%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/brahm-shakti-college-of-nursing--kanjhawala-1.jpg",
+        "photos/brahm-shakti-college-of-nursing--kanjhawala-2.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5402,7 +5418,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Ahilya%20Bai%20College%20of%20Nursing%2C%20Lok%20Nayak%20Hospital%2C%20New%20Delhi%20110002%2C%20Lok%20Nayak%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/ahilya-bai-college-of-nursing--lok-nayak-1.jpg",
+        "photos/ahilya-bai-college-of-nursing--lok-nayak-2.jpg",
+        "photos/ahilya-bai-college-of-nursing--lok-nayak-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5436,7 +5456,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Public%20Health%20and%20Hygiene%2C%20RZ-A-165%2C%20Mahipalpur%20Extension%2C%20Delhi%20110037%2C%20Mahipalpur%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/institute-of-public-health-and-hygiene--mahipalpur-1.jpg",
+        "photos/institute-of-public-health-and-hygiene--mahipalpur-2.jpg",
+        "photos/institute-of-public-health-and-hygiene--mahipalpur-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5470,7 +5494,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Hindu%20Rao%20College%20of%20Nursing%2C%20Hindu%20Rao%20Hospital%2C%20Bara%20Hindu%20Rao%2C%20Delhi%20110007%2C%20Malka%20Ganj%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/hindu-rao-college-of-nursing--malka-ganj-1.jpg",
+        "photos/hindu-rao-college-of-nursing--malka-ganj-2.jpg",
+        "photos/hindu-rao-college-of-nursing--malka-ganj-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5504,7 +5532,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=M%20R%20Bharti%20College%20of%20Nursing%2C%2053/6%2C%20Firni%20Road%2C%20West%20Cabin%20Block%2C%20Mundka%2C%20New%20Delhi%20110041%2C%20Mundka%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/m-r-bharti-college-of-nursing--mundka-1.jpg",
+        "photos/m-r-bharti-college-of-nursing--mundka-2.jpg",
+        "photos/m-r-bharti-college-of-nursing--mundka-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5606,7 +5638,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=DPMI%20Vocational%20Institute%2C%20B-28%20%26%20B-5%2C%20New%20Ashok%20Nagar%2C%20Delhi%20110096%2C%20New%20Ashok%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/dpmi-vocational-institute--new-ashok-nagar-1.jpg",
+        "photos/dpmi-vocational-institute--new-ashok-nagar-2.jpg",
+        "photos/dpmi-vocational-institute--new-ashok-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5980,7 +6016,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20College%20of%20Nursing%2C%20Shyam%20Vihar%20Phase-I%2C%20New%20Delhi%20110043%2C%20Shyam%20Vihar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/delhi-college-of-nursing--shyam-vihar-1.jpg",
+        "photos/delhi-college-of-nursing--shyam-vihar-2.jpg",
+        "photos/delhi-college-of-nursing--shyam-vihar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -6688,9 +6728,7 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-1.jpg",
-        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-2.jpg",
-        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-3.jpg"
+        "photos/institute-of-bakery-culinary-arts-ibca--new-krishna-park-2.jpg"
        ],
        "cats": [
         {
@@ -7184,10 +7222,8 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=New%20Talent%20Models%20Grooming%20School%2C%20G-28/1A%2C%20Basement%2C%20near%20Sai%20Baba%20Mandir%2C%20Main%20Market%2C%20Rajouri%20Garden%2C%20Delhi%20110027%2C%20Rajouri%20Garden%2C%20Delhi",
        "phone": "",
-       "addnote": "",
-       "photos": [
-        "photos/new-talent-models-grooming-school--rajouri-garden-2.jpg"
-       ],
+       "addnote": "Photos left out on purpose, the gallery that came back for this school is a student and a trainer holding a certificate against a backdrop, none of the room, so none are used here.",
+       "photos": [],
        "cats": [
         {
          "slug": "modelling",
@@ -7757,10 +7793,8 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20C-6%2C%20First%20Floor%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
        "phone": "",
-       "addnote": "",
-       "photos": [
-        "photos/orane-international--vikaspuri-1.jpg"
-       ],
+       "addnote": "Photos left out on purpose, the gallery is pageant and graduation event photographs plus nail art, no frame of the venue, so none are used here.",
+       "photos": [],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -7866,7 +7900,6 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/the-ink-boy-tattoo-piercing-studio--lajpat-nagar-1.jpg",
         "photos/the-ink-boy-tattoo-piercing-studio--lajpat-nagar-2.jpg"
        ],
        "cats": [
@@ -7937,8 +7970,7 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/hawk-tattoo-school--hauz-khas-1.jpg",
-        "photos/hawk-tattoo-school--hauz-khas-2.jpg"
+        "photos/hawk-tattoo-school--hauz-khas-1.jpg"
        ],
        "cats": [
         {
@@ -9420,8 +9452,7 @@
        "addnote": "",
        "photos": [
         "photos/actor-prepares-delhi--safdarjung-enclave-1.jpg",
-        "photos/actor-prepares-delhi--safdarjung-enclave-2.jpg",
-        "photos/actor-prepares-delhi--safdarjung-enclave-3.jpg"
+        "photos/actor-prepares-delhi--safdarjung-enclave-2.jpg"
        ],
        "cats": [
         {
