@@ -60,6 +60,7 @@ function detailHTML(e, catSlug) {
     ${e.addnote ? `<p class="e-worthnote">${esc(e.addnote)}</p>` : ''}
     ${e.phone ? `<a class="e-tel" href="tel:${esc(String(e.phone).replace(/[^0-9+]/g, ''))}">${esc(e.phone)}</a>` : ''}
     ${alsoLine(e.cats, catSlug)}
+    ${e.cross ? `<p class="e-cross">${esc(e.cross.text)} <a href="${esc(e.cross.href)}">${esc(e.cross.label)}</a>.</p>` : ''}
   </div>`;
 }
 
@@ -160,6 +161,7 @@ function categoryPage(slug) {
     <p class="meta"><b>${c.count} ${c.count === 1 ? 'centre' : 'centres'} across ${plural(c.academies, 'academy', 'academies')}</b> &middot; ${c.areas.length} ${c.areas.length === 1 ? 'area' : 'areas'}</p>
     <p class="stand">${esc(c.blurb)}</p>
     <div class="note">${esc(c.note)}</div>
+    ${c.cross ? `<div class="note">${esc(c.cross.text)} <a href="${esc(c.cross.href)}">${esc(c.cross.label)}</a>.</div>` : ''}
     <nav class="index" aria-label="${esc(c.name)} by area">${rows}</nav>
   </div>`;
 }

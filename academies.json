@@ -11,6 +11,11 @@
    "line": "Makeup, hair, skin and nails",
    "blurb": "Academies and institutes for makeup, hair, skin and nails, from the Lajpat Nagar market out to the far colonies.",
    "note": "Only four publish any seat or intake number, and two of those four are government: the Delhi government ITIs, 456 Cosmetology seats across nine institutes, and DSEU's 60-seat diploma. Where nothing is published the entry says so rather than carrying a guess.",
+   "cross": {
+    "text": "Kalakriti Vardan Academy in Vishnu Garden runs fashion design and professional make-up courses from the same campus; the academy itself is listed under",
+    "label": "Hotel",
+    "href": "#/c/hotel-training/a/vishnu-garden"
+   },
    "count": 71,
    "academies": 39,
    "institutions": 71,
@@ -3634,22 +3639,22 @@
       {
        "id": "british-ihm--rohini",
        "name": "British IHM",
-       "addr": "Rohini centre",
+       "addr": "C-9/8, Bhagwan Mahavir Marg, Pocket 9, Sector 8C, Rohini, Delhi 110085",
        "addrs": [
-        "Rohini centre"
+        "C-9/8, Bhagwan Mahavir Marg, Pocket 9, Sector 8C, Rohini, Delhi 110085"
        ],
        "seats": "",
        "note": "",
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Rohini West",
-        "km": 0.2,
-        "basis": "area"
+        "station": "Rohini East",
+        "km": 0.4,
+        "basis": "walk"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=British%20IHM%2C%20Rohini%20centre%2C%20Rohini%2C%20Delhi",
+       "maps": "https://www.google.com/maps/place/C-9%2F8,+Bhagwan+Mahavir+Marg,+Pocket+9,+Sector+8C,+Rohini,+Delhi,+110085/@28.704823,77.128458,17z/data=!3m1!4b1!4m6!3m5!1s0x390d03df0a170e21:0xb4187f89e2b3f7e5!8m2!3d28.704823!4d77.128458!16s%2Fg%2F11w8krwhfk",
        "phone": "",
-       "addnote": "Photos left out on purpose, the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, no sign, board or landmark in either that ties it to this building, so neither is used here.",
+       "addnote": "The operator also runs a site at Hotel City Park, KP Block, Poorvi Pitampura 110034, where it says classes are held inside the hotel. It lists that address under this Rohini branch, so confirm which site you would attend before paying. Photos left out on purpose, the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, no sign, board or landmark in either that ties it to this building, so neither is used here.",
        "photos": [],
        "cats": [
         {
@@ -4398,7 +4403,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=The%20Oberoi%20Centre%20of%20Learning%20and%20Development%20%28OCLD%29%2C%207%2C%20Sham%20Nath%20Marg%2C%20Sham%20Nath%20Marg%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg-1.jpg",
+        "photos/the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg-2.jpg",
+        "photos/the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -4465,7 +4474,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20WZ%2014A%2C%203rd%20floor%2C%20Mandap%20Banquet%20Building%2C%20DG-II%20Road%2C%20DDA%20Flats%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, the gallery that comes back for this address is the same twelve images that sit on the New Krishna Park row, the operator's other address, none of them shows a sign or a landmark that ties it to Vikaspuri, so none are used here.",
        "photos": [],
        "cats": [
         {
@@ -4504,7 +4513,14 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Kalakriti%20Academy%2C%20M-5%20and%206%2C%20Shayam%20Nagar%2C%20Vishnu%20Garden%2C%20near%20Subhash%20Nagar%20metro%2C%20Vishnu%20Garden%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "cross": {
+        "text": "This campus also runs fashion design and professional make-up courses, listed under",
+        "label": "Makeup",
+        "href": "#/c/makeup-and-beauty"
+       },
+       "photos": [
+        "photos/kalakriti-academy--vishnu-garden-1.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -4549,7 +4565,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Maharaja%20Agarsain%20College%20of%20Nursing%2C%20Bawana%20Road%2C%20Narela%2C%20Delhi%20110040%2C%20Narela%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, the college publishes no photo gallery of its own, on its site or on its listing, so the row carries none rather than a borrowed picture.",
        "photos": [],
        "cats": [
         {
@@ -4577,7 +4593,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Mata%20Risalo%20Devi%20College%20of%20Nursing%2C%20Shiv%20Mandir%20Colony%2C%20Safiabad%20Road%2C%20Narela%2C%20Delhi%20110040%2C%20Narela%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/mata-risalo-devi-college-of-nursing--narela-1.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -4604,7 +4622,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Sushila%20College%20of%20Nursing%2C%20Gali%20No.%209%2C%20Gautam%20Colony%2C%20opposite%20Shiv%20Mandir%2C%20Safiabad%20Road%2C%20Narela%2C%20Delhi%20110040%2C%20Narela%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/sushila-college-of-nursing--narela-1.jpg",
+        "photos/sushila-college-of-nursing--narela-2.jpg",
+        "photos/sushila-college-of-nursing--narela-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -4637,7 +4659,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=AIIMS%20College%20of%20Nursing%2C%20AIIMS%2C%20Sri%20Aurobindo%20Marg%2C%20Ansari%20Nagar%2C%20New%20Delhi%20110029%2C%20Ansari%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, the listing that comes back for this name resolves to the AIIMS College of Nursing campus in Bhubaneswar, not the Delhi college, so none of those pictures are used here.",
        "photos": [],
        "cats": [
         {
@@ -4665,7 +4687,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=VMMC%20and%20Safdarjung%20Hospital%2C%20VMMC%20%26%20Safdarjung%20Hospital%2C%20Ansari%20Nagar%20West%2C%20New%20Delhi%20110029%2C%20Ansari%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/vmmc-and-safdarjung-hospital--ansari-nagar-1.jpg",
+        "photos/vmmc-and-safdarjung-hospital--ansari-nagar-2.jpg",
+        "photos/vmmc-and-safdarjung-hospital--ansari-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -6725,7 +6751,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20WZ%2014A%2C%203rd%20floor%2C%20Mandap%20Banquet%20Building%2C%20DG-II%20Road%2C%20DDA%20Flats%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, the gallery that comes back for this address is the same twelve images that sit on the New Krishna Park row, the operator's other address, none of them shows a sign or a landmark that ties it to Vikaspuri, so none are used here.",
        "photos": [],
        "cats": [
         {

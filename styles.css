@@ -207,6 +207,8 @@ h1.group {
 .e-tag.claim { background: transparent; border: 1px solid var(--brass); color: var(--brass); }
 .e-note { padding-top: 12px; font-size: 14px; line-height: 1.64; color: var(--ink-2); }
 .e-worthnote { padding-top: 9px; font-size: 13px; line-height: 1.55; color: var(--ink-3); }
+.e-cross { padding-top: 9px; font-size: 13px; line-height: 1.55; color: var(--ink-3); }
+.e-cross a, .note a { color: var(--green-2); border-bottom: 1px solid currentColor; text-decoration: none; }
 .e-tel {
   display: inline-block; margin-top: 12px; font: 500 11px/1 var(--sans); letter-spacing: .08em;
   color: var(--ink-2); border-bottom: 1px solid var(--line); padding-bottom: 3px;

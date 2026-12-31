@@ -412,7 +412,8 @@ HOTEL = [
     e("British IHM", "nirman-vihar", "Nirman Vihar centre",
       note="Diploma, degree and a six-month certificate in hotel operations. Advertises a 100% placement guarantee, unverified."),
     e("British IHM", "patel-nagar", "Patel Nagar centre"),
-    e("British IHM", "rohini", "Rohini centre"),
+    e("British IHM", "rohini", "C-9/8, Bhagwan Mahavir Marg, Pocket 9, Sector 8C, Rohini, Delhi 110085",
+      station="Rohini East", km=0.4, basis="walk"),
     e("ABHI Institute of Hotel Management", "dwarka-sector-7", "E-1065, Palam Extension, Sector 7, Dwarka",
       note="Since 2008. Degree and diploma with international internships. Advertises 100% placement, unverified."),
     e("Edu Brain Academy", "okhla-phase-2", "A-13, FIEE Complex, Okhla Phase 2",
@@ -958,6 +959,36 @@ FILLS = {
     'us-international-beauty-school--rajouri-garden': {'addr': '1st Floor, J1/162A, Rajouri Garden, New Delhi 110027', 'phone': '', 'note': 'own site'},
     'vmmc-and-safdarjung-hospital--ansari-nagar': {'addr': 'VMMC & Safdarjung Hospital, Ansari Nagar West, New Delhi 110029', 'phone': '', 'note': "hospital's own site"},
 }
+CROSS = {
+    # A pointer between trades where one campus teaches in two of them. No
+    # second row, so the centre count stays honest; the line does the work.
+    'kalakriti-academy--vishnu-garden': {
+        'text': "This campus also runs fashion design and professional make-up courses, listed under",
+        'label': "Makeup", 'href': "#/c/makeup-and-beauty"},
+}
+
+CROSS_CAT = {
+    'makeup-and-beauty': {
+        'text': "Kalakriti Vardan Academy in Vishnu Garden runs fashion design and professional make-up courses from the same campus; the academy itself is listed under",
+        'label': "Hotel", 'href': "#/c/hotel-training/a/vishnu-garden"},
+}
+
+ADDNOTE = {
+    # A caution that has to sit on the row itself, above the photo reason.
+    'british-ihm--rohini': "The operator also runs a site at Hotel City Park, KP Block, Poorvi Pitampura 110034, where it says classes are held inside the hotel. It lists that address under this Rohini branch, so confirm which site you would attend before paying.",
+}
+
+MAPS_FIX = {
+    # An exact place pin, where the search query would land somewhere else.
+    'british-ihm--rohini': "https://www.google.com/maps/place/C-9%2F8,+Bhagwan+Mahavir+Marg,+Pocket+9,+Sector+8C,+Rohini,+Delhi,+110085/@28.704823,77.128458,17z/data=!3m1!4b1!4m6!3m5!1s0x390d03df0a170e21:0xb4187f89e2b3f7e5!8m2!3d28.704823!4d77.128458!16s%2Fg%2F11w8krwhfk",
+}
+
+PHOTO_NOTE = {
+    'institute-of-bakery-culinary-arts-ibca--vikaspuri': "Photos left out on purpose: the gallery that comes back for this address is the same twelve images that sit on the New Krishna Park row, the operator's other address, and none of them shows a sign or a landmark that ties it to Vikaspuri, so none are used here.",
+    'maharaja-agarsain-college-of-nursing--narela': "Photos left out on purpose: the college publishes no photo gallery of its own, on its site or on its listing, so the row carries none rather than a borrowed picture.",
+    'aiims-college-of-nursing--ansari-nagar': "Photos left out on purpose: the listing that comes back for this name resolves to the AIIMS College of Nursing campus in Bhubaneswar, not the Delhi college, so none of those pictures are used here.",
+}
+
 SEATS = {
     'ahilya-bai-college-of-nursing--lok-nayak': 'B.Sc (Hons) Nursing 40',
     'aim-s-college-of-nursing--jwalapuri': 'ANM 40; GNM 60',
@@ -1505,6 +1536,10 @@ def build():
                 r["phone"] = f["phone"]
         if r["id"] == "k2n-beauty-lounge-academy--rohini":
             r["addnote"] = FILLS[r["id"]]["note"]
+        if r["id"] in PHOTO_NOTE:
+            r["addnote"] = PHOTO_NOTE[r["id"]]
+        if r["id"] in ADDNOTE:
+            r["addnote"] = (ADDNOTE[r["id"]] + " " + r.get("addnote", "")).strip()
         if r["id"] in SEATS:
             c = r["cats"].setdefault("nursing", {"seats": "", "notes": [], "worth": "", "worth_kind": ""})
             c["seats"] = SEATS[r["id"]]
@@ -1526,6 +1561,8 @@ def build():
             st, km = nearest(lat, lon)
             r["metro"] = {"station": STATION_LABEL.get(st, st), "km": km, "basis": "area"}
         r["maps"] = maps_url(r["name"], r["addrs"][0] if r["addrs"] else "", r["areaName"]) if r["addrs"] else None
+        if r["id"] in MAPS_FIX:
+            r["maps"] = MAPS_FIX[r["id"]]
 
     cat_names = {c["slug"]: c["name"] for c in CATEGORIES}
     out = {"version": 2, "built": "2026-12-31",
@@ -1552,6 +1589,7 @@ def build():
                 "worthKind": c["worth_kind"],
                 "metro": r["metro"], "maps": r["maps"],
                 "phone": r.get("phone", ""), "addnote": strip_commercial(r.get("addnote", "")),
+                **({"cross": CROSS[r["id"]]} if r["id"] in CROSS else {}),
                 "photos": (PHOTOS.get(r["id"]) or carry.get(r["id"]) or [])[:3],
                 "cats": [{"slug": s, "name": cat_names[s]} for s in cat_names if s in r["cats"]],
                 **({"sub": sorted(set(c.get("subs") or []))} if c.get("subs") else {}),
@@ -1563,6 +1601,7 @@ def build():
         out["categories"].append({
             "slug": cat["slug"], "name": cat["name"], "line": cat["line"],
             "blurb": cat["blurb"], "note": cat["note"],
+            **({"cross": CROSS_CAT[cat["slug"]]} if cat["slug"] in CROSS_CAT else {}),
             "count": sum(a["count"] for a in alist),
             "academies": len({i["name"] for a in alist for i in a["institutes"]}),
             "institutions": len({i["id"] for a in alist for i in a["institutes"]}),
