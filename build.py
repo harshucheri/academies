@@ -2542,6 +2542,7 @@ def _drop_photo_reason(note, photos):
 
 def build():
     carry = carried_photos()
+    OLD_ID = {}
     pairs = []
     for cat in CATEGORIES:
         for ent in cat["entries"]:
@@ -2620,6 +2621,7 @@ def build():
         if r["id"] in SEATS:
             c = r["cats"].setdefault("nursing", {"seats": "", "notes": [], "worth": "", "worth_kind": ""})
             c["seats"] = SEATS[r["id"]]
+        _pre_id = r["id"]
         if r["id"] in AREA_FIX:
             r["area"] = AREA_FIX[r["id"]]
             r["areaName"] = (AREAS.get(r["area"], (None,))[0] or AREA_NAMES.get(r["area"])
@@ -2632,6 +2634,13 @@ def build():
         if r["id"] in NAME_FIX:
             r["name"] = NAME_FIX[r["id"]]
             r["id"] = slugify(r["name"])[:60] + "--" + r["area"]
+        if r["id"] != _pre_id:
+            # 31 Dec: the photo tables are keyed on the pre-rename id for a renamed row, and the photo
+            # lookup runs after the rename, so a frame filed under the old id was silently dropped.
+            # One row is renamed today (Delhi Govt ITI Khichripur) and it has no frame, so nothing was
+            # lost - but the next frame filed against it would have been. The old id is remembered here
+            # and consulted as a fallback below.
+            OLD_ID[r["id"]] = _pre_id
         if r["id"] in NAME_ONLY:
             r["name"] = NAME_ONLY[r["id"]]
         if r["nometro"]:
@@ -2662,8 +2671,10 @@ def build():
                 continue
             c = r["cats"][cat["slug"]]
             a = areas.setdefault(r["area"], {"slug": r["area"], "name": r["areaName"], "institutes": []})
-            kept = [p for p in (PHOTOS.get(r["id"]) or carry.get(r["id"]) or [])
-                    if int(p.rsplit("-", 1)[-1].split(".")[0]) not in DROPPED_PHOTOS.get(r["id"], [])]
+            _old = OLD_ID.get(r["id"])
+            kept = [p for p in (PHOTOS.get(r["id"]) or PHOTOS.get(_old) or carry.get(r["id"]) or [])
+                    if int(p.rsplit("-", 1)[-1].split(".")[0])
+                    not in (DROPPED_PHOTOS.get(r["id"], []) or DROPPED_PHOTOS.get(_old, []))]
             a["institutes"].append({
                 "id": r["id"], "name": r["name"], "addr": r["addrs"][0] if r["addrs"] else "",
                 "addrs": r["addrs"], "seats": c["seats"],
