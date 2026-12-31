@@ -10,20 +10,17 @@ const view = document.getElementById('view');
 const qres = document.getElementById('qres');
 const qin = document.getElementById('q');
 const footCounts = document.getElementById('footcounts');
-const footnote = document.getElementById('footnote');
 
 let DATA = null;
 let showAllAreas = false;
 
-/* The number is never the venue's distance unless the address is known. Where
-   only the area was pinned, the line says what the number measures: the area
-   centre to the station. */
-function metroBlock(m) {
-  if (!m) return `<span class="e-metro none"><b>No address published</b><em>no station named</em></span>`;
-  if (m.km == null) return `<span class="e-metro"><b>${esc(m.station)}</b><em>distance not measured</em></span>`;
+/* One row: the name, a Maps button that is a button, and a strip of photographs.
+   Everything else lives behind the name, for the reader who wants it. */
+function metroLabel(m) {
+  if (!m) return 'No address published';
+  if (m.km == null) return m.station;
   const km = m.km < 0.2 ? 'under 0.2 km' : m.km + ' km';
-  const tail = m.basis === 'area' ? `${km} from the area centre` : `${km} from the address, walking`;
-  return `<span class="e-metro"><b>${esc(m.station)}</b><em>${tail}</em></span>`;
+  return `${m.station} \u00b7 ${m.basis === 'area' ? '~' + km : km}`;
 }
 
 function worthTag(e) {
@@ -38,28 +35,41 @@ function alsoLine(cats, selfSlug) {
   return `<p class="e-also">Also in ${others.map((c) => `<a href="#/c/${esc(c.slug)}">${esc(c.name)}</a>`).join(' and ')}</p>`;
 }
 
-function entryHTML(e, catSlug) {
+function shotsHTML(e) {
+  const photos = (e.photos || []).slice(0, 3);
+  const tiles = [0, 1, 2].map((i) => photos[i]
+    ? `<img class="shot" src="${esc(photos[i])}" alt="" loading="lazy">`
+    : `<span class="shot empty" aria-hidden="true"></span>`).join('');
+  return `<div class="shots${photos.length ? '' : ' bare'}">${tiles}</div>`;
+}
+
+function detailHTML(e, catSlug) {
   const addrs = (e.addrs && e.addrs.length > 1)
     ? `<ul class="e-addrs">${e.addrs.map((a) => `<li>${esc(a)}</li>`).join('')}</ul>`
     : (e.addr ? `<p class="e-addr">${esc(e.addr)}</p>` : '');
-  return `<article class="entry">
-    <div class="e-main">
-      <h3 class="e-name">${esc(e.name)}</h3>
-      ${addrs}
-      ${(e.kind || e.seats || e.worthKind) ? `<div class="e-tags">
-        ${e.kind ? `<span class="e-tag kind">${esc(e.kind)}</span>` : ''}
-        ${e.seats ? `<span class="e-tag">${esc(e.seats)}</span>` : ''}
-        ${worthTag(e)}
-      </div>` : ''}
-      ${e.note ? `<p class="e-note">${esc(e.note)}</p>` : ''}
-      ${e.worth ? `<p class="e-worthnote">${esc(e.worth)}</p>` : ''}
+  return `<div class="e-detail" hidden>
+    ${addrs}
+    ${(e.kind || e.seats) ? `<div class="e-tags">
+      ${e.kind ? `<span class="e-tag kind">${esc(e.kind)}</span>` : ''}
+      ${e.seats ? `<span class="e-tag">${esc(e.seats)}</span>` : ''}
+    </div>` : ''}
+    ${e.note ? `<p class="e-note">${esc(e.note)}</p>` : ''}
+    ${e.addnote ? `<p class="e-worthnote">${esc(e.addnote)}</p>` : ''}
+    ${e.phone ? `<a class="e-tel" href="tel:${esc(String(e.phone).replace(/[^0-9+]/g, ''))}">${esc(e.phone)}</a>` : ''}
+    ${alsoLine(e.cats, catSlug)}
+  </div>`;
+}
+
+function entryHTML(e, catSlug) {
+  return `<article class="entry" data-id="${esc(e.id)}">
+    <div class="e-head">
+      <button class="e-name" aria-expanded="false">${esc(e.name)}<span class="e-more" aria-hidden="true"></span></button>
+      ${e.maps
+        ? `<a class="mapbtn" href="${esc(e.maps)}" target="_blank" rel="noopener noreferrer"><span class="mapbtn-k">Maps</span><span class="mapbtn-m">${esc(metroLabel(e.metro))}</span></a>`
+        : `<span class="mapbtn off"><span class="mapbtn-k">No address</span><span class="mapbtn-m">${esc(metroLabel(e.metro))}</span></span>`}
     </div>
-    <div class="e-side">
-      <span class="e-metro-label">Nearest metro</span>
-      ${metroBlock(e.metro)}
-      ${e.maps ? `<a class="e-map" href="${esc(e.maps)}" target="_blank" rel="noopener noreferrer">Open in Maps</a>` : ''}
-      ${alsoLine(e.cats, catSlug)}
-    </div>
+    ${shotsHTML(e)}
+    ${detailHTML(e, catSlug)}
   </article>`;
 }
 
@@ -114,6 +124,17 @@ function areaPage(slug, areaSlug) {
 
   const sel = document.getElementById('areasel');
   sel.addEventListener('change', () => { location.hash = `#/c/${c.slug}/a/${sel.value}`; });
+
+  view.querySelectorAll('.e-name').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const art = btn.closest('.entry');
+      const det = art.querySelector('.e-detail');
+      const open = det.hidden;
+      det.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+      art.classList.toggle('open', open);
+    });
+  });
 }
 
 function notFound() {
@@ -159,7 +180,6 @@ function footer() {
   const areas = new Set();
   DATA.categories.forEach((c) => c.areas.forEach((a) => areas.add(a.name)));
   footCounts.textContent = `${DATA.categories.length} categories \u00b7 ${entries} entries \u00b7 ${areas.size} areas`;
-  footnote.textContent = DATA.metroNote + ' ' + DATA.worthNote;
 }
 
 qin.addEventListener('input', (ev) => search(ev.target.value));

@@ -118,6 +118,7 @@ AREAS = {
     "tagore-garden": ("Tagore Garden", 28.6410, 77.1140),
     "noida-sector-16a": ("Noida Sector 16A", 28.5720, 77.3560),
     "delhi-city": ("Delhi", 28.6448, 77.2167),
+    "raja-garden": ("Raja Garden", 28.6640, 77.1250),
 }
 
 
@@ -681,6 +682,145 @@ CATEGORIES = [
          blurb="Spa therapy, massage and body therapy, from short certificates to CIDESCO levels.",
          note="Blossom Kochhar is the only one confirmed on an international awarding body's register, CIDESCO school IN464. The rest issue their own certificates, and Sandhya Ramanadhar's is a Bharat Sevak Samaj diploma, which is a government-promoted society rather than a regulator and a low-weight certificate. Seats are not published anywhere."),
 ]
+# ---- merged from the address pass and the Delhi Nursing Council seat set ----
+FILLS = {
+    'ahilya-bai-college-of-nursing--lok-nayak': {'addr': 'Lok Nayak Hospital, New Delhi 110002', 'phone': '', 'note': ''},
+    'aiims-college-of-nursing--ansari-nagar': {'addr': 'AIIMS, Sri Aurobindo Marg, Ansari Nagar, New Delhi 110029', 'phone': '', 'note': "AIIMS's own contact page; the college sits on the campus"},
+    'aim-s-college-of-nursing--jwalapuri': {'addr': 'A-589-90, Jwalapuri, 4 Number, New Delhi 110087', 'phone': '', 'note': ''},
+    'airborne-airhostess-academy--central-delhi': {'addr': 'Building No-25, Second Floor, Raja Garden, opposite Metro Pillar 377, Delhi 110015 (own contact page, listed as its Delhi head office). Note the area should change: this is Raja Garden, West Delhi, not Central Delhi.', 'phone': '', 'note': ''},
+    'akanksha-college-of-nursing--gopal-nagar': {'addr': 'RZ-C-117, Gopal Nagar, Najafgarh, New Delhi 110043', 'phone': '', 'note': ''},
+    'army-hospital-research-and-referral--delhi-cantt': {'addr': 'Army Hospital (R&R), near Subroto Park, Delhi Cantt, New Delhi', 'phone': '', 'note': 'Nursing Council prints it as R&R, Dhula Kuan, near Subroto Park'},
+    'baba-haridass-college-of-nursing--jharoda-kalan': {'addr': 'Jharoda Kalan, Najafgarh, New Delhi 110072', 'phone': '', 'note': ''},
+    'brahm-shakti-college-of-nursing--kanjhawala': {'addr': 'U-1/78, Budhi Vihar, Main Kanjhawala Road, Delhi 110086', 'phone': '', 'note': ''},
+    'delhi-college-of-nursing--shyam-vihar': {'addr': 'Shyam Vihar Phase-I, New Delhi 110043', 'phone': '', 'note': ''},
+    'delhi-govt-iti-hastsal--hastsal': {'addr': '', 'phone': '011-28121086', 'note': 'No street address in the government directory. DTE lists "ITI (W) Hastsal, Delhi" with phones 011-28121086 and 011-28122402.'},
+    'delhi-govt-iti-jahangirpuri--jahangirpuri': {'addr': '', 'phone': '011-27637928', 'note': 'DTE lists "ITI Jahangirpuri" with phones 011-27637928 and 011-27634888. No street.'},
+    'delhi-govt-iti-mangolpuri--mangolpuri': {'addr': '', 'phone': '011-27291812', 'note': 'DTE lists "ITI, Mangolpuri, Delhi" with phones 011-272918121 and 011-272918122. No street.'},
+    'delhi-govt-iti-mayur-vihar--mayur-vihar': {'addr': '', 'phone': '011-22753998', 'note': 'DTE lists it as "ITI Khichripur, Mayur Vihar, Delhi" with phones 011-22753998 and 011-22750621. No street number - worth also correcting the name in the data, since the government calls it ITI Khichripur.'},
+    'delhi-govt-iti-mori-gate--mori-gate': {'addr': '', 'phone': '011-23967449', 'note': 'DTE lists "ITI (W) Mori Gate, Gokhle Road, Delhi" with phones 011-23967449 and 011-23929889. A road, no number.'},
+    'delhi-govt-iti-siri-fort--siri-fort': {'addr': '', 'phone': '011-26491842', 'note': 'DTE lists "ITI Siri Fort (W), New Delhi" with phones 011-26491842 and 011-26494358. No street.'},
+    'dharamshila-narayana-college-of-nursing--vasundhara-enclave': {'addr': 'Vasundhara Enclave, New Delhi 110096', 'phone': '', 'note': ''},
+    'dhmi-run-by-dpmi-vocational-institute--central-delhi': {'addr': '', 'phone': '', 'note': 'No address. Its site carries no Delhi branch address at all, and the Delhi branch is a franchise of a chain that also runs outside Delhi. Phone or an enquiry form is all there is.'},
+    'dpmi-vocational-institute--new-ashok-nagar': {'addr': 'B-28 & B-5, New Ashok Nagar, Delhi 110096', 'phone': '', 'note': ''},
+    'dr-rml-hospital--baba-kharak-singh-marg': {'addr': 'Dr RML Hospital, Baba Kharak Singh Marg, near Gurudwara Bangla Sahib, Connaught Place, New Delhi 110001', 'phone': '', 'note': "hospital's own site"},
+    'florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden': {'addr': 'G.T.B. Hospital, Dilshad Garden, Delhi 110095', 'phone': '', 'note': ''},
+    'g-g-modeling-academy--delhi-city': {'addr': '', 'phone': '', 'note': 'No address. Both the agency site and the academy page give "Delhi" only, no area even. This row cannot carry a map link or a metro without a phone call.'},
+    'ginni-devi-action-college-of-nursing--paschim-vihar': {'addr': 'FC-34-A-4, Paschim Vihar, New Delhi 110063', 'phone': '', 'note': ''},
+    'glam-by-jyo-beauty-academy--south-east-delhi': {'addr': '', 'phone': '', 'note': 'No address. B&WSSC lists the franchise as South East Delhi only, and the Orane Delhi-NCR location list does not carry it. Nothing to pin.'},
+    'hindu-rao-college-of-nursing--malka-ganj': {'addr': 'Hindu Rao Hospital, Bara Hindu Rao, Delhi 110007', 'phone': '', 'note': ''},
+    'holy-family-college-of-nursing--okhla': {'addr': 'Okhla Road, New Delhi 110025', 'phone': '', 'note': ''},
+    'hope-institute-of-hospitality-management--central-delhi': {'addr': '15A, Main Vikas Marg, Metro Pillar 54-55, Laxmi Nagar, Delhi 110092, near Nirman Vihar metro station (own site). Area should change to Laxmi Nagar.', 'phone': '', 'note': ''},
+    'ihbas-college-of-nursing--dilshad-garden': {'addr': 'IHBAS, Tahirpur Road, Dilshad Garden, Delhi 110095', 'phone': '', 'note': ''},
+    'impact-paramedical-and-health-institute--nangloi': {'addr': 'G-99/1, Laxmi Park Road, Saini Mohalla, Block G, Vandana Vihar, Nangloi, New Delhi 110041', 'phone': '', 'note': ''},
+    'indraprastha-apollo-college-of-nursing--sarita-vihar': {'addr': "Indraprastha Apollo Hospitals, Mathura Road, Sarita Vihar, Jasola Vihar, New Delhi 110076 (hospital's own site). The Nursing Council prints Sarita Vihar 110044 for the Apollo school - same campus, one of the two pins is wrong; the hospital's own 110076 is the safer one.", 'phone': '', 'note': ''},
+    'institute-of-liver-and-biliary-sciences--vasant-kunj': {'addr': 'D-1, Acharya Shree Tulsi Marg, Vasant Kunj, New Delhi', 'phone': '', 'note': 'Nursing Council prints no pin code'},
+    'institute-of-para-medical-technology--chhatarpur': {'addr': 'D-5, Chhatarpur Pahari, 60 Feet Road, opposite BSES office, New Delhi 110074', 'phone': '', 'note': ''},
+    'institute-of-paramedical-sciences-and-research--asola': {'addr': '192, Asola Fatehpur Beri, New Delhi 110074', 'phone': '', 'note': ''},
+    'institute-of-public-health-and-hygiene--mahipalpur': {'addr': 'RZ-A-165, Mahipalpur Extension, Delhi 110037', 'phone': '', 'note': ''},
+    'ipsm-institute-of-hotel-management--central-delhi': {'addr': 'D-507 & 508, Ramphal Chowk, Sector 7, Block D, Palam Extension, Dwarka, Delhi 110075 (own site). Area should change to Dwarka.', 'phone': '', 'note': ''},
+    'k2n-beauty-lounge-academy--rohini': {'addr': '1st Floor, Pocket 2, 180, Sector 22, Rohini, Delhi 110086', 'phone': '', 'note': 'Its own site prints two addresses: this Pocket 2 one, shown as the teaching address, and C-99/5, near Radha Krishna Mandir, Rajiv Nagar Extension, Sector 37/22, Rohini, Delhi 110086. Both are printed because the site does not say which is the classroom.'},
+    'kasturba-college-of-nursing--darya-ganj': {'addr': 'Kasturba Hospital, Darya Ganj, Delhi 110002', 'phone': '', 'note': ''},
+    'lady-hardinge-medical-college--connaught-place': {'addr': 'Lady Hardinge Medical College, Connaught Place, New Delhi 110001', 'phone': '', 'note': ''},
+    'lady-reading-health-school--bara-hindu-rao': {'addr': 'Bara Hindu Rao, Rani Jhansi Road, near Filmistan Cinema, Delhi 110006', 'phone': '', 'note': 'own site and the Nursing Council'},
+    'lakme-academy-powered-by-aptech--saket': {'addr': '303, 2nd Floor, Saket Metro Station Gate No 2, Saiyad Ul Ajaib Village, Footover Bridge Sainik Farm, New Delhi 110030', 'phone': '', 'note': "Lakme Academy's own centre page"},
+    'lakshmi-bai-batra-college-of-nursing--tughlakabad': {'addr': 'Batra Hospital & Research Centre, Tughlakabad Institutional Area, Vayusenabad, New Delhi 110062', 'phone': '', 'note': ''},
+    'm-r-bharti-college-of-nursing--mundka': {'addr': '53/6, Firni Road, West Cabin Block, Mundka, New Delhi 110041', 'phone': '', 'note': ''},
+    'maharaja-agarsain-college-of-nursing--narela': {'addr': 'Bawana Road, Narela, Delhi 110040', 'phone': '', 'note': ''},
+    'mata-risalo-devi-college-of-nursing--narela': {'addr': 'Shiv Mandir Colony, Safiabad Road, Narela, Delhi 110040', 'phone': '', 'note': ''},
+    'max-college-of-nursing--saket': {'addr': 'Max Super Speciality Hospital, 1 Press Enclave Road, Saket, New Delhi', 'phone': '', 'note': 'Nursing Council prints no pin code for this one'},
+    'mbj-makeup-studio-and-salon--janakpuri': {'addr': '86A, Block C2B, Janakpuri, New Delhi 110058', 'phone': '', 'note': 'own site'},
+    'new-delhi-ymca-iftd--connaught-place': {'addr': '1, Jai Singh Road, New Delhi 110001', 'phone': '', 'note': "New Delhi YMCA's own contact page"},
+    'orane-international--aya-nagar': {'addr': 'Aya Nagar Bus Stand, near PNB Bank, near Arjangarh metro station, New Delhi 110047', 'phone': '', 'note': "Orane's Delhi-NCR locations page"},
+    'orane-international--kamla-nagar': {'addr': '2nd & 3rd Floor, 14 UB, Bungalow Road, above Reebok showroom, Kamla Nagar, Delhi 110007', 'phone': '', 'note': 'own centre page'},
+    'orane-international--najafgarh': {'addr': 'First Floor, 1643, opposite Najafgarh Thana Road, above IndusInd Bank, Todarmal Colony, Najafgarh, Delhi 110043', 'phone': '', 'note': "Orane's Delhi-NCR locations page"},
+    'pachouli-school-of-aesthetics--karol-bagh': {'addr': '39, Samyak Tower, Pusa Road, Karol Bagh, New Delhi 110005', 'phone': '', 'note': "Pachouli's own contact page"},
+    'pachouli-school-of-aesthetics--model-town': {'addr': 'B-7, First Floor, Model Town Phase 2, New Delhi 110009', 'phone': '', 'note': 'own contact page'},
+    'pachouli-school-of-aesthetics--punjabi-bagh': {'addr': '30 NWA, Club Road, West Punjabi Bagh, New Delhi 110026', 'phone': '', 'note': 'own contact page'},
+    'panna-dai-college-of-nursing-ddu-hospital--hari-nagar': {'addr': 'DDU Hospital, Hari Nagar, New Delhi 110064', 'phone': '', 'note': ''},
+    'parul-garg-makeup-academy--moti-bagh': {'addr': '', 'phone': '', 'note': 'No street address found. A directory lists "Moti Bagh, Delhi 110021"; her own site publishes no address. This is the one-room-studio case - area and phone only.'},
+    'pd-beauty-academy--rohini': {'addr': '', 'phone': '8130616206', 'note': 'No street address. Its own site names two salons, Rohini Sector 7 and Sector 8, with phones 81306 16206 and 85878 71230 and no building address. Teaching happens inside the salons.'},
+    'ragini-makeovers-rk--nangloi': {'addr': '', 'phone': '', 'note': 'No address found on its own site or in any register; the site publishes a phone and a Nangloi area only.'},
+    'rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5': {'addr': 'D-18, Sector 5, Rohini, Delhi 110085', 'phone': '', 'note': "institute's own site; the Nursing Council prints Sir Chotu Ram Marg, Institutional Area, Sector 5 - same campus"},
+    'rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar': {'addr': "Lajpat Nagar IV, near Moolchand metro station, New Delhi 110024 (college's own site). The Nursing Council prints Lajpat Nagar III for the same college - both are Lajpat Nagar, different block numbers; the college's own page is the teaching address.", 'phone': '', 'note': ''},
+    'rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand': {'addr': 'Swami Dayanand Hospital, Dilshad Garden, Delhi 110095', 'phone': '', 'note': ''},
+    'rufaida-college-of-nursing--jamia-hamdard': {'addr': 'Faculty of Nursing, Jamia Hamdard, Hamdard Nagar, New Delhi 110062', 'phone': '', 'note': ''},
+    'rural-health-training-centre-najafgarh--najafgarh': {'addr': 'Rural Health Training Centre, Najafgarh, New Delhi 110073', 'phone': '', 'note': ''},
+    'sai-academy-makeup-hair-studio--lajpat-nagar': {'addr': 'J-2-B, below Hira Sweets, Central Market, Lajpat Nagar II, New Delhi 110024', 'phone': '09899441032', 'note': 'own site; phone 098994 41032'},
+    'salokaya-college-of-nursing--rithala': {'addr': 'Plot No. 1147, near Rithala Metro Station, Delhi 110085', 'phone': '', 'note': ''},
+    'sant-parmanand-college-of-nursing--burari': {'addr': 'Sant Nagar, Burari, Delhi 110084', 'phone': '', 'note': ''},
+    'sarah-college-of-nursing--budhpur': {'addr': 'KH-241, 243 and 245, near Jain Mandir Smarak, GT Karnal Road, Budhpur, New Delhi 110036', 'phone': '', 'note': ''},
+    'saviour-college-of-nursing--ranhola': {'addr': 'Near HP petrol pump, Akash Vihar, Ranhola, New Delhi 110041', 'phone': '', 'note': ''},
+    'shakuntla-college-of-nursing--jaunti': {'addr': 'Jaunti, Garhi Road, Jaunti, New Delhi 110081', 'phone': '', 'note': ''},
+    'shivani-makeovers--dwarka': {'addr': '', 'phone': '', 'note': 'No street address. Its own site publishes no address; a wedding directory lists it at Sector 7, Dwarka, with no building or plot. Phone published on its site.'},
+    'shreem-college-of-nursing--roshanpura': {'addr': 'Village Roshanpura, Block D, Prem Nagar Old Khera Road, New Delhi 110043', 'phone': '', 'note': ''},
+    'sir-ganga-ram-college-of-nursing--rajinder-nagar': {'addr': 'Old Rajinder Nagar, New Delhi 110060', 'phone': '', 'note': ''},
+    'skillup-pace--rajouri-garden': {'addr': '', 'phone': '', 'note': "No address. B&WSSC's empanelled list is the only register entry and gives the area only (Rajouri Garden, West Delhi). No street address, no phone published."},
+    'skillup-pace--vikaspuri': {'addr': '', 'phone': '', 'note': 'Same: Vikaspuri, West Delhi, area only.'},
+    'smt-j-r-t-moolchand-college-of-nursing--lajpat-nagar': {'addr': 'MCKR Hospital, Lajpat Nagar III, New Delhi 110024', 'phone': '', 'note': "Nursing Council; Moolchand's own site confirms Lajpat Nagar III near Moolchand metro"},
+    'st-stephen-s-college-of-nursing--tis-hazari': {'addr': "St Stephen's Hospital, near Tis Hazari, Delhi 110054", 'phone': '', 'note': ''},
+    'sushanto-institute-of-beauty-wellness--west-delhi': {'addr': '', 'phone': '', 'note': 'No address. Its own page says the institute moved to West Delhi and gives no street; it also says the original Aerocity spa closed in 2017. Area-level only, as the app already shows.'},
+    'sushila-college-of-nursing--narela': {'addr': 'Gali No. 9, Gautam Colony, opposite Shiv Mandir, Safiabad Road, Narela, Delhi 110040', 'phone': '', 'note': ''},
+    'swiss-school-of-beauty--dwarka': {'addr': 'Plot No 15, 2nd Floor, Palam Extension, Sector 7, Dwarka, New Delhi', 'phone': '', 'note': 'own microsite; it prints no pin code'},
+    'swiss-school-of-beauty--rohini': {'addr': '240, Second Floor, Sector 7, Rohini, Delhi 110085', 'phone': '', 'note': 'own microsite'},
+    'taran-virdi--lajpat-nagar': {'addr': 'Lower Ground Floor, B-70, Block B, Lajpat Nagar II, New Delhi 110024', 'phone': '', 'note': 'Taran Virdi Makeup Studio & Academy LLP; address from its booking listing, not its own page'},
+    'the-red-fox-makeup-academy--rajouri-garden': {'addr': 'F-5, Shivaji Enclave, Rajouri Garden, New Delhi 110027', 'phone': '', 'note': 'own site'},
+    'tirath-ram-shah-college-of-nursing--rajpur-road': {'addr': '1, Isher Das Sahney Road, Rajpur Road, Delhi 110054', 'phone': '', 'note': ''},
+    'uk-international-london-beauty-school--lajpat-nagar': {'addr': '2nd Floor, B-6, Block B, Lajpat Nagar II, New Delhi 110024', 'phone': '', 'note': 'own site'},
+    'us-international-beauty-school--rajouri-garden': {'addr': '1st Floor, J1/162A, Rajouri Garden, New Delhi 110027', 'phone': '', 'note': 'own site'},
+    'vmmc-and-safdarjung-hospital--ansari-nagar': {'addr': 'VMMC & Safdarjung Hospital, Ansari Nagar West, New Delhi 110029', 'phone': '', 'note': "hospital's own site"},
+}
+SEATS = {
+    'ahilya-bai-college-of-nursing--lok-nayak': 'B.Sc (Hons) Nursing 40',
+    'aim-s-college-of-nursing--jwalapuri': 'ANM 40; GNM 60',
+    'akanksha-college-of-nursing--gopal-nagar': 'ANM 20; GNM 35',
+    'army-hospital-research-and-referral--delhi-cantt': 'B.Sc (Hons) Nursing 30; Post Basic Diploma 10',
+    'baba-haridass-college-of-nursing--jharoda-kalan': 'ANM 30; GNM 50',
+    'brahm-shakti-college-of-nursing--kanjhawala': 'GNM 50',
+    'delhi-college-of-nursing--shyam-vihar': 'ANM 40; GNM 50',
+    'dharamshila-narayana-college-of-nursing--vasundhara-enclave': 'Post Basic Diploma 10',
+    'dpmi-vocational-institute--new-ashok-nagar': 'ANM 40; GNM 40',
+    'dr-rml-hospital--baba-kharak-singh-marg': 'B.Sc (Hons) Nursing 50',
+    'florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden': 'B.Sc (Hons) Nursing 77',
+    'ginni-devi-action-college-of-nursing--paschim-vihar': 'GNM 30',
+    'hindu-rao-college-of-nursing--malka-ganj': 'B.Sc (Hons) Nursing 20',
+    'holy-family-college-of-nursing--okhla': 'GNM 50; B.Sc (Hons) Nursing 50; Post Basic B.Sc 30; M.Sc Nursing 25; Nurse Practitioner Critical Care 10',
+    'ihbas-college-of-nursing--dilshad-garden': 'M.Sc Nursing 8; Post Basic Diploma 20',
+    'impact-paramedical-and-health-institute--nangloi': 'ANM 50; GNM 50; B.Sc (Hons) Nursing 40',
+    'indraprastha-apollo-college-of-nursing--sarita-vihar': 'GNM 50 (the council lists it as Apollo School of Nursing, Sarita Vihar)',
+    'institute-of-liver-and-biliary-sciences--vasant-kunj': 'M.Sc Nursing 30',
+    'institute-of-para-medical-technology--chhatarpur': 'ANM 30; GNM 45',
+    'institute-of-paramedical-sciences-and-research--asola': 'ANM 40; GNM 40',
+    'institute-of-public-health-and-hygiene--mahipalpur': 'ANM 50; GNM 50',
+    'kasturba-college-of-nursing--darya-ganj': 'B.Sc (Hons) Nursing 20',
+    'lady-hardinge-medical-college--connaught-place': 'B.Sc (Hons) Nursing 50',
+    'lady-reading-health-school--bara-hindu-rao': 'ANM 40',
+    'lakshmi-bai-batra-college-of-nursing--tughlakabad': 'B.Sc (Hons) Nursing 60',
+    'm-r-bharti-college-of-nursing--mundka': 'GNM 40; B.Sc (Hons) Nursing 40',
+    'maharaja-agarsain-college-of-nursing--narela': 'GNM 50; B.Sc (Hons) Nursing 50',
+    'mata-risalo-devi-college-of-nursing--narela': 'ANM 30; GNM 60',
+    'max-college-of-nursing--saket': 'Nurse Practitioner Critical Care 10',
+    'panna-dai-college-of-nursing-ddu-hospital--hari-nagar': 'B.Sc (Hons) Nursing 40',
+    'rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5': 'Post Basic Diploma 20',
+    'rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar': 'B.Sc (Hons) Nursing 75; M.Sc Nursing 24; Nurse Practitioner Critical Care 5',
+    'rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand': 'GNM 20',
+    'rufaida-college-of-nursing--jamia-hamdard': 'GNM 70; B.Sc (Hons) Nursing 60; Post Basic B.Sc 30; M.Sc Nursing 25',
+    'rural-health-training-centre-najafgarh--najafgarh': 'ANM 40',
+    'salokaya-college-of-nursing--rithala': 'ANM 40; GNM 60',
+    'sant-parmanand-college-of-nursing--burari': 'GNM 50',
+    'sarah-college-of-nursing--budhpur': 'ANM 40; GNM 50',
+    'saviour-college-of-nursing--ranhola': 'ANM 50; GNM 60; B.Sc (Hons) Nursing 40',
+    'shakuntla-college-of-nursing--jaunti': 'ANM 50; GNM 50; B.Sc (Hons) Nursing 50',
+    'shreem-college-of-nursing--roshanpura': 'GNM 60',
+    'sir-ganga-ram-college-of-nursing--rajinder-nagar': 'GNM 40',
+    'smt-j-r-t-moolchand-college-of-nursing--lajpat-nagar': 'GNM 30',
+    'st-stephen-s-college-of-nursing--tis-hazari': 'GNM 50; B.Sc (Hons) Nursing 50; Post Basic B.Sc 20; M.Sc Nursing 15',
+    'sushila-college-of-nursing--narela': 'ANM 30; GNM 60; B.Sc (Hons) Nursing 50; Post Basic B.Sc 30',
+    'tirath-ram-shah-college-of-nursing--rajpur-road': 'GNM 30',
+    'vmmc-and-safdarjung-hospital--ansari-nagar': 'B.Sc (Hons) Nursing 50',
+}
+AREA_FIX = {'airborne-airhostess-academy--central-delhi': 'raja-garden', 'hope-institute-of-hospitality-management--central-delhi': 'laxmi-nagar', 'ipsm-institute-of-hotel-management--central-delhi': 'dwarka-sector-7'}
+NAME_FIX = {'delhi-govt-iti-mayur-vihar--mayur-vihar': 'Delhi Govt ITI, Khichripur (Mayur Vihar)'}
+
 
 WORTH_NOTE = ("Checkable means the awarding body's own register confirms it. Claim means the institute says so "
               "and no register was checked. Own means it issues its own certificate, which is not the same as a "
@@ -756,13 +896,38 @@ def build():
         r["areaName"] = (AREAS.get(slug, (None,))[0] or AREA_NAMES.get(slug)
                          or slug.replace("-", " ").title())
         r["id"] = slugify(r["name"])[:60] + "--" + slug
+
+        # The address pass, the seat set and the corrections, all keyed by the
+        # id the app already uses.
+        f = FILLS.get(r["id"])
+        if f:
+            if f["addr"]:
+                r["addrs"] = [f["addr"]] + [a for a in r["addrs"] if a != f["addr"]]
+                r["nometro"] = False
+            elif f["note"]:
+                r["addnote"] = f["note"]
+            if f["phone"]:
+                r["phone"] = f["phone"]
+        if r["id"] == "k2n-beauty-lounge-academy--rohini":
+            r["addnote"] = FILLS[r["id"]]["note"]
+        if r["id"] in SEATS:
+            c = r["cats"].setdefault("nursing", {"seats": "", "notes": [], "worth": "", "worth_kind": ""})
+            c["seats"] = SEATS[r["id"]]
+        if r["id"] in AREA_FIX:
+            r["area"] = AREA_FIX[r["id"]]
+            r["areaName"] = (AREAS.get(r["area"], (None,))[0] or AREA_NAMES.get(r["area"])
+                             or r["area"].replace("-", " ").title())
+            r["id"] = slugify(r["name"])[:60] + "--" + r["area"]
+        if r["id"] in NAME_FIX:
+            r["name"] = NAME_FIX[r["id"]]
+            r["id"] = slugify(r["name"])[:60] + "--" + r["area"]
         if r["nometro"]:
             r["metro"] = None
         elif r["station"]:
             r["metro"] = {"station": STATION_LABEL.get(r["station"], r["station"]),
                           "km": r["km"], "basis": r["basis"] or "walk"}
         else:
-            lat, lon = AREAS[slug][1], AREAS[slug][2]
+            lat, lon = AREAS[r["area"]][1], AREAS[r["area"]][2]
             st, km = nearest(lat, lon)
             r["metro"] = {"station": STATION_LABEL.get(st, st), "km": km, "basis": "area"}
         r["maps"] = maps_url(r["name"], r["addrs"][0] if r["addrs"] else "", r["areaName"]) if r["addrs"] else None
@@ -787,6 +952,7 @@ def build():
                 "addrs": r["addrs"], "seats": c["seats"], "note": " ".join(c["notes"]),
                 "worth": c["worth"], "worthKind": c["worth_kind"],
                 "metro": r["metro"], "maps": r["maps"],
+                "phone": r.get("phone", ""), "addnote": r.get("addnote", ""),
                 "cats": [{"slug": s, "name": cat_names[s]} for s in cat_names if s in r["cats"]],
             })
         alist = sorted(areas.values(), key=lambda a: (-len(a["institutes"]), a["name"]))
