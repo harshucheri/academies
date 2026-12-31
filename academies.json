@@ -8688,7 +8688,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Dance%20Academy%2C%20Basement%2C%20K-101%20AB%2C%20Block%20K%2C%20Kalkaji%2C%20New%20Delhi%20110019%2C%20Kalkaji%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/delhi-dance-academy--kalkaji-1.jpg"
+       ],
        "cats": [
         {
          "slug": "media",

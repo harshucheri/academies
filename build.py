@@ -1282,6 +1282,9 @@ DROPPED_PHOTOS = {
 
 
 PHOTOS = {
+    'delhi-dance-academy--kalkaji': [
+        'photos/delhi-dance-academy--kalkaji-1.jpg'
+    ],
     'kathak-kendra--chanakyapuri': [
         'photos/kathak-kendra--chanakyapuri-1.jpg',
         'photos/kathak-kendra--chanakyapuri-2.jpg',
