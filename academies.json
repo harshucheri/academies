@@ -753,7 +753,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20368%2C%20Kohat%20Enclave%2C%20Kohat%20Enclave%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/lakme-academy-powered-by-aptech--kohat-enclave-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -780,7 +782,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Kohat%20Enclave%2C%20Pitampura%2C%20Kohat%20Enclave%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/orane-international--kohat-enclave-1.jpg",
+        "photos/orane-international--kohat-enclave-2.jpg",
+        "photos/orane-international--kohat-enclave-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -807,7 +813,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20Pitampura%2C%20Kohat%20Enclave%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/vlcc-school-of-beauty--kohat-enclave-1.jpg",
+        "photos/vlcc-school-of-beauty--kohat-enclave-2.jpg",
+        "photos/vlcc-school-of-beauty--kohat-enclave-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -841,7 +851,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=K2N%20Beauty%20Lounge%20%26%20Academy%2C%201st%20Floor%2C%20Pocket%202%2C%20180%2C%20Sector%2022%2C%20Rohini%2C%20Delhi%20110086%2C%20Rohini%2C%20Delhi",
        "phone": "",
        "addnote": "Its own site prints two addresses: this Pocket 2 one, shown as the teaching address, and C-99/5, near Radha Krishna Mandir, Rajiv Nagar Extension, Sector 37/22, Rohini, Delhi 110086. Both are printed because the site does not say which is the classroom.",
-       "photos": [],
+       "photos": [
+        "photos/k2n-beauty-lounge-academy--rohini-1.jpg",
+        "photos/k2n-beauty-lounge-academy--rohini-2.jpg",
+        "photos/k2n-beauty-lounge-academy--rohini-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -866,7 +880,11 @@
        "maps": null,
        "phone": "8130616206",
        "addnote": "No street address. Its own site names two salons, Rohini Sector 7 and Sector 8, with phones 81306 16206 and 85878 71230 and no building address. Teaching happens inside the salons.",
-       "photos": [],
+       "photos": [
+        "photos/pd-beauty-academy--rohini-1.jpg",
+        "photos/pd-beauty-academy--rohini-2.jpg",
+        "photos/pd-beauty-academy--rohini-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -893,7 +911,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Swiss%20School%20of%20Beauty%2C%20240%2C%20Second%20Floor%2C%20Sector%207%2C%20Rohini%2C%20Delhi%20110085%2C%20Rohini%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/swiss-school-of-beauty--rohini-1.jpg",
+        "photos/swiss-school-of-beauty--rohini-2.jpg",
+        "photos/swiss-school-of-beauty--rohini-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -954,7 +976,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Sector%2012B%2C%20Dwarka%2C%20Dwarka%20Sector%2012%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/orane-international--dwarka-sector-12-1.jpg",
+        "photos/orane-international--dwarka-sector-12-2.jpg",
+        "photos/orane-international--dwarka-sector-12-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1019,7 +1045,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Toni%26Guy%20Academy%2C%20M-11%2C%203rd%20floor%2C%20M%20Block%20Market%2C%20Greater%20Kailash-2%2C%20Greater%20Kailash%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/toni-guy-academy--greater-kailash-1.jpg",
+        "photos/toni-guy-academy--greater-kailash-2.jpg",
+        "photos/toni-guy-academy--greater-kailash-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1080,7 +1110,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%2039%2C%20Samyak%20Tower%2C%20Pusa%20Road%2C%20Karol%20Bagh%2C%20New%20Delhi%20110005%2C%20Karol%20Bagh%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/pachouli-school-of-aesthetics--karol-bagh-1.jpg",
+        "photos/pachouli-school-of-aesthetics--karol-bagh-2.jpg",
+        "photos/pachouli-school-of-aesthetics--karol-bagh-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1114,7 +1148,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%2012/168%2C%20Block%20E%2C%20Malviya%20Nagar%2C%20Malviya%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/orane-international--malviya-nagar-1.jpg",
+        "photos/orane-international--malviya-nagar-2.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1238,7 +1275,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Aya%20Nagar%20Bus%20Stand%2C%20near%20PNB%20Bank%2C%20near%20Arjangarh%20metro%20station%2C%20New%20Delhi%20110047%2C%20Aya%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/orane-international--aya-nagar-1.jpg",
+        "photos/orane-international--aya-nagar-2.jpg",
+        "photos/orane-international--aya-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",

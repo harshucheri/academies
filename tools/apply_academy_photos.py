@@ -9,7 +9,10 @@ What it does, in this order:
   1. every file in the zip lands at <repo>/photos/<basename>, nothing renamed, nothing reordered;
   2. each institute's `photos` array becomes its mapping list as "photos/<basename>", in the order
      the mapping gives, because that order is the display order the lane chose;
-  3. an institute with no mapping entry gets an empty array, which the page renders as placeholders.
+  3. an institute with no mapping entry keeps the photographs it already has, so a later batch adds to
+     the earlier ones instead of replacing them - unless --carry-forward is off, which resets every
+     institute outside the mapping to an empty array. An institute named in --nophoto is emptied either
+     way, because that list is the lane saying it looked and there is nothing to show.
 
 It refuses rather than guessing: a mapping id that matches no institute, a filename the zip does not
 hold, or an institute id that appears twice. Nothing is written until every one of those checks passes.
@@ -30,6 +33,8 @@ def main(argv):
     ap.add_argument('zip')
     ap.add_argument('mapping')
     ap.add_argument('--nophoto')
+    ap.add_argument('--carry-forward', action='store_true',
+                    help='keep the photographs an institute already has when this batch does not map it')
     ap.add_argument('--repo', default='.')
     a = ap.parse_args(argv[1:])
     repo = os.path.abspath(a.repo)
@@ -80,12 +85,19 @@ def main(argv):
                          % (len(unknown), ', '.join(unknown[:5])))
 
     with_photos = 0
+    instances = 0
     for cat in doc.get('categories', []):
         for area in cat.get('areas', []):
             for inst in area.get('institutes', []):
                 files = needed.get(inst.get('id'))
-                inst['photos'] = ['photos/%s' % b for b in files] if files else []
                 if files:
+                    inst['photos'] = ['photos/%s' % b for b in files]
+                elif inst.get('id') in nophoto:
+                    inst['photos'] = []
+                elif not a.carry_forward or not inst.get('photos'):
+                    inst['photos'] = []
+                instances += 1
+                if inst.get('photos'):
                     with_photos += 1
 
     indent = 1
@@ -96,7 +108,7 @@ def main(argv):
     open(data_path, 'w', encoding='utf-8').write(text)
 
     print('frames placed: %d | institutes with photos: %d | institutes left with none: %d'
-          % (written, with_photos, len(seen) - with_photos))
+          % (written, with_photos, instances - with_photos))
     if nophoto:
         named = [i for i in nophoto if i in seen]
         print('no-photo ids in this batch: %d (all present in the file: %s)'
