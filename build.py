@@ -997,6 +997,8 @@ NOTE_RAW = {
     'lakme-academy-powered-by-aptech--satya-niketan': "The gallery is bridal and body-art portraits, nail art, an admission graphic and a Lakme Academy South Campus logo card. No room or building.",
     'wigp-model-training--karol-bagh': "The gallery is pageant stages, a runway, a workshop audience and WIGP promo cards. No photograph of the premises.",
     'ihbas-college-of-nursing--dilshad-garden': "The Maps page returns two images and only one of them opens, a tree-lined road. Nothing of the college.",
+    'sandhya-ramanadhar-foundation--bawana': "The gallery is an AGM in a hotel banquet hall, with chandeliers and a seated audience, plus group photos and a selfie. Nothing of the foundation's own premises.",
+    'sushanto-institute-of-beauty-wellness--west-delhi': "No address. Its own page says the institute moved to West Delhi and gives no street. It also says the original Aerocity spa closed in 2017. Area-level only, as the app already shows. Three of the four images are placeholder letter tiles and the fourth is a portrait. No photograph of the institute.",
 }
 
 MAPS_FIX = {
@@ -1297,6 +1299,14 @@ PHOTOS = {
         'photos/orane-international--kamla-nagar-1.jpg',
         'photos/orane-international--kamla-nagar-2.jpg',
         'photos/orane-international--kamla-nagar-3.jpg',
+    ],
+    'the-tourism-school--connaught-place': [
+        'photos/the-tourism-school--connaught-place-1.jpg',
+        'photos/the-tourism-school--connaught-place-2.jpg',
+        'photos/the-tourism-school--connaught-place-3.jpg'
+    ],
+    'tmi-academy--defence-colony': [
+        'photos/tmi-academy--defence-colony-1.jpg'
     ],
     'vlcc-school-of-beauty--kamla-nagar': [
         'photos/vlcc-school-of-beauty--kamla-nagar-1.jpg',

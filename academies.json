@@ -6304,7 +6304,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=The%20Tourism%20School%2C%20801%2C%20Rohit%20House%2C%203%20Tolstoy%20Marg%2C%20near%20Barakhamba%20Road%20metro%20gate%204%2C%20Connaught%20Place%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/the-tourism-school--connaught-place-1.jpg",
+        "photos/the-tourism-school--connaught-place-2.jpg",
+        "photos/the-tourism-school--connaught-place-3.jpg"
+       ],
        "cats": [
         {
          "slug": "travel-and-tourism",
@@ -6380,7 +6384,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=TMI%20Academy%2C%20E-4%2C%20Defence%20Colony%2C%20Ring%20Road%2C%20Defence%20Colony%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/tmi-academy--defence-colony-1.jpg"
+       ],
        "cats": [
         {
          "slug": "travel-and-tourism",
@@ -7397,7 +7403,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Sandhya%20Ramanadhar%20Foundation%2C%20B-48%2C%20Sector%205%2C%20Bawana%20Industrial%20Area%2C%20Bawana%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "The gallery is an AGM in a hotel banquet hall, with chandeliers and a seated audience, plus group photos and a selfie. Nothing of the foundation's own premises.",
        "photos": [],
        "cats": [
         {
@@ -7889,7 +7895,7 @@
        "metro": null,
        "maps": null,
        "phone": "",
-       "addnote": "No address. Its own page says the institute moved to West Delhi and gives no street. It also says the original Aerocity spa closed in 2017. Area-level only, as the app already shows.",
+       "addnote": "No address. Its own page says the institute moved to West Delhi and gives no street. It also says the original Aerocity spa closed in 2017. Area-level only, as the app already shows. Three of the four images are placeholder letter tiles and the fourth is a portrait. No photograph of the institute.",
        "photos": [],
        "cats": [
         {
