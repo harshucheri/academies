@@ -5309,8 +5309,11 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Baba%20Haridass%20College%20of%20Nursing%2C%20Jharoda%20Kalan%2C%20Najafgarh%2C%20New%20Delhi%20110072%2C%20Jharoda%20Kalan%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery that comes back for this campus is lawns, geese and a gate, no building or sign that ties it to the college, so none are used here.",
-       "photos": [],
+       "addnote": "",
+       "photos": [
+        "photos/baba-haridass-college-of-nursing--jharoda-kalan-1.jpg",
+        "photos/baba-haridass-college-of-nursing--jharoda-kalan-2.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5904,7 +5907,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Rajiv%20Gandhi%20Cancer%20Institute%20College%20of%20Nursing%2C%20D-18%2C%20Sector%205%2C%20Rohini%2C%20Delhi%20110085%2C%20Rohini%20Sector%205%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5-1.jpg",
+        "photos/rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5-2.jpg",
+        "photos/rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -6157,7 +6164,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakshmi%20Bai%20Batra%20College%20of%20Nursing%2C%20Batra%20Hospital%20%26%20Research%20Centre%2C%20Tughlakabad%20Institutional%20Area%2C%20Vayusenabad%2C%20New%20Delhi%20110062%2C%20Tughlakabad%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/lakshmi-bai-batra-college-of-nursing--tughlakabad-1.jpg",
+        "photos/lakshmi-bai-batra-college-of-nursing--tughlakabad-2.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -6191,7 +6201,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Liver%20and%20Biliary%20Sciences%2C%20D-1%2C%20Acharya%20Shree%20Tulsi%20Marg%2C%20Vasant%20Kunj%2C%20New%20Delhi%2C%20Vasant%20Kunj%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/institute-of-liver-and-biliary-sciences--vasant-kunj-1.jpg",
+        "photos/institute-of-liver-and-biliary-sciences--vasant-kunj-2.jpg",
+        "photos/institute-of-liver-and-biliary-sciences--vasant-kunj-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",

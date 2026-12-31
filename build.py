@@ -1985,6 +1985,24 @@ PHOTOS = {
         'photos/rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand-2.jpg',
         'photos/rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand-3.jpg',
     ],
+    'baba-haridass-college-of-nursing--jharoda-kalan': [
+        'photos/baba-haridass-college-of-nursing--jharoda-kalan-1.jpg',
+        'photos/baba-haridass-college-of-nursing--jharoda-kalan-2.jpg',
+    ],
+    'rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5': [
+        'photos/rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5-1.jpg',
+        'photos/rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5-2.jpg',
+        'photos/rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5-3.jpg',
+    ],
+    'lakshmi-bai-batra-college-of-nursing--tughlakabad': [
+        'photos/lakshmi-bai-batra-college-of-nursing--tughlakabad-1.jpg',
+        'photos/lakshmi-bai-batra-college-of-nursing--tughlakabad-2.jpg',
+    ],
+    'institute-of-liver-and-biliary-sciences--vasant-kunj': [
+        'photos/institute-of-liver-and-biliary-sciences--vasant-kunj-1.jpg',
+        'photos/institute-of-liver-and-biliary-sciences--vasant-kunj-2.jpg',
+        'photos/institute-of-liver-and-biliary-sciences--vasant-kunj-3.jpg',
+    ],
 }
 
 
