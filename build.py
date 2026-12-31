@@ -1020,6 +1020,17 @@ PHOTO_NOTE = {
 # Reasons from the photo lane for rows that carry no picture. The note already on a
 # row wins over anything here.
 PHOTO_NOTE_LANE = {
+    'jdvc-janki-devi-vocational-centre--karol-bagh': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
+    'wigp-model-training--karol-bagh': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
+    'g-g-modeling-academy-gng-models--delhi-city': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
+    'gleamdiva-academy--dwarka-sector-7': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
+    'fima-frankfinn-institute-of-modelling-and-acting-janakpuri--janakpuri': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
+    'studio-19-modeling-academy--lajpat-nagar': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
+    'hkmt-models-hemant-kaila-model-trainer--malviya-nagar': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
+    'sky-academy-modelling-certificate--pitampura': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
+    'rkaad-r-k-academy-of-art-and-design--punjabi-bagh': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
+    'fima-frankfinn-institute-of-modelling-and-acting-tagore-gard--tagore-garden': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
+    'roxy-models--daya-basti': "Photos left out on purpose: the gallery is the agency's portfolio shots and an advertisement, not the premises, so none are used here.",
     'devil-z-tattooz-academy--greater-kailash': "Photos left out on purpose: no gallery of the academy came back for this address, so there is no picture of it to use.",
     'permanent-foundation-madhulika-upadhyay--lajpat-nagar': "Photos left out on purpose: the two usable images are the artist's promotional portrait and a healed tattoo, with no view of the studio, so neither is used here.",
     'phoenix-theatre-in-education-company--rohini': "Photos left out on purpose: every image in the gallery carries the company's logo across it, so none are used here.",
@@ -1806,6 +1817,10 @@ PHOTOS = {
     ],
     'manjeet-tattooz-academy--tilak-nagar': [
         'photos/manjeet-tattooz-academy--tilak-nagar-1.jpg',
+    ],
+    'new-talent-models-grooming-school--rajouri-garden': [
+        'photos/new-talent-models-grooming-school--rajouri-garden-1.jpg',
+        'photos/new-talent-models-grooming-school--rajouri-garden-2.jpg',
     ],
 }
 
