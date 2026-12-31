@@ -108,22 +108,12 @@ function areaPage(slug, areaSlug) {
   if (!c) return notFound();
   const a = c.areas.find((x) => x.slug === areaSlug);
   if (!a) return notFound();
-  const chips = c.areas.map((x) => `<a class="chip${x.slug === a.slug ? ' on' : ''}" href="#/c/${esc(c.slug)}/a/${esc(x.slug)}">${esc(x.name)}<span class="n">${x.count}</span></a>`).join('');
-  const options = c.areas.map((x) => `<option value="${esc(x.slug)}"${x.slug === a.slug ? ' selected' : ''}>${esc(x.name)} (${x.count})</option>`).join('');
   view.innerHTML = `<div class="wrap fade">
     <a class="back" href="#/c/${esc(c.slug)}">${arrow}${esc(c.name)}</a>
     <h1 class="group">${esc(a.name)}</h1>
     <p class="meta"><b>${plural(a.count, 'academy', 'academies')}</b> &middot; ${esc(c.name)}</p>
-    <div class="areabar">
-      <span class="areabar-label">Area</span>
-      <select class="areasel" id="areasel" aria-label="Choose an area in ${esc(c.name)}">${options}</select>
-      <div class="chipwrap" role="navigation" aria-label="Areas in ${esc(c.name)}">${chips}</div>
-    </div>
     <div class="entries">${a.institutes.map((e) => entryHTML(e, c.slug)).join('')}</div>
   </div>`;
-
-  const sel = document.getElementById('areasel');
-  sel.addEventListener('change', () => { location.hash = `#/c/${c.slug}/a/${sel.value}`; });
 
   view.querySelectorAll('.e-name').forEach((btn) => {
     btn.addEventListener('click', () => {
