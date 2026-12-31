@@ -201,6 +201,7 @@ h1.group {
   font: 600 9.5px/1.5 var(--sans); letter-spacing: .11em; text-transform: uppercase; color: var(--brass);
 }
 .e-tag.kind, .e-tag.own { background: transparent; border: 1px solid var(--line); color: var(--ink-2); }
+.e-tag.sub { background: transparent; border: 1px solid var(--line-2); color: var(--ink-3); }
 .e-tag.checkable { background: transparent; border: 1px solid var(--green-2); color: var(--green-2); }
 .e-tag.claim { background: transparent; border: 1px solid var(--brass); color: var(--brass); }
 .e-note { padding-top: 12px; font-size: 14px; line-height: 1.64; color: var(--ink-2); }

@@ -118,6 +118,11 @@ AREAS = {
     "chhatarpur": ("Chhatarpur", 28.5020, 77.1770),
     "tagore-garden": ("Tagore Garden", 28.6410, 77.1140),
     "noida-sector-16a": ("Noida Sector 16A", 28.5720, 77.3560),
+    "mehrauli": ("Mehrauli", 28.5210, 77.1790),
+    "ito": ("ITO", 28.6285, 77.2410),
+    "north-campus": ("North Campus", 28.6890, 77.2120),
+    "gautam-nagar": ("Gautam Nagar", 28.5580, 77.2070),
+    "netaji-subhash-place": ("Netaji Subhash Place", 28.6940, 77.1520),
     "mandi-house": ("Mandi House", 28.6258, 77.2345),
     "safdarjung-enclave": ("Safdarjung Enclave", 28.5600, 77.1900),
     "jamia-nagar": ("Jamia Nagar", 28.5620, 77.2800),
@@ -157,10 +162,12 @@ def maps_url(name, addr, area):
 
 
 def e(name, area, addr="", seats="", note="", station=None, km=None, basis=None,
-      lat=None, lon=None, nometro=False, worth="", worth_kind="", kind="", ncr=False):
+      lat=None, lon=None, nometro=False, worth="", worth_kind="", kind="", ncr=False,
+      subs=()):
     return dict(name=name, area=area, addr=addr, seats=seats, note=note,
                 station=station, km=km, basis=basis, lat=lat, lon=lon,
-                nometro=nometro, worth=worth, worth_kind=worth_kind, kind=kind, ncr=ncr)
+                nometro=nometro, worth=worth, worth_kind=worth_kind, kind=kind, ncr=ncr,
+                subs=list(subs))
 
 
 MAKEUP = [
@@ -670,6 +677,89 @@ ACTING = [
       station="Janakpuri West", km=None, basis="area"),
 ]
 
+MEDIA = [
+    e("Delhi Film Academy", "mehrauli", "1092/1, Third Floor, near Agrawal Sweets, Mehrauli, New Delhi 110030",
+      subs=["filmmaking", "photography"],
+      note="Filmmaking and photography taught together: direction, cinematography, editing and post-production, with an AI-assisted production module added to the diploma. Certificate is the academy's own.",
+      station="Qutab Minar", km=None, basis="area"),
+    e("Jamia Millia Islamia - A.J.K. Mass Communication Research Centre", "jamia-nagar", "Jamia Millia Islamia, Jamia Nagar, New Delhi 110025",
+      subs=["filmmaking"],
+      note="The university's film and television centre: production, direction, cinematography, editing and sound inside its mass-communication programmes, with a separate acting diploma. The award is Jamia Millia Islamia's, a central university.",
+      station="Jamia Millia Islamia", km=None, basis="area"),
+    e("RKFMA - R K Films and Media Academy", "karol-bagh", "8A/8, W.E.A., Karol Bagh, behind MTNL Telephone Exchange on Pusa Road, New Delhi 110005",
+      subs=["filmmaking", "script", "dubbing", "anchoring"],
+      note="The widest craft menu in this trade under one roof: direction, cinematography, editing, script and screenplay writing, voice culture for dubbing and voice-over, RJ and anchoring, and acting. Certificate is the academy's own.",
+      station="Karol Bagh", km=None, basis="area"),
+    e("IICS - Indian Institute of Creative Skills", "lajpat-nagar", "3rd Floor, Plot No. 13A, Ring Road, Lajpat Nagar 4, New Delhi 110024",
+      subs=["filmmaking"],
+      note="Creative-skills institute teaching the production crafts - filmmaking, editing and camera work - alongside acting and media modules. Certificate is IICS's own.",
+      station="Lajpat Nagar", km=None, basis="area"),
+    e("ICE Institute - Institute of Creative Excellence, Delhi", "janakpuri", "A-163, 1st Floor, opposite Metro Pillar 621, Janakpuri, New Delhi 110058",
+      subs=["filmmaking"],
+      note="The Delhi campus of the media school set up by Ekta Kapoor's production house: direction, cinematography, editing and acting, taught with production practice. Certificate is ICE's own.",
+      station="Janakpuri West", km=None, basis="area"),
+    e("Apeejay Institute of Mass Communication (AIMC)", "dwarka-sector-8", "Institutional Area, Sector 8, Dwarka, near Dwarka Sector 9 Metro Station, New Delhi 110077",
+      subs=["filmmaking", "anchoring"],
+      note="Television and radio journalism and production: reporting, camera, editing and studio production in a mass-communication institute with its own production studio and sound studio. Certificate is Apeejay's own.",
+      station="Dwarka Sector 9", km=None, basis="area"),
+    e("Gandharva Mahavidyalaya, New Delhi", "ito", "212, Deen Dayal Upadhyaya Marg, New Delhi 110002",
+      subs=["music", "dance"],
+      note="Hindustani music - vocal and instrumental, with sitar, flute, tabla and harmonium - and Indian classical dance, taught theory and practical. The school is affiliated to the Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Mumbai, and its examinations and certificates come from that Mandal rather than from the Delhi school.",
+      station="ITO", km=None, basis="area"),
+    e("Faculty of Music, University of Delhi", "north-campus", "Faculty of Music, University of Delhi, Delhi 110007",
+      subs=["music"],
+      note="The university's music faculty: Hindustani vocal and instrumental and Karnatak vocal, taught from the gurukul tradition into degree programmes. The award is the University of Delhi's.",
+      station="Vishwa Vidyalaya", km=None, basis="area"),
+    e("Shriram Bharatiya Kala Kendra - Kendra Training Institute", "mandi-house", "1, Copernicus Marg, New Delhi 110001",
+      subs=["music", "dance"],
+      note="The Kendra's training institute runs graded courses in Indian classical music and dance from foundation level to certificate, taught by its own faculty alongside its production work. Certificate is the Kendra's own.",
+      station="Mandi House", km=None, basis="area"),
+    e("Triveni Kala Sangam - Music Department", "mandi-house", "205, Tansen Marg, Mandi House, New Delhi 110001",
+      subs=["music", "dance"],
+      note="Certificate courses in Hindustani music in Triveni's music department, in weekday and weekend batches for working people, alongside its theatre and dance departments. Certificate is Triveni's own.",
+      station="Mandi House", km=None, basis="area"),
+    e("Tarang Global Music Academy", "dwarka-sector-12", "Plot No. 45, Sector 12-A, Dwarka, Delhi 110078",
+      subs=["music"],
+      note="A recording studio that runs a music academy: vocals, instruments and music production taught with access to live recording facilities. Certificate is the academy's own.",
+      station="Dwarka Sector 12", km=None, basis="area"),
+    e("Kathak Kendra", "chanakyapuri", "2, San Martin Marg, Chanakyapuri, New Delhi 110021",
+      subs=["dance"],
+      note="Kathak from elementary to advanced and diploma levels, with graded eligibility by age and prior training, run by the Sangeet Natak Akademi's Kathak institution. Certificate is Kathak Kendra's own.",
+      station="Lok Kalyan Marg", km=None, basis="area"),
+    e("Delhi Dance Academy", "kalkaji", "Basement, K-101 AB, Block K, Kalkaji, New Delhi 110019",
+      subs=["dance"],
+      note="Salsa, Bollywood, hip-hop, contemporary and aerobics in a timetable of over a hundred classes a week; a second studio runs at Amar Colony, Lajpat Nagar IV. Certificate is the academy's own.",
+      station="Kalkaji Mandir", km=None, basis="area"),
+    e("Shiamak Davar Institute for the Performing Arts (SDIPA) - Delhi", "pitampura", "2nd Floor, Samsaara Fitness Figure, 3, Vaishali, Pitampura, Delhi 110034",
+      subs=["dance"],
+      note="Bollywood, jazz and contemporary dance in the SDIPA style, with performance batches and stage showcases. Certificate is the institute's own.",
+      station="Netaji Subhash Place", km=None, basis="area"),
+    e("DCOP - Delhi College of Photography", "kingsway-camp", "1st Floor, 57-58 Outram Lines, Kingsway Camp, New Delhi 110009",
+      subs=["photography"],
+      note="Photography, filmmaking and post-production across a four-semester professional programme plus weekend and specialist short courses. Certificate is the college's own.",
+      station="GTB Nagar", km=None, basis="area"),
+    e("Pixel Photography Institute", "paschim-vihar", "Building No 84, 2nd Floor, Avtar Enclave, Paschim Vihar, New Delhi 110063",
+      subs=["photography"],
+      note="Photography and videography taught together: camera craft, lighting, editing and content production for freelance and commercial work. Certificate is the institute's own.",
+      station="Paschim Vihar East", km=None, basis="area"),
+    e("Delhi School of Photography - Patparganj", "ip-extension", "Mayo International School, I.P. Extension, Patparganj, New Delhi 110092",
+      subs=["photography"],
+      note="Photography from foundation to advanced, taught at a school venue in IP Extension, with filmmaking and editing courses above the foundation level. Certificate is the school's own.",
+      station="IP Extension", km=None, basis="area"),
+    e("Delhi School of Photography - Vasant Kunj", "vasant-kunj", "Aadyant School, 10-11 Nelson Mandela Marg, near Vasant Kunj Gurudwara, New Delhi 110070",
+      subs=["photography"],
+      note="The school's second Delhi venue, running the same foundation and advanced photography courses. Certificate is the school's own.",
+      station="Vasant Vihar", km=None, basis="area"),
+    e("NRAI School of Mass Communication", "gautam-nagar", "M-161/1A, Gautam Nagar, beside Axis Bank, near Green Park Metro Station Gate 2, New Delhi 110049",
+      subs=["anchoring"],
+      note="TV anchoring, radio jockeying and podcasting taught inside a mass-communication school with a production studio, editing lab and sound studio: voice, script, camera presence and live presentation. Certificate is the school's own.",
+      station="Green Park", km=None, basis="area"),
+    e("Kalari Kendram Delhi", "netaji-subhash-place", "B-3, Plot H-6, Aggarwal Tower, Netaji Subhash Place, Pitampura, Delhi 110034",
+      subs=["stunt"],
+      note="Action choreography for cinema and television, taught through Kalaripayattu: body control, falls, weapon work and fight staging for camera. Certificate is the school's own.",
+      station="Netaji Subhash Place", km=None, basis="area"),
+]
+
 MODELLING = [
     e("FIMA - Frankfinn Institute of Modelling and Acting (Tagore Garden)", "tagore-garden", "DE-84, 2nd & 3rd Floor, opposite Metro Pillar 422, Tagore Garden, New Delhi 110064",
       note="Modelling course of 8 weeks and 80 hours, fee Rs 70,000 plus tax, age below 30: posing across high fashion, catalogue and editorial, stage presence, pageant preparation for Ms/Mr India, backstage work, self-promotion and a mock shoot whose pictures the student keeps. Faculty includes Swareena Singh, a Femina Miss India 1999 finalist. Certificate is FIMA's own.",
@@ -747,6 +837,7 @@ CATEGORIES = [
 ]
 # ---- merged from the address pass and the Delhi Nursing Council seat set ----
 FILLS = {
+    'ihm-ashok--chanakyapuri': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the gallery that came back for this address is Hotel Samrat's lobby, banquet hall and gardens, with no classroom, training restaurant or lab and no institute signage, so none of it is used here."},
     'future-aviation-institute--dwarka-sector-18': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the gallery that came back for this address belongs to Bright Future Aviation Institute, a different name, so none of those pictures are used here."},
     'ahilya-bai-college-of-nursing--lok-nayak': {'addr': 'Lok Nayak Hospital, New Delhi 110002', 'phone': '', 'note': ''},
     'aiims-college-of-nursing--ansari-nagar': {'addr': 'AIIMS, Sri Aurobindo Marg, Ansari Nagar, New Delhi 110029', 'phone': '', 'note': "AIIMS's own contact page; the college sits on the campus"},
@@ -891,7 +982,7 @@ WORTH_NOTE = ("Checkable means the awarding body's own register confirms it. Cla
               "bad school: hotels and salons hire on the interview and the practical test.")
 
 # ---- trades added from the hospitality research, merged 31 Dec ----
-NEW_NCR = [{"category": "cruise", "name": "MSC Training Academy", "addr": "Greater Noida", "area": "Greater Noida", "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, for hotel-department roles aboard. NCR, not Delhi. STCW certification is separate and the candidate's own."}, {"category": "cruise", "name": "Visan Hospitality", "addr": "Gurgaon", "area": "Gurgaon", "note": "Cruise-line course inside a hospitality college: F&B service, food production, front office, kitchen operations and interview preparation for ship jobs. NCR, not Delhi."}, {"category": "guides", "name": "IITTM - Indian Institute of Tourism and Travel Management", "addr": "Noida campus", "area": "Noida", "note": "Autonomous body under the Ministry of Tourism; runs guide training and the Regional Level Guide programme, and hosts the Ministry's Incredible India Tourist Facilitator/Guide (IITF/IITG) online certification. NCR, not Delhi."}, {"category": "modelling", "name": "AAFT - Asian Academy of Film and Television", "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301", "area": "Noida", "note": "Certificate in Modelling, 3 months, 5 days a week, 80:20 practical to theory; runway, posing, camera confidence, grooming, portfolio, fitness and body language. NCR, not Delhi. Certificate is the school's own."}, {"category": "acting", "name": "AAFT - Asian Academy of Film and Television", "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301", "area": "Noida", "note": "Film school with acting programmes for film and television; certificate is the school's own. NCR, not Delhi."}, {"category": "acting", "name": "The Indian School of Acting", "addr": "628, Upper Ground, Market Complex, Sector 5, Vaishali, Ghaziabad 201019", "area": "Ghaziabad", "note": "Camera acting and theatre training for films, TV and stage; certificate is the school's own. NCR, not Delhi."}]
+NEW_NCR = [{"category": "cruise", "name": "MSC Training Academy", "addr": "Greater Noida", "area": "Greater Noida", "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, for hotel-department roles aboard. NCR, not Delhi. STCW certification is separate and the candidate's own."}, {"category": "cruise", "name": "Visan Hospitality", "addr": "Gurgaon", "area": "Gurgaon", "note": "Cruise-line course inside a hospitality college: F&B service, food production, front office, kitchen operations and interview preparation for ship jobs. NCR, not Delhi."}, {"category": "guides", "name": "IITTM - Indian Institute of Tourism and Travel Management", "addr": "Noida campus", "area": "Noida", "note": "Autonomous body under the Ministry of Tourism; runs guide training and the Regional Level Guide programme, and hosts the Ministry's Incredible India Tourist Facilitator/Guide (IITF/IITG) online certification. NCR, not Delhi."}, {"category": "modelling", "name": "AAFT - Asian Academy of Film and Television", "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301", "area": "Noida", "note": "Certificate in Modelling, 3 months, 5 days a week, 80:20 practical to theory; runway, posing, camera confidence, grooming, portfolio, fitness and body language. NCR, not Delhi. Certificate is the school's own."}, {"category": "acting", "name": "AAFT - Asian Academy of Film and Television", "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301", "area": "Noida", "note": "Film school with acting programmes for film and television; certificate is the school's own. NCR, not Delhi."}, {"category": "acting", "name": "The Indian School of Acting", "addr": "628, Upper Ground, Market Complex, Sector 5, Vaishali, Ghaziabad 201019", "area": "Ghaziabad", "note": "Camera acting and theatre training for films, TV and stage; certificate is the school's own. NCR, not Delhi."}, {"category": "media", "name": "The Danceworx", "addr": "C-2, Creche Plot, Sushant Lok Phase 1, near Vyapar Kendra, Gurgaon 122002", "area": "Gurgaon", "note": "Contemporary, ballet and jazz dance school that teaches in Delhi but publishes only its Gurgaon head office address, so it cannot be pinned to a Delhi venue. NCR address given."}, {"category": "media", "name": "Shifu Kanishka Combatives", "addr": "G-12, Sector 27, near Kailash Hospital, Noida 201301", "area": "Noida", "note": "Action choreography for films taught through Shaolin kung fu, Pekiti Tirsia Kali and combat systems. NCR, not Delhi."}, {"category": "media", "name": "AAFT - Asian Academy of Film and Television", "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301", "area": "Noida", "note": "Film school covering direction, cinematography, editing, sound and acting; certificates are the school's own. NCR, not Delhi."}]
 
 NEW_CATEGORIES = [
     dict(slug="bar", name="Bar", line="Bartending and bar service", blurb="The schools that teach bartending and bar service in Delhi.", note="Two academies in the whole city, both in Ghitorni. No seat or intake figure is published by either. Hotel-school bartending modules are not listed separately because they sit inside hotel courses, not as a bar school.", entries=[
@@ -945,6 +1036,10 @@ DROPPED_TRADES = {"yoga-ayurveda", "nutrition", "fitness"}
 # number here and nowhere else.
 MIN_CENTRES = 5
 CATEGORIES = CATEGORIES + [c for c in NEW_CATEGORIES if c["slug"] not in DROPPED_TRADES]
+
+CATEGORIES.append(    dict(slug="media", line="Film, music, dance, photography, radio and craft", name="Media", entries=MEDIA,
+         blurb="One trade for the media crafts: filmmaking, music, dance, photography, anchoring and radio, dubbing, writing and action.",
+         note="20 entries across eight crafts of very different depth. Filmmaking, music, dance and photography each have four to six institutes. Anchoring has two, and dubbing, script writing and stunt work have one each - all three resting on RKFMA for voice and script and Kalari Kendram for action, so a single closure would empty them. No fee or course length is carried; no institute in this trade publishes an intake number."))
 
 if ACTING_ENABLED:
     CATEGORIES.append(dict(slug="acting", line="Acting for stage, film and camera", name="Theatre", entries=ACTING,
@@ -1348,6 +1443,9 @@ def build():
             c["notes"].append(ent["note"])
         if ent.get("worth"):
             c["worth"], c["worth_kind"] = ent["worth"], ent["worth_kind"]
+        for sub in ent.get("subs") or []:
+            if sub not in c.setdefault("subs", []):
+                c["subs"].append(sub)
 
     for key in order:
         r = recs[key]
@@ -1418,6 +1516,7 @@ def build():
                 "phone": r.get("phone", ""), "addnote": strip_commercial(r.get("addnote", "")),
                 "photos": (PHOTOS.get(r["id"]) or carry.get(r["id"]) or [])[:3],
                 "cats": [{"slug": s, "name": cat_names[s]} for s in cat_names if s in r["cats"]],
+                **({"sub": sorted(set(c.get("subs") or []))} if c.get("subs") else {}),
             })
         alist = sorted(areas.values(), key=lambda a: (-len(a["institutes"]), a["name"]))
         for a in alist:

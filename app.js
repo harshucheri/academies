@@ -51,9 +51,10 @@ function detailHTML(e, catSlug) {
     : (e.addr ? `<p class="e-addr">${esc(e.addr)}</p>` : '');
   return `<div class="e-detail" hidden>
     ${addrs}
-    ${(e.kind || e.seats) ? `<div class="e-tags">
+    ${(e.kind || e.seats || (e.sub && e.sub.length)) ? `<div class="e-tags">
       ${e.kind ? `<span class="e-tag kind">${esc(e.kind)}</span>` : ''}
       ${e.seats ? `<span class="e-tag">${esc(e.seats)}</span>` : ''}
+      ${(e.sub || []).map((x) => `<span class="e-tag sub">${esc(x)}</span>`).join('')}
     </div>` : ''}
     ${e.note ? `<p class="e-note">${esc(e.note)}</p>` : ''}
     ${e.addnote ? `<p class="e-worthnote">${esc(e.addnote)}</p>` : ''}

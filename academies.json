@@ -3749,7 +3749,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=CII%20Institute%20of%20Hospitality%2C%20Delhi%20delivery%20at%20ITC%20Maurya%2C%20Chanakyapuri%2C%20Chanakyapuri%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/cii-institute-of-hospitality--chanakyapuri-1.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -3775,7 +3777,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=IHM%20Ashok%2C%20Inside%20Hotel%20Samrat%2C%20Chanakyapuri%2C%20Chanakyapuri%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, the gallery that came back for this address is Hotel Samrat's lobby, banquet hall and gardens, no classroom, training restaurant or lab and no institute signage, so none of it is used here.",
        "photos": [],
        "cats": [
         {
@@ -3810,7 +3812,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=ABHI%20Institute%20of%20Hotel%20Management%2C%20E-1065%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/abhi-institute-of-hotel-management--dwarka-sector-7-1.jpg",
+        "photos/abhi-institute-of-hotel-management--dwarka-sector-7-2.jpg",
+        "photos/abhi-institute-of-hotel-management--dwarka-sector-7-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -3907,7 +3913,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Institute%20of%20Hotel%20Management%20%26%20Tourism%20%28DIHMT%29%2C%20A-1/89%2C%20Raja%20Tower%2C%20Guru%20Nanak%20Pura%2C%20Laxmi%20Nagar%2C%20Guru%20Nanak%20Pura%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/delhi-institute-of-hotel-management-tourism-dihmt--guru-nanak-pura-1.jpg",
+        "photos/delhi-institute-of-hotel-management-tourism-dihmt--guru-nanak-pura-2.jpg",
+        "photos/delhi-institute-of-hotel-management-tourism-dihmt--guru-nanak-pura-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -3941,7 +3951,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Banarsidas%20Chandiwala%20Institute%20of%20Hotel%20Management%2C%20Kalkaji%2C%20Kalkaji%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/banarsidas-chandiwala-institute-of-hotel-management--kalkaji-1.jpg",
+        "photos/banarsidas-chandiwala-institute-of-hotel-management--kalkaji-2.jpg",
+        "photos/banarsidas-chandiwala-institute-of-hotel-management--kalkaji-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -3975,7 +3989,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=The%20Hotel%20School%20%28THS%29%2C%20989%2C%20near%20Oberoi%20Farm%2C%20Kapashera%2C%20Kapashera%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/the-hotel-school-ths--kapashera-1.jpg",
+        "photos/the-hotel-school-ths--kapashera-2.jpg",
+        "photos/the-hotel-school-ths--kapashera-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -7707,6 +7725,775 @@
    ]
   },
   {
+   "slug": "media",
+   "name": "Media",
+   "line": "Film, music, dance, photography, radio and craft",
+   "blurb": "One trade for the media crafts: filmmaking, music, dance, photography, anchoring and radio, dubbing, writing and action.",
+   "note": "20 entries across eight crafts of very different depth. Filmmaking, music, dance and photography each have four to six institutes. Anchoring has two, and dubbing, script writing and stunt work have one each - all three resting on RKFMA for voice and script and Kalari Kendram for action, so a single closure would empty them. No fee or course length is carried; no institute in this trade publishes an intake number.",
+   "count": 20,
+   "academies": 20,
+   "institutions": 20,
+   "areas": [
+    {
+     "slug": "mandi-house",
+     "name": "Mandi House",
+     "institutes": [
+      {
+       "id": "shriram-bharatiya-kala-kendra-kendra-training-institute--mandi-house",
+       "name": "Shriram Bharatiya Kala Kendra - Kendra Training Institute",
+       "addr": "1, Copernicus Marg, New Delhi 110001",
+       "addrs": [
+        "1, Copernicus Marg, New Delhi 110001"
+       ],
+       "seats": "",
+       "note": "The Kendra's training institute runs graded courses in Indian classical music and dance from foundation level to certificate, taught by its own faculty alongside its production work. Certificate is the Kendra's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Mandi House",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Shriram%20Bharatiya%20Kala%20Kendra%20-%20Kendra%20Training%20Institute%2C%201%2C%20Copernicus%20Marg%2C%20New%20Delhi%20110001%2C%20Mandi%20House%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "dance",
+        "music"
+       ]
+      },
+      {
+       "id": "triveni-kala-sangam-music-department--mandi-house",
+       "name": "Triveni Kala Sangam - Music Department",
+       "addr": "205, Tansen Marg, Mandi House, New Delhi 110001",
+       "addrs": [
+        "205, Tansen Marg, Mandi House, New Delhi 110001"
+       ],
+       "seats": "",
+       "note": "Certificate courses in Hindustani music in Triveni's music department, in weekday and weekend batches for working people, alongside its theatre and dance departments. Certificate is Triveni's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Mandi House",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Triveni%20Kala%20Sangam%20-%20Music%20Department%2C%20205%2C%20Tansen%20Marg%2C%20Mandi%20House%2C%20New%20Delhi%20110001%2C%20Mandi%20House%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "dance",
+        "music"
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "chanakyapuri",
+     "name": "Chanakyapuri",
+     "institutes": [
+      {
+       "id": "kathak-kendra--chanakyapuri",
+       "name": "Kathak Kendra",
+       "addr": "2, San Martin Marg, Chanakyapuri, New Delhi 110021",
+       "addrs": [
+        "2, San Martin Marg, Chanakyapuri, New Delhi 110021"
+       ],
+       "seats": "",
+       "note": "Kathak from elementary to advanced and diploma levels, graded eligibility by age and prior training, run by the Sangeet Natak Akademi's Kathak institution. Certificate is Kathak Kendra's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lok Kalyan Marg",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Kathak%20Kendra%2C%202%2C%20San%20Martin%20Marg%2C%20Chanakyapuri%2C%20New%20Delhi%20110021%2C%20Chanakyapuri%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "dance"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka-sector-12",
+     "name": "Dwarka Sector 12",
+     "institutes": [
+      {
+       "id": "tarang-global-music-academy--dwarka-sector-12",
+       "name": "Tarang Global Music Academy",
+       "addr": "Plot No. 45, Sector 12-A, Dwarka, Delhi 110078",
+       "addrs": [
+        "Plot No. 45, Sector 12-A, Dwarka, Delhi 110078"
+       ],
+       "seats": "",
+       "note": "A recording studio that runs a music academy, vocals, instruments and music production taught with access to live recording facilities. Certificate is the academy's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Tarang%20Global%20Music%20Academy%2C%20Plot%20No.%2045%2C%20Sector%2012-A%2C%20Dwarka%2C%20Delhi%20110078%2C%20Dwarka%20Sector%2012%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "music"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka-sector-8",
+     "name": "Dwarka Sector 8",
+     "institutes": [
+      {
+       "id": "apeejay-institute-of-mass-communication-aimc--dwarka-sector-8",
+       "name": "Apeejay Institute of Mass Communication (AIMC)",
+       "addr": "Institutional Area, Sector 8, Dwarka, near Dwarka Sector 9 Metro Station, New Delhi 110077",
+       "addrs": [
+        "Institutional Area, Sector 8, Dwarka, near Dwarka Sector 9 Metro Station, New Delhi 110077"
+       ],
+       "seats": "",
+       "note": "Television and radio journalism and production, reporting, camera, editing and studio production in a mass-communication institute with its own production studio and sound studio. Certificate is Apeejay's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 9",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Apeejay%20Institute%20of%20Mass%20Communication%20%28AIMC%29%2C%20Institutional%20Area%2C%20Sector%208%2C%20Dwarka%2C%20near%20Dwarka%20Sector%209%20Metro%20Station%2C%20New%20Delhi%20110077%2C%20Dwarka%20Sector%208%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "anchoring",
+        "filmmaking"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "gautam-nagar",
+     "name": "Gautam Nagar",
+     "institutes": [
+      {
+       "id": "nrai-school-of-mass-communication--gautam-nagar",
+       "name": "NRAI School of Mass Communication",
+       "addr": "M-161/1A, Gautam Nagar, beside Axis Bank, near Green Park Metro Station Gate 2, New Delhi 110049",
+       "addrs": [
+        "M-161/1A, Gautam Nagar, beside Axis Bank, near Green Park Metro Station Gate 2, New Delhi 110049"
+       ],
+       "seats": "",
+       "note": "TV anchoring, radio jockeying and podcasting taught inside a mass-communication school with a production studio, editing lab and sound studio, voice, script, camera presence and live presentation. Certificate is the school's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Green Park",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=NRAI%20School%20of%20Mass%20Communication%2C%20M-161/1A%2C%20Gautam%20Nagar%2C%20beside%20Axis%20Bank%2C%20near%20Green%20Park%20Metro%20Station%20Gate%202%2C%20New%20Delhi%20110049%2C%20Gautam%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "anchoring"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "ito",
+     "name": "ITO",
+     "institutes": [
+      {
+       "id": "gandharva-mahavidyalaya-new-delhi--ito",
+       "name": "Gandharva Mahavidyalaya, New Delhi",
+       "addr": "212, Deen Dayal Upadhyaya Marg, New Delhi 110002",
+       "addrs": [
+        "212, Deen Dayal Upadhyaya Marg, New Delhi 110002"
+       ],
+       "seats": "",
+       "note": "Hindustani music - vocal and instrumental, sitar, flute, tabla and harmonium - and Indian classical dance, taught theory and practical. The school is affiliated to the Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Mumbai, its examinations and certificates come from that Mandal rather than from the Delhi school.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "ITO",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Gandharva%20Mahavidyalaya%2C%20New%20Delhi%2C%20212%2C%20Deen%20Dayal%20Upadhyaya%20Marg%2C%20New%20Delhi%20110002%2C%20ITO%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "dance",
+        "music"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "ip-extension",
+     "name": "Ip Extension",
+     "institutes": [
+      {
+       "id": "delhi-school-of-photography-patparganj--ip-extension",
+       "name": "Delhi School of Photography - Patparganj",
+       "addr": "Mayo International School, I.P. Extension, Patparganj, New Delhi 110092",
+       "addrs": [
+        "Mayo International School, I.P. Extension, Patparganj, New Delhi 110092"
+       ],
+       "seats": "",
+       "note": "Photography from foundation to advanced, taught at a school venue in IP Extension, filmmaking and editing courses above the foundation level. Certificate is the school's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "IP Extension",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20School%20of%20Photography%20-%20Patparganj%2C%20Mayo%20International%20School%2C%20I.P.%20Extension%2C%20Patparganj%2C%20New%20Delhi%20110092%2C%20Ip%20Extension%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "photography"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "jamia-nagar",
+     "name": "Jamia Nagar",
+     "institutes": [
+      {
+       "id": "jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar",
+       "name": "Jamia Millia Islamia - A.J.K. Mass Communication Research Centre",
+       "addr": "Jamia Millia Islamia, Jamia Nagar, New Delhi 110025",
+       "addrs": [
+        "Jamia Millia Islamia, Jamia Nagar, New Delhi 110025"
+       ],
+       "seats": "",
+       "note": "The university's film and television centre, production, direction, cinematography, editing and sound inside its mass-communication programmes, a separate acting diploma. The award is Jamia Millia Islamia's, a central university.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Jamia Millia Islamia",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Jamia%20Millia%20Islamia%20-%20A.J.K.%20Mass%20Communication%20Research%20Centre%2C%20Jamia%20Millia%20Islamia%2C%20Jamia%20Nagar%2C%20New%20Delhi%20110025%2C%20Jamia%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        },
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ],
+       "sub": [
+        "filmmaking"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "janakpuri",
+     "name": "Janakpuri",
+     "institutes": [
+      {
+       "id": "ice-institute-institute-of-creative-excellence-delhi--janakpuri",
+       "name": "ICE Institute - Institute of Creative Excellence, Delhi",
+       "addr": "A-163, 1st Floor, opposite Metro Pillar 621, Janakpuri, New Delhi 110058",
+       "addrs": [
+        "A-163, 1st Floor, opposite Metro Pillar 621, Janakpuri, New Delhi 110058"
+       ],
+       "seats": "",
+       "note": "The Delhi campus of the media school set up by Ekta Kapoor's production house, direction, cinematography, editing and acting, taught with production practice. Certificate is ICE's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Janakpuri West",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=ICE%20Institute%20-%20Institute%20of%20Creative%20Excellence%2C%20Delhi%2C%20A-163%2C%201st%20Floor%2C%20opposite%20Metro%20Pillar%20621%2C%20Janakpuri%2C%20New%20Delhi%20110058%2C%20Janakpuri%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        },
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ],
+       "sub": [
+        "filmmaking"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "kalkaji",
+     "name": "Kalkaji",
+     "institutes": [
+      {
+       "id": "delhi-dance-academy--kalkaji",
+       "name": "Delhi Dance Academy",
+       "addr": "Basement, K-101 AB, Block K, Kalkaji, New Delhi 110019",
+       "addrs": [
+        "Basement, K-101 AB, Block K, Kalkaji, New Delhi 110019"
+       ],
+       "seats": "",
+       "note": "Salsa, Bollywood, hip-hop, contemporary and aerobics in a timetable of over a hundred classes. A second studio runs at Amar Colony, Lajpat Nagar IV. Certificate is the academy's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Kalkaji Mandir",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Dance%20Academy%2C%20Basement%2C%20K-101%20AB%2C%20Block%20K%2C%20Kalkaji%2C%20New%20Delhi%20110019%2C%20Kalkaji%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "dance"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "karol-bagh",
+     "name": "Karol Bagh",
+     "institutes": [
+      {
+       "id": "rkfma-r-k-films-and-media-academy--karol-bagh",
+       "name": "RKFMA - R K Films and Media Academy",
+       "addr": "8A/8, W.E.A., Karol Bagh, behind MTNL Telephone Exchange on Pusa Road, New Delhi 110005",
+       "addrs": [
+        "8A/8, W.E.A., Karol Bagh, behind MTNL Telephone Exchange on Pusa Road, New Delhi 110005"
+       ],
+       "seats": "",
+       "note": "The widest craft menu in this trade under one roof, direction, cinematography, editing, script and screenplay writing, voice culture for dubbing and voice-over, RJ and anchoring, acting. Certificate is the academy's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Karol Bagh",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=RKFMA%20-%20R%20K%20Films%20and%20Media%20Academy%2C%208A/8%2C%20W.E.A.%2C%20Karol%20Bagh%2C%20behind%20MTNL%20Telephone%20Exchange%20on%20Pusa%20Road%2C%20New%20Delhi%20110005%2C%20Karol%20Bagh%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        },
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ],
+       "sub": [
+        "anchoring",
+        "dubbing",
+        "filmmaking",
+        "script"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "kingsway-camp",
+     "name": "Kingsway Camp",
+     "institutes": [
+      {
+       "id": "dcop-delhi-college-of-photography--kingsway-camp",
+       "name": "DCOP - Delhi College of Photography",
+       "addr": "1st Floor, 57-58 Outram Lines, Kingsway Camp, New Delhi 110009",
+       "addrs": [
+        "1st Floor, 57-58 Outram Lines, Kingsway Camp, New Delhi 110009"
+       ],
+       "seats": "",
+       "note": "Photography, filmmaking and post-production across a professional programme plus weekend and specialist short courses. Certificate is the college's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "GTB Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=DCOP%20-%20Delhi%20College%20of%20Photography%2C%201st%20Floor%2C%2057-58%20Outram%20Lines%2C%20Kingsway%20Camp%2C%20New%20Delhi%20110009%2C%20Kingsway%20Camp%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "photography"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "lajpat-nagar",
+     "name": "Lajpat Nagar",
+     "institutes": [
+      {
+       "id": "iics-indian-institute-of-creative-skills--lajpat-nagar",
+       "name": "IICS - Indian Institute of Creative Skills",
+       "addr": "3rd Floor, Plot No. 13A, Ring Road, Lajpat Nagar 4, New Delhi 110024",
+       "addrs": [
+        "3rd Floor, Plot No. 13A, Ring Road, Lajpat Nagar 4, New Delhi 110024"
+       ],
+       "seats": "",
+       "note": "Creative-skills institute teaching the production crafts - filmmaking, editing and camera work - alongside acting and media modules. Certificate is IICS's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IICS%20-%20Indian%20Institute%20of%20Creative%20Skills%2C%203rd%20Floor%2C%20Plot%20No.%2013A%2C%20Ring%20Road%2C%20Lajpat%20Nagar%204%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        },
+        {
+         "slug": "acting",
+         "name": "Theatre"
+        }
+       ],
+       "sub": [
+        "filmmaking"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "mehrauli",
+     "name": "Mehrauli",
+     "institutes": [
+      {
+       "id": "delhi-film-academy--mehrauli",
+       "name": "Delhi Film Academy",
+       "addr": "1092/1, Third Floor, near Agrawal Sweets, Mehrauli, New Delhi 110030",
+       "addrs": [
+        "1092/1, Third Floor, near Agrawal Sweets, Mehrauli, New Delhi 110030"
+       ],
+       "seats": "",
+       "note": "Filmmaking and photography taught together, direction, cinematography, editing and post-production, an AI-assisted production module added to the diploma. Certificate is the academy's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Qutab Minar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Film%20Academy%2C%201092/1%2C%20Third%20Floor%2C%20near%20Agrawal%20Sweets%2C%20Mehrauli%2C%20New%20Delhi%20110030%2C%20Mehrauli%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "filmmaking",
+        "photography"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "netaji-subhash-place",
+     "name": "Netaji Subhash Place",
+     "institutes": [
+      {
+       "id": "kalari-kendram-delhi--netaji-subhash-place",
+       "name": "Kalari Kendram Delhi",
+       "addr": "B-3, Plot H-6, Aggarwal Tower, Netaji Subhash Place, Pitampura, Delhi 110034",
+       "addrs": [
+        "B-3, Plot H-6, Aggarwal Tower, Netaji Subhash Place, Pitampura, Delhi 110034"
+       ],
+       "seats": "",
+       "note": "Action choreography for cinema and television, taught through Kalaripayattu, body control, falls, weapon work and fight staging for camera. Certificate is the school's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Netaji Subhash Place",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Kalari%20Kendram%20Delhi%2C%20B-3%2C%20Plot%20H-6%2C%20Aggarwal%20Tower%2C%20Netaji%20Subhash%20Place%2C%20Pitampura%2C%20Delhi%20110034%2C%20Netaji%20Subhash%20Place%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "stunt"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "north-campus",
+     "name": "North Campus",
+     "institutes": [
+      {
+       "id": "faculty-of-music-university-of-delhi--north-campus",
+       "name": "Faculty of Music, University of Delhi",
+       "addr": "Faculty of Music, University of Delhi, Delhi 110007",
+       "addrs": [
+        "Faculty of Music, University of Delhi, Delhi 110007"
+       ],
+       "seats": "",
+       "note": "The university's music faculty, Hindustani vocal and instrumental and Karnatak vocal, taught from the gurukul tradition into degree programmes. The award is the University of Delhi's.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Vishwa Vidyalaya",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Faculty%20of%20Music%2C%20University%20of%20Delhi%2C%20Faculty%20of%20Music%2C%20University%20of%20Delhi%2C%20Delhi%20110007%2C%20North%20Campus%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "music"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "paschim-vihar",
+     "name": "Paschim Vihar",
+     "institutes": [
+      {
+       "id": "pixel-photography-institute--paschim-vihar",
+       "name": "Pixel Photography Institute",
+       "addr": "Building No 84, 2nd Floor, Avtar Enclave, Paschim Vihar, New Delhi 110063",
+       "addrs": [
+        "Building No 84, 2nd Floor, Avtar Enclave, Paschim Vihar, New Delhi 110063"
+       ],
+       "seats": "",
+       "note": "Photography and videography taught together, camera craft, lighting, editing and content production for freelance and commercial work. Certificate is the institute's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Paschim Vihar East",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Pixel%20Photography%20Institute%2C%20Building%20No%2084%2C%202nd%20Floor%2C%20Avtar%20Enclave%2C%20Paschim%20Vihar%2C%20New%20Delhi%20110063%2C%20Paschim%20Vihar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "photography"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "pitampura",
+     "name": "Pitampura",
+     "institutes": [
+      {
+       "id": "shiamak-davar-institute-for-the-performing-arts-sdipa-delhi--pitampura",
+       "name": "Shiamak Davar Institute for the Performing Arts (SDIPA) - Delhi",
+       "addr": "2nd Floor, Samsaara Fitness Figure, 3, Vaishali, Pitampura, Delhi 110034",
+       "addrs": [
+        "2nd Floor, Samsaara Fitness Figure, 3, Vaishali, Pitampura, Delhi 110034"
+       ],
+       "seats": "",
+       "note": "Bollywood, jazz and contemporary dance in the SDIPA style, performance batches and stage showcases. Certificate is the institute's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Netaji Subhash Place",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Shiamak%20Davar%20Institute%20for%20the%20Performing%20Arts%20%28SDIPA%29%20-%20Delhi%2C%202nd%20Floor%2C%20Samsaara%20Fitness%20Figure%2C%203%2C%20Vaishali%2C%20Pitampura%2C%20Delhi%20110034%2C%20Pitampura%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "dance"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "vasant-kunj",
+     "name": "Vasant Kunj",
+     "institutes": [
+      {
+       "id": "delhi-school-of-photography-vasant-kunj--vasant-kunj",
+       "name": "Delhi School of Photography - Vasant Kunj",
+       "addr": "Aadyant School, 10-11 Nelson Mandela Marg, near Vasant Kunj Gurudwara, New Delhi 110070",
+       "addrs": [
+        "Aadyant School, 10-11 Nelson Mandela Marg, near Vasant Kunj Gurudwara, New Delhi 110070"
+       ],
+       "seats": "",
+       "note": "The school's second Delhi venue, running the same foundation and advanced photography courses. Certificate is the school's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Vasant Vihar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20School%20of%20Photography%20-%20Vasant%20Kunj%2C%20Aadyant%20School%2C%2010-11%20Nelson%20Mandela%20Marg%2C%20near%20Vasant%20Kunj%20Gurudwara%2C%20New%20Delhi%20110070%2C%20Vasant%20Kunj%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
+       ],
+       "sub": [
+        "photography"
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
    "slug": "acting",
    "name": "Theatre",
    "line": "Acting for stage, film and camera",
@@ -7857,6 +8644,10 @@
        "photos": [],
        "cats": [
         {
+         "slug": "media",
+         "name": "Media"
+        },
+        {
          "slug": "acting",
          "name": "Theatre"
         }
@@ -7925,6 +8716,10 @@
        "photos": [],
        "cats": [
         {
+         "slug": "media",
+         "name": "Media"
+        },
+        {
          "slug": "acting",
          "name": "Theatre"
         }
@@ -7958,6 +8753,10 @@
        "addnote": "",
        "photos": [],
        "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        },
         {
          "slug": "acting",
          "name": "Theatre"
@@ -8030,6 +8829,10 @@
        "addnote": "",
        "photos": [],
        "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        },
         {
          "slug": "acting",
          "name": "Theatre"
@@ -8233,11 +9036,12 @@
    "name": "AAFT - Asian Academy of Film and Television",
    "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301",
    "area": "Noida",
-   "note": "Certificate in Modelling, 80:20 practical to theory. Runway, posing, camera confidence, grooming, portfolio, fitness and body language. Not Delhi. Certificate is the school's own. Film school with acting programmes for film and television. Certificate is the school's own.",
+   "note": "Certificate in Modelling, 80:20 practical to theory. Runway, posing, camera confidence, grooming, portfolio, fitness and body language. Not Delhi. Certificate is the school's own. Film school with acting programmes for film and television. Certificate is the school's own. Film school covering direction, cinematography, editing, sound and acting. Certificates are the school's own.",
    "worth": "",
    "cats": [
     "modelling",
-    "acting"
+    "acting",
+    "media"
    ]
   },
   {
@@ -8249,6 +9053,28 @@
    "worth": "",
    "cats": [
     "acting"
+   ]
+  },
+  {
+   "category": "media",
+   "name": "The Danceworx",
+   "addr": "C-2, Creche Plot, Sushant Lok Phase 1, near Vyapar Kendra, Gurgaon 122002",
+   "area": "Gurgaon",
+   "note": "Contemporary, ballet and jazz dance school that teaches in Delhi but publishes only its Gurgaon head office address, so it cannot be pinned to a Delhi venue. NCR address given.",
+   "worth": "",
+   "cats": [
+    "media"
+   ]
+  },
+  {
+   "category": "media",
+   "name": "Shifu Kanishka Combatives",
+   "addr": "G-12, Sector 27, near Kailash Hospital, Noida 201301",
+   "area": "Noida",
+   "note": "Action choreography for films taught through Shaolin kung fu, Pekiti Tirsia Kali and combat systems. Not Delhi.",
+   "worth": "",
+   "cats": [
+    "media"
    ]
   }
  ]
