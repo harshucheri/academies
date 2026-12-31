@@ -1021,7 +1021,7 @@ PHOTO_NOTE = {
 # row wins over anything here.
 PHOTO_NOTE_LANE = {
     'jdvc-janki-devi-vocational-centre--karol-bagh': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
-    'wigp-model-training--karol-bagh': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
+    'wigp-model-training--karol-bagh': "Photos left out on purpose: the listing that comes back for this name has no photos, so there is nothing to use here.",
     'g-g-modeling-academy-gng-models--delhi-city': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
     'gleamdiva-academy--dwarka-sector-7': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
     'fima-frankfinn-institute-of-modelling-and-acting-janakpuri--janakpuri': "Photos left out on purpose: no gallery came back for this name, so there is no picture of it to use.",
@@ -1819,8 +1819,24 @@ PHOTOS = {
         'photos/manjeet-tattooz-academy--tilak-nagar-1.jpg',
     ],
     'new-talent-models-grooming-school--rajouri-garden': [
-        'photos/new-talent-models-grooming-school--rajouri-garden-1.jpg',
         'photos/new-talent-models-grooming-school--rajouri-garden-2.jpg',
+    ],
+    'hkmt-models-hemant-kaila-model-trainer--malviya-nagar': [
+        'photos/hkmt-models-hemant-kaila-model-trainer--malviya-nagar-1.jpg',
+        'photos/hkmt-models-hemant-kaila-model-trainer--malviya-nagar-2.jpg',
+    ],
+    'rkaad-r-k-academy-of-art-and-design--punjabi-bagh': [
+        'photos/rkaad-r-k-academy-of-art-and-design--punjabi-bagh-1.jpg',
+        'photos/rkaad-r-k-academy-of-art-and-design--punjabi-bagh-2.jpg',
+        'photos/rkaad-r-k-academy-of-art-and-design--punjabi-bagh-3.jpg',
+    ],
+    'iics-indian-institute-of-creative-skills--lajpat-nagar': [
+        'photos/iics-indian-institute-of-creative-skills--lajpat-nagar-1.jpg',
+        'photos/iics-indian-institute-of-creative-skills--lajpat-nagar-2.jpg',
+        'photos/iics-indian-institute-of-creative-skills--lajpat-nagar-3.jpg',
+    ],
+    'orane-international--vikaspuri': [
+        'photos/orane-international--vikaspuri-1.jpg',
     ],
 }
 
@@ -2151,6 +2167,13 @@ def _dedupe_ncr(rows):
     return kept
 
 
+def _drop_photo_reason(note, photos):
+    """A row that carries a frame never keeps the sentence saying it has none."""
+    if photos and note and "Photos left out on purpose" in note:
+        note = note.split("Photos left out on purpose")[0].strip()
+    return note
+
+
 def build():
     carry = carried_photos()
     pairs = []
@@ -2279,7 +2302,7 @@ def build():
                 "worthKind": c["worth_kind"],
                 "metro": r["metro"], "maps": r["maps"],
                 "phone": r.get("phone", ""),
-                "addnote": NOTE_RAW.get(r["id"], strip_commercial(r.get("addnote", ""))),
+                "addnote": _drop_photo_reason(NOTE_RAW.get(r["id"], strip_commercial(r.get("addnote", ""))), PHOTOS.get(r["id"]) or carry.get(r["id"]) or []),
                 **({"cross": CROSS[r["id"]]} if r["id"] in CROSS else {}),
                 "photos": (PHOTOS.get(r["id"]) or carry.get(r["id"]) or [])[:3],
                 "cats": [{"slug": s, "name": cat_names[s]} for s in cat_names if s in r["cats"]],

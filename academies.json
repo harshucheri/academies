@@ -1223,8 +1223,10 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20C-6%2C%20First%20Floor%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery is pageant and graduation event photographs plus nail art, no frame of the venue, so none are used here.",
-       "photos": [],
+       "addnote": "",
+       "photos": [
+        "photos/orane-international--vikaspuri-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -6829,7 +6831,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=WIGP%20-%20model%20training%2C%203345-46%2C%20Pyarelal%20Road%2C%20near%20R%20C%20Jewellers%20and%20Karol%20Bagh%20Police%20Station%2C%20Block%2044Q%2C%20Christian%20Colony%2C%20Karol%20Bagh%2C%20New%20Delhi%20110005%2C%20Karol%20Bagh%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, no gallery came back for this name, so there is no picture of it to use.",
+       "addnote": "Photos left out on purpose, the listing that comes back for this name has no photos, so there is nothing to use here.",
        "photos": [],
        "cats": [
         {
@@ -7067,8 +7069,11 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=HKMT%20Models%20-%20Hemant%20Kaila%20Model%20Trainer%2C%20C-15%2C%20Basement%2C%20Malviya%20Nagar%20Main%20Market%2C%20near%20Haldiram%2C%20New%20Delhi%20110017%2C%20Malviya%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, no gallery came back for this name, so there is no picture of it to use.",
-       "photos": [],
+       "addnote": "",
+       "photos": [
+        "photos/hkmt-models-hemant-kaila-model-trainer--malviya-nagar-1.jpg",
+        "photos/hkmt-models-hemant-kaila-model-trainer--malviya-nagar-2.jpg"
+       ],
        "cats": [
         {
          "slug": "modelling",
@@ -7133,8 +7138,12 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=RKAAD%20-%20R.K.%20Academy%20of%20Art%20and%20Design%2C%2021%20NWA%2C%20Third%20Floor%2C%20Club%20Road%2C%20Punjabi%20Bagh%20West%2C%20New%20Delhi%20110026%2C%20Punjabi%20Bagh%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, no gallery came back for this name, so there is no picture of it to use.",
-       "photos": [],
+       "addnote": "",
+       "photos": [
+        "photos/rkaad-r-k-academy-of-art-and-design--punjabi-bagh-1.jpg",
+        "photos/rkaad-r-k-academy-of-art-and-design--punjabi-bagh-2.jpg",
+        "photos/rkaad-r-k-academy-of-art-and-design--punjabi-bagh-3.jpg"
+       ],
        "cats": [
         {
          "slug": "modelling",
@@ -7169,7 +7178,6 @@
        "phone": "",
        "addnote": "",
        "photos": [
-        "photos/new-talent-models-grooming-school--rajouri-garden-1.jpg",
         "photos/new-talent-models-grooming-school--rajouri-garden-2.jpg"
        ],
        "cats": [
@@ -7741,8 +7749,10 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20C-6%2C%20First%20Floor%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery is pageant and graduation event photographs plus nail art, no frame of the venue, so none are used here.",
-       "photos": [],
+       "addnote": "",
+       "photos": [
+        "photos/orane-international--vikaspuri-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -8671,7 +8681,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=IICS%20-%20Indian%20Institute%20of%20Creative%20Skills%2C%203rd%20Floor%2C%20Plot%20No.%2013A%2C%20Ring%20Road%2C%20Lajpat%20Nagar%204%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/iics-indian-institute-of-creative-skills--lajpat-nagar-1.jpg",
+        "photos/iics-indian-institute-of-creative-skills--lajpat-nagar-2.jpg",
+        "photos/iics-indian-institute-of-creative-skills--lajpat-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
@@ -9090,7 +9104,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=IICS%20-%20Indian%20Institute%20of%20Creative%20Skills%2C%203rd%20Floor%2C%20Plot%20No.%2013A%2C%20Ring%20Road%2C%20Lajpat%20Nagar%204%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/iics-indian-institute-of-creative-skills--lajpat-nagar-1.jpg",
+        "photos/iics-indian-institute-of-creative-skills--lajpat-nagar-2.jpg",
+        "photos/iics-indian-institute-of-creative-skills--lajpat-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
