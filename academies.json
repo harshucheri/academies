@@ -2747,8 +2747,10 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Camrin%20Airhostess%2C%20G-10%2C%20South%20Extension%20Part%201%2C%20South%20Extension%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the Maps listing for this address has no gallery, so there is no picture of it to use.",
-       "photos": [],
+       "addnote": "",
+       "photos": [
+        "photos/camrin-airhostess--south-extension-1.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",

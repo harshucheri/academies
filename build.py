@@ -2049,6 +2049,10 @@ PHOTOS = {
     'tgca-tedco-global-chefs-academy--connaught-place': [
         'photos/tgca-tedco-global-chefs-academy--connaught-place-1.jpg',
     ],
+
+    'camrin-airhostess--south-extension': [
+        'photos/camrin-airhostess--south-extension-1.jpg',
+    ],
 }
 
 
