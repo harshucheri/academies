@@ -4724,7 +4724,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Florence%20Nightingale%20College%20of%20Nursing%2C%20GTB%20Hospital%2C%20G.T.B.%20Hospital%2C%20Dilshad%20Garden%2C%20Delhi%20110095%2C%20Dilshad%20Garden%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, the listing has a map page and no gallery, so there is no picture of this address to use.",
        "photos": [],
        "cats": [
         {
@@ -4847,7 +4847,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Paramedical%20Sciences%20and%20Research%2C%20192%2C%20Asola%20Fatehpur%20Beri%2C%20New%20Delhi%20110074%2C%20Asola%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/institute-of-paramedical-sciences-and-research--asola-1.jpg",
+        "photos/institute-of-paramedical-sciences-and-research--asola-2.jpg",
+        "photos/institute-of-paramedical-sciences-and-research--asola-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -4881,7 +4885,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Dr%20RML%20Hospital%2C%20Dr%20RML%20Hospital%2C%20Baba%20Kharak%20Singh%20Marg%2C%20near%20Gurudwara%20Bangla%20Sahib%2C%20Connaught%20Place%2C%20New%20Delhi%20110001%2C%20Baba%20Kharak%20Singh%20Marg%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/dr-rml-hospital--baba-kharak-singh-marg-1.jpg",
+        "photos/dr-rml-hospital--baba-kharak-singh-marg-2.jpg",
+        "photos/dr-rml-hospital--baba-kharak-singh-marg-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -4915,7 +4923,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Lady%20Reading%20Health%20School%2C%20Bara%20Hindu%20Rao%2C%20Rani%20Jhansi%20Road%2C%20near%20Filmistan%20Cinema%2C%20Delhi%20110006%2C%20Bara%20Hindu%20Rao%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/lady-reading-health-school--bara-hindu-rao-1.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -4932,7 +4942,7 @@
      "institutes": [
       {
        "id": "sarah-college-of-nursing--budhpur",
-       "name": "Sarah College of Nursing",
+       "name": "Sarah School of Nursing",
        "addr": "KH-241, 243 and 245, near Jain Mandir Smarak, GT Karnal Road, Budhpur, New Delhi 110036",
        "addrs": [
         "KH-241, 243 and 245, near Jain Mandir Smarak, GT Karnal Road, Budhpur, New Delhi 110036"
@@ -4946,10 +4956,14 @@
         "km": 7.5,
         "basis": "walk"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Sarah%20College%20of%20Nursing%2C%20KH-241%2C%20243%20and%20245%2C%20near%20Jain%20Mandir%20Smarak%2C%20GT%20Karnal%20Road%2C%20Budhpur%2C%20New%20Delhi%20110036%2C%20Budhpur%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Sarah%20School%20of%20Nursing%2C%20KH-241%2C%20243%20and%20245%2C%20near%20Jain%20Mandir%20Smarak%2C%20GT%20Karnal%20Road%2C%20Budhpur%2C%20New%20Delhi%20110036%2C%20Budhpur%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/sarah-college-of-nursing--budhpur-1.jpg",
+        "photos/sarah-college-of-nursing--budhpur-2.jpg",
+        "photos/sarah-college-of-nursing--budhpur-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -4966,7 +4980,7 @@
      "institutes": [
       {
        "id": "sant-parmanand-college-of-nursing--burari",
-       "name": "Sant Parmanand College of Nursing",
+       "name": "Sant Parmanand School of Nursing",
        "addr": "Sant Nagar, Burari, Delhi 110084",
        "addrs": [
         "Sant Nagar, Burari, Delhi 110084"
@@ -4980,9 +4994,9 @@
         "km": 6.8,
         "basis": "walk"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Sant%20Parmanand%20College%20of%20Nursing%2C%20Sant%20Nagar%2C%20Burari%2C%20Delhi%20110084%2C%20Burari%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Sant%20Parmanand%20School%20of%20Nursing%2C%20Sant%20Nagar%2C%20Burari%2C%20Delhi%20110084%2C%20Burari%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, the three images that come back for this address are two admission creatives and a street view, none of them the building, so none are used here.",
        "photos": [],
        "cats": [
         {
@@ -5017,7 +5031,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Para%20Medical%20Technology%2C%20D-5%2C%20Chhatarpur%20Pahari%2C%2060%20Feet%20Road%2C%20opposite%20BSES%20office%2C%20New%20Delhi%20110074%2C%20Chhatarpur%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/institute-of-para-medical-technology--chhatarpur-1.jpg",
+        "photos/institute-of-para-medical-technology--chhatarpur-2.jpg",
+        "photos/institute-of-para-medical-technology--chhatarpur-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",

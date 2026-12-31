@@ -987,6 +987,8 @@ PHOTO_NOTE = {
     'institute-of-bakery-culinary-arts-ibca--vikaspuri': "Photos left out on purpose: the gallery that comes back for this address is the same twelve images that sit on the New Krishna Park row, the operator's other address, and none of them shows a sign or a landmark that ties it to Vikaspuri, so none are used here.",
     'maharaja-agarsain-college-of-nursing--narela': "Photos left out on purpose: the college publishes no photo gallery of its own, on its site or on its listing, so the row carries none rather than a borrowed picture.",
     'aiims-college-of-nursing--ansari-nagar': "Photos left out on purpose: the listing that comes back for this name resolves to the AIIMS College of Nursing campus in Bhubaneswar, not the Delhi college, so none of those pictures are used here.",
+    'sant-parmanand-college-of-nursing--burari': "Photos left out on purpose: the three images that come back for this address are two admission creatives and a street view, none of them the building, so none are used here.",
+    'florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden': "Photos left out on purpose: the listing has a map page and no gallery, so there is no picture of this address to use.",
 }
 
 SEATS = {
@@ -1040,6 +1042,13 @@ SEATS = {
 }
 AREA_FIX = {'airborne-airhostess-academy--central-delhi': 'raja-garden', 'hope-institute-of-hospitality-management--central-delhi': 'laxmi-nagar', 'ipsm-institute-of-hotel-management--central-delhi': 'dwarka-sector-7'}
 NAME_FIX = {'delhi-govt-iti-mayur-vihar--mayur-vihar': 'Delhi Govt ITI, Khichripur (Mayur Vihar)'}
+# Display name only: the id stays as it is, because photos.json and every
+# correction table above are keyed on the id. A renamed slug would orphan the
+# row's frames and put it back to empty without anyone noticing.
+NAME_ONLY = {
+    'sant-parmanand-college-of-nursing--burari': 'Sant Parmanand School of Nursing',
+    'sarah-college-of-nursing--budhpur': 'Sarah School of Nursing',
+}
 
 
 WORTH_NOTE = ("Checkable means the awarding body's own register confirms it. Claim means the institute says so "
@@ -1551,6 +1560,8 @@ def build():
         if r["id"] in NAME_FIX:
             r["name"] = NAME_FIX[r["id"]]
             r["id"] = slugify(r["name"])[:60] + "--" + r["area"]
+        if r["id"] in NAME_ONLY:
+            r["name"] = NAME_ONLY[r["id"]]
         if r["nometro"]:
             r["metro"] = None
         elif r["station"]:
