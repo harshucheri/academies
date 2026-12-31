@@ -1,0 +1,6485 @@
+{
+ "version": 2,
+ "built": "2026-12-31",
+ "metroNote": "The station named is the closest one open today on the DMRC network; stations DMRC lists as closed are never named. A distance is the venue's own only where the address is known, and the row says so. Where only the area was pinned, the number is the area centre's distance to the station, stated that way rather than passed off as the venue's.",
+ "worthNote": "Checkable means the awarding body's own register confirms it. Claim means the institute says so and no register was checked. Own means it issues its own certificate, which is not the same as a bad school: hotels and salons hire on the interview and the practical test.",
+ "scopeNote": "Delhi only. The NCR entries that have been researched are held in outsideDelhi, so widening the app to NCR is a switch rather than a rebuild.",
+ "categories": [
+  {
+   "slug": "makeup-and-beauty",
+   "name": "Makeup",
+   "blurb": "Academies and institutes for makeup, hair, skin and nails, from the Lajpat Nagar market out to the far colonies.",
+   "note": "Only four publish any seat or intake number, and two of those four are government: the Delhi government ITIs, 456 Cosmetology seats across nine institutes, and DSEU's 60-seat diploma. Where nothing is published the entry says so rather than carrying a guess.",
+   "count": 71,
+   "academies": 39,
+   "institutions": 71,
+   "areas": [
+    {
+     "slug": "lajpat-nagar",
+     "name": "Lajpat Nagar",
+     "institutes": [
+      {
+       "id": "lakme-academy-powered-by-aptech--lajpat-nagar",
+       "name": "Lakme Academy powered by Aptech",
+       "addr": "A-47, 2nd floor, A Block, Veer Savarkar Marg, above Kotak Mahindra Bank",
+       "addrs": [
+        "A-47, 2nd floor, A Block, Veer Savarkar Marg, above Kotak Mahindra Bank"
+       ],
+       "seats": "",
+       "note": "Certificate to 1-year, plus an International Pathway Program. B&WSSC job-role courses; CIDESCO-approved at select centres.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20A-47%2C%202nd%20floor%2C%20A%20Block%2C%20Veer%20Savarkar%20Marg%2C%20above%20Kotak%20Mahindra%20Bank%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "orane-international--lajpat-nagar",
+       "name": "Orane International",
+       "addr": "A-22, 1st and 2nd floor, Lajpat Nagar II",
+       "addrs": [
+        "A-22, 1st and 2nd floor, Lajpat Nagar II"
+       ],
+       "seats": "",
+       "note": "3-week makeup certificate up to a 2-year Masters in Cosmetology. B&WSSC-aligned, CIDESCO-endorsed, NSDC partner.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20A-22%2C%201st%20and%202nd%20floor%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "preste-beauty-aesthetics-institute--lajpat-nagar",
+       "name": "Preste Beauty Aesthetics & Institute",
+       "addr": "Lajpat Nagar-1",
+       "addrs": [
+        "Lajpat Nagar-1"
+       ],
+       "seats": "",
+       "note": "Basic to advanced makeup, 10-day intensives. Says it is affiliated to the International Business School of Washington.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Preste%20Beauty%20Aesthetics%20%26%20Institute%2C%20Lajpat%20Nagar-1%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "sai-academy-makeup-hair-studio--lajpat-nagar",
+       "name": "Sai Academy Makeup & Hair Studio",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Professional and self makeup, hair styling, effect makeup, nail art. Its 'ISO government-approved, recognised in 43 countries' line is marketing, not a qualification.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar",
+       "name": "Shweta Gaur Makeup Artist / Bollywood Makeup School",
+       "addr": "A-44, Veer Savarkar Marg, Lajpat Nagar II",
+       "addrs": [
+        "A-44, Veer Savarkar Marg, Lajpat Nagar II"
+       ],
+       "seats": "",
+       "note": "Bridal, runway, permanent makeup, hair, nails. Also Preet Vihar and Noida. Says limited seats only, publishes no number.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Shweta%20Gaur%20Makeup%20Artist%20/%20Bollywood%20Makeup%20School%2C%20A-44%2C%20Veer%20Savarkar%20Marg%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "taran-virdi--lajpat-nagar",
+       "name": "Taran Virdi",
+       "addr": "",
+       "addrs": [],
+       "seats": "6-8 per batch",
+       "note": "Studio classes in basic-to-advanced makeup and hair, bridal, glam, business. From Rs 12,000. The only private one in Lajpat Nagar that gives a real batch number.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "uk-international-london-beauty-school--lajpat-nagar",
+       "name": "UK International London Beauty School",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Makeup, beauty, hairdressing, plus a 3-year B.Voc in Beauty and Wellness. The B.Voc names no awarding university, which it has to, so treat that degree as unverified.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "vlcc-school-of-beauty--lajpat-nagar",
+       "name": "VLCC School of Beauty",
+       "addr": "Plot No 2, Block B, Veer Savarkar Marg, near Axis Bank, Lajpat Nagar II",
+       "addrs": [
+        "Plot No 2, Block B, Veer Savarkar Marg, near Axis Bank, Lajpat Nagar II"
+       ],
+       "seats": "",
+       "note": "Makeup artistry including media and special-effect makeup, hairdressing, aesthetics. Lists IAO, NSDC, B&WSSC and CIDESCO as certification partners.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20Plot%20No%202%2C%20Block%20B%2C%20Veer%20Savarkar%20Marg%2C%20near%20Axis%20Bank%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 8
+    },
+    {
+     "slug": "rajouri-garden",
+     "name": "Rajouri Garden",
+     "institutes": [
+      {
+       "id": "lakme-academy-powered-by-aptech--rajouri-garden",
+       "name": "Lakme Academy powered by Aptech",
+       "addr": "J-1/162D, Najafgarh Road",
+       "addrs": [
+        "J-1/162D, Najafgarh Road"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajouri Garden",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20J-1/162D%2C%20Najafgarh%20Road%2C%20Rajouri%20Garden%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "orane-international--rajouri-garden",
+       "name": "Orane International",
+       "addr": "F-137, Rajouri Garden",
+       "addrs": [
+        "F-137, Rajouri Garden",
+        "A-11, Third Floor, Rajouri Garden"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajouri Garden",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20F-137%2C%20Rajouri%20Garden%2C%20Rajouri%20Garden%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      },
+      {
+       "id": "skillup-pace--rajouri-garden",
+       "name": "SkillUp Pace",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Two centres: Rajouri Garden and Vikaspuri. On B&WSSC's empanelled list.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajouri Garden",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "the-red-fox-makeup-academy--rajouri-garden",
+       "name": "The Red Fox Makeup Academy",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Pro makeup mastery, advanced hairstyling, nail art, self makeup. 'London-accredited' is unverified.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajouri Garden",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "us-international-beauty-school--rajouri-garden",
+       "name": "US International Beauty School",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "On B&WSSC's empanelled list, active to June 2028.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajouri Garden",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 5
+    },
+    {
+     "slug": "preet-vihar",
+     "name": "Preet Vihar",
+     "institutes": [
+      {
+       "id": "lakme-academy-powered-by-aptech--preet-vihar",
+       "name": "Lakme Academy powered by Aptech",
+       "addr": "4, Park End, Vikas Marg",
+       "addrs": [
+        "4, Park End, Vikas Marg"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Preet Vihar",
+        "km": 0.4,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%204%2C%20Park%20End%2C%20Vikas%20Marg%2C%20Preet%20Vihar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "orane-international--preet-vihar",
+       "name": "Orane International",
+       "addr": "C-51, Preet Vihar",
+       "addrs": [
+        "C-51, Preet Vihar"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Preet Vihar",
+        "km": 0.4,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20C-51%2C%20Preet%20Vihar%2C%20Preet%20Vihar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "vlcc-school-of-beauty--preet-vihar",
+       "name": "VLCC School of Beauty",
+       "addr": "3rd floor, Vikas Marg, Preet Vihar",
+       "addrs": [
+        "3rd floor, Vikas Marg, Preet Vihar"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Preet Vihar",
+        "km": 0.4,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%203rd%20floor%2C%20Vikas%20Marg%2C%20Preet%20Vihar%2C%20Preet%20Vihar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "iforever-international-academy--preet-vihar",
+       "name": "iForever International Academy",
+       "addr": "G85, Preet Vihar, near Preet Vihar metro",
+       "addrs": [
+        "G85, Preet Vihar, near Preet Vihar metro"
+       ],
+       "seats": "8 per batch",
+       "note": "50-plus courses across makeup, hair, beauty therapy, lashes, nails. Training on paying clients from week two.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Preet Vihar",
+        "km": 0.4,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=iForever%20International%20Academy%2C%20G85%2C%20Preet%20Vihar%2C%20near%20Preet%20Vihar%20metro%2C%20Preet%20Vihar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 4
+    },
+    {
+     "slug": "dwarka",
+     "name": "Dwarka",
+     "institutes": [
+      {
+       "id": "shivani-makeovers--dwarka",
+       "name": "Shivani Makeovers",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Professional makeup, hair styling, self-makeup, bridal.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": 1.0,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "swiss-school-of-beauty--dwarka",
+       "name": "Swiss School of Beauty",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Second branch.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": 1.0,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "vlcc-school-of-beauty--dwarka",
+       "name": "VLCC School of Beauty",
+       "addr": "C1/713E, Palam Extension, Sector 7, Shiksha Bharti School Road, above Yes Bank",
+       "addrs": [
+        "C1/713E, Palam Extension, Sector 7, Shiksha Bharti School Road, above Yes Bank"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": 1.0,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20C1/713E%2C%20Palam%20Extension%2C%20Sector%207%2C%20Shiksha%20Bharti%20School%20Road%2C%20above%20Yes%20Bank%2C%20Dwarka%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 3
+    },
+    {
+     "slug": "kamla-nagar",
+     "name": "Kamla Nagar",
+     "institutes": [
+      {
+       "id": "lakme-academy-powered-by-aptech--kamla-nagar",
+       "name": "Lakme Academy powered by Aptech",
+       "addr": "UA-38, Bungalow Road, above KFC",
+       "addrs": [
+        "UA-38, Bungalow Road, above KFC"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Pul Bangash",
+        "km": 1.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20UA-38%2C%20Bungalow%20Road%2C%20above%20KFC%2C%20Kamla%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "orane-international--kamla-nagar",
+       "name": "Orane International",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Pul Bangash",
+        "km": 1.6,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "vlcc-school-of-beauty--kamla-nagar",
+       "name": "VLCC School of Beauty",
+       "addr": "Kamla Nagar",
+       "addrs": [
+        "Kamla Nagar"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Pul Bangash",
+        "km": 1.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20Kamla%20Nagar%2C%20Kamla%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 3
+    },
+    {
+     "slug": "kohat-enclave",
+     "name": "Kohat Enclave",
+     "institutes": [
+      {
+       "id": "lakme-academy-powered-by-aptech--kohat-enclave",
+       "name": "Lakme Academy powered by Aptech",
+       "addr": "368, Kohat Enclave",
+       "addrs": [
+        "368, Kohat Enclave"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Kohat Enclave",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20368%2C%20Kohat%20Enclave%2C%20Kohat%20Enclave%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "orane-international--kohat-enclave",
+       "name": "Orane International",
+       "addr": "Kohat Enclave, Pitampura",
+       "addrs": [
+        "Kohat Enclave, Pitampura"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Kohat Enclave",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Kohat%20Enclave%2C%20Pitampura%2C%20Kohat%20Enclave%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "vlcc-school-of-beauty--kohat-enclave",
+       "name": "VLCC School of Beauty",
+       "addr": "Pitampura",
+       "addrs": [
+        "Pitampura"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Kohat Enclave",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20Pitampura%2C%20Kohat%20Enclave%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 3
+    },
+    {
+     "slug": "rohini",
+     "name": "Rohini",
+     "institutes": [
+      {
+       "id": "k2n-beauty-lounge-academy--rohini",
+       "name": "K2N Beauty Lounge & Academy",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "A salon that also teaches. Thin web presence.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rohini West",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "pd-beauty-academy--rohini",
+       "name": "PD Beauty Academy",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "1-month and 3-month makeup courses plus beauty courses, run inside a working salon.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rohini West",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "swiss-school-of-beauty--rohini",
+       "name": "Swiss School of Beauty",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Small chain with a Rohini and a Dwarka branch. Markets 'recognised courses' without saying recognised by whom.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rohini West",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 3
+    },
+    {
+     "slug": "dwarka-sector-12",
+     "name": "Dwarka Sector 12",
+     "institutes": [
+      {
+       "id": "lakme-academy-powered-by-aptech--dwarka-sector-12",
+       "name": "Lakme Academy powered by Aptech",
+       "addr": "Sector 12B, Dwarka",
+       "addrs": [
+        "Sector 12B, Dwarka"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": 0.1,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20Sector%2012B%2C%20Dwarka%2C%20Dwarka%20Sector%2012%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "orane-international--dwarka-sector-12",
+       "name": "Orane International",
+       "addr": "Sector 12B, Dwarka",
+       "addrs": [
+        "Sector 12B, Dwarka"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": 0.1,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Sector%2012B%2C%20Dwarka%2C%20Dwarka%20Sector%2012%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "greater-kailash",
+     "name": "Greater Kailash",
+     "institutes": [
+      {
+       "id": "blossom-kochhar-college-of-creative-arts-design--greater-kailash",
+       "name": "Blossom Kochhar College of Creative Arts & Design",
+       "addr": "R-67, Hansraj Gupta Road, Greater Kailash Part 1",
+       "addrs": [
+        "R-67, Hansraj Gupta Road, Greater Kailash Part 1"
+       ],
+       "seats": "",
+       "note": "Trains for CIDESCO, IMA London, VTCT and ITEC. The strongest recognition claim of any independent on the list.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Kailash Colony",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Blossom%20Kochhar%20College%20of%20Creative%20Arts%20%26%20Design%2C%20R-67%2C%20Hansraj%20Gupta%20Road%2C%20Greater%20Kailash%20Part%201%2C%20Greater%20Kailash%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      },
+      {
+       "id": "toni-guy-academy--greater-kailash",
+       "name": "Toni&Guy Academy",
+       "addr": "M-11, 3rd floor, M Block Market, Greater Kailash-2",
+       "addrs": [
+        "M-11, 3rd floor, M Block Market, Greater Kailash-2"
+       ],
+       "seats": "",
+       "note": "Hair only, no makeup track.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Kailash Colony",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Toni%26Guy%20Academy%2C%20M-11%2C%203rd%20floor%2C%20M%20Block%20Market%2C%20Greater%20Kailash-2%2C%20Greater%20Kailash%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "karol-bagh",
+     "name": "Karol Bagh",
+     "institutes": [
+      {
+       "id": "lakme-academy-powered-by-aptech--karol-bagh",
+       "name": "Lakme Academy powered by Aptech",
+       "addr": "174-175, Rajendra Bhawan, Pusa Road",
+       "addrs": [
+        "174-175, Rajendra Bhawan, Pusa Road"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Karol Bagh",
+        "km": 1.0,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20174-175%2C%20Rajendra%20Bhawan%2C%20Pusa%20Road%2C%20Karol%20Bagh%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "pachouli-school-of-aesthetics--karol-bagh",
+       "name": "Pachouli School of Aesthetics",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Branch centre.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Karol Bagh",
+        "km": 1.0,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "malviya-nagar",
+     "name": "Malviya Nagar",
+     "institutes": [
+      {
+       "id": "orane-international--malviya-nagar",
+       "name": "Orane International",
+       "addr": "12/168, Block E, Malviya Nagar",
+       "addrs": [
+        "12/168, Block E, Malviya Nagar"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Malviya Nagar",
+        "km": 0.9,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%2012/168%2C%20Block%20E%2C%20Malviya%20Nagar%2C%20Malviya%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
+      {
+       "id": "vlcc-school-of-beauty--malviya-nagar",
+       "name": "VLCC School of Beauty",
+       "addr": "E2/7, Malviya Nagar",
+       "addrs": [
+        "E2/7, Malviya Nagar"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Malviya Nagar",
+        "km": 0.9,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20E2/7%2C%20Malviya%20Nagar%2C%20Malviya%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "vikaspuri",
+     "name": "Vikaspuri",
+     "institutes": [
+      {
+       "id": "orane-international--vikaspuri",
+       "name": "Orane International",
+       "addr": "C-6, First Floor, Vikaspuri",
+       "addrs": [
+        "C-6, First Floor, Vikaspuri"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Janakpuri West",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20C-6%2C%20First%20Floor%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      },
+      {
+       "id": "skillup-pace--vikaspuri",
+       "name": "SkillUp Pace",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Second centre.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Janakpuri West",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "aya-nagar",
+     "name": "Aya Nagar",
+     "institutes": [
+      {
+       "id": "orane-international--aya-nagar",
+       "name": "Orane International",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Arjan Garh",
+        "km": 0.8,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "central-delhi",
+     "name": "Central Delhi",
+     "institutes": [
+      {
+       "id": "keywest-academy--central-delhi",
+       "name": "Keywest Academy",
+       "addr": "Building 63, 1st floor",
+       "addrs": [
+        "Building 63, 1st floor"
+       ],
+       "seats": "",
+       "note": "Makeup levels 1-2, hair, nails; courses from 2 days to 1 year, weekend batches. The street address was cut off on the page the research read.",
+       "worth": "",
+       "worthKind": "",
+       "metro": null,
+       "maps": "https://www.google.com/maps/search/?api=1&query=Keywest%20Academy%2C%20Building%2063%2C%201st%20floor%2C%20Central%20Delhi%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "chanderlok",
+     "name": "Chanderlok",
+     "institutes": [
+      {
+       "id": "nanak-training-institute--chanderlok",
+       "name": "Nanak Training Institute",
+       "addr": "566, Nanak Bhawan, Chanderlok, Shahdara",
+       "addrs": [
+        "566, Nanak Bhawan, Chanderlok, Shahdara"
+       ],
+       "seats": "",
+       "note": "A general vocational institute, not a beauty specialist: beauty culture and wellness plus a makeup artist programme alongside computer and tailoring courses.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Welcome",
+        "km": 0.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Nanak%20Training%20Institute%2C%20566%2C%20Nanak%20Bhawan%2C%20Chanderlok%2C%20Shahdara%2C%20Chanderlok%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "connaught-place",
+     "name": "Connaught Place",
+     "institutes": [
+      {
+       "id": "new-delhi-ymca-iftd--connaught-place",
+       "name": "New Delhi YMCA IFTD",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "3-month Art of Make Up certificate and 6-month Make Up Artistry certificate, 10th pass, roughly Rs 17,000 to 29,000.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajiv Chowk",
+        "km": 0.1,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dheerpur",
+     "name": "Dheerpur",
+     "institutes": [
+      {
+       "id": "dseu-sir-cv-raman-campus--dheerpur",
+       "name": "DSEU, Sir CV Raman campus",
+       "addr": "Dheerpur campus",
+       "addrs": [
+        "Dheerpur campus"
+       ],
+       "seats": "60",
+       "note": "UG Diploma in Beauty and Wellness, 2 years, Delhi government state university. Seat count and the roughly Rs 4 lakh fee come from an aggregator, so treat them as reported, not official.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Jagatpur - Wazirabad",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=DSEU%2C%20Sir%20CV%20Raman%20campus%2C%20Dheerpur%20campus%2C%20Dheerpur%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "hastsal",
+     "name": "Hastsal",
+     "institutes": [
+      {
+       "id": "delhi-govt-iti-hastsal--hastsal",
+       "name": "Delhi Govt ITI, Hastsal",
+       "addr": "",
+       "addrs": [],
+       "seats": "48",
+       "note": "Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Uttam Nagar West",
+        "km": 1.7,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "jahangirpuri",
+     "name": "Jahangirpuri",
+     "institutes": [
+      {
+       "id": "delhi-govt-iti-jahangirpuri--jahangirpuri",
+       "name": "Delhi Govt ITI, Jahangirpuri",
+       "addr": "",
+       "addrs": [],
+       "seats": "48",
+       "note": "Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Jahangirpuri",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "janakpuri",
+     "name": "Janakpuri",
+     "institutes": [
+      {
+       "id": "mbj-makeup-studio-and-salon--janakpuri",
+       "name": "MBJ Makeup Studio and Salon",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dabri Mor - Janakpuri South",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "kingsway-camp",
+     "name": "Kingsway Camp",
+     "institutes": [
+      {
+       "id": "orane-international--kingsway-camp",
+       "name": "Orane International",
+       "addr": "Kingsway Camp, GTB Nagar",
+       "addrs": [
+        "Kingsway Camp, GTB Nagar"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "GTB Nagar",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Kingsway%20Camp%2C%20GTB%20Nagar%2C%20Kingsway%20Camp%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "laxmi-nagar",
+     "name": "Laxmi Nagar",
+     "institutes": [
+      {
+       "id": "jawed-habib-academy--laxmi-nagar",
+       "name": "Jawed Habib Academy",
+       "addr": "65-A, near Nirman Vihar metro",
+       "addrs": [
+        "65-A, near Nirman Vihar metro"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Laxmi Nagar",
+        "km": 0.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Jawed%20Habib%20Academy%2C%2065-A%2C%20near%20Nirman%20Vihar%20metro%2C%20Laxmi%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "mangolpuri",
+     "name": "Mangolpuri",
+     "institutes": [
+      {
+       "id": "delhi-govt-iti-mangolpuri--mangolpuri",
+       "name": "Delhi Govt ITI, Mangolpuri",
+       "addr": "",
+       "addrs": [],
+       "seats": "48",
+       "note": "Cosmetology trade, 1 year, NSQF Level 3.5, NCVT-affiliated, 10th pass, girls only. Published intake for 2025-26.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Peeragarhi",
+        "km": 0.4,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "mayur-vihar",
+     "name": "Mayur Vihar",
+     "institutes": [
+      {
+       "id": "delhi-govt-iti-mayur-vihar--mayur-vihar",
+       "name": "Delhi Govt ITI, Mayur Vihar",
+       "addr": "",
+       "addrs": [],
+       "seats": "48",
+       "note": "Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Mayur Vihar Phase 1",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "model-town",
+     "name": "Model Town",
+     "institutes": [
+      {
+       "id": "pachouli-school-of-aesthetics--model-town",
+       "name": "Pachouli School of Aesthetics",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Branch centre.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Azadpur",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "mori-gate",
+     "name": "Mori Gate",
+     "institutes": [
+      {
+       "id": "delhi-govt-iti-mori-gate--mori-gate",
+       "name": "Delhi Govt ITI, Mori Gate",
+       "addr": "",
+       "addrs": [],
+       "seats": "72",
+       "note": "Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Kashmere Gate",
+        "km": 0.6,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "moti-bagh",
+     "name": "Moti Bagh",
+     "institutes": [
+      {
+       "id": "parul-garg-makeup-academy--moti-bagh",
+       "name": "Parul Garg Makeup Academy",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "20-class professional makeup and hair, Rs 50,000 with kit. Listings put the Delhi studio at Moti Bagh or Anand Niketan, but the academy's own contact page gives only its Gurgaon address, so the Delhi address is unpinned.",
+       "worth": "",
+       "worthKind": "",
+       "metro": null,
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "najafgarh",
+     "name": "Najafgarh",
+     "institutes": [
+      {
+       "id": "orane-international--najafgarh",
+       "name": "Orane International",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dhansa Bus Stand",
+        "km": 0.4,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "nangloi",
+     "name": "Nangloi",
+     "institutes": [
+      {
+       "id": "ragini-makeovers-rk--nangloi",
+       "name": "Ragini Makeovers (RK)",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Makeup, hairstyling, nail art; short-term and diploma formats, bridal and editorial.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Nangloi",
+        "km": 0.5,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "new-krishna-park",
+     "name": "New Krishna Park",
+     "institutes": [
+      {
+       "id": "lakme-academy-powered-by-aptech--new-krishna-park",
+       "name": "Lakme Academy powered by Aptech",
+       "addr": "C2, New Krishna Park, next to Janakpuri West metro",
+       "addrs": [
+        "C2, New Krishna Park, next to Janakpuri West metro"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Janakpuri West",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20C2%2C%20New%20Krishna%20Park%2C%20next%20to%20Janakpuri%20West%20metro%2C%20New%20Krishna%20Park%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "pandav-nagar",
+     "name": "Pandav Nagar",
+     "institutes": [
+      {
+       "id": "international-beauty-academy--pandav-nagar",
+       "name": "International Beauty Academy",
+       "addr": "B-8, Pandav Nagar",
+       "addrs": [
+        "B-8, Pandav Nagar"
+       ],
+       "seats": "",
+       "note": "Thin web presence. Included for area coverage, not recommended.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Laxmi Nagar",
+        "km": 1.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=International%20Beauty%20Academy%2C%20B-8%2C%20Pandav%20Nagar%2C%20Pandav%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "patel-nagar",
+     "name": "Patel Nagar",
+     "institutes": [
+      {
+       "id": "orane-international--patel-nagar",
+       "name": "Orane International",
+       "addr": "West Patel Road, Patel Nagar",
+       "addrs": [
+        "West Patel Road, Patel Nagar"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Patel Nagar",
+        "km": 0.8,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20West%20Patel%20Road%2C%20Patel%20Nagar%2C%20Patel%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "prashant-vihar",
+     "name": "Prashant Vihar",
+     "institutes": [
+      {
+       "id": "jawed-habib-academy--prashant-vihar",
+       "name": "Jawed Habib Academy",
+       "addr": "Fun City Mall, Prashant Vihar / Rohini",
+       "addrs": [
+        "Fun City Mall, Prashant Vihar / Rohini"
+       ],
+       "seats": "",
+       "note": "Hair-led chain that also runs makeup, nail and beauty classes.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Uttari Pitampura-Prashant Vihar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Jawed%20Habib%20Academy%2C%20Fun%20City%20Mall%2C%20Prashant%20Vihar%20/%20Rohini%2C%20Prashant%20Vihar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "punjabi-bagh",
+     "name": "Punjabi Bagh",
+     "institutes": [
+      {
+       "id": "pachouli-school-of-aesthetics--punjabi-bagh",
+       "name": "Pachouli School of Aesthetics",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Branch centre.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Shivaji Park",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rohini-sector-10",
+     "name": "Rohini Sector 10",
+     "institutes": [
+      {
+       "id": "lakme-academy-powered-by-aptech--rohini-sector-10",
+       "name": "Lakme Academy powered by Aptech",
+       "addr": "Sector 10, Rohini",
+       "addrs": [
+        "Sector 10, Rohini"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rithala",
+        "km": 0.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20Sector%2010%2C%20Rohini%2C%20Rohini%20Sector%2010%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "saket",
+     "name": "Saket",
+     "institutes": [
+      {
+       "id": "lakme-academy-powered-by-aptech--saket",
+       "name": "Lakme Academy powered by Aptech",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Saket",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "shivalik",
+     "name": "Shivalik",
+     "institutes": [
+      {
+       "id": "pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik",
+       "name": "Pachouli School of Aesthetics, Nutrition and Wellness",
+       "addr": "A-13, Geetanjali Marg, Shivalik",
+       "addrs": [
+        "A-13, Geetanjali Marg, Shivalik"
+       ],
+       "seats": "",
+       "note": "Beauty, aesthetics, nutrition, advanced makeup artistry. Publishes syllabus, credits, class structure and fees per programme.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Malviya Nagar",
+        "km": 0.8,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%20A-13%2C%20Geetanjali%20Marg%2C%20Shivalik%2C%20Shivalik%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "siri-fort",
+     "name": "Siri Fort",
+     "institutes": [
+      {
+       "id": "delhi-govt-iti-siri-fort--siri-fort",
+       "name": "Delhi Govt ITI, Siri Fort",
+       "addr": "",
+       "addrs": [],
+       "seats": "48",
+       "note": "Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Panchsheel Park",
+        "km": 1.1,
+        "basis": "area"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "satya-niketan",
+     "name": "South Campus",
+     "institutes": [
+      {
+       "id": "lakme-academy-powered-by-aptech--satya-niketan",
+       "name": "Lakme Academy powered by Aptech",
+       "addr": "Satya Niketan, South Campus",
+       "addrs": [
+        "Satya Niketan, South Campus"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dhaula Kuan",
+        "km": 0.9,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20Satya%20Niketan%2C%20South%20Campus%2C%20South%20Campus%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "south-east-delhi",
+     "name": "South East Delhi",
+     "institutes": [
+      {
+       "id": "glam-by-jyo-beauty-academy--south-east-delhi",
+       "name": "Glam by Jyo Beauty & Academy",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Orane-linked franchise in South East Delhi, on B&WSSC's empanelled list. No street address published.",
+       "worth": "",
+       "worthKind": "",
+       "metro": null,
+       "maps": null,
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "south-extension",
+     "name": "South Extension",
+     "institutes": [
+      {
+       "id": "london-beauty-academy--south-extension",
+       "name": "London Beauty Academy",
+       "addr": "F-38, 2nd floor, South Extension Part-1",
+       "addrs": [
+        "F-38, 2nd floor, South Extension Part-1"
+       ],
+       "seats": "",
+       "note": "On B&WSSC's empanelled list for South Delhi, valid to Feb 2027. Endorsement claims from BPRO and HABIA.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "South Extension",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=London%20Beauty%20Academy%2C%20F-38%2C%202nd%20floor%2C%20South%20Extension%20Part-1%2C%20South%20Extension%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "tejab-mill",
+     "name": "Tejab Mill Chowk",
+     "institutes": [
+      {
+       "id": "m-clap-hair-beauty-makeup-academy--tejab-mill",
+       "name": "M CLAP Hair, Beauty & Makeup Academy",
+       "addr": "Tejab Mill chowk, near Shahdara metro",
+       "addrs": [
+        "Tejab Mill chowk, near Shahdara metro"
+       ],
+       "seats": "",
+       "note": "Hair, beauty, makeup.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Shahdara",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=M%20CLAP%20Hair%2C%20Beauty%20%26%20Makeup%20Academy%2C%20Tejab%20Mill%20chowk%2C%20near%20Shahdara%20metro%2C%20Tejab%20Mill%20Chowk%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "vasant-kunj",
+     "name": "Vasant Kunj",
+     "institutes": [
+      {
+       "id": "orane-international--vasant-kunj",
+       "name": "Orane International",
+       "addr": "Masoodpur, Vasant Kunj",
+       "addrs": [
+        "Masoodpur, Vasant Kunj"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Chhatarpur",
+        "km": 3.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Masoodpur%2C%20Vasant%20Kunj%2C%20Vasant%20Kunj%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "vishal-enclave",
+     "name": "Vishal Enclave",
+     "institutes": [
+      {
+       "id": "la-international-makeup-academy--vishal-enclave",
+       "name": "LA International Makeup Academy",
+       "addr": "2nd floor, A6, Vishal Enclave",
+       "addrs": [
+        "2nd floor, A6, Vishal Enclave"
+       ],
+       "seats": "",
+       "note": "Makeup, hair, nails, skincare.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajouri Garden",
+        "km": 0.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=LA%20International%20Makeup%20Academy%2C%202nd%20floor%2C%20A6%2C%20Vishal%20Enclave%2C%20Vishal%20Enclave%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "cabin-crew",
+   "name": "Flight",
+   "blurb": "Cabin crew and air hostess training, not pilot schools.",
+   "note": "Two chains run multi-centre here. There is no DGCA licence, exam or approval for cabin crew: airlines select crew themselves and train them after hiring, so an academy certificate is preparation for a selection day, not a qualification airlines require. Three on this list carry a 'DGCA recognised' badge and none of them can be. Only one publishes an intake number (Vision, 30 per track per year).",
+   "count": 36,
+   "academies": 25,
+   "institutions": 36,
+   "areas": [
+    {
+     "slug": "dwarka-sector-7",
+     "name": "Dwarka Sector 7",
+     "institutes": [
+      {
+       "id": "airborne-aviation-academy--dwarka-sector-7",
+       "name": "Airborne Aviation Academy",
+       "addr": "E-549, 2nd floor, Ramphal Chowk, Sector 7",
+       "addrs": [
+        "E-549, 2nd floor, Ramphal Chowk, Sector 7"
+       ],
+       "seats": "",
+       "note": "Cabin crew 12 weeks, Rs 54,000 published, Class 12 any stream. Its own material states there is no DGCA exam for cabin crew, which is the most honest page in this sector.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Palam",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Airborne%20Aviation%20Academy%2C%20E-549%2C%202nd%20floor%2C%20Ramphal%20Chowk%2C%20Sector%207%2C%20Dwarka%20Sector%207%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      },
+      {
+       "id": "alaska-aviation-academy--dwarka-sector-7",
+       "name": "Alaska Aviation Academy",
+       "addr": "B-173, Palam Extension, Ramphal Chowk, Sector 7",
+       "addrs": [
+        "B-173, Palam Extension, Ramphal Chowk, Sector 7"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Palam",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Alaska%20Aviation%20Academy%2C%20B-173%2C%20Palam%20Extension%2C%20Ramphal%20Chowk%2C%20Sector%207%2C%20Dwarka%20Sector%207%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      },
+      {
+       "id": "ambiance-fly-institute--dwarka-sector-7",
+       "name": "Ambiance Fly Institute",
+       "addr": "2nd floor, Plot 160, Palam Extension, Sector 7",
+       "addrs": [
+        "2nd floor, Plot 160, Palam Extension, Sector 7"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Palam",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Ambiance%20Fly%20Institute%2C%202nd%20floor%2C%20Plot%20160%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%20Sector%207%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      },
+      {
+       "id": "delhi-air-hostess-academy--dwarka-sector-7",
+       "name": "Delhi Air Hostess Academy",
+       "addr": "E-1081, Ramphal Chowk, Sector 7, Dwarka",
+       "addrs": [
+        "E-1081, Ramphal Chowk, Sector 7, Dwarka"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Palam",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Air%20Hostess%20Academy%2C%20E-1081%2C%20Ramphal%20Chowk%2C%20Sector%207%2C%20Dwarka%2C%20Dwarka%20Sector%207%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      },
+      {
+       "id": "vision-institute-of-aviation--dwarka-sector-7",
+       "name": "Vision Institute of Aviation",
+       "addr": "F-647, Palam Extension, Sector 7",
+       "addrs": [
+        "F-647, Palam Extension, Sector 7"
+       ],
+       "seats": "30 per track per year",
+       "note": "Cabin crew 1 year over 2 semesters, plus DGCA CAR-66 AME, which is genuinely regulated. The only published intake number on this list.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Palam",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Vision%20Institute%20of%20Aviation%2C%20F-647%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%20Sector%207%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 5
+    },
+    {
+     "slug": "janakpuri",
+     "name": "Janakpuri",
+     "institutes": [
+      {
+       "id": "aptech-aviation-academy--janakpuri",
+       "name": "Aptech Aviation Academy",
+       "addr": "B1/637, near Janakpuri East metro, pillar 563",
+       "addrs": [
+        "B1/637, near Janakpuri East metro, pillar 563"
+       ],
+       "seats": "",
+       "note": "Certified Professional in Cabin Crew Services, plus a separate ground staff certification.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dabri Mor - Janakpuri South",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Aptech%20Aviation%20Academy%2C%20B1/637%2C%20near%20Janakpuri%20East%20metro%2C%20pillar%20563%2C%20Janakpuri%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      },
+      {
+       "id": "frankfinn-institute-of-air-hostess-training--janakpuri",
+       "name": "Frankfinn Institute of Air Hostess Training",
+       "addr": "721, Suneja Tower-2, Janakpuri",
+       "addrs": [
+        "721, Suneja Tower-2, Janakpuri"
+       ],
+       "seats": "",
+       "note": "The fifth Delhi centre on Frankfinn's own location guide.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dabri Mor - Janakpuri South",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20721%2C%20Suneja%20Tower-2%2C%20Janakpuri%2C%20Janakpuri%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      },
+      {
+       "id": "igia-india--janakpuri",
+       "name": "IGIA India",
+       "addr": "A-1/175, Janakpuri West, Najafgarh Road, opposite metro pillar 612",
+       "addrs": [
+        "A-1/175, Janakpuri West, Najafgarh Road, opposite metro pillar 612"
+       ],
+       "seats": "",
+       "note": "Cabin crew, airport ground management, air ticketing and pilot ground classes. Publishes its next cabin crew batch start date.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dabri Mor - Janakpuri South",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IGIA%20India%2C%20A-1/175%2C%20Janakpuri%20West%2C%20Najafgarh%20Road%2C%20opposite%20metro%20pillar%20612%2C%20Janakpuri%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 3
+    },
+    {
+     "slug": "lajpat-nagar",
+     "name": "Lajpat Nagar",
+     "institutes": [
+      {
+       "id": "alroz-aviation--lajpat-nagar",
+       "name": "Alroz Aviation",
+       "addr": "B-113, Lajpat Nagar 1, 1st floor",
+       "addrs": [
+        "B-113, Lajpat Nagar 1, 1st floor"
+       ],
+       "seats": "",
+       "note": "Unusually straight on its own site: says batch dates and a placement report are not published, and that employment depends on the employer's selection.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Alroz%20Aviation%2C%20B-113%2C%20Lajpat%20Nagar%201%2C%201st%20floor%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      },
+      {
+       "id": "delhi-air-hostess-academy--lajpat-nagar",
+       "name": "Delhi Air Hostess Academy",
+       "addr": "O-13, 3rd floor, Lajpat Nagar II",
+       "addrs": [
+        "O-13, 3rd floor, Lajpat Nagar II"
+       ],
+       "seats": "",
+       "note": "Air hostess 11 months, cabin crew 18 months, ground staff 5 months.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Air%20Hostess%20Academy%2C%20O-13%2C%203rd%20floor%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      },
+      {
+       "id": "skylark-institute-of-travel--lajpat-nagar",
+       "name": "Skylark Institute of Travel",
+       "addr": "C-1/108, Lajpat Nagar 1",
+       "addrs": [
+        "C-1/108, Lajpat Nagar 1"
+       ],
+       "seats": "",
+       "note": "Air hostess and cabin crew, airfares and ticketing, travel and tourism, hospitality. 4-month aviation and tourism course, 5 days a week, 12th pass.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Skylark%20Institute%20of%20Travel%2C%20C-1/108%2C%20Lajpat%20Nagar%201%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 3
+    },
+    {
+     "slug": "south-extension",
+     "name": "South Extension",
+     "institutes": [
+      {
+       "id": "camrin-airhostess--south-extension",
+       "name": "Camrin Airhostess",
+       "addr": "G-10, South Extension Part 1",
+       "addrs": [
+        "G-10, South Extension Part 1"
+       ],
+       "seats": "",
+       "note": "Certificate 11 months, advanced certificate 6 months, ground services 6 months.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "South Extension",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Camrin%20Airhostess%2C%20G-10%2C%20South%20Extension%20Part%201%2C%20South%20Extension%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      },
+      {
+       "id": "frankfinn-institute-of-air-hostess-training--south-extension",
+       "name": "Frankfinn Institute of Air Hostess Training",
+       "addr": "M-3, 2nd floor, South Extension Part 2, above Kotak",
+       "addrs": [
+        "M-3, 2nd floor, South Extension Part 2, above Kotak"
+       ],
+       "seats": "",
+       "note": "Registered office is at Janakpuri.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "South Extension",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20M-3%2C%202nd%20floor%2C%20South%20Extension%20Part%202%2C%20above%20Kotak%2C%20South%20Extension%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      },
+      {
+       "id": "tritya-air-hostess-academy-taha--south-extension",
+       "name": "Tritya Air Hostess Academy (TAHA)",
+       "addr": "G-5, South Extension Part 1, opposite South Ex metro gate 2",
+       "addrs": [
+        "G-5, South Extension Part 1, opposite South Ex metro gate 2"
+       ],
+       "seats": "",
+       "note": "The address on the academy's own site. See the Lajpat Nagar entry: one of the two is the teaching address and the research could not settle which.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "South Extension",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Tritya%20Air%20Hostess%20Academy%20%28TAHA%29%2C%20G-5%2C%20South%20Extension%20Part%201%2C%20opposite%20South%20Ex%20metro%20gate%202%2C%20South%20Extension%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 3
+    },
+    {
+     "slug": "dwarka-sector-1",
+     "name": "Dwarka Sector 1",
+     "institutes": [
+      {
+       "id": "fly-aia--dwarka-sector-1",
+       "name": "Fly AIA",
+       "addr": "Shop 2, Sector 1, Dwarka",
+       "addrs": [
+        "Shop 2, Sector 1, Dwarka"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 11",
+        "km": 0.5,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Fly%20AIA%2C%20Shop%202%2C%20Sector%201%2C%20Dwarka%2C%20Dwarka%20Sector%201%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      },
+      {
+       "id": "ykg-aviation-academy--dwarka-sector-1",
+       "name": "YKG Aviation Academy",
+       "addr": "RZ-9, 2nd floor, Palam Vihar, Sector 6, Dwarka",
+       "addrs": [
+        "RZ-9, 2nd floor, Palam Vihar, Sector 6, Dwarka"
+       ],
+       "seats": "",
+       "note": "IATA-aligned courses; claims to be an IATA Authorised Training Centre, which is checkable on IATA's own centre list and was not checked.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 11",
+        "km": 0.5,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=YKG%20Aviation%20Academy%2C%20RZ-9%2C%202nd%20floor%2C%20Palam%20Vihar%2C%20Sector%206%2C%20Dwarka%2C%20Dwarka%20Sector%201%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "dwarka-sector-8",
+     "name": "Dwarka Sector 8",
+     "institutes": [
+      {
+       "id": "airolus-academy--dwarka-sector-8",
+       "name": "Airolus Academy",
+       "addr": "Bagdola, Sector 8, Dwarka",
+       "addrs": [
+        "Bagdola, Sector 8, Dwarka"
+       ],
+       "seats": "",
+       "note": "Has pages for Laxmi Nagar, Karol Bagh and Uttam Nagar East, but the address on every one is Dwarka. Those are search pages, not branches.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 9",
+        "km": 0.8,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Airolus%20Academy%2C%20Bagdola%2C%20Sector%208%2C%20Dwarka%2C%20Dwarka%20Sector%208%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      },
+      {
+       "id": "international-cabin-crew-academy-itnl--dwarka-sector-8",
+       "name": "International Cabin Crew Academy (ITNL)",
+       "addr": "Plot 3 and 4, Bagdola Village Extension, Sector 8",
+       "addrs": [
+        "Plot 3 and 4, Bagdola Village Extension, Sector 8"
+       ],
+       "seats": "",
+       "note": "Publishes upcoming batch start dates.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 9",
+        "km": 0.8,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=International%20Cabin%20Crew%20Academy%20%28ITNL%29%2C%20Plot%203%20and%204%2C%20Bagdola%20Village%20Extension%2C%20Sector%208%2C%20Dwarka%20Sector%208%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "aerocity",
+     "name": "Aerocity",
+     "institutes": [
+      {
+       "id": "tnc-aviation--aerocity",
+       "name": "TNC Aviation",
+       "addr": "Worldmark 1, Aerocity",
+       "addrs": [
+        "Worldmark 1, Aerocity"
+       ],
+       "seats": "",
+       "note": "Also recruits cabin crew for airlines, so it sits closer to hiring than the rest of this list. Worth calling first for that reason.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Delhi Aerocity",
+        "km": 0.1,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=TNC%20Aviation%2C%20Worldmark%201%2C%20Aerocity%2C%20Aerocity%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "barakhamba-road",
+     "name": "Barakhamba Road",
+     "institutes": [
+      {
+       "id": "air-grace-aviation-academy--barakhamba-road",
+       "name": "Air Grace Aviation Academy",
+       "addr": "514, 5th floor and 208, 2nd floor, New Delhi House, Barakhamba Road, near metro gate 6",
+       "addrs": [
+        "514, 5th floor and 208, 2nd floor, New Delhi House, Barakhamba Road, near metro gate 6"
+       ],
+       "seats": "",
+       "note": "Mostly ticketing and travel: Amadeus and Galileo, IATA fares and BSP, visa, travel and tourism, plus air hostess training.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Barakhamba Road",
+        "km": 0.1,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Air%20Grace%20Aviation%20Academy%2C%20514%2C%205th%20floor%20and%20208%2C%202nd%20floor%2C%20New%20Delhi%20House%2C%20Barakhamba%20Road%2C%20near%20metro%20gate%206%2C%20Barakhamba%20Road%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "central-delhi",
+     "name": "Central Delhi",
+     "institutes": [
+      {
+       "id": "airborne-airhostess-academy--central-delhi",
+       "name": "Airborne Airhostess Academy",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "A different brand from Airborne Aviation. No Delhi address on its site at all, only 'Delhi NCR', and its 250 figure is classroom capacity, not intake. Listed so it is not confused with the Dwarka one, not as a place to send anyone.",
+       "worth": "",
+       "worthKind": "",
+       "metro": null,
+       "maps": null,
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka",
+     "name": "Dwarka",
+     "institutes": [
+      {
+       "id": "flywings-fwstc--dwarka",
+       "name": "Flywings (fwstc)",
+       "addr": "Dwarka campus",
+       "addrs": [
+        "Dwarka campus"
+       ],
+       "seats": "",
+       "note": "Second campus in Gurgaon.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": 1.0,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Flywings%20%28fwstc%29%2C%20Dwarka%20campus%2C%20Dwarka%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka-sector-18",
+     "name": "Dwarka Sector 18",
+     "institutes": [
+      {
+       "id": "future-aviation-institute--dwarka-sector-18",
+       "name": "Future Aviation Institute",
+       "addr": "Sector 18, Dwarka",
+       "addrs": [
+        "Sector 18, Dwarka"
+       ],
+       "seats": "",
+       "note": "Carries DGCA recognised, govt approved, IATA affiliated, ISO 9001:2015 and Skill India Partner badges. None of them could be verified.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 8",
+        "km": 1.1,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Future%20Aviation%20Institute%2C%20Sector%2018%2C%20Dwarka%2C%20Dwarka%20Sector%2018%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka-sector-23",
+     "name": "Dwarka Sector 23",
+     "institutes": [
+      {
+       "id": "cita-aviation-academy--dwarka-sector-23",
+       "name": "CITA Aviation Academy",
+       "addr": "Mahadev Tower, A-1/17/1, Sector 23B, opposite Yashobhoomi",
+       "addrs": [
+        "Mahadev Tower, A-1/17/1, Sector 23B, opposite Yashobhoomi"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Yashobhoomi Dwarka Sector 25",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=CITA%20Aviation%20Academy%2C%20Mahadev%20Tower%2C%20A-1/17/1%2C%20Sector%2023B%2C%20opposite%20Yashobhoomi%2C%20Dwarka%20Sector%2023%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "kohat-enclave",
+     "name": "Kohat Enclave",
+     "institutes": [
+      {
+       "id": "flying-queen-air-hostess-academy--kohat-enclave",
+       "name": "Flying Queen Air Hostess Academy",
+       "addr": "Pitampura",
+       "addrs": [
+        "Pitampura"
+       ],
+       "seats": "",
+       "note": "Its site is keyword-stuffed with Rohini, Shalimar Bagh, Karol Bagh and Laxmi Nagar; those are search bait, not branches.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Kohat Enclave",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Flying%20Queen%20Air%20Hostess%20Academy%2C%20Pitampura%2C%20Kohat%20Enclave%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "laxmi-nagar",
+     "name": "Laxmi Nagar",
+     "institutes": [
+      {
+       "id": "cea-aviation--laxmi-nagar",
+       "name": "CEA Aviation",
+       "addr": "H-58, upper ground floor, Main Vikas Marg, near metro pillar 37",
+       "addrs": [
+        "H-58, upper ground floor, Main Vikas Marg, near metro pillar 37"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Laxmi Nagar",
+        "km": 0.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=CEA%20Aviation%2C%20H-58%2C%20upper%20ground%20floor%2C%20Main%20Vikas%20Marg%2C%20near%20metro%20pillar%2037%2C%20Laxmi%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "link-road",
+     "name": "Link Road",
+     "institutes": [
+      {
+       "id": "tritya-air-hostess-academy-taha--link-road",
+       "name": "Tritya Air Hostess Academy (TAHA)",
+       "addr": "75, Link Road, Lajpat Nagar III, 2nd and 3rd floor",
+       "addrs": [
+        "75, Link Road, Lajpat Nagar III, 2nd and 3rd floor"
+       ],
+       "seats": "",
+       "note": "Cabin crew, air hostess, ground staff, airport and aviation management, travel and tourism. Its own site also gives G-5, South Ex Part 1, opposite South Ex metro gate 2; the Lajpat Nagar address comes from directory listings, so confirm which one is teaching.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Tritya%20Air%20Hostess%20Academy%20%28TAHA%29%2C%2075%2C%20Link%20Road%2C%20Lajpat%20Nagar%20III%2C%202nd%20and%203rd%20floor%2C%20Link%20Road%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "mahavir-enclave",
+     "name": "Mahavir Enclave",
+     "institutes": [
+      {
+       "id": "skylynn-aviation--mahavir-enclave",
+       "name": "Skylynn Aviation",
+       "addr": "E-9, Mahavir Enclave Part 1",
+       "addrs": [
+        "E-9, Mahavir Enclave Part 1"
+       ],
+       "seats": "",
+       "note": "Says a 1:8 mentor ratio and limited seats per batch, but publishes no number.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dashrath Puri",
+        "km": 0.4,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Skylynn%20Aviation%2C%20E-9%2C%20Mahavir%20Enclave%20Part%201%2C%20Mahavir%20Enclave%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "nehru-place",
+     "name": "Nehru Place",
+     "institutes": [
+      {
+       "id": "tnc-aviation--nehru-place",
+       "name": "TNC Aviation",
+       "addr": "Nehru Place office",
+       "addrs": [
+        "Nehru Place office"
+       ],
+       "seats": "",
+       "note": "Second office.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Nehru Place",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=TNC%20Aviation%2C%20Nehru%20Place%20office%2C%20Nehru%20Place%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "nirman-vihar",
+     "name": "Nirman Vihar",
+     "institutes": [
+      {
+       "id": "frankfinn-institute-of-air-hostess-training--nirman-vihar",
+       "name": "Frankfinn Institute of Air Hostess Training",
+       "addr": "E-354, near Nirman Vihar metro gate 2",
+       "addrs": [
+        "E-354, near Nirman Vihar metro gate 2"
+       ],
+       "seats": "",
+       "note": "Older listings showing a Laxmi Nagar centre are stale; this is the current one.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Nirman Vihar",
+        "km": 0.0,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20E-354%2C%20near%20Nirman%20Vihar%20metro%20gate%202%2C%20Nirman%20Vihar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "palam-village",
+     "name": "Palam Village",
+     "institutes": [
+      {
+       "id": "alaska-aviation-academy--palam-village",
+       "name": "Alaska Aviation Academy",
+       "addr": "WZ-303, Palam Village",
+       "addrs": [
+        "WZ-303, Palam Village",
+        "WZ-871A, Bata Chowk, Palam Village"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Palam",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Alaska%20Aviation%20Academy%2C%20WZ-303%2C%20Palam%20Village%2C%20Palam%20Village%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "preet-vihar",
+     "name": "Preet Vihar",
+     "institutes": [
+      {
+       "id": "aptech-aviation-academy--preet-vihar",
+       "name": "Aptech Aviation Academy",
+       "addr": "81, Defence Enclave, Vikas Marg",
+       "addrs": [
+        "81, Defence Enclave, Vikas Marg"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Preet Vihar",
+        "km": 0.4,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Aptech%20Aviation%20Academy%2C%2081%2C%20Defence%20Enclave%2C%20Vikas%20Marg%2C%20Preet%20Vihar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rajouri-garden",
+     "name": "Rajouri Garden",
+     "institutes": [
+      {
+       "id": "aptech-aviation-academy--rajouri-garden",
+       "name": "Aptech Aviation Academy",
+       "addr": "A-1, Ring Road, Rajouri Garden",
+       "addrs": [
+        "A-1, Ring Road, Rajouri Garden"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajouri Garden",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Aptech%20Aviation%20Academy%2C%20A-1%2C%20Ring%20Road%2C%20Rajouri%20Garden%2C%20Rajouri%20Garden%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "sadh-nagar",
+     "name": "Sadh Nagar",
+     "institutes": [
+      {
+       "id": "fly-aia--sadh-nagar",
+       "name": "Fly AIA",
+       "addr": "WZ-194, Sadh Nagar, Palam Colony",
+       "addrs": [
+        "WZ-194, Sadh Nagar, Palam Colony"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Palam",
+        "km": 0.9,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Fly%20AIA%2C%20WZ-194%2C%20Sadh%20Nagar%2C%20Palam%20Colony%2C%20Sadh%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "shakti-nagar",
+     "name": "Shakti Nagar",
+     "institutes": [
+      {
+       "id": "frankfinn-institute-of-air-hostess-training--shakti-nagar",
+       "name": "Frankfinn Institute of Air Hostess Training",
+       "addr": "28/6, Nangia Park Chowk, Shakti Nagar",
+       "addrs": [
+        "28/6, Nangia Park Chowk, Shakti Nagar"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Pratap Nagar",
+        "km": 1.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%2028/6%2C%20Nangia%20Park%20Chowk%2C%20Shakti%20Nagar%2C%20Shakti%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "vishal-enclave",
+     "name": "Vishal Enclave",
+     "institutes": [
+      {
+       "id": "frankfinn-institute-of-air-hostess-training--vishal-enclave",
+       "name": "Frankfinn Institute of Air Hostess Training",
+       "addr": "A-16, Vishal Enclave, Rajouri Garden",
+       "addrs": [
+        "A-16, Vishal Enclave, Rajouri Garden"
+       ],
+       "seats": "",
+       "note": "Aviation and hospitality services, cabin crew, ground services. 11 months typical, 2 hours a day. Trading since 1993.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajouri Garden",
+        "km": 0.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20A-16%2C%20Vishal%20Enclave%2C%20Rajouri%20Garden%2C%20Vishal%20Enclave%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "hotel-training",
+   "name": "Hotel",
+   "blurb": "Craft and diploma training in food production, F&B service, housekeeping and front office.",
+   "note": "Two publish an intake number: IHM Pusa and DIHM&CT. NCHMCT's own affiliated lists confirm only three Delhi institutes, Pusa, DIHM&CT and IHM Ashok; everything else in the independent list issues its own certificate.",
+   "count": 25,
+   "academies": 20,
+   "institutions": 25,
+   "areas": [
+    {
+     "slug": "central-delhi",
+     "name": "Central Delhi",
+     "institutes": [
+      {
+       "id": "dhmi-run-by-dpmi-vocational-institute--central-delhi",
+       "name": "DHMI (run by DPMI Vocational Institute)",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Franchise chain with branches outside Delhi too. The Delhi branch address was not on the page the research read.",
+       "worth": "",
+       "worthKind": "",
+       "metro": null,
+       "maps": null,
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      },
+      {
+       "id": "hope-institute-of-hospitality-management--central-delhi",
+       "name": "Hope Institute of Hospitality Management",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "One-year hotel management, one-year food production, 1.5-year diploma, B.Voc. Advertises a 100% job guarantee, unverified. The Delhi address was never pinned.",
+       "worth": "",
+       "worthKind": "",
+       "metro": null,
+       "maps": null,
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      },
+      {
+       "id": "ipsm-institute-of-hotel-management--central-delhi",
+       "name": "IPSM Institute of Hotel Management",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Six-month and one-year certificates in front office, food production, bakery and cookery, F&B service and housekeeping. The Delhi address was never pinned, so no metro is given.",
+       "worth": "",
+       "worthKind": "",
+       "metro": null,
+       "maps": null,
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 3
+    },
+    {
+     "slug": "rohini",
+     "name": "Rohini",
+     "institutes": [
+      {
+       "id": "british-ihm--rohini",
+       "name": "British IHM",
+       "addr": "Rohini centre",
+       "addrs": [
+        "Rohini centre"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rohini West",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=British%20IHM%2C%20Rohini%20centre%2C%20Rohini%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      },
+      {
+       "id": "jims-jagan-institute--rohini",
+       "name": "JIMS (Jagan Institute)",
+       "addr": "Rohini",
+       "addrs": [
+        "Rohini"
+       ],
+       "seats": "",
+       "note": "A management college that also runs BHM, a one-year diploma and a six-month certificate; lists IHG Academy as its education partner.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rohini West",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=JIMS%20%28Jagan%20Institute%29%2C%20Rohini%2C%20Rohini%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      },
+      {
+       "id": "lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini",
+       "name": "LBIIHM (Lakshya Bhartee Institute of International Hotel Management)",
+       "addr": "Rohini",
+       "addrs": [
+        "Rohini"
+       ],
+       "seats": "",
+       "note": "Degree and diploma in hotel management; culinary competition results on its record.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rohini West",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=LBIIHM%20%28Lakshya%20Bhartee%20Institute%20of%20International%20Hotel%20Management%29%2C%20Rohini%2C%20Rohini%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 3
+    },
+    {
+     "slug": "chanakyapuri",
+     "name": "Chanakyapuri",
+     "institutes": [
+      {
+       "id": "cii-institute-of-hospitality--chanakyapuri",
+       "name": "CII Institute of Hospitality",
+       "addr": "Delhi delivery at ITC Maurya, Chanakyapuri",
+       "addrs": [
+        "Delhi delivery at ITC Maurya, Chanakyapuri"
+       ],
+       "seats": "",
+       "note": "CII with EHL Lausanne: 18-month Swiss VET professional diploma taught inside ITC, IHCL and Hyatt hotels. Main campus is Gurugram, so confirm the current Delhi batch before treating it as a Delhi seat.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dhaula Kuan",
+        "km": 1.8,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=CII%20Institute%20of%20Hospitality%2C%20Delhi%20delivery%20at%20ITC%20Maurya%2C%20Chanakyapuri%2C%20Chanakyapuri%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      },
+      {
+       "id": "ihm-ashok--chanakyapuri",
+       "name": "IHM Ashok",
+       "addr": "Inside Hotel Samrat, Chanakyapuri",
+       "addrs": [
+        "Inside Hotel Samrat, Chanakyapuri"
+       ],
+       "seats": "",
+       "note": "The only PSU institute, under ITDC and the Ministry of Tourism. B.Sc through NCHMCT-JEE; one-year diplomas in food production and in bakery under NIOS. Training kitchen, model restaurant and front-office lab on site, inside a working hotel.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dhaula Kuan",
+        "km": 1.8,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IHM%20Ashok%2C%20Inside%20Hotel%20Samrat%2C%20Chanakyapuri%2C%20Chanakyapuri%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "dwarka-sector-7",
+     "name": "Dwarka Sector 7",
+     "institutes": [
+      {
+       "id": "abhi-institute-of-hotel-management--dwarka-sector-7",
+       "name": "ABHI Institute of Hotel Management",
+       "addr": "E-1065, Palam Extension, Sector 7, Dwarka",
+       "addrs": [
+        "E-1065, Palam Extension, Sector 7, Dwarka"
+       ],
+       "seats": "",
+       "note": "Since 2008. Degree and diploma with international internships. Advertises 100% placement, unverified.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Palam",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=ABHI%20Institute%20of%20Hotel%20Management%2C%20E-1065%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%2C%20Dwarka%20Sector%207%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "guru-nanak-pura",
+     "name": "Guru Nanak Pura",
+     "institutes": [
+      {
+       "id": "delhi-institute-of-hotel-management-tourism-dihmt--guru-nanak-pura",
+       "name": "Delhi Institute of Hotel Management & Tourism (DIHMT)",
+       "addr": "A-1/89, Raja Tower, Guru Nanak Pura, Laxmi Nagar",
+       "addrs": [
+        "A-1/89, Raja Tower, Guru Nanak Pura, Laxmi Nagar"
+       ],
+       "seats": "",
+       "note": "Diploma in hotel management and catering technology, two-year advanced diploma after Class 10, separate diplomas in food production and F&B service.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Laxmi Nagar",
+        "km": 0.4,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Institute%20of%20Hotel%20Management%20%26%20Tourism%20%28DIHMT%29%2C%20A-1/89%2C%20Raja%20Tower%2C%20Guru%20Nanak%20Pura%2C%20Laxmi%20Nagar%2C%20Guru%20Nanak%20Pura%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "kalkaji",
+     "name": "Kalkaji",
+     "institutes": [
+      {
+       "id": "banarsidas-chandiwala-institute-of-hotel-management--kalkaji",
+       "name": "Banarsidas Chandiwala Institute of Hotel Management",
+       "addr": "Kalkaji",
+       "addrs": [
+        "Kalkaji"
+       ],
+       "seats": "",
+       "note": "A GGSIPU degree college, AICTE-approved and NAAC A+, that also runs short-term certificate courses. Included because it teaches the short courses; the degree side is a separate question.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Kalkaji Mandir",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Banarsidas%20Chandiwala%20Institute%20of%20Hotel%20Management%2C%20Kalkaji%2C%20Kalkaji%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "kapashera",
+     "name": "Kapashera",
+     "institutes": [
+      {
+       "id": "the-hotel-school-ths--kapashera",
+       "name": "The Hotel School (THS)",
+       "addr": "989, near Oberoi Farm, Kapashera",
+       "addrs": [
+        "989, near Oberoi Farm, Kapashera"
+       ],
+       "seats": "",
+       "note": "Fifteen years in, next to the Aerocity hotel cluster. Diploma, degree and certificate levels.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Moulsari Avenue",
+        "km": 3.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=The%20Hotel%20School%20%28THS%29%2C%20989%2C%20near%20Oberoi%20Farm%2C%20Kapashera%2C%20Kapashera%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "lajpat-nagar",
+     "name": "Lajpat Nagar",
+     "institutes": [
+      {
+       "id": "delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar",
+       "name": "Delhi Institute of Hotel Management & Catering Technology (DIHM&CT)",
+       "addr": "Lajpat Nagar IV, near LSR",
+       "addrs": [
+        "Lajpat Nagar IV, near LSR"
+       ],
+       "seats": "48 food production, 48 bakery, 24 front office, 24 F&B service",
+       "note": "Delhi government's own institute, the old Food Craft Institute. 18-month trade diplomas affiliated to Delhi's Board of Technical Education; one year in the institute plus six months industrial training. Also runs the JNU B.Sc from 2023-24.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Institute%20of%20Hotel%20Management%20%26%20Catering%20Technology%20%28DIHM%26CT%29%2C%20Lajpat%20Nagar%20IV%2C%20near%20LSR%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "meenakshi-garden",
+     "name": "Meenakshi Garden",
+     "institutes": [
+      {
+       "id": "indian-hotel-academy-iha--meenakshi-garden",
+       "name": "Indian Hotel Academy (IHA)",
+       "addr": "112A, Meenakshi Garden, Najafgarh Road, Subhash Nagar",
+       "addrs": [
+        "112A, Meenakshi Garden, Najafgarh Road, Subhash Nagar"
+       ],
+       "seats": "",
+       "note": "Three-year degree, one-year diploma, six-month and three-month courses. NSDC training partner and THSC-affiliated, so its certificate carries a sector skill council name.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Subhash Nagar",
+        "km": 0.1,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Indian%20Hotel%20Academy%20%28IHA%29%2C%20112A%2C%20Meenakshi%20Garden%2C%20Najafgarh%20Road%2C%20Subhash%20Nagar%2C%20Meenakshi%20Garden%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "mohan-cooperative",
+     "name": "Mohan Cooperative",
+     "institutes": [
+      {
+       "id": "iihm-delhi--mohan-cooperative",
+       "name": "IIHM Delhi",
+       "addr": "B-2/70, Mohan Cooperative Industrial Estate, Mathura Road",
+       "addrs": [
+        "B-2/70, Mohan Cooperative Industrial Estate, Mathura Road"
+       ],
+       "seats": "",
+       "note": "Private, since 1994, own entrance test (eCHAT). Degree, diploma and certificate routes from six months up.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Mohan Estate",
+        "km": 0.5,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IIHM%20Delhi%2C%20B-2/70%2C%20Mohan%20Cooperative%20Industrial%20Estate%2C%20Mathura%20Road%2C%20Mohan%20Cooperative%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "new-krishna-park",
+     "name": "New Krishna Park",
+     "institutes": [
+      {
+       "id": "institute-of-bakery-culinary-arts-ibca--new-krishna-park",
+       "name": "Institute of Bakery & Culinary Arts (IBCA)",
+       "addr": "C-6 and 7, Ground Floor, New Krishna Park, Vikaspuri, near Janakpuri West metro",
+       "addrs": [
+        "C-6 and 7, Ground Floor, New Krishna Park, Vikaspuri, near Janakpuri West metro"
+       ],
+       "seats": "",
+       "note": "The bakery specialist: 4, 9, 12 and 18-month bakery and pastry diplomas plus culinary. Approved CTH (UK) teaching centre, City & Guilds certification claimed.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Janakpuri West",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20C-6%20and%207%2C%20Ground%20Floor%2C%20New%20Krishna%20Park%2C%20Vikaspuri%2C%20near%20Janakpuri%20West%20metro%2C%20New%20Krishna%20Park%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        },
+        {
+         "slug": "bakery-and-culinary",
+         "name": "Bakery"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "nirman-vihar",
+     "name": "Nirman Vihar",
+     "institutes": [
+      {
+       "id": "british-ihm--nirman-vihar",
+       "name": "British IHM",
+       "addr": "Nirman Vihar centre",
+       "addrs": [
+        "Nirman Vihar centre"
+       ],
+       "seats": "",
+       "note": "Diploma, degree and a six-month certificate in hotel operations. Advertises a 100% placement guarantee, unverified.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Nirman Vihar",
+        "km": 0.0,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=British%20IHM%2C%20Nirman%20Vihar%20centre%2C%20Nirman%20Vihar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "okhla-phase-2",
+     "name": "Okhla Phase 2",
+     "institutes": [
+      {
+       "id": "edu-brain-academy--okhla-phase-2",
+       "name": "Edu Brain Academy",
+       "addr": "A-13, FIEE Complex, Okhla Phase 2",
+       "addrs": [
+        "A-13, FIEE Complex, Okhla Phase 2"
+       ],
+       "seats": "",
+       "note": "Mainly a design and media college that also runs a one-year diploma in bakery and patisserie and an international diploma in hospitality management.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Harkesh Nagar Okhla",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Edu%20Brain%20Academy%2C%20A-13%2C%20FIEE%20Complex%2C%20Okhla%20Phase%202%2C%20Okhla%20Phase%202%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "patel-nagar",
+     "name": "Patel Nagar",
+     "institutes": [
+      {
+       "id": "british-ihm--patel-nagar",
+       "name": "British IHM",
+       "addr": "Patel Nagar centre",
+       "addrs": [
+        "Patel Nagar centre"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Patel Nagar",
+        "km": 0.8,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=British%20IHM%2C%20Patel%20Nagar%20centre%2C%20Patel%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "pusa",
+     "name": "Pusa",
+     "institutes": [
+      {
+       "id": "ihm-pusa--pusa",
+       "name": "IHM Pusa",
+       "addr": "Library Avenue, Pusa",
+       "addrs": [
+        "Library Avenue, Pusa"
+       ],
+       "seats": "120 food production, 120 bakery, 60 F&B service",
+       "note": "Ministry of Tourism's flagship, NCHMCT-affiliated, certificate issued by NCHMCT. 18-month diplomas plus craft certificates. Its brochure is the only placement document on this whole list that can be checked: it names the hotels that took its students for industrial training, with student counts.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Patel Nagar",
+        "km": 1.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IHM%20Pusa%2C%20Library%20Avenue%2C%20Pusa%2C%20Pusa%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "ramesh-nagar",
+     "name": "Ramesh Nagar",
+     "institutes": [
+      {
+       "id": "edu-brain-academy--ramesh-nagar",
+       "name": "Edu Brain Academy",
+       "addr": "C-134, Ramesh Nagar, Rajouri Garden",
+       "addrs": [
+        "C-134, Ramesh Nagar, Rajouri Garden"
+       ],
+       "seats": "",
+       "note": "Second campus.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Ramesh Nagar",
+        "km": 0.4,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Edu%20Brain%20Academy%2C%20C-134%2C%20Ramesh%20Nagar%2C%20Rajouri%20Garden%2C%20Ramesh%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "sham-nath-marg",
+     "name": "Sham Nath Marg",
+     "institutes": [
+      {
+       "id": "the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg",
+       "name": "The Oberoi Centre of Learning and Development (OCLD)",
+       "addr": "7, Sham Nath Marg",
+       "addrs": [
+        "7, Sham Nath Marg"
+       ],
+       "seats": "",
+       "note": "The Oberoi Group's own school. Three-year STEP for Class XII passers aged 18-20, with an IGNOU Bachelor's in Tourism Studies, the group paying IGNOU fees, accommodation, meals, uniform and a monthly allowance. Selection by assessment, applications February to April.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Vidhan Sabha",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=The%20Oberoi%20Centre%20of%20Learning%20and%20Development%20%28OCLD%29%2C%207%2C%20Sham%20Nath%20Marg%2C%20Sham%20Nath%20Marg%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "vasant-kunj",
+     "name": "Vasant Kunj",
+     "institutes": [
+      {
+       "id": "indian-hotel-academy-iha--vasant-kunj",
+       "name": "Indian Hotel Academy (IHA)",
+       "addr": "Vasant Vihar campus",
+       "addrs": [
+        "Vasant Vihar campus"
+       ],
+       "seats": "",
+       "note": "Second campus.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Chhatarpur",
+        "km": 3.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Indian%20Hotel%20Academy%20%28IHA%29%2C%20Vasant%20Vihar%20campus%2C%20Vasant%20Kunj%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "vikaspuri",
+     "name": "Vikaspuri",
+     "institutes": [
+      {
+       "id": "institute-of-bakery-culinary-arts-ibca--vikaspuri",
+       "name": "Institute of Bakery & Culinary Arts (IBCA)",
+       "addr": "WZ 14A, 3rd floor, Mandap Banquet Building, DG-II Road, DDA Flats, Vikaspuri",
+       "addrs": [
+        "WZ 14A, 3rd floor, Mandap Banquet Building, DG-II Road, DDA Flats, Vikaspuri"
+       ],
+       "seats": "",
+       "note": "Second branch.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Janakpuri West",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20WZ%2014A%2C%203rd%20floor%2C%20Mandap%20Banquet%20Building%2C%20DG-II%20Road%2C%20DDA%20Flats%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        },
+        {
+         "slug": "bakery-and-culinary",
+         "name": "Bakery"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "vishnu-garden",
+     "name": "Vishnu Garden",
+     "institutes": [
+      {
+       "id": "kalakriti-academy--vishnu-garden",
+       "name": "Kalakriti Academy",
+       "addr": "M-5 and 6, Shayam Nagar, Vishnu Garden, near Subhash Nagar metro",
+       "addrs": [
+        "M-5 and 6, Shayam Nagar, Vishnu Garden, near Subhash Nagar metro"
+       ],
+       "seats": "",
+       "note": "One-year diploma covering food production, F&B service, front office and housekeeping, five months of it industrial training.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Subhash Nagar",
+        "km": 1.4,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Kalakriti%20Academy%2C%20M-5%20and%206%2C%20Shayam%20Nagar%2C%20Vishnu%20Garden%2C%20near%20Subhash%20Nagar%20metro%2C%20Vishnu%20Garden%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "nursing",
+   "name": "Nursing",
+   "blurb": "Every institution the Delhi Nursing Council recognises, with its sanctioned seats.",
+   "note": "3,456 seats a year. Seats come from the Delhi Nursing Council's recognised-institutes list dated 8 September 2026, except AIIMS, which the list omits: its 152 seats come from its 2026 prospectus and the Indian Nursing Council listing. Metro distances here are Google Maps walking routes, so they are walking km, unlike the other categories.",
+   "count": 48,
+   "academies": 48,
+   "institutions": 48,
+   "areas": [
+    {
+     "slug": "narela",
+     "name": "Narela",
+     "institutes": [
+      {
+       "id": "maharaja-agarsain-college-of-nursing--narela",
+       "name": "Maharaja Agarsain College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "100",
+       "note": "Bawana Road, Narela. No operating station in Bawana or Narela; Samaypur Badli is the nearest running station, 13.4 km away.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Samaypur Badli",
+        "km": 13.4,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      },
+      {
+       "id": "mata-risalo-devi-college-of-nursing--narela",
+       "name": "Mata Risalo Devi College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "90",
+       "note": "No operating station in Narela. Samaypur Badli is the nearest running station, 17.1 km away.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Samaypur Badli",
+        "km": 17.1,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      },
+      {
+       "id": "sushila-college-of-nursing--narela",
+       "name": "Sushila College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "170",
+       "note": "No operating station in Narela. The nearest running station is Samaypur Badli, 15.7 km away; Narela is a DMRC Phase IV project, not an open station.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Samaypur Badli",
+        "km": 15.7,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 3
+    },
+    {
+     "slug": "ansari-nagar",
+     "name": "Ansari Nagar",
+     "institutes": [
+      {
+       "id": "aiims-college-of-nursing--ansari-nagar",
+       "name": "AIIMS College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "152",
+       "note": "101 B.Sc plus 51 Post Basic seats, from its 2026 prospectus. The Delhi Nursing Council list has no AIIMS row, so this figure comes from the prospectus and the Indian Nursing Council listing. Walking route not pinned: Maps resolved the origin to the adjacent VMMC/Safdarjung pin.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "AIIMS",
+        "km": null,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      },
+      {
+       "id": "vmmc-and-safdarjung-hospital--ansari-nagar",
+       "name": "VMMC and Safdarjung Hospital",
+       "addr": "",
+       "addrs": [],
+       "seats": "50",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "AIIMS",
+        "km": 0.7,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "dilshad-garden",
+     "name": "Dilshad Garden",
+     "institutes": [
+      {
+       "id": "florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden",
+       "name": "Florence Nightingale College of Nursing, GTB Hospital",
+       "addr": "",
+       "addrs": [],
+       "seats": "77",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Jhilmil",
+        "km": 1.5,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      },
+      {
+       "id": "ihbas-college-of-nursing--dilshad-garden",
+       "name": "IHBAS College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "28",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Mansarovar Park",
+        "km": 1.0,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "lajpat-nagar",
+     "name": "Lajpat Nagar",
+     "institutes": [
+      {
+       "id": "rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar",
+       "name": "Rajkumari Amrit Kaur College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "104",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Moolchand",
+        "km": 0.1,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      },
+      {
+       "id": "smt-j-r-t-moolchand-college-of-nursing--lajpat-nagar",
+       "name": "Smt J R T Moolchand College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "30",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.5,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "asola",
+     "name": "Asola",
+     "institutes": [
+      {
+       "id": "institute-of-paramedical-sciences-and-research--asola",
+       "name": "Institute of Paramedical Sciences and Research",
+       "addr": "",
+       "addrs": [],
+       "seats": "80",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Chhatarpur",
+        "km": 6.5,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "baba-kharak-singh-marg",
+     "name": "Baba Kharak Singh Marg",
+     "institutes": [
+      {
+       "id": "dr-rml-hospital--baba-kharak-singh-marg",
+       "name": "Dr RML Hospital",
+       "addr": "",
+       "addrs": [],
+       "seats": "50",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Shivaji Stadium",
+        "km": 1.0,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "bara-hindu-rao",
+     "name": "Bara Hindu Rao",
+     "institutes": [
+      {
+       "id": "lady-reading-health-school--bara-hindu-rao",
+       "name": "Lady Reading Health School",
+       "addr": "",
+       "addrs": [],
+       "seats": "40",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Tis Hazari",
+        "km": 2.3,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "budhpur",
+     "name": "Budhpur",
+     "institutes": [
+      {
+       "id": "sarah-college-of-nursing--budhpur",
+       "name": "Sarah College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "90",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Haiderpur Badli Mor",
+        "km": 7.5,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "burari",
+     "name": "Burari",
+     "institutes": [
+      {
+       "id": "sant-parmanand-college-of-nursing--burari",
+       "name": "Sant Parmanand College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "50",
+       "note": "DMRC lists both Burari and Jharoda Majra as Station Closed, updated 9 Dec 2026, so the nearest running station is Majlis Park.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Majlis Park",
+        "km": 6.8,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "chhatarpur",
+     "name": "Chhatarpur",
+     "institutes": [
+      {
+       "id": "institute-of-para-medical-technology--chhatarpur",
+       "name": "Institute of Para Medical Technology",
+       "addr": "",
+       "addrs": [],
+       "seats": "75",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Chhatarpur",
+        "km": 1.2,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "connaught-place",
+     "name": "Connaught Place",
+     "institutes": [
+      {
+       "id": "lady-hardinge-medical-college--connaught-place",
+       "name": "Lady Hardinge Medical College",
+       "addr": "",
+       "addrs": [],
+       "seats": "50",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajiv Chowk",
+        "km": 0.9,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "darya-ganj",
+     "name": "Darya Ganj",
+     "institutes": [
+      {
+       "id": "kasturba-college-of-nursing--darya-ganj",
+       "name": "Kasturba College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "20",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Jama Masjid",
+        "km": 0.5,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "delhi-cantt",
+     "name": "Delhi Cantt",
+     "institutes": [
+      {
+       "id": "army-hospital-research-and-referral--delhi-cantt",
+       "name": "Army Hospital Research and Referral",
+       "addr": "",
+       "addrs": [],
+       "seats": "40",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dhaula Kuan",
+        "km": 1.3,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "gopal-nagar",
+     "name": "Gopal Nagar",
+     "institutes": [
+      {
+       "id": "akanksha-college-of-nursing--gopal-nagar",
+       "name": "Akanksha College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "55",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dhansa Bus Stand",
+        "km": 0.8,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "hari-nagar",
+     "name": "Hari Nagar",
+     "institutes": [
+      {
+       "id": "panna-dai-college-of-nursing-ddu-hospital--hari-nagar",
+       "name": "Panna Dai College of Nursing, DDU Hospital",
+       "addr": "",
+       "addrs": [],
+       "seats": "40",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Subhash Nagar",
+        "km": 1.9,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "jamia-hamdard",
+     "name": "Jamia Hamdard",
+     "institutes": [
+      {
+       "id": "rufaida-college-of-nursing--jamia-hamdard",
+       "name": "Rufaida College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "185",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Greater Kailash",
+        "km": 4.5,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "jaunti",
+     "name": "Jaunti",
+     "institutes": [
+      {
+       "id": "shakuntla-college-of-nursing--jaunti",
+       "name": "Shakuntla College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "150",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Tikri Kalan",
+        "km": 7.4,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "jharoda-kalan",
+     "name": "Jharoda Kalan",
+     "institutes": [
+      {
+       "id": "baba-haridass-college-of-nursing--jharoda-kalan",
+       "name": "Baba Haridass College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "80",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dhansa Bus Stand",
+        "km": 5.0,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "jwalapuri",
+     "name": "Jwalapuri",
+     "institutes": [
+      {
+       "id": "aim-s-college-of-nursing--jwalapuri",
+       "name": "AIM's College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "100",
+       "note": "Uncertain: the Delhi Nursing Council gives A-589-90 Jwalapuri, while the Maps listing for the college is in Nilothi Village, so both the location and the walk may differ.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Nangloi",
+        "km": 1.6,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "kanjhawala",
+     "name": "Kanjhawala",
+     "institutes": [
+      {
+       "id": "brahm-shakti-college-of-nursing--kanjhawala",
+       "name": "Brahm Shakti College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "50",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rithala",
+        "km": 3.5,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "lok-nayak",
+     "name": "Lok Nayak",
+     "institutes": [
+      {
+       "id": "ahilya-bai-college-of-nursing--lok-nayak",
+       "name": "Ahilya Bai College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "40",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Delhi Gate",
+        "km": 1.3,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "mahipalpur",
+     "name": "Mahipalpur",
+     "institutes": [
+      {
+       "id": "institute-of-public-health-and-hygiene--mahipalpur",
+       "name": "Institute of Public Health and Hygiene",
+       "addr": "",
+       "addrs": [],
+       "seats": "100",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Delhi Aerocity",
+        "km": 1.1,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "malka-ganj",
+     "name": "Malka Ganj",
+     "institutes": [
+      {
+       "id": "hindu-rao-college-of-nursing--malka-ganj",
+       "name": "Hindu Rao College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "20",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Tis Hazari",
+        "km": 1.5,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "mundka",
+     "name": "Mundka",
+     "institutes": [
+      {
+       "id": "m-r-bharti-college-of-nursing--mundka",
+       "name": "M R Bharti College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "80",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Mundka",
+        "km": 0.5,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "najafgarh",
+     "name": "Najafgarh",
+     "institutes": [
+      {
+       "id": "rural-health-training-centre-najafgarh--najafgarh",
+       "name": "Rural Health Training Centre, Najafgarh",
+       "addr": "",
+       "addrs": [],
+       "seats": "40",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Najafgarh",
+        "km": 0.3,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "nangloi",
+     "name": "Nangloi",
+     "institutes": [
+      {
+       "id": "impact-paramedical-and-health-institute--nangloi",
+       "name": "Impact Paramedical and Health Institute",
+       "addr": "",
+       "addrs": [],
+       "seats": "140",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Nangloi",
+        "km": 2.4,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "new-ashok-nagar",
+     "name": "New Ashok Nagar",
+     "institutes": [
+      {
+       "id": "dpmi-vocational-institute--new-ashok-nagar",
+       "name": "DPMI Vocational Institute",
+       "addr": "",
+       "addrs": [],
+       "seats": "80",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "New Ashok Nagar",
+        "km": 0.4,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "okhla",
+     "name": "Okhla",
+     "institutes": [
+      {
+       "id": "holy-family-college-of-nursing--okhla",
+       "name": "Holy Family College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "165",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Sukhdev Vihar",
+        "km": 0.7,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "paschim-vihar",
+     "name": "Paschim Vihar",
+     "institutes": [
+      {
+       "id": "ginni-devi-action-college-of-nursing--paschim-vihar",
+       "name": "Ginni Devi Action College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "30",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Paschim Vihar East",
+        "km": 0.7,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rajinder-nagar",
+     "name": "Rajinder Nagar",
+     "institutes": [
+      {
+       "id": "sir-ganga-ram-college-of-nursing--rajinder-nagar",
+       "name": "Sir Ganga Ram College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "40",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Karol Bagh",
+        "km": 0.8,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rajpur-road",
+     "name": "Rajpur Road",
+     "institutes": [
+      {
+       "id": "tirath-ram-shah-college-of-nursing--rajpur-road",
+       "name": "Tirath Ram Shah College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "30",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Tis Hazari",
+        "km": 0.7,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "ranhola",
+     "name": "Ranhola",
+     "institutes": [
+      {
+       "id": "saviour-college-of-nursing--ranhola",
+       "name": "Saviour College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "150",
+       "note": "Pending cross-check against Dwarka Mor before this is called definitively nearest.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajdhani Park",
+        "km": 4.3,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rithala",
+     "name": "Rithala",
+     "institutes": [
+      {
+       "id": "salokaya-college-of-nursing--rithala",
+       "name": "Salokaya College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "100",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rithala",
+        "km": 0.4,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rohini-sector-5",
+     "name": "Rohini Sector 5",
+     "institutes": [
+      {
+       "id": "rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5",
+       "name": "Rajiv Gandhi Cancer Institute College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "20",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dr Baba Saheb Ambedkar Hospital",
+        "km": 0.5,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "roshanpura",
+     "name": "Roshanpura",
+     "institutes": [
+      {
+       "id": "shreem-college-of-nursing--roshanpura",
+       "name": "Shreem College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "60",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dhansa Bus Stand",
+        "km": 1.8,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "saket",
+     "name": "Saket",
+     "institutes": [
+      {
+       "id": "max-college-of-nursing--saket",
+       "name": "Max College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "10",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Malviya Nagar",
+        "km": 0.5,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "sarita-vihar",
+     "name": "Sarita Vihar",
+     "institutes": [
+      {
+       "id": "indraprastha-apollo-college-of-nursing--sarita-vihar",
+       "name": "Indraprastha Apollo College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "50",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Jasola-Apollo",
+        "km": 0.2,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "shyam-vihar",
+     "name": "Shyam Vihar",
+     "institutes": [
+      {
+       "id": "delhi-college-of-nursing--shyam-vihar",
+       "name": "Delhi College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "90",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Najafgarh",
+        "km": 2.7,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "swami-dayanand",
+     "name": "Swami Dayanand Hospital",
+     "institutes": [
+      {
+       "id": "rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand",
+       "name": "Rajmata Vijayaraje Scindia College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "20",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Mansarovar Park",
+        "km": 1.0,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "tis-hazari",
+     "name": "Tis Hazari",
+     "institutes": [
+      {
+       "id": "st-stephen-s-college-of-nursing--tis-hazari",
+       "name": "St Stephen's College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "135",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Tis Hazari",
+        "km": 0.5,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "tughlakabad",
+     "name": "Tughlakabad",
+     "institutes": [
+      {
+       "id": "lakshmi-bai-batra-college-of-nursing--tughlakabad",
+       "name": "Lakshmi Bai Batra College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "60",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Greater Kailash",
+        "km": 5.2,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "vasant-kunj",
+     "name": "Vasant Kunj",
+     "institutes": [
+      {
+       "id": "institute-of-liver-and-biliary-sciences--vasant-kunj",
+       "name": "Institute of Liver and Biliary Sciences",
+       "addr": "",
+       "addrs": [],
+       "seats": "30",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Chhatarpur",
+        "km": 1.4,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "vasundhara-enclave",
+     "name": "Vasundhara Enclave",
+     "institutes": [
+      {
+       "id": "dharamshila-narayana-college-of-nursing--vasundhara-enclave",
+       "name": "Dharamshila Narayana College of Nursing",
+       "addr": "",
+       "addrs": [],
+       "seats": "10",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Trilokpuri Sanjay Lake",
+        "km": 1.7,
+        "basis": "walk"
+       },
+       "maps": null,
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "travel-and-tourism",
+   "name": "Travel",
+   "blurb": "IATA ticketing, GDS, airport handling and travel management.",
+   "note": "Two are on IATA's own authorised training centre register, TMI with code TMI and Bird Education Society with code QEV; the rest issue their own certificates. Only The Tourism School prints its fees. Delhi has no public-sector travel institute: IITTM at Noida is the region's government option and it is degree level, so it is not listed here.",
+   "count": 10,
+   "academies": 6,
+   "institutions": 10,
+   "areas": [
+    {
+     "slug": "connaught-place",
+     "name": "Connaught Place",
+     "institutes": [
+      {
+       "id": "bird-education-society-for-travel-tourism--connaught-place",
+       "name": "Bird Education Society for Travel & Tourism",
+       "addr": "L-40, Connaught Circus, Connaught Place",
+       "addrs": [
+        "L-40, Connaught Circus, Connaught Place"
+       ],
+       "seats": "",
+       "note": "IATA courses on IATA's register, centre code QEV: Foundation in Travel & Tourism with Amadeus, GDS Fares and Ticketing, Cargo Introductory Diploma, Passenger Ground Services. Its own portfolio covers aviation, travel, tourism and hospitality diplomas. It also calls itself India's first and only IATA Regional Training Partner, which is the institute's claim and not something IATA's training-centre page states.",
+       "worth": "IATA Authorised Training Centre, code QEV, on IATA's register",
+       "worthKind": "checkable",
+       "metro": {
+        "station": "Rajiv Chowk",
+        "km": 0.1,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Bird%20Education%20Society%20for%20Travel%20%26%20Tourism%2C%20L-40%2C%20Connaught%20Circus%2C%20Connaught%20Place%2C%20Connaught%20Place%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      },
+      {
+       "id": "the-tourism-school--connaught-place",
+       "name": "The Tourism School",
+       "addr": "801, Rohit House, 3 Tolstoy Marg, near Barakhamba Road metro gate 4",
+       "addrs": [
+        "801, Rohit House, 3 Tolstoy Marg, near Barakhamba Road metro gate 4"
+       ],
+       "seats": "",
+       "note": "Prints its 2026 fees: GDS Practical Amadeus for IATA air ticketing, 1 month, Rs 16,000 plus 18% GST (Rs 18,880); Tourism, Air Ticketing and Air Hostess Foundational Diploma, 6 months, Rs 30,000; GDS practical Amadeus, 2 months, Rs 60,000; GDS, 4 months, Rs 1,60,000.",
+       "worth": "Not on IATA's authorised training centre register. Its 'IATA recognition' wording is the school's own and could not be verified.",
+       "worthKind": "own",
+       "metro": {
+        "station": "Rajiv Chowk",
+        "km": 0.1,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=The%20Tourism%20School%2C%20801%2C%20Rohit%20House%2C%203%20Tolstoy%20Marg%2C%20near%20Barakhamba%20Road%20metro%20gate%204%2C%20Connaught%20Place%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "barakhamba-road",
+     "name": "Barakhamba Road",
+     "institutes": [
+      {
+       "id": "air-grace-aviation-academy--barakhamba-road",
+       "name": "Air Grace Aviation Academy",
+       "addr": "514, 5th floor and 208, 2nd floor, New Delhi House, Barakhamba Road, near metro gate 6",
+       "addrs": [
+        "514, 5th floor and 208, 2nd floor, New Delhi House, Barakhamba Road, near metro gate 6"
+       ],
+       "seats": "",
+       "note": "Diploma and advanced diploma in Air Ticketing, Travel and Tourism Management: airport handling, IATA world geography, BSP remittance, visa filing, MICE management, tour guide management, plus Amadeus, Galileo and Sabre GDS modules. It also guides toward IATA agency accreditation, which is travel-agency accreditation and not a training qualification.",
+       "worth": "Nothing beyond its own certificate.",
+       "worthKind": "own",
+       "metro": {
+        "station": "Barakhamba Road",
+        "km": 0.1,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Air%20Grace%20Aviation%20Academy%2C%20514%2C%205th%20floor%20and%20208%2C%202nd%20floor%2C%20New%20Delhi%20House%2C%20Barakhamba%20Road%2C%20near%20metro%20gate%206%2C%20Barakhamba%20Road%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "defence-colony",
+     "name": "Defence Colony",
+     "institutes": [
+      {
+       "id": "tmi-academy--defence-colony",
+       "name": "TMI Academy",
+       "addr": "E-4, Defence Colony, Ring Road",
+       "addrs": [
+        "E-4, Defence Colony, Ring Road"
+       ],
+       "seats": "",
+       "note": "IATA programmes on IATA's own register, centre code TMI: Foundation in Travel & Tourism with Amadeus, the same with Travelport+, Cargo Introductory Diploma, Ground Operations Management with AHM, Passenger Ground Services, Airline Cabin Crew Training. Own programmes include a 1-year Professional Diploma in Aviation, Travel and Hospitality Management, a 4-month Diploma in Travel and Tourism Management covering MICE with Galileo and Amadeus, a 6-month Diploma in Travel Management and Airport Handling, and a 3-month Weddings, Event and MICE Management course.",
+       "worth": "IATA Authorised Training Centre, code TMI, on IATA's register",
+       "worthKind": "checkable",
+       "metro": {
+        "station": "South Extension",
+        "km": 0.8,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=TMI%20Academy%2C%20E-4%2C%20Defence%20Colony%2C%20Ring%20Road%2C%20Defence%20Colony%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "janakpuri",
+     "name": "Janakpuri",
+     "institutes": [
+      {
+       "id": "frankfinn-institute-of-air-hostess-training--janakpuri",
+       "name": "Frankfinn Institute of Air Hostess Training",
+       "addr": "721, Suneja Tower-2, Janakpuri",
+       "addrs": [
+        "721, Suneja Tower-2, Janakpuri"
+       ],
+       "seats": "",
+       "note": "Travel and tourism is one strand of the 11-month Hospitality, Travel and Customer Service programme.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dabri Mor - Janakpuri South",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20721%2C%20Suneja%20Tower-2%2C%20Janakpuri%2C%20Janakpuri%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "lajpat-nagar",
+     "name": "Lajpat Nagar",
+     "institutes": [
+      {
+       "id": "skylark-institute-of-travel--lajpat-nagar",
+       "name": "Skylark Institute of Travel",
+       "addr": "C-1/108, Lajpat Nagar 1",
+       "addrs": [
+        "C-1/108, Lajpat Nagar 1"
+       ],
+       "seats": "",
+       "note": "Air Ticketing and Tourism Management, 4 months, five days a week, 12th pass minimum, plus air hostess and cabin crew and corporate training. Claims 95% placement, which is marketing.",
+       "worth": "No awarding-body registration found; certificates are the institute's own.",
+       "worthKind": "own",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Skylark%20Institute%20of%20Travel%2C%20C-1/108%2C%20Lajpat%20Nagar%201%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "nirman-vihar",
+     "name": "Nirman Vihar",
+     "institutes": [
+      {
+       "id": "frankfinn-institute-of-air-hostess-training--nirman-vihar",
+       "name": "Frankfinn Institute of Air Hostess Training",
+       "addr": "E-354, near Nirman Vihar metro gate 2",
+       "addrs": [
+        "E-354, near Nirman Vihar metro gate 2"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Nirman Vihar",
+        "km": 0.0,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20E-354%2C%20near%20Nirman%20Vihar%20metro%20gate%202%2C%20Nirman%20Vihar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rajouri-garden",
+     "name": "Rajouri Garden",
+     "institutes": [
+      {
+       "id": "frankfinn-institute-of-air-hostess-training--rajouri-garden",
+       "name": "Frankfinn Institute of Air Hostess Training",
+       "addr": "A-16, 2nd floor, Vishal Enclave",
+       "addrs": [
+        "A-16, 2nd floor, Vishal Enclave"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajouri Garden",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20A-16%2C%202nd%20floor%2C%20Vishal%20Enclave%2C%20Rajouri%20Garden%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "shakti-nagar",
+     "name": "Shakti Nagar",
+     "institutes": [
+      {
+       "id": "frankfinn-institute-of-air-hostess-training--shakti-nagar",
+       "name": "Frankfinn Institute of Air Hostess Training",
+       "addr": "28/6, Nangia Park Chowk, Shakti Nagar",
+       "addrs": [
+        "28/6, Nangia Park Chowk, Shakti Nagar"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Pratap Nagar",
+        "km": 1.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%2028/6%2C%20Nangia%20Park%20Chowk%2C%20Shakti%20Nagar%2C%20Shakti%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "south-extension",
+     "name": "South Extension",
+     "institutes": [
+      {
+       "id": "frankfinn-institute-of-air-hostess-training--south-extension",
+       "name": "Frankfinn Institute of Air Hostess Training",
+       "addr": "M-3, 2nd floor, South Extension Part 2, above Kotak",
+       "addrs": [
+        "M-3, 2nd floor, South Extension Part 2, above Kotak"
+       ],
+       "seats": "",
+       "note": "Hospitality, Travel and Customer Service, 11 months, 3 to 5 days a week, 2 hours a day, plus air hostess and ground staff programmes. Mostly a cabin crew institute with travel as one strand, so it is listed once and cross-linked.",
+       "worth": "Own certificate.",
+       "worthKind": "own",
+       "metro": {
+        "station": "South Extension",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20M-3%2C%202nd%20floor%2C%20South%20Extension%20Part%202%2C%20above%20Kotak%2C%20South%20Extension%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "travel-and-tourism",
+         "name": "Travel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "bakery-and-culinary",
+   "name": "Bakery",
+   "blurb": "Bakery, pastry and culinary arts, from hobby courses to Level 3 diplomas.",
+   "note": "All private, all in the west, south or centre. There is no government bakery diploma in Delhi: DSEU's diplomas are engineering-only and the ITI system runs no bakery trade. Seats are not published anywhere; what is printed instead is named in the entry, such as Delhi Bakery School's dated batch windows and Cook & Bake's 1:10 chef-to-student ratio.",
+   "count": 6,
+   "academies": 5,
+   "institutions": 6,
+   "areas": [
+    {
+     "slug": "connaught-place",
+     "name": "Connaught Place",
+     "institutes": [
+      {
+       "id": "tgca-tedco-global-chefs-academy--connaught-place",
+       "name": "TGCA - Tedco Global Chefs Academy",
+       "addr": "M-72, Connaught Circus, Block M, Connaught Place",
+       "addrs": [
+        "M-72, Connaught Circus, Block M, Connaught Place"
+       ],
+       "seats": "",
+       "note": "Diploma in Culinary Arts; Diploma in Bakery and Pastry Arts; Certificate in Bakery and Pastry Arts; Certificate in Culinary Arts; 8-weekend bakery and pastry programme; hobby chef programmes. Diplomas run 6 months to a year.",
+       "worth": "States City and Guilds IVQ, delivered in India with Manipal Global Education.",
+       "worthKind": "claim",
+       "metro": {
+        "station": "Rajiv Chowk",
+        "km": 0.1,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=TGCA%20-%20Tedco%20Global%20Chefs%20Academy%2C%20M-72%2C%20Connaught%20Circus%2C%20Block%20M%2C%20Connaught%20Place%2C%20Connaught%20Place%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "bakery-and-culinary",
+         "name": "Bakery"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "hauz-khas",
+     "name": "Hauz Khas",
+     "institutes": [
+      {
+       "id": "iica-international-institute-of-culinary-arts--hauz-khas",
+       "name": "IICA - International Institute of Culinary Arts",
+       "addr": "Daryacha, 39 Hauz Khas Village Road, Hauz Khas Village",
+       "addrs": [
+        "Daryacha, 39 Hauz Khas Village Road, Hauz Khas Village"
+       ],
+       "seats": "",
+       "note": "Founded 2005. Diploma in Culinary Arts Level 2, 1 year; Diploma in Bakery and Patisserie Level 2, 6 months; Pastry and Hospitality Management Programme Level 3/5, 12 months; Culinary and Hospitality Management Programme Level 3/5, 2 years; Dual Diploma in Culinary Arts and Hotel Management; Advanced Diploma in Culinary Arts; Diploma in Bakery (Eggless); hobby chef programmes.",
+       "worth": "States accreditation by City and Guilds, plus ProChef certification from the Culinary Institute of America.",
+       "worthKind": "claim",
+       "metro": {
+        "station": "IIT Delhi",
+        "km": 0.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IICA%20-%20International%20Institute%20of%20Culinary%20Arts%2C%20Daryacha%2C%2039%20Hauz%20Khas%20Village%20Road%2C%20Hauz%20Khas%20Village%2C%20Hauz%20Khas%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "bakery-and-culinary",
+         "name": "Bakery"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "kohat-enclave",
+     "name": "Kohat Enclave",
+     "institutes": [
+      {
+       "id": "delhi-bakery-school--kohat-enclave",
+       "name": "Delhi Bakery School",
+       "addr": "370, Kohat Enclave, Pitampura, opposite metro pillar 342",
+       "addrs": [
+        "370, Kohat Enclave, Pitampura, opposite metro pillar 342"
+       ],
+       "seats": "",
+       "note": "Prints its dates: Professional Advanced Diploma, 5 months, 3 Dec 2026 to 30 Apr 2027; Professional Diploma, 4 months, 3 Dec 2026 to 31 Mar 2027; one-month course, 2 to 31 Dec 2026; six-week programme, 3 Dec 2026 to 15 Jan 2027; Fondant Master, 8 to 18 Dec 2026. Eggless baking is the house specialism.",
+       "worth": "States a FICSI training partnership, which is checkable; its 'internationally accredited' line names no body.",
+       "worthKind": "claim",
+       "metro": {
+        "station": "Kohat Enclave",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Bakery%20School%2C%20370%2C%20Kohat%20Enclave%2C%20Pitampura%2C%20opposite%20metro%20pillar%20342%2C%20Kohat%20Enclave%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "bakery-and-culinary",
+         "name": "Bakery"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "new-krishna-park",
+     "name": "New Krishna Park",
+     "institutes": [
+      {
+       "id": "institute-of-bakery-culinary-arts-ibca--new-krishna-park",
+       "name": "Institute of Bakery & Culinary Arts (IBCA)",
+       "addr": "C-6 and 7, Ground Floor, New Krishna Park, Vikaspuri, near Janakpuri West metro",
+       "addrs": [
+        "C-6 and 7, Ground Floor, New Krishna Park, Vikaspuri, near Janakpuri West metro"
+       ],
+       "seats": "",
+       "note": "Bakery and pastry campus. Advanced Diploma in Bakery and Pastry Arts Level 3, 9 months; Diploma Level 2, 6 months (City and Guilds 8064-02); Bakery and Pastry Arts, 4 months (THSC Commis Chef Level 1); Advanced Diploma in Culinary Arts Level 3, 9 months; Diploma in Culinary Arts Level 2, 6 months (City and Guilds 8064-01); Veg Culinary Certificate, 4 months; baking hobby course, 10 sessions. January 2027 batch open.",
+       "worth": "States accreditation by City and Guilds London, CTH and THSC.",
+       "worthKind": "claim",
+       "metro": {
+        "station": "Janakpuri West",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20C-6%20and%207%2C%20Ground%20Floor%2C%20New%20Krishna%20Park%2C%20Vikaspuri%2C%20near%20Janakpuri%20West%20metro%2C%20New%20Krishna%20Park%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        },
+        {
+         "slug": "bakery-and-culinary",
+         "name": "Bakery"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "paschim-vihar",
+     "name": "Paschim Vihar",
+     "institutes": [
+      {
+       "id": "cook-bake-academy--paschim-vihar",
+       "name": "Cook & Bake Academy",
+       "addr": "27, Shiv Market, A-4 Block, Paschim Vihar, near Paschim Vihar West metro",
+       "addrs": [
+        "27, Shiv Market, A-4 Block, Paschim Vihar, near Paschim Vihar West metro"
+       ],
+       "seats": "",
+       "note": "Diploma in Bakery and Patisserie against City and Guilds Level 2, qualification 8064-02: 6 months intensive practicals, 4 months of five-star hotel industrial training, 2 months assessment and placement support. Culinary diplomas on the same pattern.",
+       "worth": "States City and Guilds Level 2 (8064-02) and Worldchefs-aligned certification.",
+       "worthKind": "claim",
+       "metro": {
+        "station": "Paschim Vihar West",
+        "km": 1.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Cook%20%26%20Bake%20Academy%2C%2027%2C%20Shiv%20Market%2C%20A-4%20Block%2C%20Paschim%20Vihar%2C%20near%20Paschim%20Vihar%20West%20metro%2C%20Paschim%20Vihar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "bakery-and-culinary",
+         "name": "Bakery"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "vikaspuri",
+     "name": "Vikaspuri",
+     "institutes": [
+      {
+       "id": "institute-of-bakery-culinary-arts-ibca--vikaspuri",
+       "name": "Institute of Bakery & Culinary Arts (IBCA)",
+       "addr": "WZ 14A, 3rd floor, Mandap Banquet Building, DG-II Road, DDA Flats, Vikaspuri",
+       "addrs": [
+        "WZ 14A, 3rd floor, Mandap Banquet Building, DG-II Road, DDA Flats, Vikaspuri"
+       ],
+       "seats": "",
+       "note": "Culinary campus, the second of its two.",
+       "worth": "As above.",
+       "worthKind": "claim",
+       "metro": {
+        "station": "Janakpuri West",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20WZ%2014A%2C%203rd%20floor%2C%20Mandap%20Banquet%20Building%2C%20DG-II%20Road%2C%20DDA%20Flats%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        },
+        {
+         "slug": "bakery-and-culinary",
+         "name": "Bakery"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "events-and-mice",
+   "name": "Events",
+   "blurb": "Event management, wedding planning, and trade fair and convention management.",
+   "note": "Clustered in South Extension, Greater Kailash II and Patel Nagar. Delhi itself has no MICE school: both trade-fair programmes are in Noida and Greater Noida. Wedding planning is a certificate inside these institutes rather than a school of its own. Seats are not published anywhere.",
+   "count": 4,
+   "academies": 4,
+   "institutions": 4,
+   "areas": [
+    {
+     "slug": "south-extension",
+     "name": "South Extension",
+     "institutes": [
+      {
+       "id": "niem-the-institute-of-event-management--south-extension",
+       "name": "NIEM - The Institute of Event Management",
+       "addr": "H-68, 3rd floor, near Bengali Sweets, South Extension Part 1",
+       "addrs": [
+        "H-68, 3rd floor, near Bengali Sweets, South Extension Part 1"
+       ],
+       "seats": "",
+       "note": "Diploma in Events, 11 months, Rs 1,15,050 including GST; PG Diploma in Events, 11 months, Rs 1,30,390; Associate Diploma. Classes on alternate days, practicals three times a week, workshops in flower, light and sound, balloon decor, SFX, wedding planning and vendor management. Running since 2000 from Pune and Mumbai; the Delhi centre opened in 2016.",
+       "worth": "States NSDC approval and partnerships with IFEA, FICCI, CII and EEMA. No awarding-body register checked.",
+       "worthKind": "claim",
+       "metro": {
+        "station": "South Extension",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=NIEM%20-%20The%20Institute%20of%20Event%20Management%2C%20H-68%2C%203rd%20floor%2C%20near%20Bengali%20Sweets%2C%20South%20Extension%20Part%201%2C%20South%20Extension%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "events-and-mice",
+         "name": "Events"
+        }
+       ]
+      },
+      {
+       "id": "tiem-tritya-institute-of-event-management--south-extension",
+       "name": "TIEM - Tritya Institute of Event Management",
+       "addr": "G-5, 2nd floor, South Extension Part 1 Main Market, opposite South Ex metro gate 2",
+       "addrs": [
+        "G-5, 2nd floor, South Extension Part 1 Main Market, opposite South Ex metro gate 2"
+       ],
+       "seats": "",
+       "note": "BBA and MBA in Event Management, Diploma and PG Diploma in Event Management, wedding planning courses. Admission through its own TIEMCET entrance test. Established 2010 under Tritya Educational Trust. An aggregator quotes the diploma at about Rs 1.6 lakh; TIEM's own site prints no fee, so that figure is unverified.",
+       "worth": "Institutional certificates; no awarding-body registration found.",
+       "worthKind": "own",
+       "metro": {
+        "station": "South Extension",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=TIEM%20-%20Tritya%20Institute%20of%20Event%20Management%2C%20G-5%2C%202nd%20floor%2C%20South%20Extension%20Part%201%20Main%20Market%2C%20opposite%20South%20Ex%20metro%20gate%202%2C%20South%20Extension%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "events-and-mice",
+         "name": "Events"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "greater-kailash",
+     "name": "Greater Kailash",
+     "institutes": [
+      {
+       "id": "iem-institute-of-event-management-delhi-centre--greater-kailash",
+       "name": "IEM - Institute of Event Management, Delhi centre",
+       "addr": "2nd floor, Spacetime Management Design House Complex, Greater Kailash II, Chittaranjan Park",
+       "addrs": [
+        "2nd floor, Spacetime Management Design House Complex, Greater Kailash II, Chittaranjan Park"
+       ],
+       "seats": "",
+       "note": "Diploma in Event Management; Diploma in Hospitality and Event Management; PG Diploma in Event Management; Certificate Programme in Event Management; Diploma in International Event Management, 6 months academic plus 4 months industrial exposure and a global study trip; BBA with Event Management. Fees are not printed for the Delhi centre.",
+       "worth": "Institutional certificates; no awarding-body registration found.",
+       "worthKind": "own",
+       "metro": {
+        "station": "Kailash Colony",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IEM%20-%20Institute%20of%20Event%20Management%2C%20Delhi%20centre%2C%202nd%20floor%2C%20Spacetime%20Management%20Design%20House%20Complex%2C%20Greater%20Kailash%20II%2C%20Chittaranjan%20Park%2C%20Greater%20Kailash%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "events-and-mice",
+         "name": "Events"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "patel-nagar",
+     "name": "Patel Nagar",
+     "institutes": [
+      {
+       "id": "aep-academy-of-event-planning--patel-nagar",
+       "name": "AEP - Academy of Event Planning",
+       "addr": "18/30, 3rd floor, East Patel Nagar, Patel Nagar metro 500 m",
+       "addrs": [
+        "18/30, 3rd floor, East Patel Nagar, Patel Nagar metro 500 m"
+       ],
+       "seats": "",
+       "note": "Certificate in Event Management, 6 months; Diploma, 12 months; PG Diploma, 12 months; BBA, 3 years; MBA, 2 years; Certificate in Wedding Planning, 6 months, 120 hours of theory plus 100-150 hours of workshops, venue and live-event work. Established 2016.",
+       "worth": "States affiliation with MESC, the Media and Entertainment Skills Council under Skill India. An aggregator says the degree programmes run through Singhania University, which the university's own site does not confirm.",
+       "worthKind": "claim",
+       "metro": {
+        "station": "Patel Nagar",
+        "km": 0.8,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=AEP%20-%20Academy%20of%20Event%20Planning%2C%2018/30%2C%203rd%20floor%2C%20East%20Patel%20Nagar%2C%20Patel%20Nagar%20metro%20500%20m%2C%20Patel%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "events-and-mice",
+         "name": "Events"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "modelling",
+   "name": "Modelling",
+   "blurb": "Modelling and pageant training, and the agencies that run classes.",
+   "note": "None is on an awarding body's register and not one publishes an intake number, so every certificate here is the institute's own. The category splits in two: grooming schools, which teach the craft, and agencies that run classes, where what is being sold is access to the agency's own shoots and bookings. Kept out on purpose: agencies selling portfolio shoots as courses, which are photography packages rather than training.",
+   "count": 5,
+   "academies": 4,
+   "institutions": 5,
+   "areas": [
+    {
+     "slug": "delhi-city",
+     "name": "Delhi",
+     "institutes": [
+      {
+       "id": "g-g-modeling-academy--delhi-city",
+       "name": "G&G Modeling Academy",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "The academy side of GNG Models, run by the photographer Praveen Bhat and the editor Reema Bhat. Neither the agency site nor the academy page publishes a street address, only the city, so there is nothing to pin. Duration and fee are not published either. The clearest case of an agency that runs classes: what is being sold is access to the agency's own shoots and bookings, which is worth something only if the bookings are real.",
+       "worth": "None beyond its own name.",
+       "worthKind": "own",
+       "metro": null,
+       "maps": null,
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka-sector-7",
+     "name": "Dwarka Sector 7",
+     "institutes": [
+      {
+       "id": "gleamdiva-academy--dwarka-sector-7",
+       "name": "Gleamdiva Academy",
+       "addr": "E-1082, 2nd floor, Ramphal Chowk Road, Road No. 224, Block F, Sector 7, Dwarka",
+       "addrs": [
+        "E-1082, 2nd floor, Ramphal Chowk Road, Road No. 224, Block F, Sector 7, Dwarka"
+       ],
+       "seats": "",
+       "note": "Prints its prices: Modelling, Rs 55,460 marked down from Rs 95,000; Pageant Training, Rs 55,460 from Rs 95,000; Personality Development, Rs 35,400 from Rs 45,000. Run by Preeti Vashisht Joshi. Course length is not published on the course pages, so it is left blank here rather than inferred. Pageant coaching first and modelling second: the pitch is Miss India and Mrs India preparation.",
+       "worth": "Its own certificate.",
+       "worthKind": "own",
+       "metro": {
+        "station": "Palam",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Gleamdiva%20Academy%2C%20E-1082%2C%202nd%20floor%2C%20Ramphal%20Chowk%20Road%2C%20Road%20No.%20224%2C%20Block%20F%2C%20Sector%207%2C%20Dwarka%2C%20Dwarka%20Sector%207%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "janakpuri",
+     "name": "Janakpuri",
+     "institutes": [
+      {
+       "id": "fima-frankfinn-institute-of-modelling-and-acting--janakpuri",
+       "name": "FIMA - Frankfinn Institute of Modelling and Acting",
+       "addr": "201, Suneja Tower II, District Centre, Janakpuri",
+       "addrs": [
+        "201, Suneja Tower II, District Centre, Janakpuri"
+       ],
+       "seats": "",
+       "note": "Second Delhi centre. A third is in Gurugram, at Plot 21A, Sector 18.",
+       "worth": "Own certificate.",
+       "worthKind": "own",
+       "metro": {
+        "station": "Dabri Mor - Janakpuri South",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=FIMA%20-%20Frankfinn%20Institute%20of%20Modelling%20and%20Acting%2C%20201%2C%20Suneja%20Tower%20II%2C%20District%20Centre%2C%20Janakpuri%2C%20Janakpuri%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "lajpat-nagar",
+     "name": "Lajpat Nagar",
+     "institutes": [
+      {
+       "id": "studio-19-modeling-academy--lajpat-nagar",
+       "name": "Studio 19 Modeling Academy",
+       "addr": "B-113, Lajpat Nagar 1, 1st floor. Visits by prior confirmation.",
+       "addrs": [
+        "B-113, Lajpat Nagar 1, 1st floor. Visits by prior confirmation."
+       ],
+       "seats": "",
+       "note": "Professional Modeling Course, 45 days, from Rs 35,000; Fashion, Modeling and Event Management, 3 months, from Rs 55,000; nine courses in all including acting, eligibility from 10th or 12th pass depending on the course. Ramp walk, posing, grooming, body language, portfolio, plus real fashion-show and pageant practice. The modelling arm of the Alroz group, which also runs Alroz Aviation and an events arm.",
+       "worth": "Its own certificate. Its '100% placement support' is a claim, not a placement report.",
+       "worthKind": "own",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Studio%2019%20Modeling%20Academy%2C%20B-113%2C%20Lajpat%20Nagar%201%2C%201st%20floor.%20Visits%20by%20prior%20confirmation.%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "tagore-garden",
+     "name": "Tagore Garden",
+     "institutes": [
+      {
+       "id": "fima-frankfinn-institute-of-modelling-and-acting--tagore-garden",
+       "name": "FIMA - Frankfinn Institute of Modelling and Acting",
+       "addr": "DE-84, 2nd and 3rd floor, opposite Metro Pillar 422, Tagore Garden",
+       "addrs": [
+        "DE-84, 2nd and 3rd floor, opposite Metro Pillar 422, Tagore Garden"
+       ],
+       "seats": "",
+       "note": "Modelling, 8 weeks, 80 hours, age below 30, Rs 70,000 plus tax. Posing for high fashion, catalogue and editorial, stage presence, pageant preparation for Ms and Mr India, backstage preparation, self-promotion, and a mock shoot with a photographer whose pictures the student keeps.",
+       "worth": "FIMA's own certificate. A grooming institute that added modelling; it does not place models through an agency of its own.",
+       "worthKind": "own",
+       "metro": {
+        "station": "Tagore Garden",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=FIMA%20-%20Frankfinn%20Institute%20of%20Modelling%20and%20Acting%2C%20DE-84%2C%202nd%20and%203rd%20floor%2C%20opposite%20Metro%20Pillar%20422%2C%20Tagore%20Garden%2C%20Tagore%20Garden%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "modelling",
+         "name": "Modelling"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "spa-and-wellness",
+   "name": "Spa",
+   "blurb": "Spa therapy, massage and body therapy, from short certificates to CIDESCO levels.",
+   "note": "Blossom Kochhar is the only one confirmed on an international awarding body's register, CIDESCO school IN464. The rest issue their own certificates, and Sandhya Ramanadhar's is a Bharat Sevak Samaj diploma, which is a government-promoted society rather than a regulator and a low-weight certificate. Seats are not published anywhere.",
+   "count": 14,
+   "academies": 8,
+   "institutions": 14,
+   "areas": [
+    {
+     "slug": "bawana",
+     "name": "Bawana",
+     "institutes": [
+      {
+       "id": "sandhya-ramanadhar-foundation--bawana",
+       "name": "Sandhya Ramanadhar Foundation",
+       "addr": "B-48, Sector 5, Bawana Industrial Area",
+       "addrs": [
+        "B-48, Sector 5, Bawana Industrial Area"
+       ],
+       "seats": "",
+       "note": "BSS Diploma in Spa Management, 6 months, Rs 12,500; BSS Diploma in Panchakarma and Massage Therapy, 1 year, Rs 35,000, covering anatomy and physiology, Ayurvedic history, Keraliya panchakarma and Ayurveda panchakarma and massage, with five practical papers.",
+       "worth": "Certificates are issued under Bharat Sevak Samaj, a government-promoted society rather than a regulator, so it is a low-weight certificate.",
+       "worthKind": "own",
+       "metro": {
+        "station": "Rithala",
+        "km": 11.4,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Sandhya%20Ramanadhar%20Foundation%2C%20B-48%2C%20Sector%205%2C%20Bawana%20Industrial%20Area%2C%20Bawana%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "chhatarpur",
+     "name": "Chhatarpur",
+     "institutes": [
+      {
+       "id": "aarya-beauty-wellness-academy--chhatarpur",
+       "name": "Aarya Beauty & Wellness Academy",
+       "addr": "D-35, Building No. 711, 100ft Road, near Jal Board, Chhatarpur",
+       "addrs": [
+        "D-35, Building No. 711, 100ft Road, near Jal Board, Chhatarpur"
+       ],
+       "seats": "",
+       "note": "Certificate in Spa Therapy (Basic), 2 weeks, 30 hours; (Advanced), 6 weeks, 80 hours; Diploma in Spa Therapy, 12 weeks, 300 hours. Swedish, deep tissue, Balinese, sports, hot stone and shiatsu massage, foot reflexology, body polish and scrubs, aromatherapy, Ayurvedic massage, facials.",
+       "worth": "Claims government affiliation supported by Skill India, NSDC and CPISD. It is not on the Beauty and Wellness Sector Skill Council's empanelled list, so the claim is unverified and the certificate is its own.",
+       "worthKind": "claim",
+       "metro": {
+        "station": "Chhatarpur",
+        "km": 0.6,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Aarya%20Beauty%20%26%20Wellness%20Academy%2C%20D-35%2C%20Building%20No.%20711%2C%20100ft%20Road%2C%20near%20Jal%20Board%2C%20Chhatarpur%2C%20Chhatarpur%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka",
+     "name": "Dwarka",
+     "institutes": [
+      {
+       "id": "vlcc-school-of-beauty--dwarka",
+       "name": "VLCC School of Beauty",
+       "addr": "C1/713E, Palam Extension, Sector 7, Shiksha Bharti School Road, above Yes Bank",
+       "addrs": [
+        "C1/713E, Palam Extension, Sector 7, Shiksha Bharti School Road, above Yes Bank"
+       ],
+       "seats": "",
+       "note": "Same spa therapy ladder as the Lajpat Nagar centre.",
+       "worth": "Own certificate.",
+       "worthKind": "own",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": 1.0,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20C1/713E%2C%20Palam%20Extension%2C%20Sector%207%2C%20Shiksha%20Bharti%20School%20Road%2C%20above%20Yes%20Bank%2C%20Dwarka%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "greater-kailash",
+     "name": "Greater Kailash",
+     "institutes": [
+      {
+       "id": "blossom-kochhar-college-of-creative-arts-design--greater-kailash",
+       "name": "Blossom Kochhar College of Creative Arts & Design",
+       "addr": "R-67, Hansraj Gupta Road, Greater Kailash Part 1",
+       "addrs": [
+        "R-67, Hansraj Gupta Road, Greater Kailash Part 1"
+       ],
+       "seats": "",
+       "note": "CIDESCO Level 2 Aesthetic, Level 3 Skin Care, Level 4 Manual, Level 5 Body Therapy; BKCCAD Body Therapy Course, 25 working days, aimed at body therapist, spa service expert and massage therapist.",
+       "worth": "On CIDESCO's own school register as school IN464, certified by CIDESCO Zurich. The only Delhi school confirmed on an international awarding body's register for body and spa therapy.",
+       "worthKind": "checkable",
+       "metro": {
+        "station": "Kailash Colony",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Blossom%20Kochhar%20College%20of%20Creative%20Arts%20%26%20Design%2C%20R-67%2C%20Hansraj%20Gupta%20Road%2C%20Greater%20Kailash%20Part%201%2C%20Greater%20Kailash%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "karol-bagh",
+     "name": "Karol Bagh",
+     "institutes": [
+      {
+       "id": "pachouli-school-of-aesthetics-nutrition-and-wellness--karol-bagh",
+       "name": "Pachouli School of Aesthetics, Nutrition and Wellness",
+       "addr": "39, Samyak Tower, Pusa Road, Karol Bagh",
+       "addrs": [
+        "39, Samyak Tower, Pusa Road, Karol Bagh"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Karol Bagh",
+        "km": 1.0,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%2039%2C%20Samyak%20Tower%2C%20Pusa%20Road%2C%20Karol%20Bagh%2C%20Karol%20Bagh%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "lajpat-nagar",
+     "name": "Lajpat Nagar",
+     "institutes": [
+      {
+       "id": "vlcc-school-of-beauty--lajpat-nagar",
+       "name": "VLCC School of Beauty",
+       "addr": "Plot No 2, Block B, Veer Savarkar Marg, near Axis Bank, Lajpat Nagar II",
+       "addrs": [
+        "Plot No 2, Block B, Veer Savarkar Marg, near Axis Bank, Lajpat Nagar II"
+       ],
+       "seats": "",
+       "note": "Spa therapy at beginner, intermediate and advanced levels: Certificate in Oriental Spa Therapies; the Western stream covers Swedish, aromatherapy, body polish and wraps, Lomi Lomi; the Oriental stream covers reflexology, Thai and Balinese; the advanced level adds spa facials, spa manicure and pedicure, spa cuisine.",
+       "worth": "VLCC School's own certificate. The chain claims 25-plus years and 1.5 lakh students trained.",
+       "worthKind": "own",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": 0.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20Plot%20No%202%2C%20Block%20B%2C%20Veer%20Savarkar%20Marg%2C%20near%20Axis%20Bank%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "model-town",
+     "name": "Model Town",
+     "institutes": [
+      {
+       "id": "pachouli-school-of-aesthetics-nutrition-and-wellness--model-town",
+       "name": "Pachouli School of Aesthetics, Nutrition and Wellness",
+       "addr": "B-7, Model Town Phase 2",
+       "addrs": [
+        "B-7, Model Town Phase 2"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Azadpur",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%20B-7%2C%20Model%20Town%20Phase%202%2C%20Model%20Town%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "paschim-vihar",
+     "name": "Paschim Vihar",
+     "institutes": [
+      {
+       "id": "london-beauty-academy--paschim-vihar",
+       "name": "London Beauty Academy",
+       "addr": "A-6/4, First Floor, Paschim Vihar",
+       "addrs": [
+        "A-6/4, First Floor, Paschim Vihar"
+       ],
+       "seats": "",
+       "note": "Second Delhi branch. There is also a Noida branch in Sector 32.",
+       "worth": "As above.",
+       "worthKind": "checkable",
+       "metro": {
+        "station": "Paschim Vihar West",
+        "km": 1.3,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=London%20Beauty%20Academy%2C%20A-6/4%2C%20First%20Floor%2C%20Paschim%20Vihar%2C%20Paschim%20Vihar%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "punjabi-bagh",
+     "name": "Punjabi Bagh",
+     "institutes": [
+      {
+       "id": "pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh",
+       "name": "Pachouli School of Aesthetics, Nutrition and Wellness",
+       "addr": "30, NWA Club Road West, Punjabi Bagh",
+       "addrs": [
+        "30, NWA Club Road West, Punjabi Bagh"
+       ],
+       "seats": "",
+       "note": "",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Shivaji Park",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%2030%2C%20NWA%20Club%20Road%20West%2C%20Punjabi%20Bagh%2C%20Punjabi%20Bagh%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rajouri-garden",
+     "name": "Rajouri Garden",
+     "institutes": [
+      {
+       "id": "orane-international--rajouri-garden",
+       "name": "Orane International",
+       "addr": "F-137, Rajouri Garden",
+       "addrs": [
+        "F-137, Rajouri Garden",
+        "A-11, Third Floor, Rajouri Garden"
+       ],
+       "seats": "",
+       "note": "Runs spa therapy modules at this centre, alongside the makeup and beauty courses.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Rajouri Garden",
+        "km": 0.7,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20F-137%2C%20Rajouri%20Garden%2C%20Rajouri%20Garden%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "shivalik",
+     "name": "Shivalik",
+     "institutes": [
+      {
+       "id": "pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik",
+       "name": "Pachouli School of Aesthetics, Nutrition and Wellness",
+       "addr": "A-13, Geetanjali Marg, Shivalik",
+       "addrs": [
+        "A-13, Geetanjali Marg, Shivalik"
+       ],
+       "seats": "",
+       "note": "Spa and aesthetics training inside the group's own working clinics, so the teaching address and the clinic address are the same. Four sites: Shivalik, 30 NWA Club Road West Punjabi Bagh, B-7 Model Town Phase 2, and 39 Samyak Tower Pusa Road Karol Bagh. Course lengths and fees are left blank because it publishes neither.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Malviya Nagar",
+        "km": 0.8,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%20A-13%2C%20Geetanjali%20Marg%2C%20Shivalik%2C%20Shivalik%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "south-extension",
+     "name": "South Extension",
+     "institutes": [
+      {
+       "id": "london-beauty-academy--south-extension",
+       "name": "London Beauty Academy",
+       "addr": "F-38, 2nd floor, South Extension Part-1",
+       "addrs": [
+        "F-38, 2nd floor, South Extension Part-1"
+       ],
+       "seats": "",
+       "note": "Makeup, hair, skin, nails, nutrition, salon management, hair and lash extensions; content revised to March 2025.",
+       "worth": "On the Beauty and Wellness Sector Skill Council's empanelled list for South Delhi, valid to Feb 2027. Endorsement by QUALIFI, HABIA and BPRO is the academy's claim and was not confirmed on those bodies' lists.",
+       "worthKind": "checkable",
+       "metro": {
+        "station": "South Extension",
+        "km": 0.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=London%20Beauty%20Academy%2C%20F-38%2C%202nd%20floor%2C%20South%20Extension%20Part-1%2C%20South%20Extension%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "vikaspuri",
+     "name": "Vikaspuri",
+     "institutes": [
+      {
+       "id": "orane-international--vikaspuri",
+       "name": "Orane International",
+       "addr": "C-6, First Floor, Vikaspuri",
+       "addrs": [
+        "C-6, First Floor, Vikaspuri"
+       ],
+       "seats": "",
+       "note": "Runs spa therapy modules at this centre, alongside the makeup and beauty courses.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Janakpuri West",
+        "km": 1.2,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20C-6%2C%20First%20Floor%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        },
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "west-delhi",
+     "name": "West Delhi",
+     "institutes": [
+      {
+       "id": "sushanto-institute-of-beauty-wellness--west-delhi",
+       "name": "Sushanto Institute of Beauty & Wellness",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "200-hour therapist training, 100 hours theory and 100 hours practical, leading to SIBW certification, plus shorter at-your-pace spa and beauty courses. The site gives the area only: the institute records that its Aerocity spa closed in 2017 and the physical institute moved to West Delhi, so there is no address to pin.",
+       "worth": "Faculty hold CIBTAC, HABIA and CIDESCO certifications, but the institute itself is on neither register, so the certificate is SIBW's own.",
+       "worthKind": "own",
+       "metro": null,
+       "maps": null,
+       "cats": [
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "outsideDelhi": [
+  {
+   "category": "events-and-mice",
+   "name": "ACTERM - India Exposition Mart",
+   "addr": "India Expo Centre and Mart, Plot 23-25 and 27-29, Knowledge Park II, Greater Noida; Delhi office at 210 Atlantic Plaza, Mayur Vihar Phase I",
+   "area": "Greater Noida",
+   "note": "NCR, not Delhi: the teaching happens at the venue. Diploma in Trade Fair, Event and Convention Management, and a Professional Certificate Programme in the same, 11 months, 3 to 5 days a week, 2 hours a day. Venue-side curriculum: venue management, logistics and freight, site management, fabrication and stand design, audio-visual, finance and budgeting. The only genuinely MICE-specific programme in the region.",
+   "worth": "Run by the exhibition venue operator itself; the certificate is IEML's own."
+  },
+  {
+   "category": "events-and-mice",
+   "name": "ITFA - Indian Trade Fair Academy",
+   "addr": "611-612, 6th floor, Tower B, Noida One IT Park, Sushil Marg, Sector 62, Noida",
+   "area": "Noida Sector 62",
+   "note": "NCR, not Delhi. Certificate in Trade Fair Management, 6 months, any graduate; Diploma, 12 months, BA/B.Sc/BBA; Advanced Diploma, 12 months plus a year of industry experience; Diploma in 3D Design. Advertises a 100% job guarantee, which is marketing.",
+   "worth": "A registered non-profit education and trade-promotion body; certificates are its own."
+  },
+  {
+   "category": "modelling",
+   "name": "AAFT - Asian Academy of Film & Television",
+   "addr": "FC-14/15, Sector 16A, Noida Film City, Noida",
+   "area": "Noida Sector 16A",
+   "note": "NCR, not Delhi. Certificate in Modelling, 3 months, five days a week, 80:20 practical to theory: runway walking and posing, camera confidence, grooming and styling, portfolio development, fitness and diet, body language and stage presence. EMI available.",
+   "worth": "AAFT's own certificate, from a film school rather than an agency."
+  }
+ ]
+}

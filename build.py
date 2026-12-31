@@ -1,0 +1,819 @@
+#!/usr/bin/env python3
+"""Build academies.json for the Academies app.
+
+The whole dataset lives in this file: every category, every area, every
+institution. Adding a category is a data change - append a dict to CATEGORIES
+and re-run `python3 build.py`. Nothing in the app's code knows the names of
+the categories.
+
+Nearest metro: stations.json is the running DMRC network (name, lat, lon),
+taken from the OpenStreetMap Delhi Metro network, with the stations DMRC lists
+as closed (Burari, Jharoda Majra) removed. Distances are great-circle from the
+institution's coordinate, and are labelled as such in the app.
+
+Where an entry has no street address in the source research, it carries the
+area only and no metro station at all, rather than a guessed one.
+"""
+import json
+import math
+import os
+import urllib.parse
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+STATIONS = json.load(open(os.path.join(HERE, "stations.json")))
+
+# DMRC lists these two as "Station Closed" (checked 9 Dec 2026), so they are
+# never offered as a nearest station even though the structures exist.
+CLOSED = {"Burari", "Jharoda Majra"}
+
+# Reference point per area, used when an entry's own street address was never
+# published. These are OpenStreetMap place points for the colony or market.
+AREAS = {
+    "lajpat-nagar": ("Lajpat Nagar", 28.5678, 77.2405),
+    "kamla-nagar": ("Kamla Nagar", 28.6807, 77.2040),
+    "karol-bagh": ("Karol Bagh", 28.6530, 77.1890),
+    "kohat-enclave": ("Kohat Enclave", 28.6960, 77.1420),
+    "preet-vihar": ("Preet Vihar", 28.6390, 77.2920),
+    "rajouri-garden": ("Rajouri Garden", 28.6451, 77.1239),
+    "janakpuri": ("Janakpuri", 28.6219, 77.0875),
+    "saket": ("Saket", 28.5220, 77.2050),
+    "rohini": ("Rohini", 28.7162, 77.1171),
+    "satya-niketan": ("South Campus", 28.5875, 77.1690),
+    "dwarka": ("Dwarka", 28.6007, 77.0429),
+    "dwarka-sector-7": ("Dwarka Sector 7", 28.5851, 77.0713),
+    "dwarka-sector-8": ("Dwarka Sector 8", 28.5717, 77.0732),
+    "dwarka-sector-18": ("Dwarka Sector 18", 28.5660, 77.0560),
+    "dwarka-sector-23": ("Dwarka Sector 23", 28.5450, 77.0350),
+    "dwarka-sector-12": ("Dwarka Sector 12", 28.5920, 77.0400),
+    "dwarka-sector-1": ("Dwarka Sector 1", 28.5900, 77.0470),
+    "vikaspuri": ("Vikaspuri", 28.6386, 77.0731),
+    "najafgarh": ("Najafgarh", 28.6123, 76.9824),
+    "aya-nagar": ("Aya Nagar", 28.4765, 77.1323),
+    "gtb-nagar": ("GTB Nagar", 28.6981, 77.2064),
+    "patel-nagar": ("Patel Nagar", 28.6519, 77.1692),
+    "malviya-nagar": ("Malviya Nagar", 28.5339, 77.2124),
+    "vasant-kunj": ("Vasant Kunj", 28.5292, 77.1541),
+    "greater-kailash": ("Greater Kailash", 28.5559, 77.2438),
+    "south-extension": ("South Extension", 28.5681, 77.2222),
+    "shivalik": ("Shivalik", 28.5354, 77.2081),
+    "punjabi-bagh": ("Punjabi Bagh", 28.6689, 77.1325),
+    "model-town": ("Model Town", 28.7073, 77.1885),
+    "vishal-enclave": ("Vishal Enclave", 28.6489, 77.1189),
+    "pandav-nagar": ("Pandav Nagar", 28.6196, 77.2830),
+    "shahdara": ("Shahdara", 28.6773, 77.2903),
+    "nangloi": ("Nangloi", 28.6787, 77.0672),
+    "laxmi-nagar": ("Laxmi Nagar", 28.6360, 77.2751),
+    "prashant-vihar": ("Prashant Vihar", 28.7106, 77.1367),
+    "dheerpur": ("Dheerpur", 28.7177, 77.2124),
+    "connaught-place": ("Connaught Place", 28.6318, 77.2194),
+    "mangolpuri": ("Mangolpuri", 28.6837, 77.0915),
+    "siri-fort": ("Siri Fort", 28.5521, 77.2247),
+    "jahangirpuri": ("Jahangirpuri", 28.7255, 77.1610),
+    "mori-gate": ("Mori Gate", 28.6642, 77.2237),
+    "hastsal": ("Hastsal", 28.6360, 77.0488),
+    "mayur-vihar": ("Mayur Vihar", 28.6099, 77.2926),
+    "aerocity": ("Aerocity", 28.5480, 77.1212),
+    "nehru-place": ("Nehru Place", 28.5500, 77.2530),
+    "barakhamba-road": ("Barakhamba Road", 28.6300, 77.2243),
+    "shakti-nagar": ("Shakti Nagar", 28.6806, 77.1952),
+    "nirman-vihar": ("Nirman Vihar", 28.6366, 77.2868),
+    "pusa": ("Pusa", 28.6364, 77.1596),
+    "chanakyapuri": ("Chanakyapuri", 28.5985, 77.1790),
+    "sham-nath-marg": ("Sham Nath Marg", 28.6880, 77.2190),
+    "mohan-cooperative": ("Mohan Cooperative", 28.5185, 77.2895),
+    "meenakshi-garden": ("Meenakshi Garden", 28.6392, 77.1048),
+    "kapashera": ("Kapashera", 28.5273, 77.0823),
+    "vishnu-garden": ("Vishnu Garden", 28.6524, 77.1001),
+    "okhla-phase-2": ("Okhla Phase 2", 28.5366, 77.2756),
+    "ramesh-nagar": ("Ramesh Nagar", 28.6502, 77.1343),
+    "kalkaji": ("Kalkaji", 28.5469, 77.2588),
+    "badarpur": ("Badarpur", 28.4942, 77.3069),
+    "narela": ("Narela", 28.8426, 77.0918),
+    "bawana": ("Bawana", 28.7997, 77.0329),
+    "burari": ("Burari", 28.7539, 77.1948),
+    "moti-bagh": ("Moti Bagh", 28.5819, 77.1728),
+    "kingsway-camp": ("Kingsway Camp", 28.6988, 77.2047),
+    "guru-nanak-pura": ("Guru Nanak Pura", 28.6340, 77.2760),
+    "new-krishna-park": ("New Krishna Park", 28.6304, 77.0756),
+    "pusa-road": ("Pusa Road", 28.6428, 77.1791),
+    "najafgarh-road": ("Najafgarh Road", 28.6374, 77.0982),
+    "palam-village": ("Palam Village", 28.5919, 77.0828),
+    "sadh-nagar": ("Sadh Nagar", 28.5880, 77.0920),
+    "mahavir-enclave": ("Mahavir Enclave", 28.6000, 77.0790),
+    "chanderlok": ("Chanderlok", 28.6745, 77.2835),
+    "tejab-mill": ("Tejab Mill Chowk", 28.6728, 77.2880),
+    "link-road": ("Link Road", 28.5700, 77.2400),
+    "south-east-delhi": ("South East Delhi", 28.5600, 77.2700),
+    "central-delhi": ("Central Delhi", 28.6448, 77.2167),
+    "rohini-sector-10": ("Rohini Sector 10", 28.7200, 77.1130),
+    "rohini-sector-5": ("Rohini Sector 5", 28.7186, 77.1090),
+    "mayur-vihar-it": ("Mayur Vihar", 28.6099, 77.2926),
+    "defence-colony": ("Defence Colony", 28.5720, 77.2280),
+    "hauz-khas": ("Hauz Khas", 28.5490, 77.2000),
+    "paschim-vihar": ("Paschim Vihar", 28.6670, 77.1050),
+    "west-delhi": ("West Delhi", 28.6600, 77.1000),
+    "greater-noida": ("Greater Noida", 28.4720, 77.5040),
+    "noida-sector-62": ("Noida Sector 62", 28.6280, 77.3650),
+    "chhatarpur": ("Chhatarpur", 28.5020, 77.1770),
+    "tagore-garden": ("Tagore Garden", 28.6410, 77.1140),
+    "noida-sector-16a": ("Noida Sector 16A", 28.5720, 77.3560),
+    "delhi-city": ("Delhi", 28.6448, 77.2167),
+}
+
+
+def hav(a, b, c, d):
+    R = 6371.0
+    p1, p2 = math.radians(a), math.radians(c)
+    dp = math.radians(c - a)
+    dl = math.radians(d - b)
+    h = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * R * math.asin(math.sqrt(h))
+
+
+def nearest(lat, lon):
+    best = None
+    for s in STATIONS:
+        if s["name"] in CLOSED:
+            continue
+        d = hav(lat, lon, s["lat"], s["lon"])
+        if best is None or d < best[1]:
+            best = (s["name"], d)
+    return best[0], round(best[1], 1)
+
+
+def maps_url(name, addr, area):
+    q = ", ".join(x for x in [name, addr, area, "Delhi"] if x)
+    return "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(q)
+
+
+def e(name, area, addr="", seats="", note="", station=None, km=None, basis=None,
+      lat=None, lon=None, nometro=False, worth="", worth_kind="", kind="", ncr=False):
+    return dict(name=name, area=area, addr=addr, seats=seats, note=note,
+                station=station, km=km, basis=basis, lat=lat, lon=lon,
+                nometro=nometro, worth=worth, worth_kind=worth_kind, kind=kind, ncr=ncr)
+
+
+MAKEUP = [
+    # --- Lajpat Nagar: eight in one market ---
+    e("Lakme Academy powered by Aptech", "lajpat-nagar",
+      "A-47, 2nd floor, A Block, Veer Savarkar Marg, above Kotak Mahindra Bank",
+      note="Certificate to 1-year, plus an International Pathway Program. B&WSSC job-role courses; CIDESCO-approved at select centres."),
+    e("Orane International", "lajpat-nagar",
+      "A-22, 1st and 2nd floor, Lajpat Nagar II",
+      note="3-week makeup certificate up to a 2-year Masters in Cosmetology. B&WSSC-aligned, CIDESCO-endorsed, NSDC partner."),
+    e("VLCC School of Beauty", "lajpat-nagar",
+      "Plot 2, Block B, Veer Savarkar Marg, near Axis Bank, Lajpat Nagar II",
+      note="Makeup artistry including media and special-effect makeup, hairdressing, aesthetics. Lists IAO, NSDC, B&WSSC and CIDESCO as certification partners."),
+    e("UK International London Beauty School", "lajpat-nagar", "",
+      note="Makeup, beauty, hairdressing, plus a 3-year B.Voc in Beauty and Wellness. The B.Voc names no awarding university, which it has to, so treat that degree as unverified."),
+    e("Sai Academy Makeup & Hair Studio", "lajpat-nagar", "",
+      note="Professional and self makeup, hair styling, effect makeup, nail art. Its 'ISO government-approved, recognised in 43 countries' line is marketing, not a qualification."),
+    e("Preste Beauty Aesthetics & Institute", "lajpat-nagar", "Lajpat Nagar-1",
+      note="Basic to advanced makeup, 10-day intensives. Says it is affiliated to the International Business School of Washington."),
+    e("Shweta Gaur Makeup Artist / Bollywood Makeup School", "lajpat-nagar",
+      "A-44, Veer Savarkar Marg, Lajpat Nagar II",
+      note="Bridal, runway, permanent makeup, hair, nails. Also Preet Vihar and Noida. Says limited seats only, publishes no number."),
+    e("Taran Virdi", "lajpat-nagar", "",
+      seats="6-8 per batch",
+      note="Studio classes in basic-to-advanced makeup and hair, bridal, glam, business. From Rs 12,000. The only private one in Lajpat Nagar that gives a real batch number."),
+
+    # --- Lakme Academy, the other ten Delhi centres ---
+    e("Lakme Academy powered by Aptech", "kamla-nagar", "UA-38, Bungalow Road, above KFC"),
+    e("Lakme Academy powered by Aptech", "karol-bagh", "174-175, Rajendra Bhawan, Pusa Road"),
+    e("Lakme Academy powered by Aptech", "kohat-enclave", "368, Kohat Enclave"),
+    e("Lakme Academy powered by Aptech", "preet-vihar", "4, Park End, Vikas Marg"),
+    e("Lakme Academy powered by Aptech", "rajouri-garden", "J-1/162D, Najafgarh Road"),
+    e("Lakme Academy powered by Aptech", "new-krishna-park", "C2, New Krishna Park, next to Janakpuri West metro"),
+    e("Lakme Academy powered by Aptech", "saket", ""),
+    e("Lakme Academy powered by Aptech", "rohini-sector-10", "Sector 10, Rohini"),
+    e("Lakme Academy powered by Aptech", "satya-niketan", "Satya Niketan, South Campus"),
+    e("Lakme Academy powered by Aptech", "dwarka-sector-12", "Sector 12B, Dwarka"),
+
+    # --- Orane International, the other thirteen Delhi addresses ---
+    e("Orane International", "kamla-nagar", ""),
+    e("Orane International", "kingsway-camp", "Kingsway Camp, GTB Nagar"),
+    e("Orane International", "patel-nagar", "West Patel Road, Patel Nagar"),
+    e("Orane International", "kohat-enclave", "Kohat Enclave, Pitampura"),
+    e("Orane International", "preet-vihar", "C-51, Preet Vihar"),
+    e("Orane International", "rajouri-garden", "F-137, Rajouri Garden"),
+    e("Orane International", "rajouri-garden", "A-11, Rajouri Garden"),
+    e("Orane International", "malviya-nagar", "12/168, Block E, Malviya Nagar"),
+    e("Orane International", "vasant-kunj", "Masoodpur, Vasant Kunj"),
+    e("Orane International", "dwarka-sector-12", "Sector 12B, Dwarka"),
+    e("Orane International", "vikaspuri", ""),
+    e("Orane International", "najafgarh", ""),
+    e("Orane International", "aya-nagar", ""),
+
+    # --- VLCC, the other five ---
+    e("VLCC School of Beauty", "preet-vihar", "3rd floor, Vikas Marg, Preet Vihar"),
+    e("VLCC School of Beauty", "malviya-nagar", "E2/7, Malviya Nagar"),
+    e("VLCC School of Beauty", "kohat-enclave", "Pitampura"),
+    e("VLCC School of Beauty", "dwarka", "C1/713E, Palam Extension, Sector 7, Shiksha Bharti School Road, above Yes Bank"),
+    e("VLCC School of Beauty", "kamla-nagar", "Kamla Nagar"),
+
+    # --- the rest of the chains ---
+    e("Jawed Habib Academy", "prashant-vihar", "Fun City Mall, Prashant Vihar / Rohini",
+      note="Hair-led chain that also runs makeup, nail and beauty classes."),
+    e("Jawed Habib Academy", "laxmi-nagar", "65-A, near Nirman Vihar metro"),
+    e("Toni&Guy Academy", "greater-kailash", "M-11, 3rd floor, M Block Market, Greater Kailash-2",
+      note="Hair only, no makeup track."),
+
+    # --- the government route ---
+    e("Delhi Govt ITI, Mangolpuri", "mangolpuri", "", seats="48",
+      note="Cosmetology trade, 1 year, NSQF Level 3.5, NCVT-affiliated, 10th pass, girls only. Published intake for 2025-26."),
+    e("Delhi Govt ITI, Siri Fort", "siri-fort", "", seats="48",
+      note="Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only."),
+    e("Delhi Govt ITI, Jahangirpuri", "jahangirpuri", "", seats="48",
+      note="Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only."),
+    e("Delhi Govt ITI, Mori Gate", "mori-gate", "", seats="72",
+      note="Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only."),
+    e("Delhi Govt ITI, Hastsal", "hastsal", "", seats="48",
+      note="Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only."),
+    e("Delhi Govt ITI, Mayur Vihar", "mayur-vihar", "", seats="48",
+      note="Cosmetology trade, 1 year, NCVT-affiliated, 10th pass, girls only."),
+    e("DSEU, Sir CV Raman campus", "dheerpur", "Dheerpur campus", seats="60",
+      note="UG Diploma in Beauty and Wellness, 2 years, Delhi government state university. Seat count and the roughly Rs 4 lakh fee come from an aggregator, so treat them as reported, not official."),
+    e("New Delhi YMCA IFTD", "connaught-place", "",
+      note="3-month Art of Make Up certificate and 6-month Make Up Artistry certificate, 10th pass, roughly Rs 17,000 to 29,000."),
+
+    # --- independents ---
+    e("Blossom Kochhar College of Creative Arts & Design", "greater-kailash",
+      "R-67, Hansraj Gupta Road, Greater Kailash-1",
+      note="Trains for CIDESCO, IMA London, VTCT and ITEC. The strongest recognition claim of any independent on the list."),
+    e("The Red Fox Makeup Academy", "rajouri-garden", "",
+      note="Pro makeup mastery, advanced hairstyling, nail art, self makeup. 'London-accredited' is unverified."),
+    e("iForever International Academy", "preet-vihar", "G85, Preet Vihar, near Preet Vihar metro",
+      seats="8 per batch",
+      note="50-plus courses across makeup, hair, beauty therapy, lashes, nails. Training on paying clients from week two."),
+    e("Parul Garg Makeup Academy", "moti-bagh", "", nometro=True,
+      note="20-class professional makeup and hair, Rs 50,000 with kit. Listings put the Delhi studio at Moti Bagh or Anand Niketan, but the academy's own contact page gives only its Gurgaon address, so the Delhi address is unpinned."),
+    e("London Beauty Academy", "south-extension", "F-38, 2nd floor, South Extension Part-1",
+      note="On B&WSSC's empanelled list for South Delhi, valid to Feb 2027. Endorsement claims from BPRO and HABIA."),
+    e("US International Beauty School", "rajouri-garden", "",
+      note="On B&WSSC's empanelled list, active to June 2028."),
+    e("SkillUp Pace", "rajouri-garden", "", note="Two centres: Rajouri Garden and Vikaspuri. On B&WSSC's empanelled list."),
+    e("SkillUp Pace", "vikaspuri", "", note="Second centre."),
+    e("Glam by Jyo Beauty & Academy", "south-east-delhi", "", nometro=True,
+      note="Orane-linked franchise in South East Delhi, on B&WSSC's empanelled list. No street address published."),
+    e("Keywest Academy", "central-delhi", "Building 63, 1st floor", nometro=True,
+      note="Makeup levels 1-2, hair, nails; courses from 2 days to 1 year, weekend batches. The street address was cut off on the page the research read."),
+    e("Pachouli School of Aesthetics, Nutrition and Wellness", "shivalik",
+      "A-13, Geetanjali Marg, Shivalik",
+      note="Beauty, aesthetics, nutrition, advanced makeup artistry. Publishes syllabus, credits, class structure and fees per programme."),
+    e("Pachouli School of Aesthetics", "punjabi-bagh", "", note="Branch centre."),
+    e("Pachouli School of Aesthetics", "model-town", "", note="Branch centre."),
+    e("Pachouli School of Aesthetics", "karol-bagh", "", note="Branch centre."),
+    e("LA International Makeup Academy", "vishal-enclave", "2nd floor, A6, Vishal Enclave",
+      note="Makeup, hair, nails, skincare."),
+    e("PD Beauty Academy", "rohini", "", note="1-month and 3-month makeup courses plus beauty courses, run inside a working salon."),
+    e("MBJ Makeup Studio and Salon", "janakpuri", ""),
+    e("International Beauty Academy", "pandav-nagar", "B-8, Pandav Nagar",
+      note="Thin web presence. Included for area coverage, not recommended."),
+    e("Swiss School of Beauty", "rohini", "", note="Small chain with a Rohini and a Dwarka branch. Markets 'recognised courses' without saying recognised by whom."),
+    e("Swiss School of Beauty", "dwarka", "", note="Second branch."),
+    e("M CLAP Hair, Beauty & Makeup Academy", "tejab-mill", "Tejab Mill chowk, near Shahdara metro",
+      note="Hair, beauty, makeup."),
+    e("Nanak Training Institute", "chanderlok", "566, Nanak Bhawan, Chanderlok, Shahdara",
+      note="A general vocational institute, not a beauty specialist: beauty culture and wellness plus a makeup artist programme alongside computer and tailoring courses."),
+    e("Shivani Makeovers", "dwarka", "", note="Professional makeup, hair styling, self-makeup, bridal."),
+    e("Ragini Makeovers (RK)", "nangloi", "", note="Makeup, hairstyling, nail art; short-term and diploma formats, bridal and editorial."),
+    e("K2N Beauty Lounge & Academy", "rohini", "", note="A salon that also teaches. Thin web presence."),
+]
+
+
+CABIN = [
+    # --- Frankfinn, four Delhi centres from its own location guide ---
+    e("Frankfinn Institute of Air Hostess Training", "vishal-enclave", "A-16, Vishal Enclave, Rajouri Garden",
+      note="Aviation and hospitality services, cabin crew, ground services. 11 months typical, 2 hours a day. Trading since 1993."),
+    e("Frankfinn Institute of Air Hostess Training", "nirman-vihar", "E-354, near Nirman Vihar metro gate 2",
+      note="Older listings showing a Laxmi Nagar centre are stale; this is the current one."),
+    e("Frankfinn Institute of Air Hostess Training", "shakti-nagar", "28/6, Nangia Park Chowk, Shakti Nagar"),
+    e("Frankfinn Institute of Air Hostess Training", "south-extension", "M-3, 2nd floor, South Extension Part 2, above Kotak",
+      note="Registered office is at Janakpuri."),
+
+    # --- Aptech Aviation ---
+    e("Aptech Aviation Academy", "janakpuri", "B1/637, near Janakpuri East metro, pillar 563",
+      note="Certified Professional in Cabin Crew Services, plus a separate ground staff certification."),
+    e("Aptech Aviation Academy", "rajouri-garden", "A-1, Ring Road, Rajouri Garden"),
+    e("Aptech Aviation Academy", "preet-vihar", "81, Defence Enclave, Vikas Marg"),
+
+    # --- the one that also recruits ---
+    e("TNC Aviation", "aerocity", "Worldmark 1, Aerocity",
+      note="Also recruits cabin crew for airlines, so it sits closer to hiring than the rest of this list. Worth calling first for that reason."),
+    e("TNC Aviation", "nehru-place", "Nehru Place office", note="Second office."),
+
+    # --- Lajpat Nagar and South Ex ---
+    e("Tritya Air Hostess Academy (TAHA)", "link-road", "75, Link Road, Lajpat Nagar III, 2nd and 3rd floor",
+      note="Cabin crew, air hostess, ground staff, airport and aviation management, travel and tourism. Its own site also gives G-5, South Ex Part 1, opposite South Ex metro gate 2; the Lajpat Nagar address comes from directory listings, so confirm which one is teaching."),
+    e("Tritya Air Hostess Academy (TAHA)", "south-extension", "G-5, South Extension Part 1, opposite South Ex metro gate 2",
+      note="The address on the academy's own site. See the Lajpat Nagar entry: one of the two is the teaching address and the research could not settle which."),
+    e("Skylark Institute of Travel", "lajpat-nagar", "C-1/108, Lajpat Nagar 1",
+      note="Air hostess and cabin crew, airfares and ticketing, travel and tourism, hospitality. 4-month aviation and tourism course, 5 days a week, 12th pass."),
+    e("Alroz Aviation", "lajpat-nagar", "B-113, Lajpat Nagar 1, 1st floor",
+      note="Unusually straight on its own site: says batch dates and a placement report are not published, and that employment depends on the employer's selection."),
+    e("Delhi Air Hostess Academy", "lajpat-nagar", "O-13, 3rd floor, Lajpat Nagar II",
+      note="Air hostess 11 months, cabin crew 18 months, ground staff 5 months."),
+    e("Delhi Air Hostess Academy", "dwarka-sector-7", "E-1081, Ramphal Chowk, Sector 7, Dwarka"),
+    e("Camrin Airhostess", "south-extension", "G-10, South Extension Part 1",
+      note="Certificate 11 months, advanced certificate 6 months, ground services 6 months."),
+    e("Air Grace Aviation Academy", "barakhamba-road", "514 and 208, New Delhi House, Barakhamba Road",
+      note="Mostly ticketing and travel: Amadeus and Galileo, IATA fares and BSP, visa, travel and tourism, plus air hostess training."),
+
+    # --- Dwarka and west Delhi ---
+    e("Vision Institute of Aviation", "dwarka-sector-7", "F-647, Palam Extension, Sector 7",
+      seats="30 per track per year",
+      note="Cabin crew 1 year over 2 semesters, plus DGCA CAR-66 AME, which is genuinely regulated. The only published intake number on this list."),
+    e("Ambiance Fly Institute", "dwarka-sector-7", "2nd floor, Plot 160, Palam Extension, Sector 7"),
+    e("Airborne Aviation Academy", "dwarka-sector-7", "E-549, 2nd floor, Ramphal Chowk, Sector 7",
+      note="Cabin crew 12 weeks, Rs 54,000 published, Class 12 any stream. Its own material states there is no DGCA exam for cabin crew, which is the most honest page in this sector."),
+    e("CITA Aviation Academy", "dwarka-sector-23", "Mahadev Tower, A-1/17/1, Sector 23B, opposite Yashobhoomi"),
+    e("Future Aviation Institute", "dwarka-sector-18", "Sector 18, Dwarka",
+      note="Carries DGCA recognised, govt approved, IATA affiliated, ISO 9001:2015 and Skill India Partner badges. None of them could be verified."),
+    e("Alaska Aviation Academy", "palam-village", "WZ-303, Palam Village"),
+    e("Alaska Aviation Academy", "palam-village", "WZ-871A, Bata Chowk, Palam Village"),
+    e("Alaska Aviation Academy", "dwarka-sector-7", "B-173, Palam Extension, Ramphal Chowk, Sector 7"),
+    e("YKG Aviation Academy", "dwarka-sector-1", "RZ-9, 2nd floor, Palam Vihar, Sector 6, Dwarka",
+      note="IATA-aligned courses; claims to be an IATA Authorised Training Centre, which is checkable on IATA's own centre list and was not checked."),
+    e("International Cabin Crew Academy (ITNL)", "dwarka-sector-8", "Plot 3 and 4, Bagdola Village Extension, Sector 8",
+      note="Publishes upcoming batch start dates."),
+    e("Airolus Academy", "dwarka-sector-8", "Bagdola, Sector 8, Dwarka",
+      note="Has pages for Laxmi Nagar, Karol Bagh and Uttam Nagar East, but the address on every one is Dwarka. Those are search pages, not branches."),
+    e("Fly AIA", "sadh-nagar", "WZ-194, Sadh Nagar, Palam Colony"),
+    e("Fly AIA", "dwarka-sector-1", "Shop 2, Sector 1, Dwarka"),
+    e("Skylynn Aviation", "mahavir-enclave", "E-9, Mahavir Enclave Part 1",
+      note="Says a 1:8 mentor ratio and limited seats per batch, but publishes no number."),
+    e("Flywings (fwstc)", "dwarka", "Dwarka campus", note="Second campus in Gurgaon."),
+
+    # --- north, east, Janakpuri ---
+    e("Flying Queen Air Hostess Academy", "kohat-enclave", "Pitampura",
+      note="Its site is keyword-stuffed with Rohini, Shalimar Bagh, Karol Bagh and Laxmi Nagar; those are search bait, not branches."),
+    e("IGIA India", "janakpuri", "A-1/175, Janakpuri West, Najafgarh Road, opposite metro pillar 612",
+      note="Cabin crew, airport ground management, air ticketing and pilot ground classes. Publishes its next cabin crew batch start date."),
+    e("CEA Aviation", "laxmi-nagar", "H-58, upper ground floor, Main Vikas Marg, near metro pillar 37"),
+
+    # --- the two handled with care ---
+    e("Airborne Airhostess Academy", "central-delhi", "", nometro=True,
+      note="A different brand from Airborne Aviation. No Delhi address on its site at all, only 'Delhi NCR', and its 250 figure is classroom capacity, not intake. Listed so it is not confused with the Dwarka one, not as a place to send anyone."),
+]
+
+HOTEL = [
+    # --- government-run ---
+    e("IHM Pusa", "pusa", "Library Avenue, Pusa",
+      seats="120 food production, 120 bakery, 60 F&B service",
+      note="Ministry of Tourism's flagship, NCHMCT-affiliated, certificate issued by NCHMCT. 18-month diplomas plus craft certificates. Its brochure is the only placement document on this whole list that can be checked: it names the hotels that took its students for industrial training, with student counts."),
+    e("Delhi Institute of Hotel Management & Catering Technology (DIHM&CT)", "lajpat-nagar",
+      "Lajpat Nagar IV, near LSR",
+      seats="48 food production, 48 bakery, 24 front office, 24 F&B service",
+      note="Delhi government's own institute, the old Food Craft Institute. 18-month trade diplomas affiliated to Delhi's Board of Technical Education; one year in the institute plus six months industrial training. Also runs the JNU B.Sc from 2023-24."),
+    e("IHM Ashok", "chanakyapuri", "Inside Hotel Samrat, Chanakyapuri",
+      note="The only PSU institute, under ITDC and the Ministry of Tourism. B.Sc through NCHMCT-JEE; one-year diplomas in food production and in bakery under NIOS. Training kitchen, model restaurant and front-office lab on site, inside a working hotel."),
+
+    # --- run by a hotel group or an industry body ---
+    e("The Oberoi Centre of Learning and Development (OCLD)", "sham-nath-marg", "7, Sham Nath Marg",
+      note="The Oberoi Group's own school. Three-year STEP for Class XII passers aged 18-20, with an IGNOU Bachelor's in Tourism Studies, the group paying IGNOU fees, accommodation, meals, uniform and a monthly allowance. Selection by assessment, applications February to April."),
+    e("CII Institute of Hospitality", "chanakyapuri", "Delhi delivery at ITC Maurya, Chanakyapuri",
+      note="CII with EHL Lausanne: 18-month Swiss VET professional diploma taught inside ITC, IHCL and Hyatt hotels. Main campus is Gurugram, so confirm the current Delhi batch before treating it as a Delhi seat."),
+
+    # --- independents ---
+    e("IIHM Delhi", "mohan-cooperative", "B-2/70, Mohan Cooperative Industrial Estate, Mathura Road",
+      note="Private, since 1994, own entrance test (eCHAT). Degree, diploma and certificate routes from six months up."),
+    e("Indian Hotel Academy (IHA)", "meenakshi-garden", "112A, Meenakshi Garden, Najafgarh Road, Subhash Nagar",
+      note="Three-year degree, one-year diploma, six-month and three-month courses. NSDC training partner and THSC-affiliated, so its certificate carries a sector skill council name."),
+    e("Indian Hotel Academy (IHA)", "vasant-kunj", "Vasant Vihar campus", note="Second campus."),
+    e("The Hotel School (THS)", "kapashera", "989, near Oberoi Farm, Kapashera",
+      note="Fifteen years in, next to the Aerocity hotel cluster. Diploma, degree and certificate levels."),
+    e("Institute of Bakery & Culinary Arts (IBCA)", "new-krishna-park", "C-6/7, New Krishna Park, Vikaspuri",
+      note="The bakery specialist: 4, 9, 12 and 18-month bakery and pastry diplomas plus culinary. Approved CTH (UK) teaching centre, City & Guilds certification claimed."),
+    e("Institute of Bakery & Culinary Arts (IBCA)", "vikaspuri", "DDA Flats, Vikaspuri", note="Second branch."),
+    e("Kalakriti Academy", "vishnu-garden", "M-5 and 6, Shayam Nagar, Vishnu Garden, near Subhash Nagar metro",
+      note="One-year diploma covering food production, F&B service, front office and housekeeping, five months of it industrial training."),
+    e("Delhi Institute of Hotel Management & Tourism (DIHMT)", "guru-nanak-pura",
+      "A-1/89, Raja Tower, Guru Nanak Pura, Laxmi Nagar",
+      note="Diploma in hotel management and catering technology, two-year advanced diploma after Class 10, separate diplomas in food production and F&B service."),
+    e("LBIIHM (Lakshya Bhartee Institute of International Hotel Management)", "rohini", "Rohini",
+      note="Degree and diploma in hotel management; culinary competition results on its record."),
+    e("British IHM", "nirman-vihar", "Nirman Vihar centre",
+      note="Diploma, degree and a six-month certificate in hotel operations. Advertises a 100% placement guarantee, unverified."),
+    e("British IHM", "patel-nagar", "Patel Nagar centre"),
+    e("British IHM", "rohini", "Rohini centre"),
+    e("ABHI Institute of Hotel Management", "dwarka-sector-7", "E-1065, Palam Extension, Sector 7, Dwarka",
+      note="Since 2008. Degree and diploma with international internships. Advertises 100% placement, unverified."),
+    e("Edu Brain Academy", "okhla-phase-2", "A-13, FIEE Complex, Okhla Phase 2",
+      note="Mainly a design and media college that also runs a one-year diploma in bakery and patisserie and an international diploma in hospitality management."),
+    e("Edu Brain Academy", "ramesh-nagar", "C-134, Ramesh Nagar, Rajouri Garden", note="Second campus."),
+    e("IPSM Institute of Hotel Management", "central-delhi", "", nometro=True,
+      note="Six-month and one-year certificates in front office, food production, bakery and cookery, F&B service and housekeeping. The Delhi address was never pinned, so no metro is given."),
+    e("Hope Institute of Hospitality Management", "central-delhi", "", nometro=True,
+      note="One-year hotel management, one-year food production, 1.5-year diploma, B.Voc. Advertises a 100% job guarantee, unverified. The Delhi address was never pinned."),
+    e("DHMI (run by DPMI Vocational Institute)", "central-delhi", "", nometro=True,
+      note="Franchise chain with branches outside Delhi too. The Delhi branch address was not on the page the research read."),
+    e("JIMS (Jagan Institute)", "rohini", "Rohini",
+      note="A management college that also runs BHM, a one-year diploma and a six-month certificate; lists IHG Academy as its education partner."),
+    e("Banarsidas Chandiwala Institute of Hotel Management", "kalkaji", "Kalkaji",
+      note="A GGSIPU degree college, AICTE-approved and NAAC A+, that also runs short-term certificate courses. Included because it teaches the short courses; the degree side is a separate question."),
+]
+
+
+# Areas used only by nursing, where the area name matters for the tabs but the
+# metro comes from the walking route in the source research, not from a
+# coordinate of ours.
+AREA_NAMES = {
+    "ansari-nagar": "Ansari Nagar", "baba-kharak-singh-marg": "Baba Kharak Singh Marg",
+    "delhi-cantt": "Delhi Cantt", "lok-nayak": "Lok Nayak", "dilshad-garden": "Dilshad Garden",
+    "hari-nagar": "Hari Nagar", "swami-dayanand": "Swami Dayanand Hospital",
+    "bara-hindu-rao": "Bara Hindu Rao", "malka-ganj": "Malka Ganj", "darya-ganj": "Darya Ganj",
+    "okhla": "Okhla", "tis-hazari": "Tis Hazari", "tughlakabad": "Tughlakabad",
+    "jamia-hamdard": "Jamia Hamdard", "rajinder-nagar": "Rajinder Nagar",
+    "sarita-vihar": "Sarita Vihar", "paschim-vihar": "Paschim Vihar", "rajpur-road": "Rajpur Road",
+    "vasundhara-enclave": "Vasundhara Enclave", "jaunti": "Jaunti", "jwalapuri": "Jwalapuri",
+    "shyam-vihar": "Shyam Vihar", "ranhola": "Ranhola", "rithala": "Rithala",
+    "roshanpura": "Roshanpura", "budhpur": "Budhpur", "kanjhawala": "Kanjhawala",
+    "mahipalpur": "Mahipalpur", "asola": "Asola", "new-ashok-nagar": "New Ashok Nagar",
+    "chhatarpur": "Chhatarpur", "mundka": "Mundka", "gopal-nagar": "Gopal Nagar",
+    "jharoda-kalan": "Jharoda Kalan", "najafgarh": "Najafgarh", "narela": "Narela",
+    "bawana": "Bawana", "burari": "Burari", "nangloi": "Nangloi",
+}
+
+
+def n(name, seats, area, station, km, note=""):
+    return e(name, area, "", seats=seats, note=note, station=station, km=km, basis="walk")
+
+
+NURSING = [
+    n("AIIMS College of Nursing", "152", "ansari-nagar", "AIIMS", None,
+      "101 B.Sc plus 51 Post Basic seats, from its 2026 prospectus. The Delhi Nursing Council list has no AIIMS row, so this figure comes from the prospectus and the Indian Nursing Council listing. Walking route not pinned: Maps resolved the origin to the adjacent VMMC/Safdarjung pin."),
+    n("Rajkumari Amrit Kaur College of Nursing", "104", "lajpat-nagar", "Moolchand", 0.1),
+    n("Lady Hardinge Medical College", "50", "connaught-place", "Rajiv Chowk", 0.9),
+    n("VMMC and Safdarjung Hospital", "50", "ansari-nagar", "AIIMS", 0.7),
+    n("Dr RML Hospital", "50", "baba-kharak-singh-marg", "Shivaji Stadium", 1.0),
+    n("Army Hospital Research and Referral", "40", "delhi-cantt", "Dhaula Kuan", 1.3),
+    n("Ahilya Bai College of Nursing", "40", "lok-nayak", "Delhi Gate", 1.3),
+    n("Florence Nightingale College of Nursing, GTB Hospital", "77", "dilshad-garden", "Jhilmil", 1.5),
+    n("Panna Dai College of Nursing, DDU Hospital", "40", "hari-nagar", "Subhash Nagar", 1.9),
+    n("Rajmata Vijayaraje Scindia College of Nursing", "20", "swami-dayanand", "Mansarovar Park", 1.0),
+    n("Institute of Liver and Biliary Sciences", "30", "vasant-kunj", "Chhatarpur", 1.4),
+    n("IHBAS College of Nursing", "28", "dilshad-garden", "Mansarovar Park", 1.0),
+    n("Lady Reading Health School", "40", "bara-hindu-rao", "Tis Hazari", 2.3),
+    n("Rural Health Training Centre, Najafgarh", "40", "najafgarh", "Najafgarh", 0.3),
+    n("Hindu Rao College of Nursing", "20", "malka-ganj", "Tis Hazari", 1.5),
+    n("Kasturba College of Nursing", "20", "darya-ganj", "Jama Masjid", 0.5),
+    n("Holy Family College of Nursing", "165", "okhla", "Sukhdev Vihar", 0.7),
+    n("St Stephen's College of Nursing", "135", "tis-hazari", "Tis Hazari", 0.5),
+    n("Lakshmi Bai Batra College of Nursing", "60", "tughlakabad", "Greater Kailash", 5.2),
+    n("Rufaida College of Nursing", "185", "jamia-hamdard", "Greater Kailash", 4.5),
+    n("Sir Ganga Ram College of Nursing", "40", "rajinder-nagar", "Karol Bagh", 0.8),
+    n("Smt J R T Moolchand College of Nursing", "30", "lajpat-nagar", "Lajpat Nagar", 0.5),
+    n("Indraprastha Apollo College of Nursing", "50", "sarita-vihar", "Jasola-Apollo", 0.2),
+    n("Ginni Devi Action College of Nursing", "30", "paschim-vihar", "Paschim Vihar East", 0.7),
+    n("Sant Parmanand College of Nursing", "50", "burari", "Majlis Park", 6.8,
+      "DMRC lists both Burari and Jharoda Majra as Station Closed, updated 9 Dec 2026, so the nearest running station is Majlis Park."),
+    n("Tirath Ram Shah College of Nursing", "30", "rajpur-road", "Tis Hazari", 0.7),
+    n("Max College of Nursing", "10", "saket", "Malviya Nagar", 0.5),
+    n("Dharamshila Narayana College of Nursing", "10", "vasundhara-enclave", "Trilokpuri-Sanjay Lake", 1.7),
+    n("Rajiv Gandhi Cancer Institute College of Nursing", "20", "rohini-sector-5", "Dr Baba Saheb Ambedkar Hospital", 0.5),
+    n("Shakuntla College of Nursing", "150", "jaunti", "Tikri Kalan", 7.4),
+    n("Sushila College of Nursing", "170", "narela", "Samaypur Badli", 15.7,
+      "No operating station in Narela. The nearest running station is Samaypur Badli, 15.7 km away; Narela is a DMRC Phase IV project, not an open station."),
+    n("Maharaja Agarsain College of Nursing", "100", "narela", "Samaypur Badli", 13.4,
+      "Bawana Road, Narela. No operating station in Bawana or Narela; Samaypur Badli is the nearest running station, 13.4 km away."),
+    n("AIM's College of Nursing", "100", "jwalapuri", "Nangloi", 1.6,
+      "Uncertain: the Delhi Nursing Council gives A-589-90 Jwalapuri, while the Maps listing for the college is in Nilothi Village, so both the location and the walk may differ."),
+    n("Delhi College of Nursing", "90", "shyam-vihar", "Najafgarh", 2.7),
+    n("Impact Paramedical and Health Institute", "140", "nangloi", "Nangloi", 2.4),
+    n("Saviour College of Nursing", "150", "ranhola", "Rajdhani Park", 4.3,
+      "Pending cross-check against Dwarka Mor before this is called definitively nearest."),
+    n("Salokaya College of Nursing", "100", "rithala", "Rithala", 0.4),
+    n("Mata Risalo Devi College of Nursing", "90", "narela", "Samaypur Badli", 17.1,
+      "No operating station in Narela. Samaypur Badli is the nearest running station, 17.1 km away."),
+    n("Shreem College of Nursing", "60", "roshanpura", "Dhansa Bus Stand", 1.8),
+    n("Sarah College of Nursing", "90", "budhpur", "Haiderpur Badli Mor", 7.5),
+    n("Brahm Shakti College of Nursing", "50", "kanjhawala", "Rithala", 3.5),
+    n("Institute of Public Health and Hygiene", "100", "mahipalpur", "Delhi Aerocity", 1.1),
+    n("Institute of Paramedical Sciences and Research", "80", "asola", "Chhatarpur", 6.5),
+    n("DPMI Vocational Institute", "80", "new-ashok-nagar", "New Ashok Nagar", 0.4),
+    n("Institute of Para Medical Technology", "75", "chhatarpur", "Chhatarpur", 1.2),
+    n("M R Bharti College of Nursing", "80", "mundka", "Mundka", 0.5),
+    n("Akanksha College of Nursing", "55", "gopal-nagar", "Dhansa Bus Stand", 0.8),
+    n("Baba Haridass College of Nursing", "80", "jharoda-kalan", "Dhansa Bus Stand", 5.0),
+]
+
+# ---------------------------------------------------------------- categories 5-8
+# Same entry shape, plus worth / worth_kind. worth_kind is "checkable" when the
+# awarding body's own register confirms it, "claim" when the institute says so
+# and no register was checked, and "own" when it issues its own certificate.
+
+TRAVEL = [
+    e("TMI Academy", "defence-colony", "E-4, Defence Colony, Ring Road",
+      note="IATA programmes on IATA's own register, centre code TMI: Foundation in Travel & Tourism with Amadeus, the same with Travelport+, Cargo Introductory Diploma, Ground Operations Management with AHM, Passenger Ground Services, Airline Cabin Crew Training. Own programmes include a 1-year Professional Diploma in Aviation, Travel and Hospitality Management, a 4-month Diploma in Travel and Tourism Management covering MICE with Galileo and Amadeus, a 6-month Diploma in Travel Management and Airport Handling, and a 3-month Weddings, Event and MICE Management course.",
+      worth="IATA Authorised Training Centre, code TMI, on IATA's register", worth_kind="checkable"),
+    e("Bird Education Society for Travel & Tourism", "connaught-place", "L-40, Connaught Circus, Connaught Place",
+      note="IATA courses on IATA's register, centre code QEV: Foundation in Travel & Tourism with Amadeus, GDS Fares and Ticketing, Cargo Introductory Diploma, Passenger Ground Services. Its own portfolio covers aviation, travel, tourism and hospitality diplomas. It also calls itself India's first and only IATA Regional Training Partner, which is the institute's claim and not something IATA's training-centre page states.",
+      worth="IATA Authorised Training Centre, code QEV, on IATA's register", worth_kind="checkable"),
+    e("The Tourism School", "connaught-place", "801, Rohit House, 3 Tolstoy Marg, near Barakhamba Road metro gate 4",
+      note="Prints its 2026 fees: GDS Practical Amadeus for IATA air ticketing, 1 month, Rs 16,000 plus 18% GST (Rs 18,880); Tourism, Air Ticketing and Air Hostess Foundational Diploma, 6 months, Rs 30,000; GDS practical Amadeus, 2 months, Rs 60,000; GDS, 4 months, Rs 1,60,000.",
+      worth="Not on IATA's authorised training centre register. Its 'IATA recognition' wording is the school's own and could not be verified.", worth_kind="own"),
+    e("Skylark Institute of Travel", "lajpat-nagar", "C-1/108, Lajpat Nagar 1",
+      note="Air Ticketing and Tourism Management, 4 months, five days a week, 12th pass minimum, plus air hostess and cabin crew and corporate training. Claims 95% placement, which is marketing.",
+      worth="No awarding-body registration found; certificates are the institute's own.", worth_kind="own"),
+    e("Air Grace Aviation Academy", "barakhamba-road", "514, 5th floor and 208, 2nd floor, New Delhi House, Barakhamba Road, near metro gate 6",
+      note="Diploma and advanced diploma in Air Ticketing, Travel and Tourism Management: airport handling, IATA world geography, BSP remittance, visa filing, MICE management, tour guide management, plus Amadeus, Galileo and Sabre GDS modules. It also guides toward IATA agency accreditation, which is travel-agency accreditation and not a training qualification.",
+      worth="Nothing beyond its own certificate.", worth_kind="own"),
+    e("Frankfinn Institute of Air Hostess Training", "south-extension", "M-3, 2nd floor, South Extension Part 2, above Kotak",
+      note="Hospitality, Travel and Customer Service, 11 months, 3 to 5 days a week, 2 hours a day, plus air hostess and ground staff programmes. Mostly a cabin crew institute with travel as one strand, so it is listed once and cross-linked.",
+      worth="Own certificate.", worth_kind="own"),
+]
+
+BAKERY = [
+    e("Institute of Bakery & Culinary Arts (IBCA)", "new-krishna-park",
+      "C-6 and 7, Ground Floor, New Krishna Park, Vikaspuri, near Janakpuri West metro",
+      note="Bakery and pastry campus. Advanced Diploma in Bakery and Pastry Arts Level 3, 9 months; Diploma Level 2, 6 months (City and Guilds 8064-02); Bakery and Pastry Arts, 4 months (THSC Commis Chef Level 1); Advanced Diploma in Culinary Arts Level 3, 9 months; Diploma in Culinary Arts Level 2, 6 months (City and Guilds 8064-01); Veg Culinary Certificate, 4 months; baking hobby course, 10 sessions. January 2027 batch open.",
+      worth="States accreditation by City and Guilds London, CTH and THSC.", worth_kind="claim"),
+    e("Institute of Bakery & Culinary Arts (IBCA)", "vikaspuri",
+      "WZ 14A, 3rd floor, Mandap Banquet Building, DG-II Road, DDA Flats, Vikaspuri",
+      note="Culinary campus, the second of its two.", worth="As above.", worth_kind="claim"),
+    e("IICA - International Institute of Culinary Arts", "hauz-khas", "Daryacha, 39 Hauz Khas Village Road, Hauz Khas Village",
+      note="Founded 2005. Diploma in Culinary Arts Level 2, 1 year; Diploma in Bakery and Patisserie Level 2, 6 months; Pastry and Hospitality Management Programme Level 3/5, 12 months; Culinary and Hospitality Management Programme Level 3/5, 2 years; Dual Diploma in Culinary Arts and Hotel Management; Advanced Diploma in Culinary Arts; Diploma in Bakery (Eggless); hobby chef programmes.",
+      worth="States accreditation by City and Guilds, plus ProChef certification from the Culinary Institute of America.", worth_kind="claim"),
+    e("Cook & Bake Academy", "paschim-vihar", "27, Shiv Market, A-4 Block, Paschim Vihar, near Paschim Vihar West metro",
+      note="Diploma in Bakery and Patisserie against City and Guilds Level 2, qualification 8064-02: 6 months intensive practicals, 4 months of five-star hotel industrial training, 2 months assessment and placement support. Culinary diplomas on the same pattern.",
+      worth="States City and Guilds Level 2 (8064-02) and Worldchefs-aligned certification.", worth_kind="claim"),
+    e("Delhi Bakery School", "kohat-enclave", "370, Kohat Enclave, Pitampura, opposite metro pillar 342",
+      note="Prints its dates: Professional Advanced Diploma, 5 months, 3 Dec 2026 to 30 Apr 2027; Professional Diploma, 4 months, 3 Dec 2026 to 31 Mar 2027; one-month course, 2 to 31 Dec 2026; six-week programme, 3 Dec 2026 to 15 Jan 2027; Fondant Master, 8 to 18 Dec 2026. Eggless baking is the house specialism.",
+      worth="States a FICSI training partnership, which is checkable; its 'internationally accredited' line names no body.", worth_kind="claim"),
+    e("TGCA - Tedco Global Chefs Academy", "connaught-place", "M-72, Connaught Circus, Block M, Connaught Place",
+      note="Diploma in Culinary Arts; Diploma in Bakery and Pastry Arts; Certificate in Bakery and Pastry Arts; Certificate in Culinary Arts; 8-weekend bakery and pastry programme; hobby chef programmes. Diplomas run 6 months to a year.",
+      worth="States City and Guilds IVQ, delivered in India with Manipal Global Education.", worth_kind="claim"),
+]
+
+EVENTS = [
+    e("NIEM - The Institute of Event Management", "south-extension",
+      "H-68, 3rd floor, near Bengali Sweets, South Extension Part 1",
+      note="Diploma in Events, 11 months, Rs 1,15,050 including GST; PG Diploma in Events, 11 months, Rs 1,30,390; Associate Diploma. Classes on alternate days, practicals three times a week, workshops in flower, light and sound, balloon decor, SFX, wedding planning and vendor management. Running since 2000 from Pune and Mumbai; the Delhi centre opened in 2016.",
+      worth="States NSDC approval and partnerships with IFEA, FICCI, CII and EEMA. No awarding-body register checked.", worth_kind="claim"),
+    e("TIEM - Tritya Institute of Event Management", "south-extension",
+      "G-5, 2nd floor, South Extension Part 1 Main Market, opposite South Ex metro gate 2",
+      note="BBA and MBA in Event Management, Diploma and PG Diploma in Event Management, wedding planning courses. Admission through its own TIEMCET entrance test. Established 2010 under Tritya Educational Trust. An aggregator quotes the diploma at about Rs 1.6 lakh; TIEM's own site prints no fee, so that figure is unverified.",
+      worth="Institutional certificates; no awarding-body registration found.", worth_kind="own"),
+    e("AEP - Academy of Event Planning", "patel-nagar", "18/30, 3rd floor, East Patel Nagar, Patel Nagar metro 500 m",
+      note="Certificate in Event Management, 6 months; Diploma, 12 months; PG Diploma, 12 months; BBA, 3 years; MBA, 2 years; Certificate in Wedding Planning, 6 months, 120 hours of theory plus 100-150 hours of workshops, venue and live-event work. Established 2016.",
+      worth="States affiliation with MESC, the Media and Entertainment Skills Council under Skill India. An aggregator says the degree programmes run through Singhania University, which the university's own site does not confirm.", worth_kind="claim"),
+    e("IEM - Institute of Event Management, Delhi centre", "greater-kailash",
+      "2nd floor, Spacetime Management Design House Complex, Greater Kailash II, Chittaranjan Park",
+      note="Diploma in Event Management; Diploma in Hospitality and Event Management; PG Diploma in Event Management; Certificate Programme in Event Management; Diploma in International Event Management, 6 months academic plus 4 months industrial exposure and a global study trip; BBA with Event Management. Fees are not printed for the Delhi centre.",
+      worth="Institutional certificates; no awarding-body registration found.", worth_kind="own"),
+    e("ACTERM - India Exposition Mart", "greater-noida",
+      "India Expo Centre and Mart, Plot 23-25 and 27-29, Knowledge Park II, Greater Noida; Delhi office at 210 Atlantic Plaza, Mayur Vihar Phase I",
+      note="NCR, not Delhi: the teaching happens at the venue. Diploma in Trade Fair, Event and Convention Management, and a Professional Certificate Programme in the same, 11 months, 3 to 5 days a week, 2 hours a day. Venue-side curriculum: venue management, logistics and freight, site management, fabrication and stand design, audio-visual, finance and budgeting. The only genuinely MICE-specific programme in the region.",
+      worth="Run by the exhibition venue operator itself; the certificate is IEML's own.", worth_kind="own", nometro=True, ncr=True),
+    e("ITFA - Indian Trade Fair Academy", "noida-sector-62",
+      "611-612, 6th floor, Tower B, Noida One IT Park, Sushil Marg, Sector 62, Noida",
+      note="NCR, not Delhi. Certificate in Trade Fair Management, 6 months, any graduate; Diploma, 12 months, BA/B.Sc/BBA; Advanced Diploma, 12 months plus a year of industry experience; Diploma in 3D Design. Advertises a 100% job guarantee, which is marketing.",
+      worth="A registered non-profit education and trade-promotion body; certificates are its own.", worth_kind="own", nometro=True, ncr=True),
+]
+
+SPA = [
+    e("Aarya Beauty & Wellness Academy", "chhatarpur", "D-35, Building No. 711, 100ft Road, near Jal Board, Chhatarpur",
+      note="Certificate in Spa Therapy (Basic), 2 weeks, 30 hours; (Advanced), 6 weeks, 80 hours; Diploma in Spa Therapy, 12 weeks, 300 hours. Swedish, deep tissue, Balinese, sports, hot stone and shiatsu massage, foot reflexology, body polish and scrubs, aromatherapy, Ayurvedic massage, facials.",
+      worth="Claims government affiliation supported by Skill India, NSDC and CPISD. It is not on the Beauty and Wellness Sector Skill Council's empanelled list, so the claim is unverified and the certificate is its own.", worth_kind="claim"),
+    e("Blossom Kochhar College of Creative Arts & Design", "greater-kailash",
+      "R-67, Hansraj Gupta Road, Greater Kailash Part 1",
+      note="CIDESCO Level 2 Aesthetic, Level 3 Skin Care, Level 4 Manual, Level 5 Body Therapy; BKCCAD Body Therapy Course, 25 working days, aimed at body therapist, spa service expert and massage therapist.",
+      worth="On CIDESCO's own school register as school IN464, certified by CIDESCO Zurich. The only Delhi school confirmed on an international awarding body's register for body and spa therapy.", worth_kind="checkable"),
+    e("VLCC School of Beauty", "lajpat-nagar", "Plot No 2, Block B, Veer Savarkar Marg, near Axis Bank, Lajpat Nagar II",
+      note="Spa therapy at beginner, intermediate and advanced levels: Certificate in Oriental Spa Therapies; the Western stream covers Swedish, aromatherapy, body polish and wraps, Lomi Lomi; the Oriental stream covers reflexology, Thai and Balinese; the advanced level adds spa facials, spa manicure and pedicure, spa cuisine.",
+      worth="VLCC School's own certificate. The chain claims 25-plus years and 1.5 lakh students trained.", worth_kind="own"),
+    e("VLCC School of Beauty", "dwarka", "C1/713E, Palam Extension, Sector 7, Shiksha Bharti School Road, above Yes Bank",
+      note="Same spa therapy ladder as the Lajpat Nagar centre.", worth="Own certificate.", worth_kind="own"),
+    e("Sushanto Institute of Beauty & Wellness", "west-delhi", "",
+      note="200-hour therapist training, 100 hours theory and 100 hours practical, leading to SIBW certification, plus shorter at-your-pace spa and beauty courses. The site gives the area only: the institute records that its Aerocity spa closed in 2017 and the physical institute moved to West Delhi, so there is no address to pin.",
+      worth="Faculty hold CIBTAC, HABIA and CIDESCO certifications, but the institute itself is on neither register, so the certificate is SIBW's own.", worth_kind="own", nometro=True),
+    e("Sandhya Ramanadhar Foundation", "bawana", "B-48, Sector 5, Bawana Industrial Area",
+      note="BSS Diploma in Spa Management, 6 months, Rs 12,500; BSS Diploma in Panchakarma and Massage Therapy, 1 year, Rs 35,000, covering anatomy and physiology, Ayurvedic history, Keraliya panchakarma and Ayurveda panchakarma and massage, with five practical papers.",
+      worth="Certificates are issued under Bharat Sevak Samaj, a government-promoted society rather than a regulator, so it is a low-weight certificate.", worth_kind="own"),
+    e("London Beauty Academy", "south-extension", "F-38, 2nd floor, South Extension Part 1",
+      note="Makeup, hair, skin, nails, nutrition, salon management, hair and lash extensions; content revised to March 2025.",
+      worth="On the Beauty and Wellness Sector Skill Council's empanelled list for South Delhi, valid to Feb 2027. Endorsement by QUALIFI, HABIA and BPRO is the academy's claim and was not confirmed on those bodies' lists.", worth_kind="checkable"),
+    e("London Beauty Academy", "paschim-vihar", "A-6/4, First Floor, Paschim Vihar",
+      note="Second Delhi branch. There is also a Noida branch in Sector 32.", worth="As above.", worth_kind="checkable"),
+]
+
+# An institute that belongs to a second category. The record is shared: one
+# institute carrying a list of categories, never a duplicate row.
+EXTRA = [
+    ("cabin-crew", e("Frankfinn Institute of Air Hostess Training", "janakpuri",
+                     "721, Suneja Tower-2, Janakpuri",
+                     note="The fifth Delhi centre on Frankfinn's own location guide.")),
+    ("travel-and-tourism", e("Frankfinn Institute of Air Hostess Training", "janakpuri",
+                             "721, Suneja Tower-2, Janakpuri",
+                             note="Travel and tourism is one strand of the 11-month Hospitality, Travel and Customer Service programme.")),
+    ("travel-and-tourism", e("Frankfinn Institute of Air Hostess Training", "nirman-vihar", "E-354, near metro gate 2")),
+    ("travel-and-tourism", e("Frankfinn Institute of Air Hostess Training", "rajouri-garden", "A-16, 2nd floor, Vishal Enclave")),
+    ("travel-and-tourism", e("Frankfinn Institute of Air Hostess Training", "shakti-nagar", "28/6, Nangia Park Chowk")),
+    ("spa-and-wellness", e("Orane International", "rajouri-garden", "A-11, Third Floor, Rajouri Garden",
+                           note="Runs spa therapy modules at this centre, alongside the makeup and beauty courses.")),
+    ("spa-and-wellness", e("Orane International", "vikaspuri", "C-6, First Floor, Vikaspuri",
+                           note="Runs spa therapy modules at this centre, alongside the makeup and beauty courses.")),
+    ("spa-and-wellness", e("Pachouli School of Aesthetics, Nutrition and Wellness", "shivalik",
+                           "A-13, Geetanjali Marg, Shivalik",
+                           note="Spa and aesthetics training inside the group's own working clinics, so the teaching address and the clinic address are the same. Four sites: Shivalik, 30 NWA Club Road West Punjabi Bagh, B-7 Model Town Phase 2, and 39 Samyak Tower Pusa Road Karol Bagh. Course lengths and fees are left blank because it publishes neither.")),
+    ("spa-and-wellness", e("Pachouli School of Aesthetics, Nutrition and Wellness", "punjabi-bagh", "30, NWA Club Road West, Punjabi Bagh")),
+    ("spa-and-wellness", e("Pachouli School of Aesthetics, Nutrition and Wellness", "model-town", "B-7, Model Town Phase 2")),
+    ("spa-and-wellness", e("Pachouli School of Aesthetics, Nutrition and Wellness", "karol-bagh", "39, Samyak Tower, Pusa Road, Karol Bagh")),
+]
+
+
+MODELLING = [
+    e("FIMA - Frankfinn Institute of Modelling and Acting", "tagore-garden",
+      "DE-84, 2nd and 3rd floor, opposite Metro Pillar 422, Tagore Garden",
+      note="Modelling, 8 weeks, 80 hours, age below 30, Rs 70,000 plus tax. Posing for high fashion, catalogue and editorial, stage presence, pageant preparation for Ms and Mr India, backstage preparation, self-promotion, and a mock shoot with a photographer whose pictures the student keeps.",
+      worth="FIMA's own certificate. A grooming institute that added modelling; it does not place models through an agency of its own.",
+      worth_kind="own", kind="Grooming school"),
+    e("FIMA - Frankfinn Institute of Modelling and Acting", "janakpuri",
+      "201, Suneja Tower II, District Centre, Janakpuri",
+      note="Second Delhi centre. A third is in Gurugram, at Plot 21A, Sector 18.",
+      worth="Own certificate.", worth_kind="own", kind="Grooming school"),
+    e("Studio 19 Modeling Academy", "lajpat-nagar",
+      "B-113, Lajpat Nagar 1, 1st floor. Visits by prior confirmation.",
+      note="Professional Modeling Course, 45 days, from Rs 35,000; Fashion, Modeling and Event Management, 3 months, from Rs 55,000; nine courses in all including acting, eligibility from 10th or 12th pass depending on the course. Ramp walk, posing, grooming, body language, portfolio, plus real fashion-show and pageant practice. The modelling arm of the Alroz group, which also runs Alroz Aviation and an events arm.",
+      worth="Its own certificate. Its '100% placement support' is a claim, not a placement report.",
+      worth_kind="own", kind="Agency that runs classes"),
+    e("Gleamdiva Academy", "dwarka-sector-7",
+      "E-1082, 2nd floor, Ramphal Chowk Road, Road No. 224, Block F, Sector 7, Dwarka",
+      note="Prints its prices: Modelling, Rs 55,460 marked down from Rs 95,000; Pageant Training, Rs 55,460 from Rs 95,000; Personality Development, Rs 35,400 from Rs 45,000. Run by Preeti Vashisht Joshi. Course length is not published on the course pages, so it is left blank here rather than inferred. Pageant coaching first and modelling second: the pitch is Miss India and Mrs India preparation.",
+      worth="Its own certificate.", worth_kind="own", kind="Grooming school"),
+    e("G&G Modeling Academy", "delhi-city", "",
+      note="The academy side of GNG Models, run by the photographer Praveen Bhat and the editor Reema Bhat. Neither the agency site nor the academy page publishes a street address, only the city, so there is nothing to pin. Duration and fee are not published either. The clearest case of an agency that runs classes: what is being sold is access to the agency's own shoots and bookings, which is worth something only if the bookings are real.",
+      worth="None beyond its own name.", worth_kind="own", kind="Agency that runs classes", nometro=True),
+    e("AAFT - Asian Academy of Film & Television", "noida-sector-16a",
+      "FC-14/15, Sector 16A, Noida Film City, Noida",
+      note="NCR, not Delhi. Certificate in Modelling, 3 months, five days a week, 80:20 practical to theory: runway walking and posing, camera confidence, grooming and styling, portfolio development, fitness and diet, body language and stage presence. EMI available.",
+      worth="AAFT's own certificate, from a film school rather than an agency.", worth_kind="own",
+      kind="Grooming school", nometro=True, ncr=True),
+]
+
+
+CATEGORIES = [
+    dict(slug="makeup-and-beauty", name="Makeup", entries=MAKEUP,
+         blurb="Academies and institutes for makeup, hair, skin and nails, from the Lajpat Nagar market out to the far colonies.",
+         note="Only four publish any seat or intake number, and two of those four are government: the Delhi government ITIs, 456 Cosmetology seats across nine institutes, and DSEU's 60-seat diploma. Where nothing is published the entry says so rather than carrying a guess."),
+    dict(slug="cabin-crew", name="Flight", entries=CABIN,
+         blurb="Cabin crew and air hostess training, not pilot schools.",
+         note="Two chains run multi-centre here. There is no DGCA licence, exam or approval for cabin crew: airlines select crew themselves and train them after hiring, so an academy certificate is preparation for a selection day, not a qualification airlines require. Three on this list carry a 'DGCA recognised' badge and none of them can be. Only one publishes an intake number (Vision, 30 per track per year)."),
+    dict(slug="hotel-training", name="Hotel", entries=HOTEL,
+         blurb="Craft and diploma training in food production, F&B service, housekeeping and front office.",
+         note="Two publish an intake number: IHM Pusa and DIHM&CT. NCHMCT's own affiliated lists confirm only three Delhi institutes, Pusa, DIHM&CT and IHM Ashok; everything else in the independent list issues its own certificate."),
+    dict(slug="nursing", name="Nursing", entries=NURSING,
+         blurb="Every institution the Delhi Nursing Council recognises, with its sanctioned seats.",
+         note="3,456 seats a year. Seats come from the Delhi Nursing Council's recognised-institutes list dated 8 September 2026, except AIIMS, which the list omits: its 152 seats come from its 2026 prospectus and the Indian Nursing Council listing. Metro distances here are Google Maps walking routes, so they are walking km, unlike the other categories."),
+    dict(slug="travel-and-tourism", name="Travel", entries=TRAVEL,
+         blurb="IATA ticketing, GDS, airport handling and travel management.",
+         note="Two are on IATA's own authorised training centre register, TMI with code TMI and Bird Education Society with code QEV; the rest issue their own certificates. Only The Tourism School prints its fees. Delhi has no public-sector travel institute: IITTM at Noida is the region's government option and it is degree level, so it is not listed here."),
+    dict(slug="bakery-and-culinary", name="Bakery", entries=BAKERY,
+         blurb="Bakery, pastry and culinary arts, from hobby courses to Level 3 diplomas.",
+         note="All private, all in the west, south or centre. There is no government bakery diploma in Delhi: DSEU's diplomas are engineering-only and the ITI system runs no bakery trade. Seats are not published anywhere; what is printed instead is named in the entry, such as Delhi Bakery School's dated batch windows and Cook & Bake's 1:10 chef-to-student ratio."),
+    dict(slug="events-and-mice", name="Events", entries=EVENTS,
+         blurb="Event management, wedding planning, and trade fair and convention management.",
+         note="Clustered in South Extension, Greater Kailash II and Patel Nagar. Delhi itself has no MICE school: both trade-fair programmes are in Noida and Greater Noida. Wedding planning is a certificate inside these institutes rather than a school of its own. Seats are not published anywhere."),
+    dict(slug="modelling", name="Modelling", entries=MODELLING,
+         blurb="Modelling and pageant training, and the agencies that run classes.",
+         note="None is on an awarding body's register and not one publishes an intake number, so every certificate here is the institute's own. The category splits in two: grooming schools, which teach the craft, and agencies that run classes, where what is being sold is access to the agency's own shoots and bookings. Kept out on purpose: agencies selling portfolio shoots as courses, which are photography packages rather than training."),
+    dict(slug="spa-and-wellness", name="Spa", entries=SPA,
+         blurb="Spa therapy, massage and body therapy, from short certificates to CIDESCO levels.",
+         note="Blossom Kochhar is the only one confirmed on an international awarding body's register, CIDESCO school IN464. The rest issue their own certificates, and Sandhya Ramanadhar's is a Bharat Sevak Samaj diploma, which is a government-promoted society rather than a regulator and a low-weight certificate. Seats are not published anywhere."),
+]
+
+WORTH_NOTE = ("Checkable means the awarding body's own register confirms it. Claim means the institute says so "
+              "and no register was checked. Own means it issues its own certificate, which is not the same as a "
+              "bad school: hotels and salons hire on the interview and the practical test.")
+
+
+STATION_LABEL = {
+    "Barakhambha Road": "Barakhamba Road",
+    "Mayur Vihar - I": "Mayur Vihar Phase 1",
+    "Peera Garhi": "Peeragarhi",
+    "North Pitampura - Prashant Vihar": "Uttari Pitampura-Prashant Vihar",
+    "Trilokpuri-Sanjay Lake": "Trilokpuri Sanjay Lake",
+}
+
+
+def slugify(s):
+    out = "".join(c.lower() if c.isalnum() else "-" for c in s)
+    while "--" in out:
+        out = out.replace("--", "-")
+    return out.strip("-")
+
+
+def build():
+    pairs = []
+    for cat in CATEGORIES:
+        for ent in cat["entries"]:
+            pairs.append((cat["slug"], ent))
+    for slug, ent in EXTRA:
+        pairs.append((slug, ent))
+
+    recs, order, ncr = {}, [], []
+    for slug, ent in pairs:
+        if ent.get("ncr"):
+            ncr.append((slug, ent))
+            continue
+        key = (ent["name"], ent["area"])
+        r = recs.get(key)
+        if not r:
+            r = dict(name=ent["name"], area=ent["area"], addrs=[], cats={},
+                     station=None, km=None, basis=None, nometro=False)
+            recs[key] = r
+            order.append(key)
+        if ent["addr"]:
+            new = ent["addr"]
+            toks = set(slugify(new).split("-")) - {""}
+            dup = False
+            for i, a in enumerate(r["addrs"]):
+                old = set(slugify(a).split("-")) - {""}
+                if toks <= old:
+                    dup = True
+                    break
+                if old <= toks:
+                    r["addrs"][i] = new
+                    dup = True
+                    break
+            if not dup:
+                r["addrs"].append(new)
+        if ent.get("nometro"):
+            r["nometro"] = True
+        if ent["station"] and not r["station"]:
+            r["station"], r["km"], r["basis"] = ent["station"], ent["km"], ent["basis"]
+        c = r["cats"].setdefault(slug, {"seats": "", "notes": [], "worth": "", "worth_kind": ""})
+        if ent["seats"] and not c["seats"]:
+            c["seats"] = ent["seats"]
+        if ent["note"] and ent["note"] not in c["notes"]:
+            c["notes"].append(ent["note"])
+        if ent.get("worth"):
+            c["worth"], c["worth_kind"] = ent["worth"], ent["worth_kind"]
+
+    for key in order:
+        r = recs[key]
+        slug = r["area"]
+        r["areaName"] = (AREAS.get(slug, (None,))[0] or AREA_NAMES.get(slug)
+                         or slug.replace("-", " ").title())
+        r["id"] = slugify(r["name"])[:60] + "--" + slug
+        if r["nometro"]:
+            r["metro"] = None
+        elif r["station"]:
+            r["metro"] = {"station": STATION_LABEL.get(r["station"], r["station"]),
+                          "km": r["km"], "basis": r["basis"] or "walk"}
+        else:
+            lat, lon = AREAS[slug][1], AREAS[slug][2]
+            st, km = nearest(lat, lon)
+            r["metro"] = {"station": STATION_LABEL.get(st, st), "km": km, "basis": "area"}
+        r["maps"] = maps_url(r["name"], r["addrs"][0] if r["addrs"] else "", r["areaName"]) if r["addrs"] else None
+
+    cat_names = {c["slug"]: c["name"] for c in CATEGORIES}
+    out = {"version": 2, "built": "2026-12-31",
+           "metroNote": "The station named is the closest one open today on the DMRC network; stations DMRC lists as closed are never named. A distance is the venue's own only where the address is known, and the row says so. Where only the area was pinned, the number is the area centre's distance to the station, stated that way rather than passed off as the venue's.",
+           "worthNote": WORTH_NOTE,
+           "scopeNote": "Delhi only. The NCR entries that have been researched are held in outsideDelhi, so widening the app to NCR is a switch rather than a rebuild.",
+           "categories": []}
+
+    for cat in CATEGORIES:
+        areas = {}
+        for key in order:
+            r = recs[key]
+            if cat["slug"] not in r["cats"]:
+                continue
+            c = r["cats"][cat["slug"]]
+            a = areas.setdefault(r["area"], {"slug": r["area"], "name": r["areaName"], "institutes": []})
+            a["institutes"].append({
+                "id": r["id"], "name": r["name"], "addr": r["addrs"][0] if r["addrs"] else "",
+                "addrs": r["addrs"], "seats": c["seats"], "note": " ".join(c["notes"]),
+                "worth": c["worth"], "worthKind": c["worth_kind"],
+                "metro": r["metro"], "maps": r["maps"],
+                "cats": [{"slug": s, "name": cat_names[s]} for s in cat_names if s in r["cats"]],
+            })
+        alist = sorted(areas.values(), key=lambda a: (-len(a["institutes"]), a["name"]))
+        for a in alist:
+            a["count"] = len(a["institutes"])
+            a["institutes"].sort(key=lambda x: x["name"])
+        out["categories"].append({
+            "slug": cat["slug"], "name": cat["name"], "blurb": cat["blurb"], "note": cat["note"],
+            "count": sum(a["count"] for a in alist),
+            "academies": len({i["name"] for a in alist for i in a["institutes"]}),
+            "institutions": len({i["id"] for a in alist for i in a["institutes"]}),
+            "areas": alist,
+        })
+
+    out["outsideDelhi"] = [{"category": slug, "name": ent["name"], "addr": ent["addr"],
+                            "area": AREAS[ent["area"]][0], "note": ent["note"],
+                            "worth": ent["worth"]} for slug, ent in ncr]
+
+    path = os.path.join(HERE, "academies.json")
+    json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
+    total = 0
+    for c in out["categories"]:
+        total += c["count"]
+        print(f"{c['name']}: {c['count']} entries, {len(c['areas'])} areas")
+    print("institute records:", len(recs), "entries total:", total, "| NCR held back:", len(out["outsideDelhi"]))
+    print("written", path, os.path.getsize(path), "bytes")
+
+
+if __name__ == "__main__":
+    build()

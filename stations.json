@@ -1,0 +1,1526 @@
+[
+{
+"name": "A.I.I.M.S.",
+"lat": 28.56686,
+"lon": 77.207806,
+"lines": ""
+},
+{
+"name": "Adarsh Nagar",
+"lat": 28.71658,
+"lon": 77.170422,
+"lines": ""
+},
+{
+"name": "Anand Vihar",
+"lat": 28.646834,
+"lon": 77.315875,
+"lines": ""
+},
+{
+"name": "Arjan Garh",
+"lat": 28.480735,
+"lon": 77.125762,
+"lines": ""
+},
+{
+"name": "Arthala",
+"lat": 28.676999,
+"lon": 77.391892,
+"lines": ""
+},
+{
+"name": "Ashok Park Main",
+"lat": 28.671605,
+"lon": 77.155291,
+"lines": ""
+},
+{
+"name": "Ashram",
+"lat": 28.572423,
+"lon": 77.258598,
+"lines": ""
+},
+{
+"name": "Azadpur",
+"lat": 28.705782,
+"lon": 77.181949,
+"lines": ""
+},
+{
+"name": "Badhkal Mor",
+"lat": 28.422713,
+"lon": 77.310348,
+"lines": ""
+},
+{
+"name": "Bahadurgarh City",
+"lat": 28.690778,
+"lon": 76.935481,
+"lines": ""
+},
+{
+"name": "Barakhambha Road",
+"lat": 28.629768,
+"lon": 77.225005,
+"lines": ""
+},
+{
+"name": "Belvedere Towers",
+"lat": 28.491702,
+"lon": 77.088132,
+"lines": ""
+},
+{
+"name": "Bhajanpura",
+"lat": 28.703599,
+"lon": 77.262647,
+"lines": ""
+},
+{
+"name": "Bhalaswa",
+"lat": 28.736957,
+"lon": 77.168087,
+"lines": ""
+},
+{
+"name": "Bhikaji Cama Place",
+"lat": 28.570262,
+"lon": 77.187871,
+"lines": ""
+},
+{
+"name": "Botanical Garden",
+"lat": 28.563905,
+"lon": 77.333837,
+"lines": ""
+},
+{
+"name": "Brigadier Hoshiyar Singh",
+"lat": 28.69746,
+"lon": 76.919203,
+"lines": ""
+},
+{
+"name": "Central Secretariat",
+"lat": 28.615879,
+"lon": 77.212282,
+"lines": ""
+},
+{
+"name": "Chandni Chowk",
+"lat": 28.658423,
+"lon": 77.230338,
+"lines": ""
+},
+{
+"name": "Chawri Bazaar",
+"lat": 28.649265,
+"lon": 77.226515,
+"lines": ""
+},
+{
+"name": "Chhatarpur",
+"lat": 28.506724,
+"lon": 77.175002,
+"lines": ""
+},
+{
+"name": "Chirag Delhi",
+"lat": 28.541111,
+"lon": 77.230316,
+"lines": ""
+},
+{
+"name": "Civil Lines",
+"lat": 28.676851,
+"lon": 77.22503,
+"lines": ""
+},
+{
+"name": "Cyber City",
+"lat": 28.49807,
+"lon": 77.089257,
+"lines": ""
+},
+{
+"name": "DLF Phase 1",
+"lat": 28.471426,
+"lon": 77.093961,
+"lines": ""
+},
+{
+"name": "DLF Phase 2",
+"lat": 28.48756,
+"lon": 77.092991,
+"lines": ""
+},
+{
+"name": "Dabri Mor - Janakpuri South",
+"lat": 28.61572,
+"lon": 77.085189,
+"lines": ""
+},
+{
+"name": "Dashrath Puri",
+"lat": 28.60185,
+"lon": 77.082375,
+"lines": ""
+},
+{
+"name": "Deepali Chowk",
+"lat": 28.6981,
+"lon": 77.118279,
+"lines": ""
+},
+{
+"name": "Delhi Aerocity",
+"lat": 28.548779,
+"lon": 77.120795,
+"lines": ""
+},
+{
+"name": "Delhi Cantt",
+"lat": 28.60862,
+"lon": 77.140419,
+"lines": ""
+},
+{
+"name": "Delhi Gate",
+"lat": 28.639217,
+"lon": 77.24078,
+"lines": ""
+},
+{
+"name": "Dhansa Bus Stand",
+"lat": 28.611909,
+"lon": 76.978526,
+"lines": ""
+},
+{
+"name": "Dhaula Kuan",
+"lat": 28.591872,
+"lon": 77.161716,
+"lines": ""
+},
+{
+"name": "Dilli Haat - INA",
+"lat": 28.573652,
+"lon": 77.207586,
+"lines": ""
+},
+{
+"name": "Duhai",
+"lat": 28.727017,
+"lon": 77.471407,
+"lines": ""
+},
+{
+"name": "Duhai Depot",
+"lat": 28.742282,
+"lon": 77.467641,
+"lines": ""
+},
+{
+"name": "Dwarka - Kakrola",
+"lat": 28.615887,
+"lon": 77.022434,
+"lines": ""
+},
+{
+"name": "Dwarka Mor",
+"lat": 28.61931,
+"lon": 77.033279,
+"lines": ""
+},
+{
+"name": "Dwarka Sector 10",
+"lat": 28.581058,
+"lon": 77.0575,
+"lines": ""
+},
+{
+"name": "Dwarka Sector 11",
+"lat": 28.586443,
+"lon": 77.049443,
+"lines": ""
+},
+{
+"name": "Dwarka Sector 12",
+"lat": 28.592236,
+"lon": 77.040732,
+"lines": ""
+},
+{
+"name": "Dwarka Sector 13",
+"lat": 28.597009,
+"lon": 77.033541,
+"lines": ""
+},
+{
+"name": "Dwarka Sector 14",
+"lat": 28.602222,
+"lon": 77.025976,
+"lines": ""
+},
+{
+"name": "Dwarka Sector 21",
+"lat": 28.551922,
+"lon": 77.05856,
+"lines": ""
+},
+{
+"name": "Dwarka Sector 8",
+"lat": 28.565611,
+"lon": 77.067037,
+"lines": ""
+},
+{
+"name": "Dwarka Sector 9",
+"lat": 28.574272,
+"lon": 77.065332,
+"lines": ""
+},
+{
+"name": "ESI - Basaidarapur",
+"lat": 28.658074,
+"lon": 77.127268,
+"lines": ""
+},
+{
+"name": "East Azad Nagar",
+"lat": 28.664676,
+"lon": 77.284843,
+"lines": ""
+},
+{
+"name": "East Vinod Nagar - Mayur Vihar - II",
+"lat": 28.620044,
+"lon": 77.305407,
+"lines": ""
+},
+{
+"name": "GTB Nagar",
+"lat": 28.698133,
+"lon": 77.2064,
+"lines": ""
+},
+{
+"name": "Ghaziabad",
+"lat": 28.672555,
+"lon": 77.413731,
+"lines": ""
+},
+{
+"name": "Ghevra",
+"lat": 28.685238,
+"lon": 76.996159,
+"lines": ""
+},
+{
+"name": "Ghitorni",
+"lat": 28.493751,
+"lon": 77.149187,
+"lines": ""
+},
+{
+"name": "Gokulpuri",
+"lat": 28.702475,
+"lon": 77.286125,
+"lines": ""
+},
+{
+"name": "Govind Puri",
+"lat": 28.544552,
+"lon": 77.264276,
+"lines": ""
+},
+{
+"name": "Greater Kailash",
+"lat": 28.541908,
+"lon": 77.238493,
+"lines": ""
+},
+{
+"name": "Green Park",
+"lat": 28.558007,
+"lon": 77.206793,
+"lines": ""
+},
+{
+"name": "Guldhar",
+"lat": 28.699543,
+"lon": 77.44575,
+"lines": ""
+},
+{
+"name": "Guru Dronacharya",
+"lat": 28.482021,
+"lon": 77.102268,
+"lines": ""
+},
+{
+"name": "Haiderpur Badli Mor",
+"lat": 28.72994,
+"lon": 77.149104,
+"lines": ""
+},
+{
+"name": "Haiderpur Village",
+"lat": 28.724899,
+"lon": 77.142467,
+"lines": ""
+},
+{
+"name": "Harkesh Nagar Okhla",
+"lat": 28.542934,
+"lon": 77.275041,
+"lines": ""
+},
+{
+"name": "Hauz Khas",
+"lat": 28.544256,
+"lon": 77.206707,
+"lines": ""
+},
+{
+"name": "Hindon River",
+"lat": 28.673429,
+"lon": 77.406537,
+"lines": ""
+},
+{
+"name": "IFFCO Chowk",
+"lat": 28.472328,
+"lon": 77.072422,
+"lines": ""
+},
+{
+"name": "IGI Airport",
+"lat": 28.556463,
+"lon": 77.086699,
+"lines": ""
+},
+{
+"name": "IIT Delhi",
+"lat": 28.547012,
+"lon": 77.194555,
+"lines": ""
+},
+{
+"name": "IP Extension",
+"lat": 28.631903,
+"lon": 77.310718,
+"lines": ""
+},
+{
+"name": "ITO",
+"lat": 28.628191,
+"lon": 77.241044,
+"lines": ""
+},
+{
+"name": "Inderlok",
+"lat": 28.673589,
+"lon": 77.170347,
+"lines": ""
+},
+{
+"name": "Indraprastha",
+"lat": 28.620602,
+"lon": 77.249551,
+"lines": ""
+},
+{
+"name": "Jaffrabad",
+"lat": 28.682682,
+"lon": 77.274805,
+"lines": ""
+},
+{
+"name": "Jagatpur - Wazirabad",
+"lat": 28.721116,
+"lon": 77.223995,
+"lines": ""
+},
+{
+"name": "Jahangirpuri",
+"lat": 28.725972,
+"lon": 77.162658,
+"lines": ""
+},
+{
+"name": "Jamia Millia Islamia",
+"lat": 28.563049,
+"lon": 77.286339,
+"lines": ""
+},
+{
+"name": "Janakpuri East",
+"lat": 28.633021,
+"lon": 77.086757,
+"lines": ""
+},
+{
+"name": "Janakpuri West",
+"lat": 28.628947,
+"lon": 77.077949,
+"lines": ""
+},
+{
+"name": "Jangpura",
+"lat": 28.583039,
+"lon": 77.239315,
+"lines": ""
+},
+{
+"name": "Janpath",
+"lat": 28.624049,
+"lon": 77.219259,
+"lines": ""
+},
+{
+"name": "Jasola Vihar Shaheen Bagh",
+"lat": 28.545828,
+"lon": 77.296658,
+"lines": ""
+},
+{
+"name": "Jawaharlal Nehru Stadium",
+"lat": 28.588235,
+"lon": 77.233783,
+"lines": ""
+},
+{
+"name": "Jhandewalan",
+"lat": 28.644319,
+"lon": 77.199917,
+"lines": ""
+},
+{
+"name": "Jhilmil",
+"lat": 28.67572,
+"lon": 77.312395,
+"lines": ""
+},
+{
+"name": "Johri Enclave",
+"lat": 28.712881,
+"lon": 77.290129,
+"lines": ""
+},
+{
+"name": "Jor Bagh",
+"lat": 28.586509,
+"lon": 77.212527,
+"lines": ""
+},
+{
+"name": "Kailash Colony",
+"lat": 28.55533,
+"lon": 77.241964,
+"lines": ""
+},
+{
+"name": "Kalindi Kunj",
+"lat": 28.542916,
+"lon": 77.310111,
+"lines": ""
+},
+{
+"name": "Kalkaji Mandir",
+"lat": 28.549478,
+"lon": 77.25909,
+"lines": ""
+},
+{
+"name": "Kanhaiya Nagar",
+"lat": 28.682408,
+"lon": 77.164775,
+"lines": ""
+},
+{
+"name": "Karkarduma",
+"lat": 28.649343,
+"lon": 77.306069,
+"lines": ""
+},
+{
+"name": "Karkarduma Court",
+"lat": 28.6536,
+"lon": 77.295788,
+"lines": ""
+},
+{
+"name": "Karol Bagh",
+"lat": 28.644012,
+"lon": 77.188524,
+"lines": ""
+},
+{
+"name": "Kashmere Gate",
+"lat": 28.667449,
+"lon": 77.228249,
+"lines": ""
+},
+{
+"name": "Kaushambi",
+"lat": 28.645286,
+"lon": 77.324343,
+"lines": ""
+},
+{
+"name": "Keshav Puram",
+"lat": 28.688926,
+"lon": 77.161683,
+"lines": ""
+},
+{
+"name": "Khajuri Khas",
+"lat": 28.705261,
+"lon": 77.254499,
+"lines": ""
+},
+{
+"name": "Khan Market",
+"lat": 28.602245,
+"lon": 77.229128,
+"lines": ""
+},
+{
+"name": "Kirti Nagar",
+"lat": 28.655746,
+"lon": 77.150663,
+"lines": ""
+},
+{
+"name": "Kohat Enclave",
+"lat": 28.698041,
+"lon": 77.140539,
+"lines": ""
+},
+{
+"name": "Krishna Nagar",
+"lat": 28.657813,
+"lon": 77.29012,
+"lines": ""
+},
+{
+"name": "Krishna Park Extension",
+"lat": 28.647792,
+"lon": 77.084343,
+"lines": ""
+},
+{
+"name": "Lajpat Nagar",
+"lat": 28.56958,
+"lon": 77.238506,
+"lines": ""
+},
+{
+"name": "Lal Quila",
+"lat": 28.657483,
+"lon": 77.236661,
+"lines": ""
+},
+{
+"name": "Laxmi Nagar",
+"lat": 28.630597,
+"lon": 77.277523,
+"lines": ""
+},
+{
+"name": "Lok Kalyan Marg",
+"lat": 28.597351,
+"lon": 77.211097,
+"lines": ""
+},
+{
+"name": "M G Road",
+"lat": 28.479554,
+"lon": 77.079893,
+"lines": ""
+},
+{
+"name": "Madhuban Chowk",
+"lat": 28.703268,
+"lon": 77.13225,
+"lines": ""
+},
+{
+"name": "Madipur",
+"lat": 28.676475,
+"lon": 77.11936,
+"lines": ""
+},
+{
+"name": "Majlis Park",
+"lat": 28.724403,
+"lon": 77.181841,
+"lines": ""
+},
+{
+"name": "Malviya Nagar",
+"lat": 28.529066,
+"lon": 77.204824,
+"lines": ""
+},
+{
+"name": "Mandawali - West Vinod Nagar",
+"lat": 28.624979,
+"lon": 77.304452,
+"lines": ""
+},
+{
+"name": "Mandi House",
+"lat": 28.625612,
+"lon": 77.234197,
+"lines": ""
+},
+{
+"name": "Mansarovar Park",
+"lat": 28.675385,
+"lon": 77.300868,
+"lines": ""
+},
+{
+"name": "Maujpur-Babarpur",
+"lat": 28.692078,
+"lon": 77.279697,
+"lines": ""
+},
+{
+"name": "Mayapuri",
+"lat": 28.637179,
+"lon": 77.129733,
+"lines": ""
+},
+{
+"name": "Mayur Vihar - I",
+"lat": 28.603642,
+"lon": 77.290932,
+"lines": ""
+},
+{
+"name": "Millennium City Centre Gurugram",
+"lat": 28.459343,
+"lon": 77.072657,
+"lines": ""
+},
+{
+"name": "Model Town",
+"lat": 28.702714,
+"lon": 77.193991,
+"lines": ""
+},
+{
+"name": "Mohan Estate",
+"lat": 28.51958,
+"lon": 77.294603,
+"lines": ""
+},
+{
+"name": "Mohan Nagar",
+"lat": 28.678537,
+"lon": 77.384003,
+"lines": ""
+},
+{
+"name": "Moolchand",
+"lat": 28.564404,
+"lon": 77.234256,
+"lines": ""
+},
+{
+"name": "Moti Nagar",
+"lat": 28.657859,
+"lon": 77.142429,
+"lines": ""
+},
+{
+"name": "Moulsari Avenue",
+"lat": 28.500778,
+"lon": 77.094631,
+"lines": ""
+},
+{
+"name": "Mundka",
+"lat": 28.682434,
+"lon": 77.030574,
+"lines": ""
+},
+{
+"name": "Mundka Industrial Area",
+"lat": 28.68337,
+"lon": 77.017149,
+"lines": ""
+},
+{
+"name": "Munirka",
+"lat": 28.556897,
+"lon": 77.175059,
+"lines": ""
+},
+{
+"name": "NSEZ",
+"lat": 28.532404,
+"lon": 77.394754,
+"lines": ""
+},
+{
+"name": "Najafgarh",
+"lat": 28.61245,
+"lon": 76.986507,
+"lines": ""
+},
+{
+"name": "Nanaksar - Sonia Vihar",
+"lat": 28.708718,
+"lon": 77.242509,
+"lines": ""
+},
+{
+"name": "Nangli",
+"lat": 28.6173,
+"lon": 77.010437,
+"lines": ""
+},
+{
+"name": "Nangloi",
+"lat": 28.682401,
+"lon": 77.064732,
+"lines": ""
+},
+{
+"name": "Nangloi Railway",
+"lat": 28.682201,
+"lon": 77.056246,
+"lines": ""
+},
+{
+"name": "Naraina Vihar",
+"lat": 28.624385,
+"lon": 77.136444,
+"lines": ""
+},
+{
+"name": "Nawada",
+"lat": 28.620276,
+"lon": 77.045079,
+"lines": ""
+},
+{
+"name": "Nehru Enclave",
+"lat": 28.546058,
+"lon": 77.251506,
+"lines": ""
+},
+{
+"name": "Nehru Place",
+"lat": 28.551417,
+"lon": 77.251739,
+"lines": ""
+},
+{
+"name": "Netaji Subhash Place",
+"lat": 28.696048,
+"lon": 77.152486,
+"lines": ""
+},
+{
+"name": "New Ashok Nagar",
+"lat": 28.589088,
+"lon": 77.301508,
+"lines": ""
+},
+{
+"name": "New Delhi",
+"lat": 28.643483,
+"lon": 77.222742,
+"lines": ""
+},
+{
+"name": "New Delhi Airport Express Terminal",
+"lat": 28.642479,
+"lon": 77.223112,
+"lines": ""
+},
+{
+"name": "Nirman Vihar",
+"lat": 28.636459,
+"lon": 77.286815,
+"lines": ""
+},
+{
+"name": "Noida City Centre",
+"lat": 28.574733,
+"lon": 77.356164,
+"lines": ""
+},
+{
+"name": "Noida Electronic City",
+"lat": 28.628263,
+"lon": 77.375003,
+"lines": ""
+},
+{
+"name": "Noida Golf Course",
+"lat": 28.567376,
+"lon": 77.346325,
+"lines": ""
+},
+{
+"name": "Noida Sector 101",
+"lat": 28.556048,
+"lon": 77.384949,
+"lines": ""
+},
+{
+"name": "Noida Sector 137",
+"lat": 28.510769,
+"lon": 77.403607,
+"lines": ""
+},
+{
+"name": "Noida Sector 143",
+"lat": 28.494256,
+"lon": 77.422377,
+"lines": ""
+},
+{
+"name": "Noida Sector 144",
+"lat": 28.486288,
+"lon": 77.433077,
+"lines": ""
+},
+{
+"name": "Noida Sector 145",
+"lat": 28.478996,
+"lon": 77.44241,
+"lines": ""
+},
+{
+"name": "Noida Sector 146",
+"lat": 28.468819,
+"lon": 77.455208,
+"lines": ""
+},
+{
+"name": "Noida Sector 147",
+"lat": 28.459355,
+"lon": 77.466115,
+"lines": ""
+},
+{
+"name": "Noida Sector 148",
+"lat": 28.448055,
+"lon": 77.476604,
+"lines": ""
+},
+{
+"name": "Noida Sector 15",
+"lat": 28.584884,
+"lon": 77.311612,
+"lines": ""
+},
+{
+"name": "Noida Sector 16",
+"lat": 28.578081,
+"lon": 77.317778,
+"lines": ""
+},
+{
+"name": "Noida Sector 18",
+"lat": 28.570758,
+"lon": 77.326076,
+"lines": ""
+},
+{
+"name": "Noida Sector 34",
+"lat": 28.580254,
+"lon": 77.363492,
+"lines": ""
+},
+{
+"name": "Noida Sector 51",
+"lat": 28.585719,
+"lon": 77.375259,
+"lines": ""
+},
+{
+"name": "Noida Sector 52",
+"lat": 28.586874,
+"lon": 77.373024,
+"lines": ""
+},
+{
+"name": "Noida Sector 59",
+"lat": 28.606528,
+"lon": 77.372683,
+"lines": ""
+},
+{
+"name": "Noida Sector 61",
+"lat": 28.597585,
+"lon": 77.372266,
+"lines": ""
+},
+{
+"name": "Noida Sector 62",
+"lat": 28.616986,
+"lon": 77.373588,
+"lines": ""
+},
+{
+"name": "Noida Sector 76",
+"lat": 28.565331,
+"lon": 77.379658,
+"lines": ""
+},
+{
+"name": "Noida Sector 81",
+"lat": 28.549299,
+"lon": 77.389949,
+"lines": ""
+},
+{
+"name": "Noida Sector 83",
+"lat": 28.522269,
+"lon": 77.396446,
+"lines": ""
+},
+{
+"name": "North Pitampura - Prashant Vihar",
+"lat": 28.713074,
+"lon": 77.138731,
+"lines": ""
+},
+{
+"name": "Okhla Bird Sanctuary",
+"lat": 28.552942,
+"lon": 77.321595,
+"lines": ""
+},
+{
+"name": "Okhla Vihar",
+"lat": 28.5613,
+"lon": 77.291877,
+"lines": ""
+},
+{
+"name": "Palam",
+"lat": 28.58891,
+"lon": 77.083076,
+"lines": ""
+},
+{
+"name": "Panchsheel Park",
+"lat": 28.542375,
+"lon": 77.221092,
+"lines": ""
+},
+{
+"name": "Pandit Shree Ram Sharma",
+"lat": 28.689281,
+"lon": 76.951199,
+"lines": ""
+},
+{
+"name": "Paschim Vihar East",
+"lat": 28.677356,
+"lon": 77.112282,
+"lines": ""
+},
+{
+"name": "Paschim Vihar West",
+"lat": 28.678602,
+"lon": 77.102215,
+"lines": ""
+},
+{
+"name": "Patel Chowk",
+"lat": 28.622966,
+"lon": 77.214031,
+"lines": ""
+},
+{
+"name": "Patel Nagar",
+"lat": 28.645013,
+"lon": 77.169282,
+"lines": ""
+},
+{
+"name": "Peera Garhi",
+"lat": 28.679807,
+"lon": 77.092679,
+"lines": ""
+},
+{
+"name": "Phase 3",
+"lat": 28.493568,
+"lon": 77.093661,
+"lines": ""
+},
+{
+"name": "Pratap Nagar",
+"lat": 28.666718,
+"lon": 77.198897,
+"lines": ""
+},
+{
+"name": "Preet Vihar",
+"lat": 28.641418,
+"lon": 77.295282,
+"lines": ""
+},
+{
+"name": "Pul Bangash",
+"lat": 28.666407,
+"lon": 77.207416,
+"lines": ""
+},
+{
+"name": "Punjabi Bagh",
+"lat": 28.672995,
+"lon": 77.146124,
+"lines": ""
+},
+{
+"name": "Punjabi Bagh West",
+"lat": 28.672767,
+"lon": 77.139198,
+"lines": ""
+},
+{
+"name": "Qutab Minar",
+"lat": 28.512951,
+"lon": 77.186453,
+"lines": ""
+},
+{
+"name": "R. K. Puram",
+"lat": 28.55038,
+"lon": 77.185523,
+"lines": ""
+},
+{
+"name": "Rainbow Metro",
+"lat": 28.574358,
+"lon": 77.378235,
+"lines": ""
+},
+{
+"name": "Raj Bagh",
+"lat": 28.677088,
+"lon": 77.346828,
+"lines": ""
+},
+{
+"name": "Raja Nahar Singh",
+"lat": 28.340002,
+"lon": 77.316451,
+"lines": ""
+},
+{
+"name": "Rajdhani Park",
+"lat": 28.682309,
+"lon": 77.043944,
+"lines": ""
+},
+{
+"name": "Rajendra Nagar",
+"lat": 28.677611,
+"lon": 77.358143,
+"lines": ""
+},
+{
+"name": "Rajendra Place",
+"lat": 28.642495,
+"lon": 77.178276,
+"lines": ""
+},
+{
+"name": "Rajiv Chowk",
+"lat": 28.632706,
+"lon": 77.219312,
+"lines": ""
+},
+{
+"name": "Rajouri Garden",
+"lat": 28.65119,
+"lon": 77.12426,
+"lines": ""
+},
+{
+"name": "Ramakrishna Ashram Marg",
+"lat": 28.639244,
+"lon": 77.208579,
+"lines": ""
+},
+{
+"name": "Ramesh Nagar",
+"lat": 28.652744,
+"lon": 77.13165,
+"lines": ""
+},
+{
+"name": "Rithala",
+"lat": 28.720806,
+"lon": 77.107181,
+"lines": ""
+},
+{
+"name": "Rohini East",
+"lat": 28.707577,
+"lon": 77.125997,
+"lines": ""
+},
+{
+"name": "Rohini Sector 18, 19",
+"lat": 28.73838,
+"lon": 77.139853,
+"lines": ""
+},
+{
+"name": "Rohini West",
+"lat": 28.714957,
+"lon": 77.115385,
+"lines": ""
+},
+{
+"name": "Sadar Bazar Cantonment",
+"lat": 28.577115,
+"lon": 77.111128,
+"lines": ""
+},
+{
+"name": "Saket",
+"lat": 28.521168,
+"lon": 77.202224,
+"lines": "yellow"
+},
+{
+"name": "Samaypur Badli",
+"lat": 28.744641,
+"lon": 77.13827,
+"lines": ""
+},
+{
+"name": "Sarai Kale Khan - Nizamuddin",
+"lat": 28.588749,
+"lon": 77.257249,
+"lines": ""
+},
+{
+"name": "Sarojini Nagar",
+"lat": 28.575817,
+"lon": 77.198079,
+"lines": ""
+},
+{
+"name": "Satguru Ramsingh Marg",
+"lat": 28.662053,
+"lon": 77.157703,
+"lines": ""
+},
+{
+"name": "Sector 42-43",
+"lat": 28.457425,
+"lon": 77.096953,
+"lines": ""
+},
+{
+"name": "Sector 53-54",
+"lat": 28.446383,
+"lon": 77.100463,
+"lines": ""
+},
+{
+"name": "Sector 54 Chowk",
+"lat": 28.432977,
+"lon": 77.104897,
+"lines": ""
+},
+{
+"name": "Sector 55\u201356",
+"lat": 28.423356,
+"lon": 77.105133,
+"lines": ""
+},
+{
+"name": "Seelampur",
+"lat": 28.669816,
+"lon": 77.266814,
+"lines": ""
+},
+{
+"name": "Seva Teerth",
+"lat": 28.609514,
+"lon": 77.211796,
+"lines": ""
+},
+{
+"name": "Shadipur",
+"lat": 28.651583,
+"lon": 77.158259,
+"lines": ""
+},
+{
+"name": "Shahdara",
+"lat": 28.67343,
+"lon": 77.289886,
+"lines": ""
+},
+{
+"name": "Shaheed Nagar",
+"lat": 28.676662,
+"lon": 77.333915,
+"lines": ""
+},
+{
+"name": "Shaheed Sthal",
+"lat": 28.670645,
+"lon": 77.415474,
+"lines": ""
+},
+{
+"name": "Shakurpur",
+"lat": 28.685767,
+"lon": 77.149609,
+"lines": ""
+},
+{
+"name": "Shalimar Bagh",
+"lat": 28.701957,
+"lon": 77.165432,
+"lines": ""
+},
+{
+"name": "Shalimar Bagh Metro",
+"lat": 28.702214,
+"lon": 77.164935,
+"lines": ""
+},
+{
+"name": "Shankar Vihar",
+"lat": 28.560846,
+"lon": 77.140281,
+"lines": ""
+},
+{
+"name": "Shastri Nagar",
+"lat": 28.670088,
+"lon": 77.181859,
+"lines": ""
+},
+{
+"name": "Shastri Park",
+"lat": 28.668434,
+"lon": 77.25053,
+"lines": ""
+},
+{
+"name": "Shiv Vihar",
+"lat": 28.721381,
+"lon": 77.28946,
+"lines": ""
+},
+{
+"name": "Shivaji Park",
+"lat": 28.675032,
+"lon": 77.130472,
+"lines": ""
+},
+{
+"name": "Shivaji Stadium",
+"lat": 28.628896,
+"lon": 77.211322,
+"lines": ""
+},
+{
+"name": "Shree Ram Mandir Mayur Vihar",
+"lat": 28.605862,
+"lon": 77.298702,
+"lines": ""
+},
+{
+"name": "Shyam Park",
+"lat": 28.678228,
+"lon": 77.370645,
+"lines": ""
+},
+{
+"name": "Sikanderpur",
+"lat": 28.481272,
+"lon": 77.093002,
+"lines": ""
+},
+{
+"name": "Sikanderpur RMRG",
+"lat": 28.480997,
+"lon": 77.094437,
+"lines": ""
+},
+{
+"name": "Sir M. Vishweshwaraiah Moti Bagh",
+"lat": 28.578533,
+"lon": 77.175741,
+"lines": ""
+},
+{
+"name": "Soorghat",
+"lat": 28.710222,
+"lon": 77.227453,
+"lines": ""
+},
+{
+"name": "South Extension",
+"lat": 28.568566,
+"lon": 77.220568,
+"lines": ""
+},
+{
+"name": "Subhash Nagar",
+"lat": 28.640459,
+"lon": 77.105182,
+"lines": ""
+},
+{
+"name": "Sukhdev Vihar",
+"lat": 28.559748,
+"lon": 77.2749,
+"lines": ""
+},
+{
+"name": "Sultanpur",
+"lat": 28.499123,
+"lon": 77.161374,
+"lines": ""
+},
+{
+"name": "Supreme Court",
+"lat": 28.623475,
+"lon": 77.242528,
+"lines": ""
+},
+{
+"name": "Surajmal Stadium",
+"lat": 28.681877,
+"lon": 77.074,
+"lines": ""
+},
+{
+"name": "Tagore Garden",
+"lat": 28.643726,
+"lon": 77.11282,
+"lines": ""
+},
+{
+"name": "Terminal 1 IGI Airport",
+"lat": 28.564835,
+"lon": 77.122657,
+"lines": ""
+},
+{
+"name": "Tikri Border",
+"lat": 28.688025,
+"lon": 76.964083,
+"lines": ""
+},
+{
+"name": "Tikri Kalan",
+"lat": 28.686885,
+"lon": 76.977208,
+"lines": ""
+},
+{
+"name": "Tilak Nagar",
+"lat": 28.636548,
+"lon": 77.096496,
+"lines": ""
+},
+{
+"name": "Tis Hazari",
+"lat": 28.667163,
+"lon": 77.216631,
+"lines": ""
+},
+{
+"name": "Trilokpuri Sanjay Lake",
+"lat": 28.613453,
+"lon": 77.308855,
+"lines": ""
+},
+{
+"name": "Udyog Nagar",
+"lat": 28.681103,
+"lon": 77.080849,
+"lines": ""
+},
+{
+"name": "Uttam Nagar East",
+"lat": 28.624847,
+"lon": 77.065286,
+"lines": ""
+},
+{
+"name": "Uttam Nagar West",
+"lat": 28.621757,
+"lon": 77.055712,
+"lines": ""
+},
+{
+"name": "Vaishali",
+"lat": 28.64967,
+"lon": 77.339575,
+"lines": ""
+},
+{
+"name": "Vasant Vihar",
+"lat": 28.557827,
+"lon": 77.161117,
+"lines": ""
+},
+{
+"name": "Vidhan Sabha",
+"lat": 28.686322,
+"lon": 77.221727,
+"lines": ""
+},
+{
+"name": "Vinobapuri",
+"lat": 28.565871,
+"lon": 77.249297,
+"lines": ""
+},
+{
+"name": "Vishwa Vidyalaya",
+"lat": 28.695077,
+"lon": 77.214746,
+"lines": ""
+},
+{
+"name": "Welcome",
+"lat": 28.671791,
+"lon": 77.277847,
+"lines": ""
+},
+{
+"name": "Yamuna Bank",
+"lat": 28.623312,
+"lon": 77.268013,
+"lines": ""
+},
+{
+"name": "Yamuna Vihar",
+"lat": 28.702376,
+"lon": 77.277311,
+"lines": ""
+},
+{
+"name": "Yashobhoomi Dwarka Sector 25",
+"lat": 28.550832,
+"lon": 77.045307,
+"lines": ""
+}
+]
