@@ -34,10 +34,16 @@
   "camrin-airhostess--south-extension": [
    1
   ],
+  "delhi-bakery-school--kohat-enclave": [
+   1
+  ],
   "edu-brain-academy--okhla-phase-2": [
    3
   ],
   "edu-brain-academy--ramesh-nagar": [
+   3
+  ],
+  "faculty-of-music-university-of-delhi--north-campus": [
    3
   ],
   "fly-aia--sadh-nagar": [
@@ -57,7 +63,11 @@
   "frankfinn-institute-of-air-hostess-training--shakti-nagar": [
    3
   ],
+  "gandharva-mahavidyalaya-new-delhi--ito": [
+   3
+  ],
   "hawk-tattoo-school--hauz-khas": [
+   1,
    2
   ],
   "iforever-international-academy--preet-vihar": [
@@ -112,6 +122,9 @@
   "pd-beauty-academy--rohini": [
    2
   ],
+  "pixel-photography-institute--paschim-vihar": [
+   3
+  ],
   "rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar": [
    2
   ],
@@ -126,6 +139,9 @@
   "skylynn-aviation--mahavir-enclave": [
    1,
    3
+  ],
+  "tgca-tedco-global-chefs-academy--connaught-place": [
+   1
   ],
   "the-hotel-school-ths--kapashera": [
    2
@@ -148,6 +164,9 @@
    1
   ],
   "tritya-air-hostess-academy-taha--south-extension": [
+   1
+  ],
+  "vlcc-school-of-beauty--dwarka": [
    1
   ]
  },

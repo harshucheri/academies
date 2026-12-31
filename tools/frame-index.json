@@ -1,5 +1,5 @@
 {
- "build": "4e1488fd6c",
+ "build": "1e971bf029",
  "rows": {
   "aarya-beauty-wellness-academy--chhatarpur": [
    "aarya-beauty-wellness-academy--chhatarpur-1.jpg"
@@ -123,9 +123,7 @@
    "delhi-air-hostess-academy--lajpat-nagar-2.jpg",
    "delhi-air-hostess-academy--lajpat-nagar-3.jpg"
   ],
-  "delhi-bakery-school--kohat-enclave": [
-   "delhi-bakery-school--kohat-enclave-1.jpg"
-  ],
+  "delhi-bakery-school--kohat-enclave": [],
   "delhi-college-of-nursing--shyam-vihar": [
    "delhi-college-of-nursing--shyam-vihar-1.jpg",
    "delhi-college-of-nursing--shyam-vihar-2.jpg",
@@ -194,8 +192,7 @@
   ],
   "faculty-of-music-university-of-delhi--north-campus": [
    "faculty-of-music-university-of-delhi--north-campus-1.jpg",
-   "faculty-of-music-university-of-delhi--north-campus-2.jpg",
-   "faculty-of-music-university-of-delhi--north-campus-3.jpg"
+   "faculty-of-music-university-of-delhi--north-campus-2.jpg"
   ],
   "fima-frankfinn-institute-of-modelling-and-acting-janakpuri--janakpuri": [],
   "fima-frankfinn-institute-of-modelling-and-acting-tagore-gard--tagore-garden": [],
@@ -240,14 +237,11 @@
   "g-g-modeling-academy-gng-models--delhi-city": [],
   "gandharva-mahavidyalaya-new-delhi--ito": [
    "gandharva-mahavidyalaya-new-delhi--ito-1.jpg",
-   "gandharva-mahavidyalaya-new-delhi--ito-2.jpg",
-   "gandharva-mahavidyalaya-new-delhi--ito-3.jpg"
+   "gandharva-mahavidyalaya-new-delhi--ito-2.jpg"
   ],
   "ginni-devi-action-college-of-nursing--paschim-vihar": [],
   "gleamdiva-academy--dwarka-sector-7": [],
-  "hawk-tattoo-school--hauz-khas": [
-   "hawk-tattoo-school--hauz-khas-1.jpg"
-  ],
+  "hawk-tattoo-school--hauz-khas": [],
   "hindu-rao-college-of-nursing--malka-ganj": [
    "hindu-rao-college-of-nursing--malka-ganj-1.jpg",
    "hindu-rao-college-of-nursing--malka-ganj-2.jpg",
@@ -559,8 +553,7 @@
   "phoenix-theatre-in-education-company--rohini": [],
   "pixel-photography-institute--paschim-vihar": [
    "pixel-photography-institute--paschim-vihar-1.jpg",
-   "pixel-photography-institute--paschim-vihar-2.jpg",
-   "pixel-photography-institute--paschim-vihar-3.jpg"
+   "pixel-photography-institute--paschim-vihar-2.jpg"
   ],
   "preste-beauty-aesthetics-institute--lajpat-nagar": [
    "preste-beauty-aesthetics-institute--lajpat-nagar-1.jpg",
@@ -703,9 +696,7 @@
   "tattoosphere-tattoo-piercing-academy--surajmal-vihar": [
    "tattoosphere-tattoo-piercing-academy--surajmal-vihar-1.jpg"
   ],
-  "tgca-tedco-global-chefs-academy--connaught-place": [
-   "tgca-tedco-global-chefs-academy--connaught-place-1.jpg"
-  ],
+  "tgca-tedco-global-chefs-academy--connaught-place": [],
   "the-hotel-school-ths--kapashera": [
    "the-hotel-school-ths--kapashera-1.jpg",
    "the-hotel-school-ths--kapashera-3.jpg"
@@ -761,7 +752,6 @@
    "vision-institute-of-aviation--dwarka-sector-7-3.jpg"
   ],
   "vlcc-school-of-beauty--dwarka": [
-   "vlcc-school-of-beauty--dwarka-1.jpg",
    "vlcc-school-of-beauty--dwarka-2.jpg",
    "vlcc-school-of-beauty--dwarka-3.jpg"
   ],

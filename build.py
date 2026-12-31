@@ -1019,6 +1019,10 @@ NOTE_RAW = {
     'frankfinn-institute-of-air-hostess-training--janakpuri': "The gallery is a single wall poster, an Emirates cabin-crew poster with cartoon figures. No photograph of the premises.",
     'tnc-aviation--nehru-place': "The gallery is a student standing against a wall of framed photographs, a group outdoors and the airport sculpture. No photograph of the premises.",
     'institute-of-bakery-culinary-arts-ibca--new-krishna-park': "The gallery is pastry and plated-dessert close-ups, a logo card and group photographs of students in uniform. No photograph of the premises.",
+    'hawk-tattoo-school--hauz-khas': "The gallery is tattoo close-ups on arms, legs and backs, a tattooist at work, a printed design poster, the logo and two clients posing on a sofa. No photograph of the premises.",
+    'delhi-bakery-school--kohat-enclave': "The gallery is cakes, pastries and desserts in close-up and group photographs of chefs in whites behind a bench. No photograph of the premises.",
+    'tgca-tedco-global-chefs-academy--connaught-place': "The gallery is plated dishes, desserts and pastries in close-up, the academy logo, and two chefs posing in front of a branded wall. No photograph of the premises.",
+    'kalakriti-academy--vishnu-garden': "The gallery is a certification-ceremony collage, admission and logo posters, a stage performance, mannequin and cake product shots and a display table of bridal items for sale. No photograph of the premises.",
 }
 
 MAPS_FIX = {
@@ -1294,12 +1298,15 @@ DROPPED_PHOTOS = {
     'banarsidas-chandiwala-institute-of-hotel-management--kalkaji': [3],
     'brahm-shakti-college-of-nursing--kanjhawala': [1],
     'camrin-airhostess--south-extension': [1],
+    'delhi-bakery-school--kohat-enclave': [1],
     'edu-brain-academy--okhla-phase-2': [3],
     'edu-brain-academy--ramesh-nagar': [3],
+    'faculty-of-music-university-of-delhi--north-campus': [3],
     'flying-queen-air-hostess-academy--kohat-enclave': [2],
     'frankfinn-institute-of-air-hostess-training--janakpuri': [1],
     'frankfinn-institute-of-air-hostess-training--nirman-vihar': [2, 3],
     'frankfinn-institute-of-air-hostess-training--shakti-nagar': [3],
+    'gandharva-mahavidyalaya-new-delhi--ito': [3],
     'iforever-international-academy--preet-vihar': [2],
     'igia-india--janakpuri': [1],
     'kalakriti-academy--vishnu-garden': [1],
@@ -1315,14 +1322,16 @@ DROPPED_PHOTOS = {
     'aptech-aviation-academy--rajouri-garden': [2, 3],
     'fly-aia--sadh-nagar': [2, 3],
     'institute-of-bakery-culinary-arts-ibca--new-krishna-park': [1, 2, 3],
-    'hawk-tattoo-school--hauz-khas': [2],
+    'hawk-tattoo-school--hauz-khas': [1, 2],
     'k2n-beauty-lounge-academy--rohini': [3],
     'new-talent-models-grooming-school--rajouri-garden': [2],
     'pd-beauty-academy--rohini': [2],
+    'pixel-photography-institute--paschim-vihar': [3],
     'rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar': [2],
     'rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand': [3],
     'shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar': [1, 2, 3],
     'skylynn-aviation--mahavir-enclave': [1, 3],
+    'tgca-tedco-global-chefs-academy--connaught-place': [1],
     'the-hotel-school-ths--kapashera': [2],
     'the-ink-boy-tattoo-piercing-studio--lajpat-nagar': [1],
     'actor-prepares-delhi--safdarjung-enclave': [3],
@@ -1331,6 +1340,7 @@ DROPPED_PHOTOS = {
     'tirath-ram-shah-college-of-nursing--rajpur-road': [3],
     'tnc-aviation--nehru-place': [1],
     'tritya-air-hostess-academy-taha--south-extension': [1],
+    'vlcc-school-of-beauty--dwarka': [1],
 }
 
 
