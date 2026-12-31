@@ -1001,6 +1001,10 @@ NOTE_RAW = {
     'ihbas-college-of-nursing--dilshad-garden': "The Maps page returns two images and only one of them opens, a tree-lined road. Nothing of the college.",
     'sandhya-ramanadhar-foundation--bawana': "The gallery is an AGM in a hotel banquet hall, with chandeliers and a seated audience, plus group photos and a selfie. Nothing of the foundation's own premises.",
     'sushanto-institute-of-beauty-wellness--west-delhi': "No address. Its own page says the institute moved to West Delhi and gives no street. It also says the original Aerocity spa closed in 2017. Area-level only, as the app already shows. Three of the four images are placeholder letter tiles and the fourth is a portrait. No photograph of the institute.",
+    'dharamshila-narayana-college-of-nursing--vasundhara-enclave': "The photograph is the Dharamshila Narayana Superspeciality Hospital, the hospital the college sits in, not a separate college building.",
+    'panna-dai-college-of-nursing-ddu-hospital--hari-nagar': "The photograph is Deen Dayal Upadhyay Hospital, the hospital the college sits in.",
+    'sir-ganga-ram-college-of-nursing--rajinder-nagar': "The photographs are Sir Ganga Ram Hospital, the hospital the college sits in, not the college building.",
+    'shakuntla-college-of-nursing--jaunti': "Maps lists this institute twice under the same name and neither listing carries any photos.",
 }
 
 MAPS_FIX = {
@@ -1285,15 +1289,26 @@ PHOTOS = {
     'delhi-dance-academy--kalkaji': [
         'photos/delhi-dance-academy--kalkaji-1.jpg'
     ],
+    'dharamshila-narayana-college-of-nursing--vasundhara-enclave': [
+        'photos/dharamshila-narayana-college-of-nursing--vasundhara-enclave-1.jpg'
+    ],
     'kathak-kendra--chanakyapuri': [
         'photos/kathak-kendra--chanakyapuri-1.jpg',
         'photos/kathak-kendra--chanakyapuri-2.jpg',
         'photos/kathak-kendra--chanakyapuri-3.jpg',
     ],
+    'panna-dai-college-of-nursing-ddu-hospital--hari-nagar': [
+        'photos/panna-dai-college-of-nursing-ddu-hospital--hari-nagar-1.jpg'
+    ],
     'rkfma-r-k-films-and-media-academy--karol-bagh': [
         'photos/rkfma-r-k-films-and-media-academy--karol-bagh-1.jpg',
         'photos/rkfma-r-k-films-and-media-academy--karol-bagh-2.jpg',
         'photos/rkfma-r-k-films-and-media-academy--karol-bagh-3.jpg'
+    ],
+    'sir-ganga-ram-college-of-nursing--rajinder-nagar': [
+        'photos/sir-ganga-ram-college-of-nursing--rajinder-nagar-1.jpg',
+        'photos/sir-ganga-ram-college-of-nursing--rajinder-nagar-2.jpg',
+        'photos/sir-ganga-ram-college-of-nursing--rajinder-nagar-3.jpg'
     ],
     'tarang-global-music-academy--dwarka-sector-12': [
         'photos/tarang-global-music-academy--dwarka-sector-12-1.jpg',

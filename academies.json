@@ -5200,8 +5200,10 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Panna%20Dai%20College%20of%20Nursing%2C%20DDU%20Hospital%2C%20DDU%20Hospital%2C%20Hari%20Nagar%2C%20New%20Delhi%20110064%2C%20Hari%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "",
-       "photos": [],
+       "addnote": "The photograph is Deen Dayal Upadhyay Hospital, the hospital the college sits in.",
+       "photos": [
+        "photos/panna-dai-college-of-nursing-ddu-hospital--hari-nagar-1.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -5272,7 +5274,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Shakuntla%20College%20of%20Nursing%2C%20Jaunti%2C%20Garhi%20Road%2C%20Jaunti%2C%20New%20Delhi%20110081%2C%20Jaunti%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Maps lists this institute twice under the same name and neither listing carries any photos.",
        "photos": [],
        "cats": [
         {
@@ -5755,8 +5757,12 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Sir%20Ganga%20Ram%20College%20of%20Nursing%2C%20Old%20Rajinder%20Nagar%2C%20New%20Delhi%20110060%2C%20Rajinder%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "",
-       "photos": [],
+       "addnote": "The photographs are Sir Ganga Ram Hospital, the hospital the college sits in, not the college building.",
+       "photos": [
+        "photos/sir-ganga-ram-college-of-nursing--rajinder-nagar-1.jpg",
+        "photos/sir-ganga-ram-college-of-nursing--rajinder-nagar-2.jpg",
+        "photos/sir-ganga-ram-college-of-nursing--rajinder-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
@@ -6235,8 +6241,10 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Dharamshila%20Narayana%20College%20of%20Nursing%2C%20Vasundhara%20Enclave%2C%20New%20Delhi%20110096%2C%20Vasundhara%20Enclave%2C%20Delhi",
        "phone": "",
-       "addnote": "",
-       "photos": [],
+       "addnote": "The photograph is the Dharamshila Narayana Superspeciality Hospital, the hospital the college sits in, not a separate college building.",
+       "photos": [
+        "photos/dharamshila-narayana-college-of-nursing--vasundhara-enclave-1.jpg"
+       ],
        "cats": [
         {
          "slug": "nursing",
