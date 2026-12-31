@@ -971,6 +971,13 @@ CROSS_CAT = {
 }
 
 ADDNOTE = {
+    # Maps has no place for the school at this address: the row says so plainly.
+    'lakme-academy-powered-by-aptech--lajpat-nagar': "Maps has no listing for this school at this address, so the button searches its name.",
+    'frankfinn-institute-of-air-hostess-training--south-extension': "Maps has no listing for this school at this address, so the button searches its name.",
+    'international-cabin-crew-academy-itnl--dwarka-sector-8': "Maps has no listing for this school at this address, so the button searches its name.",
+    'vlcc-school-of-beauty--malviya-nagar': "Maps has no listing for this school at this address, so the button searches its name.",
+    'british-ihm--nirman-vihar': "Maps has no listing for this campus, so the button searches the school's name.",
+    'future-aviation-institute--dwarka-sector-18': "Maps has no listing for this school at this address, so the button searches its name.",
     'delhi-school-of-photography-patparganj--ip-extension': "Classes run at Mayo International School, and the school's office is E-6 Kalkaji, not a teaching venue.",
     'apeejay-institute-of-mass-communication-aimc--dwarka-sector-8': "The pictures here are of the Apeejay campus, not of the institute's own frontage, so they place the school without showing the AIMC name.",
     # A caution that has to sit on the row itself, above the photo reason.
@@ -980,13 +987,20 @@ ADDNOTE = {
 # Notes that go on the row exactly as written: plain prose about pictures or a
 # listing, with no fee or course length for the commercial strip to take out.
 NOTE_RAW = {
-    'future-aviation-institute--dwarka-sector-18': "The Maps page at this address belongs to Bright Future Aviation Institute Pvt. Ltd., a different school registered in 2024, and all twelve pictures on it are Bright Future's, so the row has no photos.",
+    'future-aviation-institute--dwarka-sector-18': "Maps has no listing for this school at this address, so the button searches its name. The Maps page at this address belongs to Bright Future Aviation Institute Pvt. Ltd., a different school registered in 2024, and all twelve pictures on it are Bright Future's, so the row has no photos.",
 }
 
 MAPS_FIX = {
+    # Maps carries no listing for the school at this address, so the button searches
+    # the school's own name and nothing else; the row says so.
+    'lakme-academy-powered-by-aptech--lajpat-nagar': "https://www.google.com/maps/search/?api=1&query=Lakme+Academy+powered+by+Aptech",
+    'frankfinn-institute-of-air-hostess-training--south-extension': "https://www.google.com/maps/search/?api=1&query=Frankfinn+Institute+of+Air+Hostess+Training",
+    'international-cabin-crew-academy-itnl--dwarka-sector-8': "https://www.google.com/maps/search/?api=1&query=International+Cabin+Crew+Academy+ITNL",
+    'vlcc-school-of-beauty--malviya-nagar': "https://www.google.com/maps/search/?api=1&query=VLCC+School+of+Beauty",
+    'british-ihm--nirman-vihar': "https://www.google.com/maps/search/?api=1&query=British+IHM",
     # No place pin exists for this school; Maps only carries the newer school at the
     # same address, so the button searches the name we mean and nothing else.
-    'future-aviation-institute--dwarka-sector-18': "https://www.google.com/maps/search/?api=1&query=Future+Aviation+Institute%2C+Sector+18%2C+Dwarka%2C+Delhi",
+    'future-aviation-institute--dwarka-sector-18': "https://www.google.com/maps/search/?api=1&query=Future+Aviation+Institute",
     # An exact place pin, where the search query would land somewhere else.
     'british-ihm--rohini': "https://www.google.com/maps/place/C-9%2F8,+Bhagwan+Mahavir+Marg,+Pocket+9,+Sector+8C,+Rohini,+Delhi,+110085/@28.704823,77.128458,17z/data=!3m1!4b1!4m6!3m5!1s0x390d03df0a170e21:0xb4187f89e2b3f7e5!8m2!3d28.704823!4d77.128458!16s%2Fg%2F11w8krwhfk",
 }
