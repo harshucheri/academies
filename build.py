@@ -1018,6 +1018,7 @@ NOTE_RAW = {
     'camrin-airhostess--south-extension': "The gallery is students posing inside the cabin mock-up, a group at a classroom table and a group outdoors. The mock cabin is never shown without people filling it.",
     'frankfinn-institute-of-air-hostess-training--janakpuri': "The gallery is a single wall poster, an Emirates cabin-crew poster with cartoon figures. No photograph of the premises.",
     'tnc-aviation--nehru-place': "The gallery is a student standing against a wall of framed photographs, a group outdoors and the airport sculpture. No photograph of the premises.",
+    'institute-of-bakery-culinary-arts-ibca--new-krishna-park': "The gallery is pastry and plated-dessert close-ups, a logo card and group photographs of students in uniform. No photograph of the premises.",
 }
 
 MAPS_FIX = {
@@ -1312,7 +1313,7 @@ DROPPED_PHOTOS = {
     'm-clap-hair-beauty-makeup-academy--tejab-mill': [2, 3],
     'aptech-aviation-academy--rajouri-garden': [2, 3],
     'fly-aia--sadh-nagar': [2, 3],
-    'institute-of-bakery-culinary-arts-ibca--new-krishna-park': [1, 3],
+    'institute-of-bakery-culinary-arts-ibca--new-krishna-park': [1, 2, 3],
     'hawk-tattoo-school--hauz-khas': [2],
     'k2n-beauty-lounge-academy--rohini': [3],
     'new-talent-models-grooming-school--rajouri-garden': [2],
