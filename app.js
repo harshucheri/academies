@@ -81,7 +81,7 @@ function home() {
     </a>`).join('');
   view.innerHTML = `<div class="wrap fade">
     <h1 class="display">Where the training is</h1>
-    <p class="stand">Every academy in Delhi, by trade and by area. Each entry carries the nearest metro station that is running today, how far it is, and a map link.</p>
+    <p class="stand">Every academy in Delhi, by trade and by area. Each entry carries the nearest metro station, how far it is, and a map link.</p>
     <nav class="cards" aria-label="Categories">${cards}</nav>
   </div>`;
 }
