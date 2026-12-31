@@ -5394,6 +5394,10 @@
         {
          "slug": "nursing",
          "name": "Nursing"
+        },
+        {
+         "slug": "facility",
+         "name": "Facility"
         }
        ]
       }
@@ -7377,6 +7381,871 @@
      "count": 1
     }
    ]
+  },
+  {
+   "slug": "bar",
+   "name": "Bar",
+   "line": "Bartending and bar service",
+   "blurb": "The schools that teach bartending and bar service in Delhi.",
+   "note": "Two academies in the whole city, both in Ghitorni. Hotel-school bartending modules are not listed separately because they sit inside hotel courses, not as a bar school.",
+   "count": 2,
+   "academies": 2,
+   "institutions": 2,
+   "areas": [
+    {
+     "slug": "ghitorni",
+     "name": "Ghitorni",
+     "institutes": [
+      {
+       "id": "barwizard-bar-academy--ghitorni",
+       "name": "Barwizard Bar Academy",
+       "addr": "101/401, Market, Ghitorni, New Delhi",
+       "addrs": [
+        "101/401, Market, Ghitorni, New Delhi"
+       ],
+       "seats": "",
+       "note": "Bartender and bar-staff training since 1996, run alongside its beverage consultancy and event bar service; the academy is the teaching arm and the entry here, not the catering business. Certificate is its own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Ghitorni",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Barwizard%20Bar%20Academy%2C%20101/401%2C%20Market%2C%20Ghitorni%2C%20New%20Delhi%2C%20Ghitorni%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "bar",
+         "name": "Bar"
+        }
+       ]
+      },
+      {
+       "id": "sipp-n-easy-bartending-academy--ghitorni",
+       "name": "Sipp N Easy Bartending Academy",
+       "addr": "711, Ghitorni Village, near MCD School, New Delhi 110030",
+       "addrs": [
+        "711, Ghitorni Village, near MCD School, New Delhi 110030"
+       ],
+       "seats": "",
+       "note": "Professional bartending: 3 months, 5 days a week, 2 hours a day, with 60-plus cocktail and mocktail practicals behind the bar, covering bar operations, beverages, cocktail making and flair. Certificate is the academy's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Ghitorni",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Sipp%20N%20Easy%20Bartending%20Academy%2C%20711%2C%20Ghitorni%20Village%2C%20near%20MCD%20School%2C%20New%20Delhi%20110030%2C%20Ghitorni%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "bar",
+         "name": "Bar"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    }
+   ]
+  },
+  {
+   "slug": "coffee",
+   "name": "Coffee",
+   "line": "Barista and coffee training",
+   "blurb": "Barista and coffee training, from a 15-day intensive to SCA certification.",
+   "note": "Two routes only: one Delhi academy, and one coffee-equipment company whose SCA-certified training lists Delhi among its cities without publishing a Delhi address.",
+   "count": 2,
+   "academies": 2,
+   "institutions": 2,
+   "areas": [
+    {
+     "slug": "delhi-city",
+     "name": "Delhi",
+     "institutes": [
+      {
+       "id": "kaapi-machines-coffee-training--delhi-city",
+       "name": "Kaapi Machines coffee training",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "SCA Pathway certification in Barista Skills, Brewing, Sensory, Roasting and Green Coffee, plus Q Grader preparation; Delhi is one of four training cities but no Delhi training address is published, so this row carries no map link.",
+       "worth": "",
+       "worthKind": "",
+       "metro": null,
+       "maps": null,
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "coffee",
+         "name": "Coffee"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "panchsheel-park",
+     "name": "Panchsheel Park",
+     "institutes": [
+      {
+       "id": "bta-barista-training-academy--panchsheel-park",
+       "name": "BTA - Barista Training Academy",
+       "addr": "Building No 4, Panchsheel Park North, New Delhi 110017",
+       "addrs": [
+        "Building No 4, Panchsheel Park North, New Delhi 110017"
+       ],
+       "seats": "",
+       "note": "15-day flagship coffee programme at Rs 59,000, plus shorter modules: espresso, brewing, milk texturing and cafe workflow. Certificate is the academy's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Panchsheel Park",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=BTA%20-%20Barista%20Training%20Academy%2C%20Building%20No%204%2C%20Panchsheel%20Park%20North%2C%20New%20Delhi%20110017%2C%20Panchsheel%20Park%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "coffee",
+         "name": "Coffee"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "cruise",
+   "name": "Cruise",
+   "line": "Cruise and marine hospitality",
+   "blurb": "Cruise and marine hospitality training.",
+   "note": "One Delhi entry. MSC Cruises' own academy is in Greater Noida, so it sits in the NCR list rather than here.",
+   "count": 1,
+   "academies": 1,
+   "institutions": 1,
+   "areas": [
+    {
+     "slug": "kapashera",
+     "name": "Kapashera",
+     "institutes": [
+      {
+       "id": "the-cruise-school-cruise-hospitality-training-academy--kapashera",
+       "name": "The Cruise School - Cruise Hospitality Training Academy",
+       "addr": "989, near Oberoi Farm, Kapashera, New Delhi 110037",
+       "addrs": [
+        "989, near Oberoi Farm, Kapashera, New Delhi 110037"
+       ],
+       "seats": "",
+       "note": "Cruise hospitality training on a facility built to mimic ship interiors, for hotel departments aboard: housekeeping, F&B service and guest relations. Runs as the cruise arm of The Hotel School and shares its Kapashera campus; certificate is its own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "IGI Airport",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=The%20Cruise%20School%20-%20Cruise%20Hospitality%20Training%20Academy%2C%20989%2C%20near%20Oberoi%20Farm%2C%20Kapashera%2C%20New%20Delhi%20110037%2C%20Kapashera%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "cruise",
+         "name": "Cruise"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "guides",
+   "name": "Guides",
+   "line": "Tour-guide training",
+   "blurb": "Tour-guide training, licensed and unlicensed.",
+   "note": "Delhi has no Ministry of Tourism-approved guide school of its own: the Ministry's Incredible India Tourist Facilitator/Guide programme runs online through IITTM, which sits in Noida and is in the NCR list. The two entries here are a travel academy's tour-guide diploma and a small trainer with no published address.",
+   "count": 2,
+   "academies": 2,
+   "institutions": 2,
+   "areas": [
+    {
+     "slug": "connaught-place",
+     "name": "Connaught Place",
+     "institutes": [
+      {
+       "id": "air-grace-aviation-academy--connaught-place",
+       "name": "Air Grace Aviation Academy",
+       "addr": "514, 5th Floor, New Delhi House, 208 Barakhamba Road, Connaught Place, New Delhi 110001",
+       "addrs": [
+        "514, 5th Floor, New Delhi House, 208 Barakhamba Road, Connaught Place, New Delhi 110001"
+       ],
+       "seats": "",
+       "note": "Diploma in Tour Guide Management among its travel diplomas, alongside ticketing and tourism modules. Certificate is its own; no Ministry of Tourism approval is claimed. The academy also appears in the Travel category.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Barakhamba Road",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Air%20Grace%20Aviation%20Academy%2C%20514%2C%205th%20Floor%2C%20New%20Delhi%20House%2C%20208%20Barakhamba%20Road%2C%20Connaught%20Place%2C%20New%20Delhi%20110001%2C%20Connaught%20Place%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "guides",
+         "name": "Guides"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "delhi-city",
+     "name": "Delhi",
+     "institutes": [
+      {
+       "id": "travel-learning-hub--delhi-city",
+       "name": "Travel Learning Hub",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Short travel-guide courses for Delhi, run as a small training outfit; publishes a phone and email but no street address.",
+       "worth": "",
+       "worthKind": "",
+       "metro": null,
+       "maps": null,
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "guides",
+         "name": "Guides"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "facility",
+   "name": "Facility",
+   "line": "Facility management and housekeeping",
+   "blurb": "Facility management and professional housekeeping.",
+   "note": "Two entries, and neither is a dedicated facility-management college: a distance-learning institute and a hotel school's housekeeping course. The corporate trainers that sell in-house FM programmes to companies are not academies and are left out.",
+   "count": 2,
+   "academies": 2,
+   "institutions": 2,
+   "areas": [
+    {
+     "slug": "chhatarpur",
+     "name": "Chhatarpur",
+     "institutes": [
+      {
+       "id": "newcent-igmpi-group--chhatarpur",
+       "name": "Newcent (IGMPI group)",
+       "addr": "D-155, First Floor, Chhatarpur Extension, New Delhi 110074",
+       "addrs": [
+        "D-155, First Floor, Chhatarpur Extension, New Delhi 110074"
+       ],
+       "seats": "",
+       "note": "Short and certification courses in facilities management plus a distance-learning route, covering operations, housekeeping, maintenance and vendor management. Shares an address with IGMPI, which is listed under Food Safety; certificate is its own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Chhatarpur",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Newcent%20%28IGMPI%20group%29%2C%20D-155%2C%20First%20Floor%2C%20Chhatarpur%20Extension%2C%20New%20Delhi%20110074%2C%20Chhatarpur%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "facility",
+         "name": "Facility"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "new-ashok-nagar",
+     "name": "New Ashok Nagar",
+     "institutes": [
+      {
+       "id": "dpmi-vocational-institute--new-ashok-nagar",
+       "name": "DPMI Vocational Institute",
+       "addr": "B-28 & B-5, New Ashok Nagar, Delhi 110096",
+       "addrs": [
+        "B-28 & B-5, New Ashok Nagar, Delhi 110096"
+       ],
+       "seats": "",
+       "note": "Housekeeping course for hotels: cleaning science and surface care, room and public area management, laundry operations and equipment. Certificate is the institute's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "New Ashok Nagar",
+        "km": 0.4,
+        "basis": "walk"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=DPMI%20Vocational%20Institute%2C%20B-28%20%26%20B-5%2C%20New%20Ashok%20Nagar%2C%20Delhi%20110096%2C%20New%20Ashok%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "nursing",
+         "name": "Nursing"
+        },
+        {
+         "slug": "facility",
+         "name": "Facility"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "floristry",
+   "name": "Floristry",
+   "line": "Floristry and event decor",
+   "blurb": "Floristry and event decor training.",
+   "note": "One school in the city, run by a florist chain - the school is the entry, not the shops. Commercial training companies that fly a trainer in for two days are not listed.",
+   "count": 1,
+   "academies": 1,
+   "institutions": 1,
+   "areas": [
+    {
+     "slug": "manglapuri",
+     "name": "Manglapuri",
+     "institutes": [
+      {
+       "id": "fnp-floral-design-school--manglapuri",
+       "name": "FNP Floral Design School",
+       "addr": "10, MG Road, Manglapuri, New Delhi",
+       "addrs": [
+        "10, MG Road, Manglapuri, New Delhi"
+       ],
+       "seats": "",
+       "note": "Floral design diploma covering design and the business side of the floral trade, taught beside Ferns N Petals' flagship store. Certificate is the school's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Chhatarpur",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=FNP%20Floral%20Design%20School%2C%2010%2C%20MG%20Road%2C%20Manglapuri%2C%20New%20Delhi%2C%20Manglapuri%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "floristry",
+         "name": "Floristry"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "photo-video",
+   "name": "Photo & Video",
+   "line": "Event photography and videography",
+   "blurb": "Event photography and videography training.",
+   "note": "Two Delhi schools. The big film schools are in Noida, so AAFT sits in the NCR list. Working studios that take assistants are not academies and are left out.",
+   "count": 2,
+   "academies": 2,
+   "institutions": 2,
+   "areas": [
+    {
+     "slug": "kingsway-camp",
+     "name": "Kingsway Camp",
+     "institutes": [
+      {
+       "id": "dcop-delhi-college-of-photography--kingsway-camp",
+       "name": "DCOP - Delhi College of Photography",
+       "addr": "1st Floor, 57-58 Outram Lines, Kingsway Camp, New Delhi 110009",
+       "addrs": [
+        "1st Floor, 57-58 Outram Lines, Kingsway Camp, New Delhi 110009"
+       ],
+       "seats": "",
+       "note": "12-month, four-semester Creator's Pro across photography, commercial image-making, filmmaking and post-production, plus weekend and specialist short courses. Certificate is the college's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "GTB Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=DCOP%20-%20Delhi%20College%20of%20Photography%2C%201st%20Floor%2C%2057-58%20Outram%20Lines%2C%20Kingsway%20Camp%2C%20New%20Delhi%20110009%2C%20Kingsway%20Camp%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "photo-video",
+         "name": "Photo & Video"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "paschim-vihar",
+     "name": "Paschim Vihar",
+     "institutes": [
+      {
+       "id": "pixel-photography-institute--paschim-vihar",
+       "name": "Pixel Photography Institute",
+       "addr": "Building No 84, 2nd Floor, Avtar Enclave, Paschim Vihar, New Delhi 110063",
+       "addrs": [
+        "Building No 84, 2nd Floor, Avtar Enclave, Paschim Vihar, New Delhi 110063"
+       ],
+       "seats": "",
+       "note": "Photography and videography taught together: camera craft, lighting, editing and content production for freelance and commercial work. Certificate is the institute's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Paschim Vihar East",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Pixel%20Photography%20Institute%2C%20Building%20No%2084%2C%202nd%20Floor%2C%20Avtar%20Enclave%2C%20Paschim%20Vihar%2C%20New%20Delhi%20110063%2C%20Paschim%20Vihar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "photo-video",
+         "name": "Photo & Video"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "food-safety",
+   "name": "Food Safety",
+   "line": "FSSAI FoSTaC and hygiene",
+   "blurb": "Food safety and hygiene training, including FSSAI's FoSTaC.",
+   "note": "Both entries are on FSSAI's own FoSTaC empanelled-partner list for Delhi, which is the only register in this category; the FoSTaC certificate is FSSAI's, not the trainer's.",
+   "count": 2,
+   "academies": 2,
+   "institutions": 2,
+   "areas": [
+    {
+     "slug": "chhatarpur",
+     "name": "Chhatarpur",
+     "institutes": [
+      {
+       "id": "igmpi-institute-of-good-manufacturing-practices-india--chhatarpur",
+       "name": "IGMPI - Institute of Good Manufacturing Practices India",
+       "addr": "D-155, First Floor, Chhatarpur Extension, New Delhi 110074",
+       "addrs": [
+        "D-155, First Floor, Chhatarpur Extension, New Delhi 110074"
+       ],
+       "seats": "",
+       "note": "On FSSAI's own FoSTaC empanelled-partner list for Delhi, so it can deliver FoSTaC training and the FoSTaC certificate; also runs food safety and quality courses of its own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Chhatarpur",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IGMPI%20-%20Institute%20of%20Good%20Manufacturing%20Practices%20India%2C%20D-155%2C%20First%20Floor%2C%20Chhatarpur%20Extension%2C%20New%20Delhi%20110074%2C%20Chhatarpur%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "food-safety",
+         "name": "Food Safety"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "sarai-jullena",
+     "name": "Sarai Jullena",
+     "institutes": [
+      {
+       "id": "nishe-national-institute-of-safety-health-and-environment--sarai-jullena",
+       "name": "NISHE - National Institute of Safety Health and Environment",
+       "addr": "2/30B, Sarai Jullena, M M Ali Jauhar Marg, New Delhi 110025",
+       "addrs": [
+        "2/30B, Sarai Jullena, M M Ali Jauhar Marg, New Delhi 110025"
+       ],
+       "seats": "",
+       "note": "FSSAI FoSTaC training partner running the FoSTaC modules with certified FSSAI trainers, alongside HSE and fire-safety courses. The FoSTaC certificate is FSSAI's; the rest are its own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Jamia Millia Islamia",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=NISHE%20-%20National%20Institute%20of%20Safety%20Health%20and%20Environment%2C%202/30B%2C%20Sarai%20Jullena%2C%20M%20M%20Ali%20Jauhar%20Marg%2C%20New%20Delhi%20110025%2C%20Sarai%20Jullena%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "food-safety",
+         "name": "Food Safety"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "yoga-ayurveda",
+   "name": "Yoga & Ayurveda",
+   "line": "Yoga, ayurveda and naturopathy therapy",
+   "blurb": "Yoga teacher training and ayurvedic therapy, including the government institutes.",
+   "note": "The strongest of the eleven: two government institutes (MDNIY under AYUSH for yoga, AIIA for ayurveda therapy) plus two private centres. Where a centre claims Yoga Certification Board certification, that is the claim to check against YCB's own training-centre list.",
+   "count": 4,
+   "academies": 4,
+   "institutions": 4,
+   "areas": [
+    {
+     "slug": "ashoka-road",
+     "name": "Ashoka Road",
+     "institutes": [
+      {
+       "id": "morarji-desai-national-institute-of-yoga-mdniy--ashoka-road",
+       "name": "Morarji Desai National Institute of Yoga (MDNIY)",
+       "addr": "68, Ashoka Road, New Delhi 110001",
+       "addrs": [
+        "68, Ashoka Road, New Delhi 110001"
+       ],
+       "seats": "",
+       "note": "Government institute under the Ministry of AYUSH: B.Sc and M.Sc in Yoga, certificate courses and a shatkarma course. The degrees are MDNIY's, as a government institute.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Janpath",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Morarji%20Desai%20National%20Institute%20of%20Yoga%20%28MDNIY%29%2C%2068%2C%20Ashoka%20Road%2C%20New%20Delhi%20110001%2C%20Ashoka%20Road%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "yoga-ayurveda",
+         "name": "Yoga & Ayurveda"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "mukherjee-nagar",
+     "name": "Mukherjee Nagar",
+     "institutes": [
+      {
+       "id": "indian-federation-of-yoga-ify--mukherjee-nagar",
+       "name": "Indian Federation of Yoga (IFY)",
+       "addr": "867, First Floor, Mukherjee Nagar, Delhi 110009",
+       "addrs": [
+        "867, First Floor, Mukherjee Nagar, Delhi 110009"
+       ],
+       "seats": "",
+       "note": "200-hour Hatha yoga teacher training in person at its Delhi studio or live online, plus shorter certification courses. Certificate is its own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "GTB Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Indian%20Federation%20of%20Yoga%20%28IFY%29%2C%20867%2C%20First%20Floor%2C%20Mukherjee%20Nagar%2C%20Delhi%20110009%2C%20Mukherjee%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "yoga-ayurveda",
+         "name": "Yoga & Ayurveda"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "sarita-vihar",
+     "name": "Sarita Vihar",
+     "institutes": [
+      {
+       "id": "all-india-institute-of-ayurveda-aiia--sarita-vihar",
+       "name": "All India Institute of Ayurveda (AIIA)",
+       "addr": "Gautampuri, Sarita Vihar, Mathura Road, New Delhi 110076",
+       "addrs": [
+        "Gautampuri, Sarita Vihar, Mathura Road, New Delhi 110076"
+       ],
+       "seats": "",
+       "note": "Autonomous institute under the Ministry of AYUSH. Runs a Panchakarma Technician course affiliated to the Healthcare Sector Skill Council and the Ayurveda Training Accreditation Board, alongside its degree programmes.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Jasola Vihar Shaheen Bagh",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=All%20India%20Institute%20of%20Ayurveda%20%28AIIA%29%2C%20Gautampuri%2C%20Sarita%20Vihar%2C%20Mathura%20Road%2C%20New%20Delhi%20110076%2C%20Sarita%20Vihar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "yoga-ayurveda",
+         "name": "Yoga & Ayurveda"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "siraspur",
+     "name": "Siraspur",
+     "institutes": [
+      {
+       "id": "tsvc-takniki-shiksha-vidhaan-council--siraspur",
+       "name": "TSVC - Takniki Shiksha Vidhaan Council",
+       "addr": "Earth Eleven, Khasra No. 864, near Krishna Nursery, Krishna Nagar, Siraspur, Delhi 110042",
+       "addrs": [
+        "Earth Eleven, Khasra No. 864, near Krishna Nursery, Krishna Nagar, Siraspur, Delhi 110042"
+       ],
+       "seats": "",
+       "note": "YCB-certified centre running 100 to 800-hour teacher trainings, yoga therapy and Panchakarma programmes; says its courses carry Yoga Certification Board certification. Registered office in Rohini Sector 17.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Samaypur Badli",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=TSVC%20-%20Takniki%20Shiksha%20Vidhaan%20Council%2C%20Earth%20Eleven%2C%20Khasra%20No.%20864%2C%20near%20Krishna%20Nursery%2C%20Krishna%20Nagar%2C%20Siraspur%2C%20Delhi%20110042%2C%20Siraspur%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "yoga-ayurveda",
+         "name": "Yoga & Ayurveda"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "nutrition",
+   "name": "Nutrition",
+   "line": "Nutrition and dietetics",
+   "blurb": "Nutrition and dietetics courses.",
+   "note": "Two entries, both institutes that sell nutrition as one course among several. The degree route in dietetics sits inside the nursing and paramedical lists, not here.",
+   "count": 2,
+   "academies": 2,
+   "institutions": 2,
+   "areas": [
+    {
+     "slug": "dwarka-sector-7",
+     "name": "Dwarka Sector 7",
+     "institutes": [
+      {
+       "id": "ipsm-institute-of-paramedical-science-and-management--dwarka-sector-7",
+       "name": "IPSM - Institute of Paramedical Science and Management",
+       "addr": "D-507 & 508, Ramphal Chowk, Sector 7, Block D, Palam Extension, Dwarka, Delhi 110075",
+       "addrs": [
+        "D-507 & 508, Ramphal Chowk, Sector 7, Block D, Palam Extension, Dwarka, Delhi 110075"
+       ],
+       "seats": "",
+       "note": "Nutrition and dietetics course covering diet planning, food science and production, in certificate and diploma formats. Certificate is the institute's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 9",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IPSM%20-%20Institute%20of%20Paramedical%20Science%20and%20Management%2C%20D-507%20%26%20508%2C%20Ramphal%20Chowk%2C%20Sector%207%2C%20Block%20D%2C%20Palam%20Extension%2C%20Dwarka%2C%20Delhi%20110075%2C%20Dwarka%20Sector%207%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "nutrition",
+         "name": "Nutrition"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "najafgarh",
+     "name": "Najafgarh",
+     "institutes": [
+      {
+       "id": "gihm-global-institute-of-healthcare-management--najafgarh",
+       "name": "GIHM - Global Institute of Healthcare Management",
+       "addr": "10-A, Sai Baba Enclave, Tehsil Road, Najafgarh, New Delhi 110043",
+       "addrs": [
+        "10-A, Sai Baba Enclave, Tehsil Road, Najafgarh, New Delhi 110043"
+       ],
+       "seats": "",
+       "note": "Certificate in Applied Nutrition and Dietetics, 6 months, six modules, Rs 35,000, among its healthcare certificates. Certificate is the institute's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Najafgarh",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=GIHM%20-%20Global%20Institute%20of%20Healthcare%20Management%2C%2010-A%2C%20Sai%20Baba%20Enclave%2C%20Tehsil%20Road%2C%20Najafgarh%2C%20New%20Delhi%20110043%2C%20Najafgarh%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "nutrition",
+         "name": "Nutrition"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "fitness",
+   "name": "Fitness",
+   "line": "Fitness instructor and personal training",
+   "blurb": "Fitness instructor and personal-training schools.",
+   "note": "Two long-running schools. Both certify their own graduates rather than an international awarding body, so the certificate's weight rests on the school's name.",
+   "count": 2,
+   "academies": 2,
+   "institutions": 2,
+   "areas": [
+    {
+     "slug": "patel-nagar",
+     "name": "Patel Nagar",
+     "institutes": [
+      {
+       "id": "k11-school-of-fitness-sciences--patel-nagar",
+       "name": "K11 School of Fitness Sciences",
+       "addr": "Third Floor, Plot No. W2/14, above KFC, Block 2, West Patel Nagar, New Delhi",
+       "addrs": [
+        "Third Floor, Plot No. W2/14, above KFC, Block 2, West Patel Nagar, New Delhi"
+       ],
+       "seats": "",
+       "note": "Personal training courses from a school running 22 years, with campuses in Mumbai, Pune, Delhi and Kochi: exercise science, client assessment, programme design and coaching practice. Certificate is K11's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Patel Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=K11%20School%20of%20Fitness%20Sciences%2C%20Third%20Floor%2C%20Plot%20No.%20W2/14%2C%20above%20KFC%2C%20Block%202%2C%20West%20Patel%20Nagar%2C%20New%20Delhi%2C%20Patel%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "fitness",
+         "name": "Fitness"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "punjabi-bagh",
+     "name": "Punjabi Bagh",
+     "institutes": [
+      {
+       "id": "gffi-fitness-academy--punjabi-bagh",
+       "name": "GFFI Fitness Academy",
+       "addr": "35 NWA, Punjabi Bagh Club Road, New Delhi 110026",
+       "addrs": [
+        "35 NWA, Punjabi Bagh Club Road, New Delhi 110026"
+       ],
+       "seats": "",
+       "note": "Personal trainer certification covering exercise science and functional anatomy, client screening and assessment, programme design, lifting technique, conditioning and nutrition basics. Certificate is the academy's own.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Shivaji Park",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=GFFI%20Fitness%20Academy%2C%2035%20NWA%2C%20Punjabi%20Bagh%20Club%20Road%2C%20New%20Delhi%20110026%2C%20Punjabi%20Bagh%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "fitness",
+         "name": "Fitness"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
   }
  ],
  "outsideDelhi": [
@@ -7403,6 +8272,30 @@
    "area": "Noida Sector 16A",
    "note": "NCR, not Delhi. Certificate in Modelling, 3 months, five days a week, 80:20 practical to theory: runway walking and posing, camera confidence, grooming and styling, portfolio development, fitness and diet, body language and stage presence. EMI available.",
    "worth": "AAFT's own certificate, from a film school rather than an agency."
+  },
+  {
+   "category": "cruise",
+   "name": "MSC Training Academy",
+   "addr": "Greater Noida",
+   "area": "Greater Noida",
+   "note": "MSC Cruises' own pre-boarding training academy in Greater Noida, run with IMI, for hotel-department roles aboard. NCR, not Delhi. STCW certification is separate and the candidate's own.",
+   "worth": ""
+  },
+  {
+   "category": "guides",
+   "name": "IITTM - Indian Institute of Tourism and Travel Management",
+   "addr": "Noida campus",
+   "area": "Noida",
+   "note": "Autonomous body under the Ministry of Tourism; runs guide training and the Regional Level Guide programme, and hosts the Ministry's Incredible India Tourist Facilitator/Guide (IITF/IITG) online certification. NCR, not Delhi.",
+   "worth": ""
+  },
+  {
+   "category": "photo-video",
+   "name": "AAFT - Asian Academy of Film and Television",
+   "addr": "FC-14/15, Sector 16A, Noida Film City, Noida 201301",
+   "area": "Noida",
+   "note": "Film school with photography and videography programmes; certificates are the school's own. NCR, not Delhi.",
+   "worth": ""
   }
  ]
 }

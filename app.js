@@ -1,9 +1,11 @@
-/* Academies — nine trades, each flat and on its own. Category, then area, then
+/* Academies — every trade flat and on its own. Category, then area, then
    the institution. The dataset is one JSON file: adding or splitting a category
    is a data change, never a code change. */
 
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
+const NUMWORDS = {1:'one',2:'two',3:'three',4:'four',5:'five',6:'six',7:'seven',8:'eight',9:'nine',10:'ten',11:'eleven',12:'twelve',13:'thirteen',14:'fourteen',15:'fifteen',16:'sixteen',17:'seventeen',18:'eighteen',19:'nineteen',20:'twenty'};
+const numWord = (n) => NUMWORDS[n] || String(n);
 const arrow = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M8 1 3 6l5 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 const view = document.getElementById('view');
@@ -110,7 +112,7 @@ function home() {
     </dl>
     <section class="trades">
       <div class="trades-head">
-        <h2>The ${['','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'][trades] || trades} trades</h2>
+        <h2>The ${numWord(trades)} trades</h2>
         <span class="micro">Delhi, ${DATA.built.split('-')[2]} Dec ${DATA.built.slice(0, 4)}</span>
       </div>
       <nav class="tradegrid" aria-label="Trades">${cards}</nav>
@@ -126,7 +128,7 @@ function categoryPage(slug) {
       <span class="count"><b>${a.count}</b> ${a.count === 1 ? 'centre' : 'centres'}</span>
     </a>`).join('');
   view.innerHTML = `<div class="wrap fade">
-    <a class="back" href="#/">${arrow}All nine</a>
+    <a class="back" href="#/">${arrow}All ${numWord(DATA.categories.length)}</a>
     <h1 class="group">${esc(c.name)}</h1>
     <p class="meta"><b>${c.count} ${c.count === 1 ? 'centre' : 'centres'} across ${plural(c.academies, 'academy', 'academies')}</b> &middot; ${c.areas.length} ${c.areas.length === 1 ? 'area' : 'areas'}</p>
     <p class="stand">${esc(c.blurb)}</p>
@@ -160,7 +162,7 @@ function areaPage(slug, areaSlug) {
 }
 
 function notFound() {
-  view.innerHTML = `<div class="wrap"><a class="back" href="#/">${arrow}All nine</a>
+  view.innerHTML = `<div class="wrap"><a class="back" href="#/">${arrow}All ${numWord(DATA.categories.length)}</a>
     <h1 class="group">Not here</h1><p class="stand">That page is not in the dataset.</p></div>`;
 }
 
