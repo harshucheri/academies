@@ -449,10 +449,8 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%204%2C%20Park%20End%2C%20Vikas%20Marg%2C%20Preet%20Vihar%2C%20Delhi",
        "phone": "",
-       "addnote": "",
-       "photos": [
-        "photos/lakme-academy-powered-by-aptech--preet-vihar-1.jpg"
-       ],
+       "addnote": "Photos left out on purpose, the gallery that comes back for this branch is a project graphic, a student being styled on one side and a poster board on the other, no frame of the branch itself, so none are used here.",
+       "photos": [],
        "cats": [
         {
          "slug": "makeup-and-beauty",

@@ -1069,6 +1069,7 @@ for _k, _v in PHOTO_NOTE_LANE.items():
 # sentence in the same note, address first, because a row with no picture and no
 # explanation reads as an oversight.
 PHOTO_APPEND = {
+    'lakme-academy-powered-by-aptech--preet-vihar': "Photos left out on purpose: the gallery that comes back for this branch is a project graphic, a student being styled on one side and a poster board on the other, with no frame of the branch itself, so none are used here.",
     'new-talent-models-grooming-school--rajouri-garden': 'Photos left out on purpose: the gallery that came back for this school is a student and a trainer holding a certificate against a backdrop, with none of the room, so none are used here.',
     'delhi-govt-iti-mangolpuri--mangolpuri': "Photos left out on purpose: the official gallery is event photographs only, with no frame of the venue, so none are used here.",
     'delhi-govt-iti-hastsal--hastsal': "Photos left out on purpose: no Maps listing resolves under this name and no official site with a gallery was found, so there is no picture of this address to use.",
@@ -1253,6 +1254,7 @@ def slugify(s):
 # they read as a person, a body part or a craft item, not as a place. Dropped
 # after the batch 26 review.
 DROPPED_PHOTOS = {
+    'lakme-academy-powered-by-aptech--preet-vihar': [1],
     'lakme-academy-powered-by-aptech--lajpat-nagar': [1],
     'lakme-academy-powered-by-aptech--kamla-nagar': [3],
     'orane-international--vikaspuri': [1],
