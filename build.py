@@ -1281,12 +1281,17 @@ def slugify(s):
 # they read as a person, a body part or a craft item, not as a place. Dropped
 # after the batch 26 review.
 DROPPED_PHOTOS = {
+    'abhi-institute-of-hotel-management--dwarka-sector-7': [2],
     'ahilya-bai-college-of-nursing--lok-nayak': [1],
+    'banarsidas-chandiwala-institute-of-hotel-management--kalkaji': [3],
     'brahm-shakti-college-of-nursing--kanjhawala': [1],
+    'edu-brain-academy--okhla-phase-2': [3],
+    'edu-brain-academy--ramesh-nagar': [3],
     'iforever-international-academy--preet-vihar': [2],
     'lakme-academy-powered-by-aptech--preet-vihar': [1],
     'lakme-academy-powered-by-aptech--lajpat-nagar': [1],
     'lakme-academy-powered-by-aptech--kamla-nagar': [2, 3],
+    'lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini': [2],
     'orane-international--lajpat-nagar': [1],
     'orane-international--najafgarh': [1],
     'orane-international--rajouri-garden': [1],
@@ -1302,8 +1307,10 @@ DROPPED_PHOTOS = {
     'rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar': [2],
     'rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand': [3],
     'shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar': [1, 2, 3],
+    'the-hotel-school-ths--kapashera': [2],
     'the-ink-boy-tattoo-piercing-studio--lajpat-nagar': [1],
     'actor-prepares-delhi--safdarjung-enclave': [3],
+    'the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg': [2, 3],
     'the-red-fox-makeup-academy--rajouri-garden': [2, 3],
     'tirath-ram-shah-college-of-nursing--rajpur-road': [3],
 }
