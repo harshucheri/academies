@@ -1487,7 +1487,9 @@
        "maps": null,
        "phone": "011-27637928",
        "addnote": "DTE lists \"ITI Jahangirpuri\" with phones 011-27637928 and 011-27634888. No street.",
-       "photos": [],
+       "photos": [
+        "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1830,7 +1832,9 @@
        "maps": null,
        "phone": "",
        "addnote": "No address found on its own site or in any register. The site publishes a phone and a Nangloi area only.",
-       "photos": [],
+       "photos": [
+        "photos/ragini-makeovers-rk--nangloi-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -2288,7 +2292,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=M%20CLAP%20Hair%2C%20Beauty%20%26%20Makeup%20Academy%2C%20Tejab%20Mill%20chowk%2C%20near%20Shahdara%20metro%2C%20Tejab%20Mill%20Chowk%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-1.jpg",
+        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-2.jpg",
+        "photos/m-clap-hair-beauty-makeup-academy--tejab-mill-3.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -2567,7 +2575,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Aptech%20Aviation%20Academy%2C%20B1/637%2C%20near%20Janakpuri%20East%20metro%2C%20pillar%20563%2C%20Janakpuri%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/aptech-aviation-academy--janakpuri-1.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -2594,7 +2604,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20721%2C%20Suneja%20Tower-2%2C%20Janakpuri%2C%20Janakpuri%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/frankfinn-institute-of-air-hostess-training--janakpuri-1.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -2625,7 +2637,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=IGIA%20India%2C%20A-1/175%2C%20Janakpuri%20West%2C%20Najafgarh%20Road%2C%20opposite%20metro%20pillar%20612%2C%20Janakpuri%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/igia-india--janakpuri-1.jpg",
+        "photos/igia-india--janakpuri-2.jpg",
+        "photos/igia-india--janakpuri-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -2659,7 +2675,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Alroz%20Aviation%2C%20B-113%2C%20Lajpat%20Nagar%201%2C%201st%20floor%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/alroz-aviation--lajpat-nagar-1.jpg",
+        "photos/alroz-aviation--lajpat-nagar-2.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -2686,7 +2705,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Air%20Hostess%20Academy%2C%20O-13%2C%203rd%20floor%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/delhi-air-hostess-academy--lajpat-nagar-1.jpg",
+        "photos/delhi-air-hostess-academy--lajpat-nagar-2.jpg",
+        "photos/delhi-air-hostess-academy--lajpat-nagar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -2713,7 +2736,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Skylark%20Institute%20of%20Travel%2C%20C-1/108%2C%20Lajpat%20Nagar%201%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/skylark-institute-of-travel--lajpat-nagar-1.jpg",
+        "photos/skylark-institute-of-travel--lajpat-nagar-2.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -2778,7 +2804,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20M-3%2C%202nd%20floor%2C%20South%20Extension%20Part%202%2C%20above%20Kotak%2C%20South%20Extension%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/frankfinn-institute-of-air-hostess-training--south-extension-1.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--south-extension-2.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -6180,7 +6209,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20721%2C%20Suneja%20Tower-2%2C%20Janakpuri%2C%20Janakpuri%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/frankfinn-institute-of-air-hostess-training--janakpuri-1.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -6218,7 +6249,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Skylark%20Institute%20of%20Travel%2C%20C-1/108%2C%20Lajpat%20Nagar%201%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/skylark-institute-of-travel--lajpat-nagar-1.jpg",
+        "photos/skylark-institute-of-travel--lajpat-nagar-2.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
@@ -6366,7 +6400,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20M-3%2C%202nd%20floor%2C%20South%20Extension%20Part%202%2C%20above%20Kotak%2C%20South%20Extension%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/frankfinn-institute-of-air-hostess-training--south-extension-1.jpg",
+        "photos/frankfinn-institute-of-air-hostess-training--south-extension-2.jpg"
+       ],
        "cats": [
         {
          "slug": "cabin-crew",
