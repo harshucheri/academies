@@ -869,6 +869,12 @@ NEW_CATEGORIES = [
 
 # Wellness trades the owner asked to take out on 31 Dec; kept as data, excluded here.
 DROPPED_TRADES = {"yoga-ayurveda", "nutrition", "fitness"}
+
+# A trade earns its place with at least this many Delhi centres. Below it the
+# trade is held back but its data stays, so a trade that later grows past the
+# floor comes back on its own and one that shrinks below it drops. Change the
+# number here and nowhere else.
+MIN_CENTRES = 5
 CATEGORIES = CATEGORIES + [c for c in NEW_CATEGORIES if c["slug"] not in DROPPED_TRADES]
 
 
@@ -1171,11 +1177,32 @@ def build():
             "areas": alist,
         })
 
+    # The centre floor. Applied to the finished counts, so the rule reads the
+    # same data the app shows; a dropped trade leaves nothing behind - its
+    # records stay in this file and the survivors lose the cross-link.
+    kept = [c for c in out["categories"] if c["count"] >= MIN_CENTRES]
+    under = [c for c in out["categories"] if c["count"] < MIN_CENTRES]
+    out["categories"] = kept
+    kept_slugs = {c["slug"] for c in kept}
+    for c in kept:
+        for a in c["areas"]:
+            for inst in a["institutes"]:
+                inst["cats"] = [x for x in inst["cats"] if x["slug"] in kept_slugs]
+    if under:
+        print("below the", MIN_CENTRES, "centre floor, held back:",
+              ", ".join("%s %d" % (c["name"], c["count"]) for c in sorted(under, key=lambda c: c["count"])))
+
     out["outsideDelhi"] = _dedupe_ncr([{"category": slug, "name": ent["name"], "addr": ent["addr"],
                             "area": AREAS[ent["area"]][0], "note": ent["note"],
                             "worth": ent["worth"]} for slug, ent in ncr] + [
         {"category": x["category"], "name": x["name"], "addr": x["addr"],
          "area": x.get("area", ""), "note": x.get("note", ""), "worth": ""} for x in NEW_NCR])
+
+    # The held-back NCR rows lose a cross-link to a trade that is no longer in
+    # the app, the same way the Delhi records do; the researched trade stays in
+    # their category field.
+    for r in out["outsideDelhi"]:
+        r["cats"] = [c for c in r.get("cats", [r["category"]]) if c in kept_slugs]
 
     path = os.path.join(HERE, "academies.json")
     json.dump(out, open(path, "w"), indent=1, ensure_ascii=False)
