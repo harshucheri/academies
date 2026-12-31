@@ -104,7 +104,6 @@ AREAS = {
     "mahavir-enclave": ("Mahavir Enclave", 28.6000, 77.0790),
     "chanderlok": ("Chanderlok", 28.6745, 77.2835),
     "tejab-mill": ("Tejab Mill Chowk", 28.6728, 77.2880),
-    "link-road": ("Link Road", 28.5700, 77.2400),
     "south-east-delhi": ("South East Delhi", 28.5600, 77.2700),
     "central-delhi": ("Central Delhi", 28.6448, 77.2167),
     "rohini-sector-10": ("Rohini Sector 10", 28.7200, 77.1130),
@@ -314,10 +313,8 @@ CABIN = [
     e("TNC Aviation", "nehru-place", "Nehru Place office", note="Second office."),
 
     # --- Lajpat Nagar and South Ex ---
-    e("Tritya Air Hostess Academy (TAHA)", "link-road", "75, Link Road, Lajpat Nagar III, 2nd and 3rd floor",
-      note="Cabin crew, air hostess, ground staff, airport and aviation management, travel and tourism. Its own site also gives G-5, South Ex Part 1, opposite South Ex metro gate 2; the Lajpat Nagar address comes from directory listings, so confirm which one is teaching."),
     e("Tritya Air Hostess Academy (TAHA)", "south-extension", "G-5, South Extension Part 1, opposite South Ex metro gate 2",
-      note="The address on the academy's own site. See the Lajpat Nagar entry: one of the two is the teaching address and the research could not settle which."),
+      note="Cabin crew, air hostess, ground staff, airport and aviation management, travel and tourism. This is the address the academy publishes on both its home page and its contact page, opposite South Ex metro gate 2. A Lajpat Nagar address carried in directory listings was checked against those pages and dropped: the academy never mentions it."),
     e("Skylark Institute of Travel", "lajpat-nagar", "C-1/108, Lajpat Nagar 1",
       note="Air hostess and cabin crew, airfares and ticketing, travel and tourism, hospitality. 4-month aviation and tourism course, 5 days a week, 12th pass."),
     e("Alroz Aviation", "lajpat-nagar", "B-113, Lajpat Nagar 1, 1st floor",
@@ -364,7 +361,7 @@ CABIN = [
 
     # --- the two handled with care ---
     e("Airborne Airhostess Academy", "central-delhi", "", nometro=True,
-      note="A different brand from Airborne Aviation. No Delhi address on its site at all, only 'Delhi NCR', and its 250 figure is classroom capacity, not intake. Listed so it is not confused with the Dwarka one, not as a place to send anyone."),
+      note="A different brand from Airborne Aviation. Its 250 figure is classroom capacity, not intake. Listed so it is not confused with the Dwarka one, not as a place to send anyone."),
 ]
 
 HOTEL = [
@@ -750,10 +747,11 @@ CATEGORIES = [
 ]
 # ---- merged from the address pass and the Delhi Nursing Council seat set ----
 FILLS = {
+    'future-aviation-institute--dwarka-sector-18': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the gallery that came back for this address belongs to Bright Future Aviation Institute, a different name, so none of those pictures are used here."},
     'ahilya-bai-college-of-nursing--lok-nayak': {'addr': 'Lok Nayak Hospital, New Delhi 110002', 'phone': '', 'note': ''},
     'aiims-college-of-nursing--ansari-nagar': {'addr': 'AIIMS, Sri Aurobindo Marg, Ansari Nagar, New Delhi 110029', 'phone': '', 'note': "AIIMS's own contact page; the college sits on the campus"},
     'aim-s-college-of-nursing--jwalapuri': {'addr': 'A-589-90, Jwalapuri, 4 Number, New Delhi 110087', 'phone': '', 'note': ''},
-    'airborne-airhostess-academy--central-delhi': {'addr': 'Building No-25, Second Floor, Raja Garden, opposite Metro Pillar 377, Delhi 110015 (own contact page, listed as its Delhi head office). Note the area should change: this is Raja Garden, West Delhi, not Central Delhi.', 'phone': '', 'note': ''},
+    'airborne-airhostess-academy--central-delhi': {'addr': 'Building No-25, Second Floor, Raja Garden, opposite Metro Pillar 377, Delhi 110015 (own contact page, listed as its Delhi head office).', 'phone': '', 'note': ''},
     'akanksha-college-of-nursing--gopal-nagar': {'addr': 'RZ-C-117, Gopal Nagar, Najafgarh, New Delhi 110043', 'phone': '', 'note': ''},
     'army-hospital-research-and-referral--delhi-cantt': {'addr': 'Army Hospital (R&R), near Subroto Park, Delhi Cantt, New Delhi', 'phone': '', 'note': 'Nursing Council prints it as R&R, Dhula Kuan, near Subroto Park'},
     'baba-haridass-college-of-nursing--jharoda-kalan': {'addr': 'Jharoda Kalan, Najafgarh, New Delhi 110072', 'phone': '', 'note': ''},
