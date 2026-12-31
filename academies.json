@@ -8122,7 +8122,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Shriram%20Bharatiya%20Kala%20Kendra%20-%20Kendra%20Training%20Institute%2C%201%2C%20Copernicus%20Marg%2C%20New%20Delhi%20110001%2C%20Mandi%20House%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/shriram-bharatiya-kala-kendra-kendra-training-institute--mandi-house-1.jpg",
+        "photos/shriram-bharatiya-kala-kendra-kendra-training-institute--mandi-house-2.jpg",
+        "photos/shriram-bharatiya-kala-kendra-kendra-training-institute--mandi-house-3.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
@@ -8153,7 +8157,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Triveni%20Kala%20Sangam%20-%20Music%20Department%2C%20205%2C%20Tansen%20Marg%2C%20Mandi%20House%2C%20New%20Delhi%20110001%2C%20Mandi%20House%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/triveni-kala-sangam-music-department--mandi-house-1.jpg",
+        "photos/triveni-kala-sangam-music-department--mandi-house-2.jpg",
+        "photos/triveni-kala-sangam-music-department--mandi-house-3.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
@@ -8394,7 +8402,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20School%20of%20Photography%20-%20Patparganj%2C%20Mayo%20International%20School%2C%20I.P.%20Extension%2C%20Patparganj%2C%20New%20Delhi%20110092%2C%20Ip%20Extension%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Classes run at Mayo International School, the school's office is E-6 Kalkaji, not a teaching venue.",
        "photos": [],
        "cats": [
         {
@@ -8672,7 +8680,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Film%20Academy%2C%201092/1%2C%20Third%20Floor%2C%20near%20Agrawal%20Sweets%2C%20Mehrauli%2C%20New%20Delhi%20110030%2C%20Mehrauli%2C%20Delhi",
        "phone": "",
-       "addnote": "",
+       "addnote": "Photos left out on purpose, the frames show the academy's crew at work on a rooftop and on a set elsewhere, none shows the building or a sign at this address, so none are used here.",
        "photos": [],
        "cats": [
         {
@@ -8711,7 +8719,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Kalari%20Kendram%20Delhi%2C%20B-3%2C%20Plot%20H-6%2C%20Aggarwal%20Tower%2C%20Netaji%20Subhash%20Place%2C%20Pitampura%2C%20Delhi%20110034%2C%20Netaji%20Subhash%20Place%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/kalari-kendram-delhi--netaji-subhash-place-1.jpg",
+        "photos/kalari-kendram-delhi--netaji-subhash-place-2.jpg",
+        "photos/kalari-kendram-delhi--netaji-subhash-place-3.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
@@ -8748,7 +8760,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Faculty%20of%20Music%2C%20University%20of%20Delhi%2C%20Faculty%20of%20Music%2C%20University%20of%20Delhi%2C%20Delhi%20110007%2C%20North%20Campus%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/faculty-of-music-university-of-delhi--north-campus-1.jpg",
+        "photos/faculty-of-music-university-of-delhi--north-campus-2.jpg",
+        "photos/faculty-of-music-university-of-delhi--north-campus-3.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
@@ -8785,7 +8801,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Pixel%20Photography%20Institute%2C%20Building%20No%2084%2C%202nd%20Floor%2C%20Avtar%20Enclave%2C%20Paschim%20Vihar%2C%20New%20Delhi%20110063%2C%20Paschim%20Vihar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/pixel-photography-institute--paschim-vihar-1.jpg",
+        "photos/pixel-photography-institute--paschim-vihar-2.jpg",
+        "photos/pixel-photography-institute--paschim-vihar-3.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
