@@ -1246,6 +1246,37 @@ NOTE_ADDRESS_FIX = {
     'delhi-govt-iti-jahangirpuri--jahangirpuri': '',
 }
 NOTE_APPEND = {
+
+    # 1 Jan, Media and Theatre, the last two trades of the own-site pass. Verbatim from the lane;
+    # they land only on rows that carry no picture, which is the rule the build now enforces.
+    "shriram-bharatiya-kala-kendra-kendra-training-institute--mandi-house": "Its own site would not load when checked.",
+    "triveni-kala-sangam-music-department--mandi-house": "Its own site's photographs are all thumbnails under 300 pixels.",
+    "kathak-kendra--chanakyapuri": "Its own site's photographs are all 330 pixel thumbnails.",
+    "tarang-global-music-academy--dwarka-sector-12": "Its own site publishes a stock photograph of students in a music class.",
+    "apeejay-institute-of-mass-communication-aimc--dwarka-sector-8": "Its own site would not load when checked.",
+    "nrai-school-of-mass-communication--gautam-nagar": "Its own site publishes banners with a camera operator and a presenter.",
+    "gandharva-mahavidyalaya-new-delhi--ito": "Its own site carries a single poster, not the building.",
+    "delhi-school-of-photography-patparganj--ip-extension": "Its own site would not load when checked.",
+    "jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar": "Its own site's photographs are all thumbnails under 300 pixels.",
+    "delhi-dance-academy--kalkaji": "Its own site's class photographs carry a burnt-in academy watermark.",
+    "rkfma-r-k-films-and-media-academy--karol-bagh": "Its own site's photographs are all under 700 pixels.",
+    "iics-indian-institute-of-creative-skills--lajpat-nagar": "Its own site publishes admission banners and a masterclass poster.",
+    "delhi-film-academy--mehrauli": "Its own site publishes photographs of students holding cameras.",
+    "kalari-kendram-delhi--netaji-subhash-place": "Its own site's photographs are all under 700 pixels.",
+    "faculty-of-music-university-of-delhi--north-campus": "Its own site would not load when checked.",
+    "pixel-photography-institute--paschim-vihar": "Its own site carries no photograph of the premises.",
+    "shiamak-davar-institute-for-the-performing-arts-sdipa-delhi--pitampura": "Its own site's photographs are all thumbnails under 300 pixels.",
+    "delhi-school-of-photography-vasant-kunj--vasant-kunj": "Its own site would not load when checked.",
+    "padarpan-films-and-theatre-institute--jhandewalan": "No website of its own could be found.",
+    "balajee-academy-of-talents--west-patel-nagar": "Its own site publishes course photographs of students with a camera.",
+    "national-school-of-drama-nsd--mandi-house": "Its own site would not load when checked.",
+    "shri-ram-centre-for-performing-arts-srcpa--mandi-house": "Its own site publishes collage banners of its productions.",
+    "triveni-kala-sangam-theatre-department--mandi-house": "Its own site's photographs are all thumbnails under 300 pixels.",
+    "barry-john-acting-studio-delhi--lajpat-nagar": "Its own site publishes portraits of its alumni and a logo strip.",
+    "pancham-acting-academy--dwarka-sector-7": "Its own site publishes class group photographs and stage shots.",
+    "dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate": "Its own site's images are all 346 pixel mobile banners.",
+    "phoenix-theatre-in-education-company--rohini": "Its own site publishes group photographs of its team.",
+    "actor-prepares-delhi--safdarjung-enclave": "Its own site publishes admission banners with its founder.",
     # 1 Jan, Nursing. These seven rows had no picture and already carried the Maps pass's reason;
     # the own-site finding is added to it, because it is a different fact from the same pass.
     'maharaja-agarsain-college-of-nursing--narela': 'Photos left out on purpose, the college publishes no photo gallery of its own, on its site or on its listing, so the row carries none rather than a borrowed picture. Its own site publishes admission posters and hospital stock imagery.',
