@@ -1368,6 +1368,127 @@ if ACTING_ENABLED:
          note="14 entries. The certificate question splits three ways: NSD's own diploma as an autonomous body under the Ministry of Culture, university awards from Jamia and Ambedkar University, and private certificates from the rest. Only Ambedkar University publishes an intake number. Theatre groups that perform and casting agencies are excluded, even where they run occasional workshops."))
 
 
+# ---------------------------------------------------------------- medical, 1 Jan
+# The owner asked for the medical colleges as their own tab rather than as more rows on Nursing, so the
+# trade is separate even where a name repeats: Lady Hardinge's medical college and its college of nursing
+# are two institutions at one address, and the nursing row keeps its own id.
+AREA_NAMES.update({
+    "delhi-gate": "Delhi Gate", "rohini-sector-6": "Rohini Sector 6", "basaidarapur": "Basaidarapur",
+})
+
+# Phones from the operator's own page where one exists, else the Delhi health department's college list
+# or the Maps listing for the campus.
+FILLS.update({
+    'all-india-institute-of-medical-sciences-aiims--ansari-nagar': {'addr': '', 'phone': '011-26588500', 'note': ''},
+    'maulana-azad-medical-college-mamc--delhi-gate': {'addr': '', 'phone': '011-23239279', 'note': ''},
+    'lady-hardinge-medical-college-lhmc--connaught-place': {'addr': '', 'phone': '011-22582106', 'note': ''},
+    'university-college-of-medical-sciences-ucms--dilshad-garden': {'addr': '', 'phone': '011-22582106', 'note': ''},
+    'vardhman-mahavir-medical-college-vmmc--ansari-nagar': {'addr': '', 'phone': '011-26165060', 'note': ''},
+    'atal-bihari-vajpayee-institute-of-medical-sciences-and-dr-rm--baba-kharak-singh-marg': {'addr': '', 'phone': '011-23404040', 'note': ''},
+    'dr-baba-saheb-ambedkar-medical-college--rohini-sector-6': {'addr': '', 'phone': '011-27055585', 'note': ''},
+    'ndmc-medical-college-and-hindu-rao-hospital--malka-ganj': {'addr': '', 'phone': '011-23919476', 'note': ''},
+    'esic-medical-college-and-hospital--basaidarapur': {'addr': '', 'phone': '011-25100664', 'note': ''},
+    'army-college-of-medical-sciences--delhi-cantt': {'addr': '', 'phone': '011-25687642', 'note': ''},
+    'hamdard-institute-of-medical-sciences-and-research-himsr--jamia-hamdard': {'addr': '', 'phone': '011-35404911', 'note': ''},
+})
+
+# Seats are the MBBS intake NMC renewed for 2026-27 in its seat matrix (nmc.org.in, the matrix dated
+# 18 Sep 2026): ten Delhi colleges, 1,415 seats. AIIMS is not in that matrix because an Institute of
+# National Importance is not registered through the state, so its 132 come from AIIMS's own list of
+# undergraduate courses. The nearest station is named on every row and the distance left off, the way
+# the nursing AIIMS row does it: no walking route to these campuses was measured, and a straight line
+# printed as a walk would be a claim nobody made.
+MEDICAL = [
+    e("All India Institute of Medical Sciences (AIIMS)", "ansari-nagar",
+      "Ansari Nagar East, Sri Aurobindo Marg, New Delhi 110029",
+      seats="MBBS 132", station="A.I.I.M.S.", basis="address",
+      note="An Institute of National Importance, so it is outside the NMC state matrix. Its 132 seats are 125 for Indian nationals and 7 for foreign nationals on AIIMS's own list of undergraduate courses. Entry is through NEET-UG.",
+      worth="132 MBBS seats on AIIMS's own undergraduate list, outside the NMC state matrix", worth_kind="checkable",
+      kind="Government college"),
+    e("Maulana Azad Medical College (MAMC)", "delhi-gate",
+      "2, Bahadur Shah Zafar Marg, Balmiki Basti, New Delhi 110002",
+      seats="MBBS 250", station="Delhi Gate", basis="address",
+      note="The Delhi government's college on the Lok Nayak Hospital campus. The Maulana Azad Institute of Dental Sciences is a separate institution on the same campus and is not in this trade because it teaches dentistry rather than MBBS.",
+      worth="NMC's 2026-27 MBBS seat matrix, 250 seats renewed", worth_kind="checkable",
+      kind="Government college"),
+    e("Lady Hardinge Medical College (LHMC)", "connaught-place",
+      "Shaheed Bhagat Singh Marg, DIZ Area, Connaught Place, New Delhi 110001",
+      seats="MBBS 240", station="Rajiv Chowk", basis="address",
+      note="The central government's college under the Health Ministry. Its hospitals are Smt Sucheta Kriplani and the Kalawati Saran children's hospital. It is the one medical college in India that admits only women, which Delhi University's Faculty of Medical Sciences states on its own page.",
+      worth="NMC's 2026-27 MBBS seat matrix, 240 seats renewed", worth_kind="checkable",
+      kind="Government college"),
+    e("University College of Medical Sciences (UCMS)", "dilshad-garden",
+      "2, Taharpur Road, GTB Enclave, Dilshad Garden, Delhi 110095",
+      seats="MBBS 170", station="Jhilmil", basis="address",
+      note="The Delhi government's college attached to Guru Teg Bahadur Hospital in Dilshad Garden.",
+      worth="NMC's 2026-27 MBBS seat matrix, 170 seats renewed", worth_kind="checkable",
+      kind="Government college"),
+    e("Vardhman Mahavir Medical College (VMMC)", "ansari-nagar",
+      "NH 48, near AIIMS Hospital, Ansari Nagar West, New Delhi 110029",
+      seats="MBBS 170", station="A.I.I.M.S.", basis="address",
+      note="The Delhi government's college attached to Safdarjung Hospital on the Ansari Nagar West side of the AIIMS crossing.",
+      worth="NMC's 2026-27 MBBS seat matrix, 170 seats renewed", worth_kind="checkable",
+      kind="Government college"),
+    e("Atal Bihari Vajpayee Institute of Medical Sciences and Dr RML Hospital", "baba-kharak-singh-marg",
+      "Baba Kharak Singh Marg, near Gurudwara Bangla Sahib, New Delhi 110001",
+      seats="MBBS 100", station="Shivaji Stadium", basis="address",
+      note="The Delhi government's college that runs with Dr Ram Manohar Lohia Hospital beside Gurudwara Bangla Sahib.",
+      worth="NMC's 2026-27 MBBS seat matrix, 100 seats renewed", worth_kind="checkable",
+      kind="Government college"),
+    e("Dr Baba Saheb Ambedkar Medical College", "rohini-sector-6",
+      "Sector 6 Road, near the metro station, Sector 6, Rohini, New Delhi 110085",
+      seats="MBBS 125", station="Rohini West", basis="address",
+      note="The Delhi government's college attached to Dr Baba Saheb Ambedkar Hospital in Rohini Sector 6 beside the Rohini West metro station.",
+      worth="NMC's 2026-27 MBBS seat matrix, 125 seats renewed", worth_kind="checkable",
+      kind="Government college"),
+    e("NDMC Medical College and Hindu Rao Hospital", "malka-ganj",
+      "Kamla Nehru Ridge, Malka Ganj, Delhi 110007",
+      seats="MBBS 60", station="Tis Hazari", basis="address",
+      note="The municipal corporation's college attached to Hindu Rao Hospital on the Kamla Nehru Ridge. NMC's matrix still carries it under the North Delhi Municipal Corporation, the body that ran it when the seats were registered.",
+      worth="NMC's 2026-27 MBBS seat matrix, 60 seats renewed", worth_kind="checkable",
+      kind="Government college"),
+    e("ESIC Medical College and Hospital", "basaidarapur",
+      "Block W, Basai Dara Pur, New Delhi 110015",
+      seats="MBBS 50", station="ESI - Basaidarapur", basis="address",
+      note="Run by the Employees' State Insurance Corporation under the Labour Ministry and attached to its Basaidarapur hospital. The corporation publishes a separate admission notice for the seats it keeps for wards of insured persons.",
+      worth="NMC's 2026-27 MBBS seat matrix, 50 seats renewed", worth_kind="checkable",
+      kind="Government college"),
+    e("Army College of Medical Sciences", "delhi-cantt",
+      "Brar Square, near Base Hospital, Delhi Cantonment, New Delhi 110010",
+      seats="MBBS 100", station="Delhi Cantt", basis="address",
+      note="The Army Welfare Education Society's college next to Base Hospital in Delhi Cantonment and affiliated to GGSIPU. AWES's own page splits the 100 seats 79 Army, 18 SC/ST and 3 for PH.",
+      worth="NMC's 2026-27 MBBS seat matrix, 100 seats renewed", worth_kind="checkable",
+      kind="Private college"),
+    e("Hamdard Institute of Medical Sciences and Research (HIMSR)", "jamia-hamdard",
+      "Block D, Hamdard Nagar, New Delhi 110062",
+      seats="MBBS 150", station="Greater Kailash", basis="address",
+      note="Jamia Hamdard's medical college on the university campus in Hamdard Nagar. NMC registers it as a private college.",
+      worth="NMC's 2026-27 MBBS seat matrix, 150 seats renewed", worth_kind="checkable",
+      kind="Private college"),
+]
+
+CATEGORIES.append(dict(slug="medical", line="MBBS colleges, government and private", name="Medical", entries=MEDICAL,
+    blurb="The colleges that take MBBS students in Delhi, with the seats each was renewed for in 2026-27.",
+    note="11 colleges: the ten Delhi colleges on NMC's MBBS seat matrix for 2026-27, 1,415 seats between them, plus AIIMS, which the matrix leaves out because an Institute of National Importance is not registered through the state and whose 132 seats come from its own list - 1,547 in all. Eight of the ten are government and two are private, the Army College of Medical Sciences and Jamia Hamdard's HIMSR. Every one of the 11 charges a fee, so no row carries a free tag; what each row carries instead is who runs it. Left out on purpose: the Maulana Azad Institute of Dental Sciences, a dental college on the MAMC campus; the medical colleges of Gurugram, Noida, Ghaziabad and Faridabad, which are outside Delhi even where a college name carries a Delhi address; and the colleges NMC has proposed or not renewed, which admit no students. No fee and no course length is carried anywhere. Each row names its nearest metro station and leaves the distance off, because no walking route to these campuses was measured and a straight line printed as a walk would be a claim nobody made."))
+
+MEDICAL_PHOTOS = {
+    'all-india-institute-of-medical-sciences-aiims--ansari-nagar': ['photos/all-india-institute-of-medical-sciences-aiims--ansari-nagar-1.jpg'],
+    'maulana-azad-medical-college-mamc--delhi-gate': ['photos/maulana-azad-medical-college-mamc--delhi-gate-1.jpg'],
+    'lady-hardinge-medical-college-lhmc--connaught-place': ['photos/lady-hardinge-medical-college-lhmc--connaught-place-1.jpg'],
+    'university-college-of-medical-sciences-ucms--dilshad-garden': ['photos/university-college-of-medical-sciences-ucms--dilshad-garden-1.jpg'],
+    'vardhman-mahavir-medical-college-vmmc--ansari-nagar': ['photos/vardhman-mahavir-medical-college-vmmc--ansari-nagar-1.jpg'],
+    'atal-bihari-vajpayee-institute-of-medical-sciences-and-dr-rm--baba-kharak-singh-marg': ['photos/atal-bihari-vajpayee-institute-of-medical-sciences-and-dr-rm--baba-kharak-singh-marg-1.jpg'],
+    'dr-baba-saheb-ambedkar-medical-college--rohini-sector-6': ['photos/dr-baba-saheb-ambedkar-medical-college--rohini-sector-6-1.jpg'],
+    'ndmc-medical-college-and-hindu-rao-hospital--malka-ganj': ['photos/ndmc-medical-college-and-hindu-rao-hospital--malka-ganj-1.jpg'],
+    'army-college-of-medical-sciences--delhi-cantt': ['photos/army-college-of-medical-sciences--delhi-cantt-1.jpg'],
+    'hamdard-institute-of-medical-sciences-and-research-himsr--jamia-hamdard': ['photos/hamdard-institute-of-medical-sciences-and-research-himsr--jamia-hamdard-1.jpg'],
+}
+
+PHOTO_NOTE['esic-medical-college-and-hospital--basaidarapur'] = (
+    "Photos left out on purpose. The map listing for this address returns a corridor and an oxygen tank "
+    "rather than the building. The college's own site timed out on every attempt, so no picture of the "
+    "place could be confirmed.")
+
 STATION_LABEL = {
     "Barakhambha Road": "Barakhamba Road",
     "Mayur Vihar - I": "Mayur Vihar Phase 1",
@@ -2322,6 +2443,10 @@ if os.path.exists(_PHOTO_STATE):
         _st = json.load(_fh)
     PHOTOS.update(_st.get('photos') or {})
     DROPPED_PHOTOS.update(_st.get('dropped') or {})
+
+# 1 Jan, the medical pass: frames from the photo lane, added after the state file so a stale
+# photo-state.json cannot empty them.
+PHOTOS.update(MEDICAL_PHOTOS)
 
 
 def carried_photos():

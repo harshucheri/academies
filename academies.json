@@ -9777,6 +9777,416 @@
      "count": 1
     }
    ]
+  },
+  {
+   "slug": "medical",
+   "name": "Medical",
+   "line": "MBBS colleges, government and private",
+   "blurb": "The colleges that take MBBS students in Delhi, with the seats each was renewed for in 2026-27.",
+   "note": "11 colleges: the ten Delhi colleges on NMC's MBBS seat matrix for 2026-27, 1,415 seats between them, plus AIIMS, which the matrix leaves out because an Institute of National Importance is not registered through the state and whose 132 seats come from its own list - 1,547 in all. Eight of the ten are government and two are private, the Army College of Medical Sciences and Jamia Hamdard's HIMSR. Every one of the 11 charges a fee, so no row carries a free tag; what each row carries instead is who runs it. Left out on purpose: the Maulana Azad Institute of Dental Sciences, a dental college on the MAMC campus; the medical colleges of Gurugram, Noida, Ghaziabad and Faridabad, which are outside Delhi even where a college name carries a Delhi address; and the colleges NMC has proposed or not renewed, which admit no students. No fee and no course length is carried anywhere. Each row names its nearest metro station and leaves the distance off, because no walking route to these campuses was measured and a straight line printed as a walk would be a claim nobody made.",
+   "count": 11,
+   "academies": 11,
+   "institutions": 11,
+   "areas": [
+    {
+     "slug": "ansari-nagar",
+     "name": "Ansari Nagar",
+     "institutes": [
+      {
+       "id": "all-india-institute-of-medical-sciences-aiims--ansari-nagar",
+       "name": "All India Institute of Medical Sciences (AIIMS)",
+       "addr": "Ansari Nagar East, Sri Aurobindo Marg, New Delhi 110029",
+       "addrs": [
+        "Ansari Nagar East, Sri Aurobindo Marg, New Delhi 110029"
+       ],
+       "seats": "MBBS 132",
+       "note": "An Institute of National Importance, so it is outside the NMC state matrix. Its 132 seats are 125 for Indian nationals and 7 for foreign nationals on AIIMS's own list of undergraduate courses. Entry is through NEET-UG.",
+       "worth": "132 MBBS seats on AIIMS's own undergraduate list, outside the NMC state matrix.",
+       "worthKind": "checkable",
+       "kind": "Government college",
+       "metro": {
+        "station": "A.I.I.M.S.",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=All%20India%20Institute%20of%20Medical%20Sciences%20%28AIIMS%29%2C%20Ansari%20Nagar%20East%2C%20Sri%20Aurobindo%20Marg%2C%20New%20Delhi%20110029%2C%20Ansari%20Nagar%2C%20Delhi",
+       "phone": "011-26588500",
+       "addnote": "",
+       "photos": [
+        "photos/all-india-institute-of-medical-sciences-aiims--ansari-nagar-1.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "medical",
+         "name": "Medical"
+        }
+       ]
+      },
+      {
+       "id": "vardhman-mahavir-medical-college-vmmc--ansari-nagar",
+       "name": "Vardhman Mahavir Medical College (VMMC)",
+       "addr": "NH 48, near AIIMS Hospital, Ansari Nagar West, New Delhi 110029",
+       "addrs": [
+        "NH 48, near AIIMS Hospital, Ansari Nagar West, New Delhi 110029"
+       ],
+       "seats": "MBBS 170",
+       "note": "The Delhi government's college attached to Safdarjung Hospital on the Ansari Nagar West side of the AIIMS crossing.",
+       "worth": "NMC's 2026-27 MBBS seat matrix, 170 seats renewed.",
+       "worthKind": "checkable",
+       "kind": "Government college",
+       "metro": {
+        "station": "A.I.I.M.S.",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Vardhman%20Mahavir%20Medical%20College%20%28VMMC%29%2C%20NH%2048%2C%20near%20AIIMS%20Hospital%2C%20Ansari%20Nagar%20West%2C%20New%20Delhi%20110029%2C%20Ansari%20Nagar%2C%20Delhi",
+       "phone": "011-26165060",
+       "addnote": "",
+       "photos": [
+        "photos/vardhman-mahavir-medical-college-vmmc--ansari-nagar-1.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "medical",
+         "name": "Medical"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "baba-kharak-singh-marg",
+     "name": "Baba Kharak Singh Marg",
+     "institutes": [
+      {
+       "id": "atal-bihari-vajpayee-institute-of-medical-sciences-and-dr-rm--baba-kharak-singh-marg",
+       "name": "Atal Bihari Vajpayee Institute of Medical Sciences and Dr RML Hospital",
+       "addr": "Baba Kharak Singh Marg, near Gurudwara Bangla Sahib, New Delhi 110001",
+       "addrs": [
+        "Baba Kharak Singh Marg, near Gurudwara Bangla Sahib, New Delhi 110001"
+       ],
+       "seats": "MBBS 100",
+       "note": "The Delhi government's college that runs with Dr Ram Manohar Lohia Hospital beside Gurudwara Bangla Sahib.",
+       "worth": "NMC's 2026-27 MBBS seat matrix, 100 seats renewed.",
+       "worthKind": "checkable",
+       "kind": "Government college",
+       "metro": {
+        "station": "Shivaji Stadium",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Atal%20Bihari%20Vajpayee%20Institute%20of%20Medical%20Sciences%20and%20Dr%20RML%20Hospital%2C%20Baba%20Kharak%20Singh%20Marg%2C%20near%20Gurudwara%20Bangla%20Sahib%2C%20New%20Delhi%20110001%2C%20Baba%20Kharak%20Singh%20Marg%2C%20Delhi",
+       "phone": "011-23404040",
+       "addnote": "",
+       "photos": [
+        "photos/atal-bihari-vajpayee-institute-of-medical-sciences-and-dr-rm--baba-kharak-singh-marg-1.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "medical",
+         "name": "Medical"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "basaidarapur",
+     "name": "Basaidarapur",
+     "institutes": [
+      {
+       "id": "esic-medical-college-and-hospital--basaidarapur",
+       "name": "ESIC Medical College and Hospital",
+       "addr": "Block W, Basai Dara Pur, New Delhi 110015",
+       "addrs": [
+        "Block W, Basai Dara Pur, New Delhi 110015"
+       ],
+       "seats": "MBBS 50",
+       "note": "Run by the Employees' State Insurance Corporation under the Labour Ministry and attached to its Basaidarapur hospital. The corporation publishes a separate admission notice for the seats it keeps for wards of insured persons.",
+       "worth": "NMC's 2026-27 MBBS seat matrix, 50 seats renewed.",
+       "worthKind": "checkable",
+       "kind": "Government college",
+       "metro": {
+        "station": "ESI - Basaidarapur",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=ESIC%20Medical%20College%20and%20Hospital%2C%20Block%20W%2C%20Basai%20Dara%20Pur%2C%20New%20Delhi%20110015%2C%20Basaidarapur%2C%20Delhi",
+       "phone": "011-25100664",
+       "addnote": "Photos left out on purpose. The map listing for this address returns a corridor and an oxygen tank rather than the building. The college's own site timed out on every attempt, so no picture of the place could be confirmed.",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "medical",
+         "name": "Medical"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "connaught-place",
+     "name": "Connaught Place",
+     "institutes": [
+      {
+       "id": "lady-hardinge-medical-college-lhmc--connaught-place",
+       "name": "Lady Hardinge Medical College (LHMC)",
+       "addr": "Shaheed Bhagat Singh Marg, DIZ Area, Connaught Place, New Delhi 110001",
+       "addrs": [
+        "Shaheed Bhagat Singh Marg, DIZ Area, Connaught Place, New Delhi 110001"
+       ],
+       "seats": "MBBS 240",
+       "note": "The central government's college under the Health Ministry. Its hospitals are Smt Sucheta Kriplani and the Kalawati Saran children's hospital. It is the one medical college in India that admits only women, which Delhi University's Faculty of Medical Sciences states on its own page.",
+       "worth": "NMC's 2026-27 MBBS seat matrix, 240 seats renewed.",
+       "worthKind": "checkable",
+       "kind": "Government college",
+       "metro": {
+        "station": "Rajiv Chowk",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Lady%20Hardinge%20Medical%20College%20%28LHMC%29%2C%20Shaheed%20Bhagat%20Singh%20Marg%2C%20DIZ%20Area%2C%20Connaught%20Place%2C%20New%20Delhi%20110001%2C%20Connaught%20Place%2C%20Delhi",
+       "phone": "011-22582106",
+       "addnote": "",
+       "photos": [
+        "photos/lady-hardinge-medical-college-lhmc--connaught-place-1.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "medical",
+         "name": "Medical"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "delhi-cantt",
+     "name": "Delhi Cantt",
+     "institutes": [
+      {
+       "id": "army-college-of-medical-sciences--delhi-cantt",
+       "name": "Army College of Medical Sciences",
+       "addr": "Brar Square, near Base Hospital, Delhi Cantonment, New Delhi 110010",
+       "addrs": [
+        "Brar Square, near Base Hospital, Delhi Cantonment, New Delhi 110010"
+       ],
+       "seats": "MBBS 100",
+       "note": "The Army Welfare Education Society's college next to Base Hospital in Delhi Cantonment and affiliated to GGSIPU. AWES's own page splits the 100 seats 79 Army, 18 SC/ST and 3 for PH.",
+       "worth": "NMC's 2026-27 MBBS seat matrix, 100 seats renewed.",
+       "worthKind": "checkable",
+       "kind": "Private college",
+       "metro": {
+        "station": "Delhi Cantt",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Army%20College%20of%20Medical%20Sciences%2C%20Brar%20Square%2C%20near%20Base%20Hospital%2C%20Delhi%20Cantonment%2C%20New%20Delhi%20110010%2C%20Delhi%20Cantt%2C%20Delhi",
+       "phone": "011-25687642",
+       "addnote": "",
+       "photos": [
+        "photos/army-college-of-medical-sciences--delhi-cantt-1.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "medical",
+         "name": "Medical"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "delhi-gate",
+     "name": "Delhi Gate",
+     "institutes": [
+      {
+       "id": "maulana-azad-medical-college-mamc--delhi-gate",
+       "name": "Maulana Azad Medical College (MAMC)",
+       "addr": "2, Bahadur Shah Zafar Marg, Balmiki Basti, New Delhi 110002",
+       "addrs": [
+        "2, Bahadur Shah Zafar Marg, Balmiki Basti, New Delhi 110002"
+       ],
+       "seats": "MBBS 250",
+       "note": "The Delhi government's college on the Lok Nayak Hospital campus. The Maulana Azad Institute of Dental Sciences is a separate institution on the same campus and is not in this trade because it teaches dentistry rather than MBBS.",
+       "worth": "NMC's 2026-27 MBBS seat matrix, 250 seats renewed.",
+       "worthKind": "checkable",
+       "kind": "Government college",
+       "metro": {
+        "station": "Delhi Gate",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Maulana%20Azad%20Medical%20College%20%28MAMC%29%2C%202%2C%20Bahadur%20Shah%20Zafar%20Marg%2C%20Balmiki%20Basti%2C%20New%20Delhi%20110002%2C%20Delhi%20Gate%2C%20Delhi",
+       "phone": "011-23239279",
+       "addnote": "",
+       "photos": [
+        "photos/maulana-azad-medical-college-mamc--delhi-gate-1.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "medical",
+         "name": "Medical"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dilshad-garden",
+     "name": "Dilshad Garden",
+     "institutes": [
+      {
+       "id": "university-college-of-medical-sciences-ucms--dilshad-garden",
+       "name": "University College of Medical Sciences (UCMS)",
+       "addr": "2, Taharpur Road, GTB Enclave, Dilshad Garden, Delhi 110095",
+       "addrs": [
+        "2, Taharpur Road, GTB Enclave, Dilshad Garden, Delhi 110095"
+       ],
+       "seats": "MBBS 170",
+       "note": "The Delhi government's college attached to Guru Teg Bahadur Hospital in Dilshad Garden.",
+       "worth": "NMC's 2026-27 MBBS seat matrix, 170 seats renewed.",
+       "worthKind": "checkable",
+       "kind": "Government college",
+       "metro": {
+        "station": "Jhilmil",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=University%20College%20of%20Medical%20Sciences%20%28UCMS%29%2C%202%2C%20Taharpur%20Road%2C%20GTB%20Enclave%2C%20Dilshad%20Garden%2C%20Delhi%20110095%2C%20Dilshad%20Garden%2C%20Delhi",
+       "phone": "011-22582106",
+       "addnote": "",
+       "photos": [
+        "photos/university-college-of-medical-sciences-ucms--dilshad-garden-1.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "medical",
+         "name": "Medical"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "jamia-hamdard",
+     "name": "Jamia Hamdard",
+     "institutes": [
+      {
+       "id": "hamdard-institute-of-medical-sciences-and-research-himsr--jamia-hamdard",
+       "name": "Hamdard Institute of Medical Sciences and Research (HIMSR)",
+       "addr": "Block D, Hamdard Nagar, New Delhi 110062",
+       "addrs": [
+        "Block D, Hamdard Nagar, New Delhi 110062"
+       ],
+       "seats": "MBBS 150",
+       "note": "Jamia Hamdard's medical college on the university campus in Hamdard Nagar. NMC registers it as a private college.",
+       "worth": "NMC's 2026-27 MBBS seat matrix, 150 seats renewed.",
+       "worthKind": "checkable",
+       "kind": "Private college",
+       "metro": {
+        "station": "Greater Kailash",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Hamdard%20Institute%20of%20Medical%20Sciences%20and%20Research%20%28HIMSR%29%2C%20Block%20D%2C%20Hamdard%20Nagar%2C%20New%20Delhi%20110062%2C%20Jamia%20Hamdard%2C%20Delhi",
+       "phone": "011-35404911",
+       "addnote": "",
+       "photos": [
+        "photos/hamdard-institute-of-medical-sciences-and-research-himsr--jamia-hamdard-1.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "medical",
+         "name": "Medical"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "malka-ganj",
+     "name": "Malka Ganj",
+     "institutes": [
+      {
+       "id": "ndmc-medical-college-and-hindu-rao-hospital--malka-ganj",
+       "name": "NDMC Medical College and Hindu Rao Hospital",
+       "addr": "Kamla Nehru Ridge, Malka Ganj, Delhi 110007",
+       "addrs": [
+        "Kamla Nehru Ridge, Malka Ganj, Delhi 110007"
+       ],
+       "seats": "MBBS 60",
+       "note": "The municipal corporation's college attached to Hindu Rao Hospital on the Kamla Nehru Ridge. NMC's matrix still carries it under the North Delhi Municipal Corporation, the body that ran it when the seats were registered.",
+       "worth": "NMC's 2026-27 MBBS seat matrix, 60 seats renewed.",
+       "worthKind": "checkable",
+       "kind": "Government college",
+       "metro": {
+        "station": "Tis Hazari",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=NDMC%20Medical%20College%20and%20Hindu%20Rao%20Hospital%2C%20Kamla%20Nehru%20Ridge%2C%20Malka%20Ganj%2C%20Delhi%20110007%2C%20Malka%20Ganj%2C%20Delhi",
+       "phone": "011-23919476",
+       "addnote": "",
+       "photos": [
+        "photos/ndmc-medical-college-and-hindu-rao-hospital--malka-ganj-1.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "medical",
+         "name": "Medical"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "rohini-sector-6",
+     "name": "Rohini Sector 6",
+     "institutes": [
+      {
+       "id": "dr-baba-saheb-ambedkar-medical-college--rohini-sector-6",
+       "name": "Dr Baba Saheb Ambedkar Medical College",
+       "addr": "Sector 6 Road, near the metro station, Sector 6, Rohini, New Delhi 110085",
+       "addrs": [
+        "Sector 6 Road, near the metro station, Sector 6, Rohini, New Delhi 110085"
+       ],
+       "seats": "MBBS 125",
+       "note": "The Delhi government's college attached to Dr Baba Saheb Ambedkar Hospital in Rohini Sector 6 beside the Rohini West metro station.",
+       "worth": "NMC's 2026-27 MBBS seat matrix, 125 seats renewed.",
+       "worthKind": "checkable",
+       "kind": "Government college",
+       "metro": {
+        "station": "Rohini West",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Dr%20Baba%20Saheb%20Ambedkar%20Medical%20College%2C%20Sector%206%20Road%2C%20near%20the%20metro%20station%2C%20Sector%206%2C%20Rohini%2C%20New%20Delhi%20110085%2C%20Rohini%20Sector%206%2C%20Delhi",
+       "phone": "011-27055585",
+       "addnote": "",
+       "photos": [
+        "photos/dr-baba-saheb-ambedkar-medical-college--rohini-sector-6-1.jpg"
+       ],
+       "cats": [
+        {
+         "slug": "medical",
+         "name": "Medical"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
   }
  ],
  "outsideDelhi": [

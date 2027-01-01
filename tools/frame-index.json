@@ -1,5 +1,5 @@
 {
- "build": "bf4d8870af",
+ "build": "2712d71007",
  "rows": {
   "aarya-beauty-wellness-academy--chhatarpur": [
    "aarya-beauty-wellness-academy--chhatarpur-1.jpg"
@@ -44,6 +44,9 @@
   ],
   "alaska-aviation-academy--dwarka-sector-7": [],
   "alaska-aviation-academy--palam-village": [],
+  "all-india-institute-of-medical-sciences-aiims--ansari-nagar": [
+   "all-india-institute-of-medical-sciences-aiims--ansari-nagar-1.jpg"
+  ],
   "alroz-aviation--lajpat-nagar": [
    "alroz-aviation--lajpat-nagar-2.jpg"
   ],
@@ -62,10 +65,16 @@
   "aptech-aviation-academy--rajouri-garden": [
    "aptech-aviation-academy--rajouri-garden-1.jpg"
   ],
+  "army-college-of-medical-sciences--delhi-cantt": [
+   "army-college-of-medical-sciences--delhi-cantt-1.jpg"
+  ],
   "army-hospital-research-and-referral--delhi-cantt": [
    "army-hospital-research-and-referral--delhi-cantt-1.jpg",
    "army-hospital-research-and-referral--delhi-cantt-2.jpg",
    "army-hospital-research-and-referral--delhi-cantt-3.jpg"
+  ],
+  "atal-bihari-vajpayee-institute-of-medical-sciences-and-dr-rm--baba-kharak-singh-marg": [
+   "atal-bihari-vajpayee-institute-of-medical-sciences-and-dr-rm--baba-kharak-singh-marg-1.jpg"
   ],
   "baba-haridass-college-of-nursing--jharoda-kalan": [
    "baba-haridass-college-of-nursing--jharoda-kalan-1.jpg",
@@ -178,6 +187,9 @@
    "dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate-2.jpg",
    "dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate-3.jpg"
   ],
+  "dr-baba-saheb-ambedkar-medical-college--rohini-sector-6": [
+   "dr-baba-saheb-ambedkar-medical-college--rohini-sector-6-1.jpg"
+  ],
   "dr-rml-hospital--baba-kharak-singh-marg": [
    "dr-rml-hospital--baba-kharak-singh-marg-1.jpg",
    "dr-rml-hospital--baba-kharak-singh-marg-2.jpg",
@@ -195,6 +207,7 @@
    "edu-brain-academy--ramesh-nagar-1.jpg",
    "edu-brain-academy--ramesh-nagar-2.jpg"
   ],
+  "esic-medical-college-and-hospital--basaidarapur": [],
   "faculty-of-music-university-of-delhi--north-campus": [
    "faculty-of-music-university-of-delhi--north-campus-1.jpg",
    "faculty-of-music-university-of-delhi--north-campus-2.jpg"
@@ -246,6 +259,9 @@
   ],
   "ginni-devi-action-college-of-nursing--paschim-vihar": [],
   "gleamdiva-academy--dwarka-sector-7": [],
+  "hamdard-institute-of-medical-sciences-and-research-himsr--jamia-hamdard": [
+   "hamdard-institute-of-medical-sciences-and-research-himsr--jamia-hamdard-1.jpg"
+  ],
   "hawk-tattoo-school--hauz-khas": [],
   "hindu-rao-college-of-nursing--malka-ganj": [
    "hindu-rao-college-of-nursing--malka-ganj-1.jpg",
@@ -387,6 +403,9 @@
    "lady-hardinge-medical-college--connaught-place-2.jpg",
    "lady-hardinge-medical-college--connaught-place-3.jpg"
   ],
+  "lady-hardinge-medical-college-lhmc--connaught-place": [
+   "lady-hardinge-medical-college-lhmc--connaught-place-1.jpg"
+  ],
   "lady-reading-health-school--bara-hindu-rao": [
    "lady-reading-health-school--bara-hindu-rao-1.jpg"
   ],
@@ -441,6 +460,9 @@
   "mata-risalo-devi-college-of-nursing--narela": [
    "mata-risalo-devi-college-of-nursing--narela-1.jpg"
   ],
+  "maulana-azad-medical-college-mamc--delhi-gate": [
+   "maulana-azad-medical-college-mamc--delhi-gate-1.jpg"
+  ],
   "max-college-of-nursing--saket": [],
   "mbj-makeup-studio-and-salon--janakpuri": [
    "mbj-makeup-studio-and-salon--janakpuri-1.jpg",
@@ -455,6 +477,9 @@
    "national-school-of-drama-nsd--mandi-house-1.jpg",
    "national-school-of-drama-nsd--mandi-house-2.jpg",
    "national-school-of-drama-nsd--mandi-house-3.jpg"
+  ],
+  "ndmc-medical-college-and-hindu-rao-hospital--malka-ganj": [
+   "ndmc-medical-college-and-hindu-rao-hospital--malka-ganj-1.jpg"
   ],
   "new-delhi-ymca-iftd--connaught-place": [],
   "new-talent-models-grooming-school--rajouri-garden": [],
@@ -756,7 +781,13 @@
   "uk-international-london-beauty-school--lajpat-nagar": [
    "uk-international-london-beauty-school--lajpat-nagar-1.jpg"
   ],
+  "university-college-of-medical-sciences-ucms--dilshad-garden": [
+   "university-college-of-medical-sciences-ucms--dilshad-garden-1.jpg"
+  ],
   "us-international-beauty-school--rajouri-garden": [],
+  "vardhman-mahavir-medical-college-vmmc--ansari-nagar": [
+   "vardhman-mahavir-medical-college-vmmc--ansari-nagar-1.jpg"
+  ],
   "vision-institute-of-aviation--dwarka-sector-7": [
    "vision-institute-of-aviation--dwarka-sector-7-1.jpg",
    "vision-institute-of-aviation--dwarka-sector-7-2.jpg",

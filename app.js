@@ -98,6 +98,7 @@ const TRADE_ICONS = {
   'acting': '<path d="M5 6.2h14v6a7 7 0 0 1-14 0Z"/><circle cx="9.2" cy="10" r="1"/><circle cx="14.8" cy="10" r="1"/><path d="M9.6 13.8a3.2 3.2 0 0 0 4.8 0"/>',
   'media': '<rect x="3" y="7.2" width="18" height="12.8" rx="2.2"/><path d="M8.4 7.2 9.9 4.6h4.2l1.5 2.6"/><circle cx="12" cy="13.4" r="3.4"/>',
   'tattoo': '<path d="M6.6 20.6h10.8"/><path d="M12 4.4v14"/><path d="M9.6 7.6h4.8"/><path d="M9.6 11h4.8"/><circle cx="12" cy="19.2" r="1.1"/>',
+  'medical': '<path d="M7 3.5v5.2a3.6 3.6 0 0 0 7.2 0V3.5"/><path d="M6 3.5h2"/><path d="M13.2 3.5h2"/><path d="M10.6 12.3v3.2a3.9 3.9 0 0 0 7.8 0v-1.4"/><circle cx="18.4" cy="12.4" r="1.7"/>',
   'sales': '<path d="M12.7 3.4h7.9v7.9l-9.3 9.3a1.3 1.3 0 0 1-1.8 0l-6.1-6.1a1.3 1.3 0 0 1 0-1.8Z"/><circle cx="16.6" cy="6.7" r="1.2"/>',
 };
 
