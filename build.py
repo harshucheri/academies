@@ -1245,6 +1245,26 @@ NOTE_ADDRESS_FIX = {
     # 1 Jan: this row carries three frames from the Maps pass, so it no longer says it has none.
     'delhi-govt-iti-jahangirpuri--jahangirpuri': '',
 }
+
+# 1 Jan, the retry of the sites that would not serve a page earlier. These REPLACE what the row
+# already said rather than adding to it: the earlier sentence was 'its own site would not load',
+# and some of these hosts serve a page and withhold the photographs, which is a different fact.
+# A rewrite lands only on a row with no picture, like every other own-site finding.
+NOTE_REWRITE = {
+    "shriram-bharatiya-kala-kendra-kendra-training-institute--mandi-house": "Its own site now loads and its photographs are 430 pixel cards.",
+    "lady-hardinge-medical-college--connaught-place": "Its own site's pages carry notices and forms, no photograph of the college.",
+    "army-hospital-research-and-referral--delhi-cantt": "Its own site carries no photograph of the college.",
+    "brahm-shakti-college-of-nursing--kanjhawala": "Its own site loads but its photographs could not be retrieved.",
+    "max-college-of-nursing--saket": "Its own site's images are placeholders.",
+    "delhi-school-of-photography-patparganj--ip-extension": "Its own site publishes course and hero photographs, not its premises.",
+    "delhi-school-of-photography-vasant-kunj--vasant-kunj": "Its own site publishes course and hero photographs, not its premises.",
+    "faculty-of-music-university-of-delhi--north-campus": "Its own site publishes event and group photographs.",
+    "international-cabin-crew-academy-itnl--dwarka-sector-8": "Its own site uses stock cabin-crew photography.",
+    "future-aviation-institute--dwarka-sector-18": "Its own site carries no photograph of the premises.",
+    "orane-international--najafgarh": "Its own site publishes course and model imagery, not the centre.",
+    "orane-international--vikaspuri": "Its own site publishes course and model imagery, not the centre.",
+}
+
 NOTE_APPEND = {
 
     # 1 Jan, Media and Theatre, the last two trades of the own-site pass. Verbatim from the lane;
@@ -3009,8 +3029,15 @@ def _dedupe_ncr(rows):
 def _own_site_note(rid, photos, base):
     """A row that carries a picture never keeps the sentence saying where a picture was missing."""
     note = NOTE_RAW.get(rid) if rid in NOTE_RAW else strip_commercial(base or "")
-    if not photos and NOTE_APPEND.get(rid):
-        note = (note.rstrip() + " " + NOTE_APPEND[rid]).strip()
+    if not photos:
+        # 1 Jan: a rewrite replaces what the row said, it does not extend it - "the site would not
+        # load" and "the site loads and withholds the photographs" are two answers to one question,
+        # and a row carrying both reads as though nobody read it back. It also suppresses the append
+        # for that row, because the rewrite is the whole sentence.
+        if NOTE_REWRITE.get(rid):
+            return NOTE_REWRITE[rid]
+        if NOTE_APPEND.get(rid):
+            note = (note.rstrip() + " " + NOTE_APPEND[rid]).strip()
     return note
 
 
