@@ -16,9 +16,9 @@
     "label": "Hotel",
     "href": "#/c/hotel-training/a/vishnu-garden"
    },
-   "count": 71,
-   "academies": 39,
-   "institutions": 71,
+   "count": 70,
+   "academies": 38,
+   "institutions": 70,
    "areas": [
     {
      "slug": "lajpat-nagar",
@@ -1334,40 +1334,6 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakm%C3%A9%20Academy%20Dwarka%20Pankaj%20Plaza%20Sector%206",
        "phone": "8510827999",
        "addnote": "The gallery is model portraits, nail art, an Instagram story graphic and a Lakme Academy Dwarka logo card. No photograph of the premises.",
-       "photos": [],
-       "cats": [
-        {
-         "slug": "makeup-and-beauty",
-         "name": "Makeup"
-        }
-       ]
-      }
-     ],
-     "count": 1
-    },
-    {
-     "slug": "dwarka-sector-9",
-     "name": "Dwarka Sector 9",
-     "institutes": [
-      {
-       "id": "riya-vashist-makeup-academy-studio--dwarka-sector-9",
-       "name": "Riya Vashist Makeup Academy & Studio",
-       "addr": "A, Park Royal Apartments, Plot 10, Sector 9, Dwarka, New Delhi 110077",
-       "addrs": [
-        "A, Park Royal Apartments, Plot 10, Sector 9, Dwarka, New Delhi 110077"
-       ],
-       "seats": "",
-       "note": "Makeup and studio work taught from the academy's own studio in Sector 9.",
-       "worth": "",
-       "worthKind": "",
-       "metro": {
-        "station": "Dwarka Sector 9",
-        "km": null,
-        "basis": "address"
-       },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Riya%20Vashist%20Makeup%20Academy%20%26%20Studio%2C%20A%2C%20Park%20Royal%20Apartments%2C%20Plot%2010%2C%20Sector%209%2C%20Dwarka%2C%20New%20Delhi%20110077%2C%20Dwarka%20Sector%209%2C%20Delhi",
-       "phone": "9953783110",
-       "addnote": "",
        "photos": [],
        "cats": [
         {

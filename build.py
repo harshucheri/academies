@@ -221,9 +221,6 @@ def e(name, area, addr="", seats="", note="", station=None, km=None, basis=None,
 
 
 MAKEUP = [
-    e("Riya Vashist Makeup Academy & Studio", "dwarka-sector-9",
-      "A, Park Royal Apartments, Plot 10, Sector 9, Dwarka, New Delhi 110077",
-      note="Makeup and studio work taught from the academy's own studio in Sector 9."),
     # --- Lajpat Nagar: eight in one market ---
     e("Lakme Academy powered by Aptech", "lajpat-nagar",
       "A-47, 2nd floor, A Block, Veer Savarkar Marg, above Kotak Mahindra Bank",
@@ -939,7 +936,6 @@ CATEGORIES = [
 FILLS = {
     'tsl-institute--dwarka-sector-3': {'addr': 'K-1 Rajapuri Crossing, Sector 3, Dwarka, New Delhi 110059', 'phone': '01145575171', 'note': 'Hotel management diplomas and certificates run from this campus.'},
     'royal-institute-of-advanced-studies--dwarka-sector-4': {'addr': 'S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075', 'phone': '09910209909', 'note': ''},
-    'riya-vashist-makeup-academy-studio--dwarka-sector-9': {'addr': 'A, Park Royal Apartments, Plot 10, Sector 9, Dwarka, New Delhi 110077', 'phone': '9953783110', 'note': ''},
     'trinity-institute-of-professional-studies--dwarka-sector-9': {'addr': 'Institutional Area, Sector 9, Dwarka, New Delhi 110077', 'phone': '', 'note': 'GGSIPU college; journalism and mass communication is its media course.'},
     'british-ihm--patel-nagar': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the operator publishes one set of images across its centres, and the two frames that came back for this address are the same files as the Rohini listing's, a hotel bar and a kitchen, with no sign, board or landmark in either that ties it to this building, so neither is used here."},
     'british-ihm--rohini': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, with no sign, board or landmark in either that ties it to this building, so neither is used here."},
