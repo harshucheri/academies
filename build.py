@@ -1256,6 +1256,14 @@ MAPS_FIX = {
 }
 
 PHOTO_NOTE = {
+    # 1 Jan, the Sales trade: six routes with no premises of their own. Each one says why in
+    # place of a picture, so an empty row reads as a fact and not as an oversight.
+    'axis-sales-academy--delhi-city': "Photos left out on purpose: this is a bank's hire-train programme with no campus of its own, so there is no building to photograph.",
+    'lic-agent-training--delhi-city': "Photos left out on purpose: the training happens at whichever divisional office the candidate joins through, so there is no single venue to photograph.",
+    'sbi-life-life-mitra-advisor-route--delhi-city': "Photos left out on purpose: the insurer publishes no training address for its advisor route, so there is no venue to photograph.",
+    'niit-ifbi-hdfc-bank-ace-banker-programme--delhi-city': "Photos left out on purpose: NIIT runs this programme at designated campuses it does not name on the page, so there is no address to photograph.",
+    'concentrix--gurugram': "Photos left out on purpose: Concentrix publishes no street address for its Gurugram site, so there is no venue to photograph.",
+    'generation-india--gurugram-sector-54': "Photos left out on purpose: the programme publishes no street address for its Gurugram training centre, so there is no venue to photograph.",
     'institute-of-bakery-culinary-arts-ibca--vikaspuri': "Photos left out on purpose: the gallery that comes back for this address is the same twelve images that sit on the New Krishna Park row, the operator's other address, and none of them shows a sign or a landmark that ties it to Vikaspuri, so none are used here.",
     'maharaja-agarsain-college-of-nursing--narela': "Photos left out on purpose: the college publishes no photo gallery of its own, on its site or on its listing, so the row carries none rather than a borrowed picture.",
     'aiims-college-of-nursing--ansari-nagar': "Photos left out on purpose: the listing that comes back for this name resolves to the AIIMS College of Nursing campus in Bhubaneswar, not the Delhi college, so none of those pictures are used here.",
