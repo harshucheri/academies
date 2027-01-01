@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "metroNote": "The station named is the nearest one. A distance is the venue's own only where the address is known, and the row says so; where only the area was pinned, the number is the area centre's distance to the station.",
  "worthNote": "Checkable means the awarding body's own register confirms it. Claim means the institute says so and no register was checked. Own means it issues its own certificate, which is not the same as a bad school: hotels and salons hire on the interview and the practical test.",
  "scopeNote": "Delhi only. The NCR entries that have been researched are held in outsideDelhi, so widening the app to NCR is a switch rather than a rebuild.",
@@ -5204,7 +5204,7 @@
     },
     {
      "slug": "darya-ganj",
-     "name": "Darya Ganj",
+     "name": "Daryaganj",
      "institutes": [
       {
        "id": "kasturba-college-of-nursing--darya-ganj",
@@ -5222,7 +5222,7 @@
         "km": 0.5,
         "basis": "walk"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Kasturba%20College%20of%20Nursing%2C%20Kasturba%20Hospital%2C%20Darya%20Ganj%2C%20Delhi%20110002%2C%20Darya%20Ganj%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Kasturba%20College%20of%20Nursing%2C%20Kasturba%20Hospital%2C%20Darya%20Ganj%2C%20Delhi%20110002%2C%20Daryaganj%2C%20Delhi",
        "phone": "",
        "addnote": "",
        "photos": [
@@ -8034,6 +8034,435 @@
         {
          "slug": "spa-and-wellness",
          "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    }
+   ]
+  },
+  {
+   "slug": "sales",
+   "name": "Sales",
+   "line": "Pharma MR, bank sales and the free employer routes",
+   "blurb": "Pharma medical-representative schools, bank and insurance sales routes, and the employers who hire you and train you for nothing.",
+   "note": "Every row is one of two things, and the tag on it says which: an academy that teaches sales, or a route where a bank or an employer trains you and then employs you. The paid schools cluster on the Vikas Marg belt in Laxmi Nagar and Shakarpur, where the pharma and banking job market is; the free routes are mostly employer floors in the NCR, because that is where the BPO and bank operations sit. No certificate in this trade is worth more than the institute's own name: there is no regulator, no awarding body and no register to check one against, and the one qualification that does count, the IRDAI examination for an insurance agent, is a government exam rather than an academy's award. A row that publishes no address carries no map link rather than a guessed one. None of the rows added on 1 Jan carries a photograph yet, because the photo pass has not run on this trade.",
+   "count": 13,
+   "academies": 13,
+   "institutions": 13,
+   "areas": [
+    {
+     "slug": "delhi-city",
+     "name": "Delhi",
+     "institutes": [
+      {
+       "id": "axis-sales-academy--delhi-city",
+       "name": "Axis Sales Academy",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Axis Bank's own hire-train-deploy programme, which trains graduates for sales roles and then employs them in the bank. Applications are online and the bank states it charges nothing to apply. No campus address is published, so this row carries no map link.",
+       "worth": "",
+       "worthKind": "",
+       "kind": "Free, hires and trains",
+       "metro": null,
+       "maps": null,
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      },
+      {
+       "id": "lic-agent-training--delhi-city",
+       "name": "LIC agent training",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Not a course but the route into selling for LIC. Apply at your nearest branch office, train at the Divisional or Agency Training Centre, sit IRDAI's pre-recruitment examination. Agents are appointed on commission and not a salary, no single training address exists, so this row carries no map link.",
+       "worth": "",
+       "worthKind": "",
+       "kind": "Free, commission only",
+       "metro": null,
+       "maps": null,
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "shakarpur",
+     "name": "Shakarpur",
+     "institutes": [
+      {
+       "id": "iimr-indian-institute-of-medical-representative--shakarpur",
+       "name": "IIMR - Indian Institute of Medical Representative",
+       "addr": "A-157, Main Vikas Marg, Shakarpur, Delhi 110092",
+       "addrs": [
+        "A-157, Main Vikas Marg, Shakarpur, Delhi 110092"
+       ],
+       "seats": "",
+       "note": "Medical representative and pharma management certificates from a Shakarpur campus, covering pharma management, industrial pharmacy, QC and QA production. The certificate is the institute's own.",
+       "worth": "Nothing beyond its own certificate.",
+       "worthKind": "own",
+       "kind": "Paid academy",
+       "metro": {
+        "station": "Laxmi Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IIMR%20-%20Indian%20Institute%20of%20Medical%20Representative%2C%20A-157%2C%20Main%20Vikas%20Marg%2C%20Shakarpur%2C%20Delhi%20110092%2C%20Shakarpur%2C%20Delhi",
+       "phone": "8076905152",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      },
+      {
+       "id": "ipb-institute-of-professional-banking-delhi--shakarpur",
+       "name": "IPB - Institute of Professional Banking, Delhi",
+       "addr": "A-138/3, 2nd Floor, Main Vikas Marg, Shakarpur, New Delhi 110092",
+       "addrs": [
+        "A-138/3, 2nd Floor, Main Vikas Marg, Shakarpur, New Delhi 110092"
+       ],
+       "seats": "",
+       "note": "Retail banking sales taught online from the Delhi centre, covering branch banking products, customer acquisition and the sales process, placement assistance. Eligibility is a graduate aged 21 to 27 with a CIBIL score above 700. The certificate is IPB's own.",
+       "worth": "Nothing beyond its own certificate.",
+       "worthKind": "own",
+       "kind": "Paid academy",
+       "metro": {
+        "station": "Laxmi Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IPB%20-%20Institute%20of%20Professional%20Banking%2C%20Delhi%2C%20A-138/3%2C%202nd%20Floor%2C%20Main%20Vikas%20Marg%2C%20Shakarpur%2C%20New%20Delhi%20110092%2C%20Shakarpur%2C%20Delhi",
+       "phone": "7272000034",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 2
+    },
+    {
+     "slug": "connaught-place",
+     "name": "Connaught Place",
+     "institutes": [
+      {
+       "id": "genpact--connaught-place",
+       "name": "Genpact",
+       "addr": "12A, Ground Floor, Prakash Deep Building 7, Tolstoy Marg, New Delhi 110001",
+       "addrs": [
+        "12A, Ground Floor, Prakash Deep Building 7, Tolstoy Marg, New Delhi 110001"
+       ],
+       "seats": "",
+       "note": "Hires graduates into finance-and-accounting and customer operations and trains them in-house rather than selling a course. The Delhi office is this address and its NCR floors are in Noida Sector 135. Its own careers page states it never requires applicants to pay to join its hiring process.",
+       "worth": "",
+       "worthKind": "",
+       "kind": "Free, hires and trains",
+       "metro": {
+        "station": "Barakhamba Road",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Genpact%2C%2012A%2C%20Ground%20Floor%2C%20Prakash%20Deep%20Building%207%2C%20Tolstoy%20Marg%2C%20New%20Delhi%20110001%2C%20Connaught%20Place%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "darya-ganj",
+     "name": "Daryaganj",
+     "institutes": [
+      {
+       "id": "oorja-group-of-institute--darya-ganj",
+       "name": "Oorja Group of Institute",
+       "addr": "3830/11, Lal Kothi, Main Pataudi House Road, near BM Chowk, Daryaganj, New Delhi 110006",
+       "addrs": [
+        "3830/11, Lal Kothi, Main Pataudi House Road, near BM Chowk, Daryaganj, New Delhi 110006"
+       ],
+       "seats": "",
+       "note": "Banking and BPO sales training that places candidates into bank sales desks, including credit-card sales roles in Delhi and the NCR. Training and placement are the same business here, the certificate is the institute's own.",
+       "worth": "Nothing beyond its own certificate.",
+       "worthKind": "own",
+       "kind": "Paid academy",
+       "metro": {
+        "station": "Delhi Gate",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Oorja%20Group%20of%20Institute%2C%203830/11%2C%20Lal%20Kothi%2C%20Main%20Pataudi%20House%20Road%2C%20near%20BM%20Chowk%2C%20Daryaganj%2C%20New%20Delhi%20110006%2C%20Daryaganj%2C%20Delhi",
+       "phone": "8447701053",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka-sector-12",
+     "name": "Dwarka Sector 12",
+     "institutes": [
+      {
+       "id": "mindware-skill-development-centre--dwarka-sector-12",
+       "name": "Mindware Skill Development Centre",
+       "addr": "Dwarka Sector 12, New Delhi",
+       "addrs": [
+        "Dwarka Sector 12, New Delhi"
+       ],
+       "seats": "",
+       "note": "Retail and sales skills taught in a Dwarka classroom or online, covering billing and POS, stock and display, sales executive and telesales. Its Medical Representative course is published on the same retail and billing syllabus as the rest, the job title changed and no pharma modules, so this row is the retail sales course and not a pharma one.",
+       "worth": "Nothing beyond its own certificate.",
+       "worthKind": "own",
+       "kind": "Paid academy",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Mindware%20Skill%20Development%20Centre%2C%20Dwarka%20Sector%2012%2C%20New%20Delhi%2C%20Dwarka%20Sector%2012%2C%20Delhi",
+       "phone": "9717122688",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "gurugram",
+     "name": "Gurugram (NCR)",
+     "institutes": [
+      {
+       "id": "concentrix--gurugram",
+       "name": "Concentrix",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Hires freshers and undergraduates for voice and non-voice customer support at its Gurugram site and trains them on the job. No street address is published on its own careers site, so this row carries no map link.",
+       "worth": "",
+       "worthKind": "",
+       "kind": "Free, hires and trains",
+       "metro": null,
+       "maps": null,
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "gurugram-sector-54",
+     "name": "Gurugram Sector 54 (NCR)",
+     "institutes": [
+      {
+       "id": "generation-india--gurugram-sector-54",
+       "name": "Generation India",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "Free customer care executive programme for people aged 18 to 29, run by a non-profit, covering customer handling, voice and written communication and interview practice, placement into customer support roles. Training runs at its Gurugram centre and the admissions office is in Connaught Place.",
+       "worth": "",
+       "worthKind": "",
+       "kind": "Free course",
+       "metro": null,
+       "maps": null,
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "laxmi-nagar",
+     "name": "Laxmi Nagar",
+     "institutes": [
+      {
+       "id": "tms-campus--laxmi-nagar",
+       "name": "TMS Campus",
+       "addr": "D-223/1, 3rd Floor, Street No. 8, Vikas Marg, near Laxmi Nagar metro gate 5, Delhi 110092",
+       "addrs": [
+        "D-223/1, 3rd Floor, Street No. 8, Vikas Marg, near Laxmi Nagar metro gate 5, Delhi 110092"
+       ],
+       "seats": "",
+       "note": "Medical representative training across human anatomy and physiology, pharmacology, the diseases of the body's systems, personality development and English communication. Mock interviews run as part of it, the certificate is the academy's own.",
+       "worth": "Nothing beyond its own certificate.",
+       "worthKind": "own",
+       "kind": "Paid academy",
+       "metro": {
+        "station": "Laxmi Nagar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=TMS%20Campus%2C%20D-223/1%2C%203rd%20Floor%2C%20Street%20No.%208%2C%20Vikas%20Marg%2C%20near%20Laxmi%20Nagar%20metro%20gate%205%2C%20Delhi%20110092%2C%20Laxmi%20Nagar%2C%20Delhi",
+       "phone": "9034034290",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "mayur-vihar-phase-3",
+     "name": "Mayur Vihar Phase 3",
+     "institutes": [
+      {
+       "id": "mrti-medical-representative-training-institute--mayur-vihar-phase-3",
+       "name": "MRTI - Medical Representative Training Institute",
+       "addr": "308, Plot No. 1 & 2, Sector G, Mayur Vihar Phase 3, Delhi 110096",
+       "addrs": [
+        "308, Plot No. 1 & 2, Sector G, Mayur Vihar Phase 3, Delhi 110096"
+       ],
+       "seats": "",
+       "note": "Medical representative course run in modules, pharma product and doctor-detailing work through interview practice to selection and placement support. The certificate is the institute's own.",
+       "worth": "Nothing beyond its own certificate.",
+       "worthKind": "own",
+       "kind": "Paid academy",
+       "metro": {
+        "station": "Trilokpuri Sanjay Lake",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=MRTI%20-%20Medical%20Representative%20Training%20Institute%2C%20308%2C%20Plot%20No.%201%20%26%202%2C%20Sector%20G%2C%20Mayur%20Vihar%20Phase%203%2C%20Delhi%20110096%2C%20Mayur%20Vihar%20Phase%203%2C%20Delhi",
+       "phone": "9868448877",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "motia-khan",
+     "name": "Motia Khan",
+     "institutes": [
+      {
+       "id": "simm-saran-institute-of-medical-representative-and-managemen--motia-khan",
+       "name": "SIMM - Saran Institute of Medical Representative and Management",
+       "addr": "3rd floor, 59 Rani Jhansi Road, above Canara Bank, Motia Khan, Sadar Bazaar, New Delhi 110055",
+       "addrs": [
+        "3rd floor, 59 Rani Jhansi Road, above Canara Bank, Motia Khan, Sadar Bazaar, New Delhi 110055"
+       ],
+       "seats": "",
+       "note": "Medical representative training covering pharma product knowledge, molecules and therapy areas, doctor communication and detailing, sales targets. Interview practice and placement support are part of it, the certificate is the institute's own.",
+       "worth": "Nothing beyond its own certificate.",
+       "worthKind": "own",
+       "kind": "Paid academy",
+       "metro": {
+        "station": "Jhandewalan",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=SIMM%20-%20Saran%20Institute%20of%20Medical%20Representative%20and%20Management%2C%203rd%20floor%2C%2059%20Rani%20Jhansi%20Road%2C%20above%20Canara%20Bank%2C%20Motia%20Khan%2C%20Sadar%20Bazaar%2C%20New%20Delhi%20110055%2C%20Motia%20Khan%2C%20Delhi",
+       "phone": "01142720200",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "qutab-institutional-area",
+     "name": "Qutab Institutional Area",
+     "institutes": [
+      {
+       "id": "igmpi-institute-of-good-manufacturing-practices-india--qutab-institutional-area",
+       "name": "IGMPI - Institute of Good Manufacturing Practices India",
+       "addr": "C-6, Qutab Institutional Area, near Old JNU Campus, New Delhi 110016",
+       "addrs": [
+        "C-6, Qutab Institutional Area, near Old JNU Campus, New Delhi 110016"
+       ],
+       "seats": "",
+       "note": "Distance-learning certificate in medical sales representative work, covering pharma products, anatomy and therapy areas, selling to doctors. It is run by a pharma-training institute and the certificate is IGMPI's own.",
+       "worth": "Nothing beyond its own certificate.",
+       "worthKind": "own",
+       "kind": "Paid academy",
+       "metro": {
+        "station": "IIT Delhi",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=IGMPI%20-%20Institute%20of%20Good%20Manufacturing%20Practices%20India%2C%20C-6%2C%20Qutab%20Institutional%20Area%2C%20near%20Old%20JNU%20Campus%2C%20New%20Delhi%20110016%2C%20Qutab%20Institutional%20Area%2C%20Delhi",
+       "phone": "01126512850",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
         }
        ]
       }

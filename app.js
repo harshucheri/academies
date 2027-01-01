@@ -50,8 +50,7 @@ function detailHTML(e, catSlug) {
     : (e.addr ? `<p class="e-addr">${esc(e.addr)}</p>` : '');
   return `<div class="e-detail" hidden>
     ${addrs}
-    ${(e.kind || e.seats || (e.sub && e.sub.length)) ? `<div class="e-tags">
-      ${e.kind ? `<span class="e-tag kind">${esc(e.kind)}</span>` : ''}
+    ${(e.seats || (e.sub && e.sub.length)) ? `<div class="e-tags">
       ${e.seats ? `<span class="e-tag">${esc(e.seats)}</span>` : ''}
       ${(e.sub || []).map((x) => `<span class="e-tag sub">${esc(x)}</span>`).join('')}
     </div>` : ''}
@@ -66,10 +65,10 @@ function detailHTML(e, catSlug) {
 function entryHTML(e, catSlug) {
   return `<article class="entry" data-id="${esc(e.id)}">
     <div class="e-head">
-      <button class="e-name" aria-expanded="false">${esc(e.name)}<span class="e-more" aria-hidden="true"></span></button>
+      <button class="e-name" aria-expanded="false">${esc(e.name)}<span class="e-more" aria-hidden="true"></span>${e.kind ? `<span class="e-kind ${/^free/i.test(e.kind) ? 'free' : 'paid'}">${esc(e.kind)}</span>` : ''}</button>
       ${e.maps
         ? `<a class="mapbtn" href="${esc(e.maps)}" target="_blank" rel="noopener noreferrer"><span class="mapbtn-k">Maps</span><span class="mapbtn-m">${esc(metroLabel(e.metro))}</span></a>`
-        : `<span class="mapbtn off"><span class="mapbtn-k">No address</span><span class="mapbtn-m">${esc(metroLabel(e.metro))}</span></span>`}
+        : `<span class="mapbtn off"><span class="mapbtn-k">No address</span>${e.metro ? `<span class="mapbtn-m">${esc(metroLabel(e.metro))}</span>` : ''}</span>`}
     </div>
     ${shotsHTML(e)}
     ${detailHTML(e, catSlug)}
@@ -98,7 +97,8 @@ const TRADE_ICONS = {
   'spa-and-wellness': '<path d="M20 4C10.5 4 4 10.5 4 20c9.5 0 16-6.5 16-16Z"/><path d="M4.6 19.4 15 9"/>',
   'acting': '<path d="M5 6.2h14v6a7 7 0 0 1-14 0Z"/><circle cx="9.2" cy="10" r="1"/><circle cx="14.8" cy="10" r="1"/><path d="M9.6 13.8a3.2 3.2 0 0 0 4.8 0"/>',
   'media': '<rect x="3" y="7.2" width="18" height="12.8" rx="2.2"/><path d="M8.4 7.2 9.9 4.6h4.2l1.5 2.6"/><circle cx="12" cy="13.4" r="3.4"/>',
-  'tattoo': '<path d="M6.6 20.6h10.8"/><path d="M12 4.4v14"/><path d="M9.6 7.6h4.8"/><path d="M9.6 11h4.8"/><circle cx="12" cy="19.2" r="1.1"/>'
+  'tattoo': '<path d="M6.6 20.6h10.8"/><path d="M12 4.4v14"/><path d="M9.6 7.6h4.8"/><path d="M9.6 11h4.8"/><circle cx="12" cy="19.2" r="1.1"/>',
+  'sales': '<path d="M12.7 3.4h7.9v7.9l-9.3 9.3a1.3 1.3 0 0 1-1.8 0l-6.1-6.1a1.3 1.3 0 0 1 0-1.8Z"/><circle cx="16.6" cy="6.7" r="1.2"/>',
 };
 
 function tradeGlyph(slug) {

@@ -170,6 +170,7 @@ h1.group {
   flex: 1 1 auto; text-align: left; font: 400 clamp(20px, 2.1vw, 25px)/1.18 var(--serif);
   letter-spacing: -.014em; color: var(--ink); display: inline-flex; align-items: baseline; gap: 9px;
   background: none; border: 0; padding: 2px 0; margin: 0; cursor: pointer; font-family: var(--serif);
+  flex-wrap: wrap;
 }
 .e-name:hover { color: var(--green-2); }
 .e-more { width: 6px; height: 6px; border-right: 1px solid var(--ink-3); border-bottom: 1px solid var(--ink-3); transform: rotate(45deg) translateY(-2px); opacity: .55; flex: 0 0 auto; }
@@ -194,6 +195,15 @@ h1.group {
 .e-detail { padding-top: 4px; max-width: 68ch; }
 .e-addrs { margin: 10px 0 0; padding-left: 15px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
 .e-addr { padding-top: 10px; font-size: 13.5px; color: var(--ink-2); }
+/* The paid-or-free tag sits in the head, not behind the name: whether a route costs money
+   is the first thing a person comparing two of them needs, so it is visible before the tap. */
+.e-kind {
+  flex: 0 0 auto; align-self: center; padding: 3px 7px 2px; border-radius: 3px; white-space: nowrap;
+  font: 600 9px/1.5 var(--sans); letter-spacing: .1em; text-transform: uppercase;
+}
+.e-kind.paid { background: var(--paper-2); color: var(--brass); }
+.e-kind.free { background: transparent; border: 1px solid var(--green-2); color: var(--green-2); }
+
 .e-tags { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 12px; }
 .e-tag {
   padding: 4px 9px; border-radius: 3px; background: var(--paper-2);

@@ -14,6 +14,7 @@ institution's coordinate, and are labelled as such in the app.
 Where an entry has no street address in the source research, it carries the
 area only and no metro station at all, rather than a guessed one.
 """
+import datetime
 import hashlib
 import json
 import math
@@ -145,6 +146,14 @@ AREAS = {
     "jhandewalan": ("Jhandewalan", 28.6446, 77.1998),
     "west-patel-nagar": ("West Patel Nagar", 28.6512, 77.1690),
     "delhi-city": ("Delhi", 28.6448, 77.2167),
+    # 1 Jan, the Sales trade. OSM place points for the colonies the new rows sit in.
+    "shakarpur": ("Shakarpur", 28.6281, 77.2794),
+    "motia-khan": ("Motia Khan", 28.6498, 77.2078),
+    "mayur-vihar-phase-3": ("Mayur Vihar Phase 3", 28.6019, 77.3260),
+    "darya-ganj": ("Daryaganj", 28.6461, 77.2430),
+    # NCR points, used only for the employer floors that are genuinely part of the commute.
+    "gurugram": ("Gurugram (NCR)", 28.4646, 77.0299),
+    "gurugram-sector-54": ("Gurugram Sector 54 (NCR)", 28.4421, 77.1113),
     "raja-garden": ("Raja Garden", 28.6640, 77.1250),
 }
 
@@ -908,6 +917,84 @@ MODELLING = [
 ]
 
 
+# ---------------------------------------------------------------- sales
+# 1 Jan, asked for by the owner as its own trade. Two kinds of row live here and the tag on
+# each one says which: an academy that teaches sales for a fee, and a route where an employer
+# or a bank trains you and then employs you. Every fact below was read off the institute's or
+# the employer's own site on 1 Jan 2027; where an address is not published the row carries
+# none rather than a guessed one.
+PAID_ACADEMY = "Paid academy"
+FREE_HIRE = "Free, hires and trains"
+FREE_COMMISSION = "Free, commission only"
+FREE_COURSE = "Free course"
+OWN_ONLY = "Nothing beyond its own certificate."
+
+SALES = [
+    # --- the Vikas Marg belt: Laxmi Nagar, Shakarpur ---
+    e("TMS Campus", "laxmi-nagar",
+      "D-223/1, 3rd Floor, Street No. 8, Vikas Marg, near Laxmi Nagar metro gate 5, Delhi 110092",
+      note="Medical representative training across human anatomy and physiology, pharmacology, the diseases of the body's systems, personality development and English communication. Mock interviews run as part of it, and the certificate is the academy's own.",
+      station="Laxmi Nagar", km=None, basis="area", kind=PAID_ACADEMY,
+      worth=OWN_ONLY, worth_kind="own"),
+    e("IIMR - Indian Institute of Medical Representative", "shakarpur",
+      "A-157, Main Vikas Marg, Shakarpur, Delhi 110092",
+      note="Medical representative and pharma management certificates from a Shakarpur campus, covering pharma management, industrial pharmacy, and QC and QA production. The certificate is the institute's own.",
+      station="Laxmi Nagar", km=None, basis="area", kind=PAID_ACADEMY,
+      worth=OWN_ONLY, worth_kind="own"),
+    e("IPB - Institute of Professional Banking, Delhi", "shakarpur",
+      "A-138/3, 2nd Floor, Main Vikas Marg, Shakarpur, New Delhi 110092",
+      note="Retail banking sales taught online from the Delhi centre, covering branch banking products, customer acquisition and the sales process, with placement assistance. Eligibility is a graduate aged 21 to 27 with a CIBIL score above 700. The certificate is IPB's own.",
+      station="Laxmi Nagar", km=None, basis="area", kind=PAID_ACADEMY,
+      worth=OWN_ONLY, worth_kind="own"),
+    # --- Motia Khan, behind Rani Jhansi Road ---
+    e("SIMM - Saran Institute of Medical Representative and Management", "motia-khan",
+      "3rd floor, 59 Rani Jhansi Road, above Canara Bank, Motia Khan, Sadar Bazaar, New Delhi 110055",
+      note="Medical representative training covering pharma product knowledge, molecules and therapy areas, doctor communication and detailing, and sales targets. Interview practice and placement support are part of it, and the certificate is the institute's own.",
+      station="Jhandewalan", km=None, basis="area", kind=PAID_ACADEMY,
+      worth=OWN_ONLY, worth_kind="own"),
+    # --- Mayur Vihar ---
+    e("MRTI - Medical Representative Training Institute", "mayur-vihar-phase-3",
+      "308, Plot No. 1 & 2, Sector G, Mayur Vihar Phase 3, Delhi 110096",
+      note="Medical representative course run in modules, from pharma product and doctor-detailing work through interview practice to selection and placement support. The certificate is the institute's own.",
+      station="Trilokpuri Sanjay Lake", km=None, basis="area", kind=PAID_ACADEMY,
+      worth=OWN_ONLY, worth_kind="own"),
+    # --- Dwarka ---
+    e("Mindware Skill Development Centre", "dwarka-sector-12",
+      "Dwarka Sector 12, New Delhi",
+      note="Retail and sales skills taught in a Dwarka classroom or online, covering billing and POS, stock and display, sales executive and telesales. Its Medical Representative course is published on the same retail and billing syllabus as the rest, with the job title changed and no pharma modules, so this row is the retail sales course and not a pharma one.",
+      station="Dwarka Sector 12", km=None, basis="area", kind=PAID_ACADEMY,
+      worth=OWN_ONLY, worth_kind="own"),
+    # --- Qutab Institutional Area, distance learning ---
+    e("IGMPI - Institute of Good Manufacturing Practices India", "qutab-institutional-area",
+      "C-6, Qutab Institutional Area, near Old JNU Campus, New Delhi 110016",
+      note="Distance-learning certificate in medical sales representative work, covering pharma products, anatomy and therapy areas, and selling to doctors. It is run by a pharma-training institute and the certificate is IGMPI's own.",
+      station="IIT Delhi", km=None, basis="area", kind=PAID_ACADEMY,
+      worth=OWN_ONLY, worth_kind="own"),
+    # --- Daryaganj ---
+    e("Oorja Group of Institute", "darya-ganj",
+      "3830/11, Lal Kothi, Main Pataudi House Road, near BM Chowk, Daryaganj, New Delhi 110006",
+      note="Banking and BPO sales training that places candidates into bank sales desks, including credit-card sales roles in Delhi and the NCR. Training and placement are the same business here, and the certificate is the institute's own.",
+      station="Delhi Gate", km=None, basis="area", kind=PAID_ACADEMY,
+      worth=OWN_ONLY, worth_kind="own"),
+    # --- free routes: an employer or a bank trains you and then employs you ---
+    e("Axis Sales Academy", "delhi-city", "",
+      note="Axis Bank's own hire-train-deploy programme, which trains graduates for sales roles and then employs them in the bank. Applications are online and the bank states it charges nothing to apply. No campus address is published, so this row carries no map link.",
+      station="", km=None, basis="area", nometro=True, kind=FREE_HIRE),
+    e("LIC agent training", "delhi-city", "",
+      note="Not a course but the route into selling for LIC. Apply at your nearest branch office, train at the Divisional or Agency Training Centre, then sit IRDAI's pre-recruitment examination. Agents are appointed on commission and not a salary, and no single training address exists, so this row carries no map link.",
+      station="", km=None, basis="area", nometro=True, kind=FREE_COMMISSION),
+    e("Genpact", "connaught-place",
+      "12A, Ground Floor, Prakash Deep Building 7, Tolstoy Marg, New Delhi 110001",
+      note="Hires graduates into finance-and-accounting and customer operations and trains them in-house rather than selling a course. The Delhi office is this address and its NCR floors are in Noida Sector 135. Its own careers page states it never requires applicants to pay to join its hiring process.",
+      station="Barakhambha Road", km=None, basis="area", kind=FREE_HIRE),
+    e("Generation India", "gurugram-sector-54", "",
+      note="Free customer care executive programme for people aged 18 to 29, run by a non-profit, covering customer handling, voice and written communication and interview practice, with placement into customer support roles. Training runs at its Gurugram centre and the admissions office is in Connaught Place.",
+      station="", km=None, basis="area", nometro=True, kind=FREE_COURSE),
+    e("Concentrix", "gurugram", "",
+      note="Hires freshers and undergraduates for voice and non-voice customer support at its Gurugram site and trains them on the job. No street address is published on its own careers site, so this row carries no map link.",
+      station="", km=None, basis="area", nometro=True, kind=FREE_HIRE),
+]
+
 CATEGORIES = [
     dict(slug="makeup-and-beauty", line="Makeup, hair, skin and nails", name="Makeup", entries=MAKEUP,
          blurb="Academies and institutes for makeup, hair, skin and nails, from the Lajpat Nagar market out to the far colonies.",
@@ -939,6 +1026,15 @@ CATEGORIES = [
 ]
 # ---- merged from the address pass and the Delhi Nursing Council seat set ----
 FILLS = {
+    # 1 Jan, the Sales trade: phone numbers as each institute publishes them on its own site.
+    'tms-campus--laxmi-nagar': {'addr': '', 'phone': '9034034290', 'note': ''},
+    'iimr-indian-institute-of-medical-representative--shakarpur': {'addr': '', 'phone': '8076905152', 'note': ''},
+    'ipb-institute-of-professional-banking-delhi--shakarpur': {'addr': '', 'phone': '7272000034', 'note': ''},
+    'simm-saran-institute-of-medical-representative-and-managemen--motia-khan': {'addr': '', 'phone': '01142720200', 'note': ''},
+    'mrti-medical-representative-training-institute--mayur-vihar-phase-3': {'addr': '', 'phone': '9868448877', 'note': ''},
+    'mindware-skill-development-centre--dwarka-sector-12': {'addr': '', 'phone': '9717122688', 'note': ''},
+    'igmpi-institute-of-good-manufacturing-practices-india--qutab-institutional-area': {'addr': '', 'phone': '01126512850', 'note': ''},
+    'oorja-group-of-institute--darya-ganj': {'addr': '', 'phone': '8447701053', 'note': ''},
     'riya-vashist-makeup-academy-studio--dwarka-sector-19': {'addr': 'Dwarka Sector 19, New Delhi', 'phone': '9953783110', 'note': ''},
     'tsl-institute--dwarka-sector-3': {'addr': 'K-1 Rajapuri Crossing, Sector 3, Dwarka, New Delhi 110059', 'phone': '01145575171', 'note': 'Hotel management diplomas and certificates run from this campus.'},
     'royal-institute-of-advanced-studies--dwarka-sector-4': {'addr': 'S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075', 'phone': '09910209909', 'note': ''},
@@ -1311,6 +1407,11 @@ NEW_CATEGORIES = [
         e("Edujoin Training Foundation", "janakpuri", "B3A/10A, Janakpuri, South West Delhi, New Delhi 110058", seats="", note="Skill-training foundation on FSSAI's FoSTaC partner list for Delhi, running FoSTaC food-safety supervisor training alongside other vocational programmes. The FoSTaC certificate is FSSAI's.", station="Janakpuri West", km=None, basis="area"),
     ]),
 ]
+
+CATEGORIES.append(dict(slug="sales", name="Sales", entries=SALES,
+    line="Pharma MR, bank sales and the free employer routes",
+    blurb="Pharma medical-representative schools, bank and insurance sales routes, and the employers who hire you and train you for nothing.",
+    note="Every row is one of two things, and the tag on it says which: an academy that teaches sales, or a route where a bank or an employer trains you and then employs you. The paid schools cluster on the Vikas Marg belt in Laxmi Nagar and Shakarpur, where the pharma and banking job market is; the free routes are mostly employer floors in the NCR, because that is where the BPO and bank operations sit. No certificate in this trade is worth more than the institute's own name: there is no regulator, no awarding body and no register to check one against, and the one qualification that does count, the IRDAI examination for an insurance agent, is a government exam rather than an academy's award. A row that publishes no address carries no map link rather than a guessed one. None of the rows added on 1 Jan carries a photograph yet, because the photo pass has not run on this trade."))
 
 # Acting is researched and ready but not live: the owner only asked whether
 # acting academies exist in Delhi and has not said yes to the trade yet. Flip
@@ -2682,13 +2783,15 @@ def build():
             r["nometro"] = True
         if ent["station"] and not r["station"]:
             r["station"], r["km"], r["basis"] = ent["station"], ent["km"], ent["basis"]
-        c = r["cats"].setdefault(slug, {"seats": "", "notes": [], "worth": "", "worth_kind": ""})
+        c = r["cats"].setdefault(slug, {"seats": "", "notes": [], "worth": "", "worth_kind": "", "kind": ""})
         if ent["seats"] and not c["seats"]:
             c["seats"] = ent["seats"]
         if ent["note"] and ent["note"] not in c["notes"]:
             c["notes"].append(ent["note"])
         if ent.get("worth"):
             c["worth"], c["worth_kind"] = ent["worth"], ent["worth_kind"]
+        if ent.get("kind") and not c.get("kind"):
+            c["kind"] = ent["kind"]
         for sub in ent.get("subs") or []:
             if sub not in c.setdefault("subs", []):
                 c["subs"].append(sub)
@@ -2772,7 +2875,7 @@ def build():
             r["maps"] = MAPS_FIX[r["id"]]
 
     cat_names = {c["slug"]: c["name"] for c in CATEGORIES}
-    out = {"version": 2, "built": "2026-12-31",
+    out = {"version": 2, "built": datetime.date.today().isoformat(),
            "metroNote": "The station named is the nearest one. A distance is the venue's own only where the address is known, and the row says so; where only the area was pinned, the number is the area centre's distance to the station.",
            "worthNote": WORTH_NOTE,
            "scopeNote": "Delhi only. The NCR entries that have been researched are held in outsideDelhi, so widening the app to NCR is a switch rather than a rebuild.",
@@ -2798,6 +2901,7 @@ def build():
                                                   strip_commercial(" ".join(c["notes"])))),
                 "worth": WORTH_FIX.get((r["name"], r["area"]), strip_commercial(c["worth"])),
                 "worthKind": c["worth_kind"],
+                **({"kind": c["kind"]} if c.get("kind") else {}),
                 "metro": r["metro"], "maps": r["maps"],
                 "phone": r.get("phone", ""),
                 "addnote": _drop_photo_reason(NOTE_RAW.get(r["id"], strip_commercial(r.get("addnote", ""))), kept),
