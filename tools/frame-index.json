@@ -1,5 +1,5 @@
 {
- "build": "268e491795",
+ "build": "1ea4c1e84b",
  "rows": {
   "aarya-beauty-wellness-academy--chhatarpur": [
    "aarya-beauty-wellness-academy--chhatarpur-1.jpg"
@@ -720,7 +720,11 @@
    "toni-guy-academy--greater-kailash-1.jpg",
    "toni-guy-academy--greater-kailash-2.jpg"
   ],
-  "trinity-institute-of-professional-studies--dwarka-sector-9": [],
+  "trinity-institute-of-professional-studies--dwarka-sector-9": [
+   "trinity-institute-of-professional-studies--dwarka-sector-9-1.jpg",
+   "trinity-institute-of-professional-studies--dwarka-sector-9-2.jpg",
+   "trinity-institute-of-professional-studies--dwarka-sector-9-3.jpg"
+  ],
   "tritya-air-hostess-academy-taha--south-extension": [
    "tritya-air-hostess-academy-taha--south-extension-2.jpg",
    "tritya-air-hostess-academy-taha--south-extension-3.jpg"
@@ -735,7 +739,10 @@
    "triveni-kala-sangam-theatre-department--mandi-house-2.jpg",
    "triveni-kala-sangam-theatre-department--mandi-house-3.jpg"
   ],
-  "tsl-institute--dwarka-sector-3": [],
+  "tsl-institute--dwarka-sector-3": [
+   "tsl-institute--dwarka-sector-3-1.jpg",
+   "tsl-institute--dwarka-sector-3-2.jpg"
+  ],
   "uk-international-london-beauty-school--lajpat-nagar": [
    "uk-international-london-beauty-school--lajpat-nagar-1.jpg"
   ],

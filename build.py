@@ -1441,6 +1441,15 @@ DROPPED_PHOTOS = {
 
 
 PHOTOS = {
+    'trinity-institute-of-professional-studies--dwarka-sector-9': [
+        'photos/trinity-institute-of-professional-studies--dwarka-sector-9-1.jpg',
+        'photos/trinity-institute-of-professional-studies--dwarka-sector-9-2.jpg',
+        'photos/trinity-institute-of-professional-studies--dwarka-sector-9-3.jpg',
+    ],
+    'tsl-institute--dwarka-sector-3': [
+        'photos/tsl-institute--dwarka-sector-3-1.jpg',
+        'photos/tsl-institute--dwarka-sector-3-2.jpg',
+    ],
     'delhi-dance-academy--kalkaji': [
         'photos/delhi-dance-academy--kalkaji-1.jpg'
     ],
@@ -2524,6 +2533,10 @@ def strip_commercial(text):
 # schedule, so the remainder needs a hand. Keyed by (name, area slug). These
 # are the final text, subject only - no fee, no course length.
 NOTE_FIX = {
+    ("Royal Institute of Advanced Studies", "dwarka-sector-4"):
+        "No Google Maps listing exists under this academy's name in Dwarka Sector 4, so there are no photographs of it to show.",
+    ("Riya Vashist Makeup Academy & Studio", "dwarka-sector-19"):
+        "No Google Maps listing could be matched to this academy's published Sector 19 address, so there are no photographs of it to show.",
     ("Lakme Academy powered by Aptech", "lajpat-nagar"):
         "Certificate and International Pathway Program. B&WSSC job-role courses. CIDESCO-approved at select centres.",
     ("DSEU, Sir CV Raman campus", "dheerpur"):

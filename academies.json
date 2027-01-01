@@ -1322,7 +1322,7 @@
         "Dwarka Sector 19, New Delhi"
        ],
        "seats": "",
-       "note": "Makeup and studio work. The academy's own contact page gives Sector 19 and no plot number, so the row is pinned to the area. The Rajouri Garden address is an office, not a teaching address.",
+       "note": "No Google Maps listing could be matched to this academy's published Sector 19 address, so there are no photographs of it to show.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3186,7 +3186,7 @@
         "S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075"
        ],
        "seats": "",
-       "note": "Cabin crew training at the same campus as its hotel management courses.",
+       "note": "No Google Maps listing exists under this academy's name in Dwarka Sector 4, so there are no photographs of it to show.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -3923,7 +3923,10 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=TSL%20Institute%2C%20K-1%20Rajapuri%20Crossing%2C%20Sector%203%2C%20Dwarka%2C%20New%20Delhi%20110059%2C%20Dwarka%20Sector%203%2C%20Delhi",
        "phone": "01145575171",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/tsl-institute--dwarka-sector-3-1.jpg",
+        "photos/tsl-institute--dwarka-sector-3-2.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
@@ -3946,7 +3949,7 @@
         "S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075"
        ],
        "seats": "",
-       "note": "Cabin crew and hotel management from one campus. The same address also teaches media and travel and tourism, which are cross-linked rather than counted again.",
+       "note": "No Google Maps listing exists under this academy's name in Dwarka Sector 4, so there are no photographs of it to show.",
        "worth": "",
        "worthKind": "",
        "metro": {
@@ -8601,7 +8604,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Trinity%20Institute%20of%20Professional%20Studies%2C%20Institutional%20Area%2C%20Sector%209%2C%20Dwarka%2C%20New%20Delhi%20110077%2C%20Dwarka%20Sector%209%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/trinity-institute-of-professional-studies--dwarka-sector-9-1.jpg",
+        "photos/trinity-institute-of-professional-studies--dwarka-sector-9-2.jpg",
+        "photos/trinity-institute-of-professional-studies--dwarka-sector-9-3.jpg"
+       ],
        "cats": [
         {
          "slug": "media",
