@@ -1190,7 +1190,7 @@ ADDNOTE = {
     'british-ihm--nirman-vihar': "Maps has no listing for this campus, so the button searches the school's name.",
     'future-aviation-institute--dwarka-sector-18': "Maps has no listing for this school at this address, so the button searches its name.",
     'delhi-school-of-photography-patparganj--ip-extension': "Classes run at Mayo International School, and the school's office is E-6 Kalkaji, not a teaching venue.",
-    'apeejay-institute-of-mass-communication-aimc--dwarka-sector-8': "The pictures here are of the Apeejay campus, not of the institute's own frontage, so they place the school without showing the AIMC name.",
+    'apeejay-institute-of-mass-communication-aimc--dwarka-sector-8': "The first picture is the institute's own frontage. The others are Apeejay campus pictures, so they place the school without showing the AIMC name.",
     # A caution that has to sit on the row itself, above the photo reason.
     'british-ihm--rohini': "Maps has no listing for the school, so the button opens its address. The operator also runs a site at Hotel City Park, KP Block, Poorvi Pitampura 110034, where it says classes are held inside the hotel. It lists that address under this Rohini branch, so confirm which site you would attend before paying.",
 }
