@@ -16,9 +16,9 @@
     "label": "Hotel",
     "href": "#/c/hotel-training/a/vishnu-garden"
    },
-   "count": 70,
-   "academies": 38,
-   "institutions": 70,
+   "count": 71,
+   "academies": 39,
+   "institutions": 71,
    "areas": [
     {
      "slug": "lajpat-nagar",
@@ -1300,6 +1300,40 @@
         "photos/orane-international--dwarka-sector-12-2.jpg",
         "photos/orane-international--dwarka-sector-12-3.jpg"
        ],
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka-sector-19",
+     "name": "Dwarka Sector 19",
+     "institutes": [
+      {
+       "id": "riya-vashist-makeup-academy-studio--dwarka-sector-19",
+       "name": "Riya Vashist Makeup Academy & Studio",
+       "addr": "Dwarka Sector 19, New Delhi",
+       "addrs": [
+        "Dwarka Sector 19, New Delhi"
+       ],
+       "seats": "",
+       "note": "Makeup and studio work. The academy's own contact page gives Sector 19 and no plot number, so the row is pinned to the area. The Rajouri Garden address is an office, not a teaching address.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 8",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Riya%20Vashist%20Makeup%20Academy%20%26%20Studio%2C%20Dwarka%20Sector%2019%2C%20New%20Delhi%2C%20Dwarka%20Sector%2019%2C%20Delhi",
+       "phone": "9953783110",
+       "addnote": "",
+       "photos": [],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -3160,7 +3194,7 @@
         "km": null,
         "basis": "address"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Royal%20Institute%20of%20Advanced%20Studies%2C%20S-5-6%2C%20Manish%20Twin%20Plaza%2C%202nd%20Floor%2C%20Sector%204%2C%20Dwarka%2C%20New%20Delhi%20110075%2C%20Dwarka%20Sector%204%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Royal+Institute+of+Advanced+Studies",
        "phone": "09910209909",
        "addnote": "",
        "cross": {
@@ -3920,7 +3954,7 @@
         "km": null,
         "basis": "address"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=Royal%20Institute%20of%20Advanced%20Studies%2C%20S-5-6%2C%20Manish%20Twin%20Plaza%2C%202nd%20Floor%2C%20Sector%204%2C%20Dwarka%2C%20New%20Delhi%20110075%2C%20Dwarka%20Sector%204%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Royal+Institute+of+Advanced+Studies",
        "phone": "09910209909",
        "addnote": "",
        "cross": {

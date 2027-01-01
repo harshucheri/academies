@@ -46,6 +46,9 @@ AREAS = {
     "dwarka-sector-3": ("Dwarka Sector 3", 28.6077, 77.0403),
     "dwarka-sector-4": ("Dwarka Sector 4", 28.5923, 77.0452),
     "dwarka-sector-9": ("Dwarka Sector 9", 28.5743, 77.0653),
+    # OSM has no place point for Sector 19; this is Sector 18's, one sector over. The row is
+    # area-pinned with no plot number, so the point only decides which station is nearest.
+    "dwarka-sector-19": ("Dwarka Sector 19", 28.5660, 77.0560),
     "dwarka-sector-8": ("Dwarka Sector 8", 28.5717, 77.0732),
     "dwarka-sector-18": ("Dwarka Sector 18", 28.5660, 77.0560),
     "dwarka-sector-23": ("Dwarka Sector 23", 28.5450, 77.0350),
@@ -221,6 +224,8 @@ def e(name, area, addr="", seats="", note="", station=None, km=None, basis=None,
 
 
 MAKEUP = [
+    e("Riya Vashist Makeup Academy & Studio", "dwarka-sector-19", "Dwarka Sector 19, New Delhi",
+      note="Makeup and studio work. The academy's own contact page gives Sector 19 and no plot number, so the row is pinned to the area; the Rajouri Garden address is an office, not a teaching address."),
     # --- Lajpat Nagar: eight in one market ---
     e("Lakme Academy powered by Aptech", "lajpat-nagar",
       "A-47, 2nd floor, A Block, Veer Savarkar Marg, above Kotak Mahindra Bank",
@@ -934,6 +939,7 @@ CATEGORIES = [
 ]
 # ---- merged from the address pass and the Delhi Nursing Council seat set ----
 FILLS = {
+    'riya-vashist-makeup-academy-studio--dwarka-sector-19': {'addr': 'Dwarka Sector 19, New Delhi', 'phone': '9953783110', 'note': ''},
     'tsl-institute--dwarka-sector-3': {'addr': 'K-1 Rajapuri Crossing, Sector 3, Dwarka, New Delhi 110059', 'phone': '01145575171', 'note': 'Hotel management diplomas and certificates run from this campus.'},
     'royal-institute-of-advanced-studies--dwarka-sector-4': {'addr': 'S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075', 'phone': '09910209909', 'note': ''},
     'trinity-institute-of-professional-studies--dwarka-sector-9': {'addr': 'Institutional Area, Sector 9, Dwarka, New Delhi 110077', 'phone': '', 'note': 'GGSIPU college; journalism and mass communication is its media course.'},
@@ -1098,6 +1104,8 @@ NOTE_RAW = {
 }
 
 MAPS_FIX = {
+    # No place page resolves under this name, so the button searches the name and nothing else.
+    'royal-institute-of-advanced-studies--dwarka-sector-4': "https://www.google.com/maps/search/?api=1&query=Royal+Institute+of+Advanced+Studies",
     'us-international-beauty-school--rajouri-garden': "https://www.google.com/maps/search/?api=1&query=US+International+Beauty+School",
     'smt-j-r-t-moolchand-college-of-nursing--lajpat-nagar': "https://www.google.com/maps/search/?api=1&query=Smt+J+R+T+Moolchand+College+of+Nursing",
     # Maps carries no listing for the school at this address, so the button searches
