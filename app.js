@@ -129,7 +129,7 @@ function home() {
   view.innerHTML = `<div class="wrap fade">
     <section class="masthead">
       <span class="masthead-mark">${MARK}</span>
-      <h1 class="masthead-word">BULLSEYE</h1>
+      <h1 class="masthead-word">BULLSEYE INTERN</h1>
       <p class="masthead-line">Every training academy in Delhi, by trade and by area. The nearest metro station and a map link for each.</p>
     </section>
     <dl class="figures">

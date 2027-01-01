@@ -1,7 +1,7 @@
 {
   "id": "/academies/",
-  "name": "BULLSEYE",
-  "short_name": "BULLSEYE",
+  "name": "Bullseye Intern",
+  "short_name": "Bullseye Intern",
   "description": "Every training academy in Delhi, by trade and by area, with the nearest metro station and a map link.",
   "start_url": "/academies/",
   "scope": "/academies/",
