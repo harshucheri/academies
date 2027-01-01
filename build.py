@@ -1270,7 +1270,7 @@ PHOTO_NOTE = {
     'tech-mahindra-foundation-itei-dilshad-garden--dilshad-garden': "No Maps listing exists for the Dilshad Garden centre, and the foundation's website was unreachable when checked, so no photograph of the premises could be retrieved.",
     'simm-saran-institute-of-medical-representative-and-managemen--motia-khan': "No Google Maps listing exists under this institute's name at its Motia Khan address, and its own website does not resolve, so there are no photographs of it to show.",
     'mindware-skill-development-centre--dwarka-sector-12': "No Google Maps listing exists under this centre's name, and it has no website of its own; the only Mindware entries in Dwarka are an infotech company and a label printer. No photograph of the premises.",
-    'genpact--connaught-place': "The photograph that comes back for this address is a whole building carrying the Genpact sign rather than the Tolstoy Marg office the row names, so it is held rather than used.",
+    'genpact--connaught-place': "No Google Maps listing exists for this Tolstoy Marg office; the only Genpact entry carrying photographs is the Noida campus, so there is no picture of this address to show.",
     # 1 Jan, the Sales trade: six routes with no premises of their own. Each one says why in
     # place of a picture, so an empty row reads as a fact and not as an oversight.
     'axis-sales-academy--delhi-city': "Photos left out on purpose: this is a bank's hire-train programme with no campus of its own, so there is no building to photograph.",
@@ -1600,9 +1600,9 @@ DROPPED_PHOTOS = {
 
 
 PHOTOS = {
-    # 1 Jan, the Sales trade. Four frames came back from the photo lane; three go in and the
-    # Genpact one is held (see the note on that row) because the building it shows carries a
-    # corporate campus sign rather than the Tolstoy Marg office the row names.
+    # 1 Jan, the Sales trade. Four frames came back from the photo lane; three go in. The fourth
+    # was withdrawn after checking: it is Genpact's Noida campus, and the Tolstoy Marg office has
+    # no Maps entry at all, so that row carries a sentence instead.
     'iimr-indian-institute-of-medical-representative--shakarpur': [
         'photos/iimr-indian-institute-of-medical-representative--shakarpur-1.jpg',
         'photos/iimr-indian-institute-of-medical-representative--shakarpur-2.jpg'],
