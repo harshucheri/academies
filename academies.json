@@ -42,7 +42,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme+Academy+powered+by+Aptech",
        "phone": "",
-       "addnote": "Maps has no listing for this school at this address, so the button searches its name. Photos left out on purpose, the gallery is Instagram reel frames and advertisement creatives with the academy's handle and captions burnt into every frame, including the two that show the salon studio, so no frame is clean.",
+       "addnote": "Maps has no listing for this school at this address, so the button searches its name. Its own centre page shows the same chain-wide gallery of models and events, not the centre.",
        "photos": [],
        "cats": [
         {
@@ -160,7 +160,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Shweta%20Gaur%20Makeup%20Artist%20/%20Bollywood%20Makeup%20School%2C%20A-44%2C%20Veer%20Savarkar%20Marg%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "The gallery is a makeup artist at work on clients, a table of products and a mannequin hair style. No photograph of the premises.",
+       "addnote": "The gallery is a makeup artist at work on clients, a table of products and a mannequin hair style. No photograph of the premises. Its own site publishes only admission adverts and portraits.",
        "photos": [],
        "cats": [
         {
@@ -349,7 +349,7 @@
        },
        "maps": null,
        "phone": "",
-       "addnote": "No address. B&WSSC's empanelled list is the only register entry and gives the area only (Rajouri Garden, West Delhi). No street address, no phone published. Photos left out on purpose, the single image is a digital-marketing course poster for the Rohini branch, so none is used here.",
+       "addnote": "No website of its own could be found. Photos left out on purpose, the single image is a digital-marketing course poster for the Rohini branch, so none is used here.",
        "photos": [],
        "cats": [
         {
@@ -405,7 +405,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=US+International+Beauty+School",
        "phone": "",
-       "addnote": "Maps has no listing for this school at this address, so the button searches its name. Photos left out on purpose, no Maps listing resolves under this name, so there is no picture of this address to use.",
+       "addnote": "Maps has no listing for this school at this address, so the button searches its name. Its own site uses stock photography.",
        "photos": [],
        "cats": [
         {
@@ -439,7 +439,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%204%2C%20Park%20End%2C%20Vikas%20Marg%2C%20Preet%20Vihar%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery that comes back for this branch is a project graphic, a student being styled on one side and a poster board on the other, no frame of the branch itself, so none are used here.",
+       "addnote": "Its own centre page shows the same chain-wide gallery of models and events, not the centre. Photos left out on purpose, the gallery that comes back for this branch is a project graphic, a student being styled on one side and a poster board on the other, no frame of the branch itself, so none are used here.",
        "photos": [],
        "cats": [
         {
@@ -894,7 +894,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20174-175%2C%20Rajendra%20Bhawan%2C%20Pusa%20Road%2C%20Karol%20Bagh%2C%20Delhi",
        "phone": "",
-       "addnote": "The gallery is nail-art close-ups, model portraits and admission graphics, and one of the images is the Janakpuri branch's student-congratulation poster. There is no photograph of the Karol Bagh premises.",
+       "addnote": "The gallery is nail-art close-ups, model portraits and admission graphics, and one of the images is the Janakpuri branch's student-congratulation poster. There is no photograph of the Karol Bagh premises. Its own centre page shows the same chain-wide gallery of models and events, not the centre.",
        "photos": [],
        "cats": [
         {
@@ -988,7 +988,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=VLCC+School+of+Beauty",
        "phone": "",
-       "addnote": "Maps has no listing for this school at this address, so the button searches its name. Photos left out on purpose, no Maps listing resolves under this name, so there is no picture of this address to use.",
+       "addnote": "Maps has no listing for this school at this address, so the button searches its name. Its own centre page carries banners and course graphics, no photograph of the centre.",
        "photos": [],
        "cats": [
         {
@@ -1051,7 +1051,7 @@
        },
        "maps": null,
        "phone": "",
-       "addnote": "Same, Vikaspuri, West Delhi, area only. Photos left out on purpose, the single image is a course-list signboard photographed on a shutter, so none is used here.",
+       "addnote": "No website of its own could be found. Photos left out on purpose, the single image is a course-list signboard photographed on a shutter, so none is used here.",
        "photos": [],
        "cats": [
         {
@@ -1191,7 +1191,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=New%20Delhi%20YMCA%20IFTD%2C%201%2C%20Jai%20Singh%20Road%2C%20New%20Delhi%20110001%2C%20Connaught%20Place%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the Maps place page has no photo gallery, so there is no picture of this address to use.",
+       "addnote": "Its own site has a photograph of the IFT building but only at 600 pixels wide, too small to use.",
        "photos": [],
        "cats": [
         {
@@ -1261,7 +1261,9 @@
        "maps": null,
        "phone": "",
        "addnote": "Two Maps listings are named Shivani Makeovers and neither states Dwarka. No photograph that can be tied to this branch.",
-       "photos": [],
+       "photos": [
+        "photos/shivani-makeovers--dwarka-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1367,7 +1369,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakm%C3%A9%20Academy%20Dwarka%20Pankaj%20Plaza%20Sector%206",
        "phone": "8510827999",
-       "addnote": "The gallery is model portraits, nail art, an Instagram story graphic and a Lakme Academy Dwarka logo card. No photograph of the premises.",
+       "addnote": "The gallery is model portraits, nail art, an Instagram story graphic and a Lakme Academy Dwarka logo card. No photograph of the premises. Its own centre page shows the same chain-wide gallery of models and events, not the centre.",
        "photos": [],
        "cats": [
         {
@@ -1399,7 +1401,7 @@
        },
        "maps": null,
        "phone": "011-28121086",
-       "addnote": "No street address in the government directory. DTE lists \"ITI (W) Hastsal, Delhi\" with phones 011-28121086 and 011-28122402. Photos left out on purpose, no Maps listing resolves under this name and no official site with a gallery was found, so there is no picture of this address to use.",
+       "addnote": "No website of its own could be found for this ITI. Photos left out on purpose, no Maps listing resolves under this name and no official site with a gallery was found, so there is no picture of this address to use.",
        "photos": [],
        "cats": [
         {
@@ -1579,8 +1581,11 @@
        },
        "maps": null,
        "phone": "011-27291812",
-       "addnote": "DTE lists \"ITI, Mangolpuri, Delhi\" with phones 011-272918121 and 011-272918122. No street. Photos left out on purpose, the official gallery is event photographs only, no frame of the venue, so none are used here.",
-       "photos": [],
+       "addnote": "DTE lists \"ITI, Mangolpuri, Delhi\" with phones 011-272918121 and 011-272918122. No street.",
+       "photos": [
+        "photos/delhi-govt-iti-mangolpuri--mangolpuri-1.jpg",
+        "photos/delhi-govt-iti-mangolpuri--mangolpuri-2.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1680,7 +1685,7 @@
        },
        "maps": null,
        "phone": "011-23967449",
-       "addnote": "DTE lists \"ITI (W) Mori Gate, Gokhle Road, Delhi\" with phones 011-23967449 and 011-23929889. A road, no number. Photos left out on purpose, no Maps listing resolves under this name and the official site has no photo gallery, so there is no picture of this address to use.",
+       "addnote": "No website of its own could be found for this ITI. Photos left out on purpose, no Maps listing resolves under this name and the official site has no photo gallery, so there is no picture of this address to use.",
        "photos": [],
        "cats": [
         {
@@ -1708,7 +1713,7 @@
        "metro": null,
        "maps": null,
        "phone": "",
-       "addnote": "No street address found. A directory lists \"Moti Bagh, Delhi 110021\". Her own site publishes no address. This is the one-room-studio case - area and phone only. Photos left out on purpose, the gallery is bridal model portfolio shots and a logo card, no studio or building, so none are used here.",
+       "addnote": "Her own site's studio photographs are captioned for her Gurgaon and Delhi studios together, so none can be tied to this address. Photos left out on purpose, the gallery is bridal model portfolio shots and a logo card, no studio or building, so none are used here.",
        "photos": [],
        "cats": [
         {
@@ -1742,7 +1747,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20First%20Floor%2C%201643%2C%20opposite%20Najafgarh%20Thana%20Road%2C%20above%20IndusInd%20Bank%2C%20Todarmal%20Colony%2C%20Najafgarh%2C%20Delhi%20110043%2C%20Najafgarh%2C%20Delhi",
        "phone": "",
-       "addnote": "The gallery is a dark salon interior and a group photograph. Nothing that reads as the academy at page size.",
+       "addnote": "The gallery is a dark salon interior and a group photograph. Nothing that reads as the academy at page size. Its own site could not be read for a photograph of this centre.",
        "photos": [],
        "cats": [
         {
@@ -1810,7 +1815,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20C2%2C%20New%20Krishna%20Park%2C%20next%20to%20Janakpuri%20West%20metro%2C%20New%20Krishna%20Park%2C%20Delhi",
        "phone": "",
-       "addnote": "The gallery is make-up close-ups, bridal portraits, a student grid graphic and Janakpuri-branch internship posters. New Krishna Park and the Janakpuri West branch are the same premises, so the posters are this branch's own. There is no photograph of the premises.",
+       "addnote": "The gallery is make-up close-ups, bridal portraits, a student grid graphic and Janakpuri-branch internship posters. New Krishna Park and the Janakpuri West branch are the same premises, so the posters are this branch's own. There is no photograph of the premises. Its own centre page shows the same chain-wide gallery of models and events, not the centre.",
        "photos": [],
        "cats": [
         {
@@ -1844,7 +1849,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=International%20Beauty%20Academy%2C%20B-8%2C%20Pandav%20Nagar%2C%20Pandav%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the only image is a bridal model portrait, not this academy, so none is used here.",
+       "addnote": "Its own site publishes only stock photography.",
        "photos": [],
        "cats": [
         {
@@ -1914,7 +1919,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Jawed%20Habib%20Academy%2C%20Fun%20City%20Mall%2C%20Prashant%20Vihar%20/%20Rohini%2C%20Prashant%20Vihar%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery shows other businesses, the Affinity Luxe Salon and The Nail Studio shopfronts, make-up portraits, nothing carrying this academy's signage, so none are used here.",
+       "addnote": "Its own site publishes only franchise advertising and portraits of its founder.",
        "photos": [],
        "cats": [
         {
@@ -2131,7 +2136,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20303%2C%202nd%20Floor%2C%20Saket%20Metro%20Station%20Gate%20No%202%2C%20Saiyad%20Ul%20Ajaib%20Village%2C%20Footover%20Bridge%20Sainik%20Farm%2C%20New%20Delhi%20110030%2C%20Saket%2C%20Delhi",
        "phone": "",
-       "addnote": "The gallery is nail art, bridal portraits and face and body art. No room, no building, no branch signage.",
+       "addnote": "The gallery is nail art, bridal portraits and face and body art. No room, no building, no branch signage. Its own centre page shows the same chain-wide gallery of models and events, not the centre.",
        "photos": [],
        "cats": [
         {
@@ -2203,8 +2208,10 @@
        },
        "maps": null,
        "phone": "011-26491842",
-       "addnote": "DTE lists \"ITI Siri Fort W, New Delhi\" with phones 011-26491842 and 011-26494358. No street. Photos left out on purpose, no Maps listing resolves under this name, so there is no picture of this address to use.",
-       "photos": [],
+       "addnote": "DTE lists \"ITI Siri Fort W, New Delhi\" with phones 011-26491842 and 011-26494358. No street.",
+       "photos": [
+        "photos/delhi-govt-iti-siri-fort--siri-fort-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -2237,7 +2244,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20Satya%20Niketan%2C%20South%20Campus%2C%20South%20Campus%2C%20Delhi",
        "phone": "",
-       "addnote": "The gallery is bridal and body-art portraits, nail art, an admission graphic and a Lakme Academy South Campus logo card. No room or building.",
+       "addnote": "The gallery is bridal and body-art portraits, nail art, an admission graphic and a Lakme Academy South Campus logo card. No room or building. Its own centre page shows the same chain-wide gallery of models and events, not the centre.",
        "photos": [],
        "cats": [
         {
@@ -7048,7 +7055,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=JDVC%20-%20Janki%20Devi%20Vocational%20Centre%2C%20Janki%20Devi%20Memorial%20College%2C%20Sir%20Ganga%20Ram%20Hospital%20Marg%2C%20near%20Karol%20Bagh%20Metro%20Station%2C%20New%20Delhi%20110060%2C%20Karol%20Bagh%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, no gallery came back for this name, so there is no picture of it to use.",
+       "addnote": "Its own site publishes only convocation and event photographs.",
        "photos": [],
        "cats": [
         {
@@ -7075,7 +7082,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=WIGP%20-%20model%20training%2C%203345-46%2C%20Pyarelal%20Road%2C%20near%20R%20C%20Jewellers%20and%20Karol%20Bagh%20Police%20Station%2C%20Block%2044Q%2C%20Christian%20Colony%2C%20Karol%20Bagh%2C%20New%20Delhi%20110005%2C%20Karol%20Bagh%2C%20Delhi",
        "phone": "",
-       "addnote": "The gallery is pageant stages, a runway, a workshop audience and WIGP promo cards. No photograph of the premises.",
+       "addnote": "The gallery is pageant stages, a runway, a workshop audience and WIGP promo cards. No photograph of the premises. Its own site publishes only trainer portraits.",
        "photos": [],
        "cats": [
         {
@@ -7109,7 +7116,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Roxy%20Models%2C%20C-3/4%2C%20opposite%20Shastri%20Nagar%20metro%20station%2C%20Subhadra%20Colony%2C%20Daya%20Basti%2C%20New%20Delhi%20110035%2C%20Daya%20Basti%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery is the agency's portfolio shots and an advertisement, not the premises, so none are used here.",
+       "addnote": "Its own site publishes only portfolio albums of its models.",
        "photos": [],
        "cats": [
         {
@@ -7137,7 +7144,7 @@
        "metro": null,
        "maps": null,
        "phone": "",
-       "addnote": "Photos left out on purpose, no gallery came back for this name, so there is no picture of it to use.",
+       "addnote": "Its own site publishes only a collage of its models.",
        "photos": [],
        "cats": [
         {
@@ -7171,7 +7178,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Gleamdiva%20Academy%2C%20E-1082%2C%202nd%20Floor%2C%20Ramphal%20Chowk%20Road%2C%20Road%20No.%20224%2C%20Block%20F%2C%20Sector%207%20Dwarka%2C%20Delhi%20110075%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, no gallery came back for this name, so there is no picture of it to use.",
+       "addnote": "Its own site publishes only student and pageant photographs.",
        "photos": [],
        "cats": [
         {
@@ -7205,7 +7212,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=FIMA%20-%20Frankfinn%20Institute%20of%20Modelling%20and%20Acting%20%28Janakpuri%29%2C%20201%2C%20Suneja%20Tower%20II%2C%20District%20Centre%2C%20Janakpuri%2C%20New%20Delhi%20110058%2C%20Janakpuri%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, no gallery came back for this name, so there is no picture of it to use.",
+       "addnote": "Its own site publishes runway and studio shots, not its premises.",
        "photos": [],
        "cats": [
         {
@@ -7279,7 +7286,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Studio%2019%20Modeling%20Academy%2C%20B-113%2C%20Lajpat%20Nagar%201%2C%201st%20Floor%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, no gallery came back for this name, so there is no picture of it to use.",
+       "addnote": "Its own site carries only a company logo.",
        "photos": [],
        "cats": [
         {
@@ -7348,7 +7355,7 @@
        },
        "maps": null,
        "phone": "",
-       "addnote": "Photos left out on purpose, no gallery came back for this name, so there is no picture of it to use.",
+       "addnote": "No website of its own could be found.",
        "photos": [],
        "cats": [
         {
@@ -7420,7 +7427,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=New%20Talent%20Models%20Grooming%20School%2C%20G-28/1A%2C%20Basement%2C%20near%20Sai%20Baba%20Mandir%2C%20Main%20Market%2C%20Rajouri%20Garden%2C%20Delhi%20110027%2C%20Rajouri%20Garden%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery that came back for this school is a student and a trainer holding a certificate against a backdrop, none of the room, so none are used here.",
+       "addnote": "No website of its own could be found. Photos left out on purpose, the gallery that came back for this school is a student and a trainer holding a certificate against a backdrop, none of the room, so none are used here.",
        "photos": [],
        "cats": [
         {
@@ -7454,7 +7461,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=FIMA%20-%20Frankfinn%20Institute%20of%20Modelling%20and%20Acting%20%28Tagore%20Garden%29%2C%20DE-84%2C%202nd%20%26%203rd%20Floor%2C%20opposite%20Metro%20Pillar%20422%2C%20Tagore%20Garden%2C%20New%20Delhi%20110064%2C%20Tagore%20Garden%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, no gallery came back for this name, so there is no picture of it to use.",
+       "addnote": "Its own site publishes runway and studio shots, not its premises.",
        "photos": [],
        "cats": [
         {

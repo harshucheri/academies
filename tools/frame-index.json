@@ -1,5 +1,5 @@
 {
- "build": "f0789b0778",
+ "build": "33b8ff0df2",
  "rows": {
   "aarya-beauty-wellness-academy--chhatarpur": [
    "aarya-beauty-wellness-academy--chhatarpur-1.jpg"
@@ -141,9 +141,14 @@
    "delhi-govt-iti-jahangirpuri--jahangirpuri-3.jpg"
   ],
   "delhi-govt-iti-khichripur-mayur-vihar--mayur-vihar": [],
-  "delhi-govt-iti-mangolpuri--mangolpuri": [],
+  "delhi-govt-iti-mangolpuri--mangolpuri": [
+   "delhi-govt-iti-mangolpuri--mangolpuri-1.jpg",
+   "delhi-govt-iti-mangolpuri--mangolpuri-2.jpg"
+  ],
   "delhi-govt-iti-mori-gate--mori-gate": [],
-  "delhi-govt-iti-siri-fort--siri-fort": [],
+  "delhi-govt-iti-siri-fort--siri-fort": [
+   "delhi-govt-iti-siri-fort--siri-fort-1.jpg"
+  ],
   "delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar": [
    "delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar-1.jpg",
    "delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar-2.jpg"
@@ -647,7 +652,9 @@
   ],
   "shakuntla-college-of-nursing--jaunti": [],
   "shiamak-davar-institute-for-the-performing-arts-sdipa-delhi--pitampura": [],
-  "shivani-makeovers--dwarka": [],
+  "shivani-makeovers--dwarka": [
+   "shivani-makeovers--dwarka-1.jpg"
+  ],
   "shreem-college-of-nursing--roshanpura": [
    "shreem-college-of-nursing--roshanpura-1.jpg",
    "shreem-college-of-nursing--roshanpura-2.jpg",

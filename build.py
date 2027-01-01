@@ -1234,6 +1234,23 @@ NOTE_RAW = {
     'balajee-academy-of-talents--west-patel-nagar': "The gallery is stage performances, award-ceremony backdrops, an outdoor shoot and the logo. No photograph of the premises.",
 }
 
+# 1 Jan, the own-site pass on Makeup and Modelling. Nine rows already carried a written reason
+# for having no picture, from the Maps pass, and NOTE_RAW wins over PHOTO_NOTE. Where the new
+# finding adds a fact the old sentence did not have, it is appended to it rather than replacing
+# it; the ITI Khichripur row already said its gallery is event photographs only, so it is left.
+NOTE_APPEND = {
+    'lakme-academy-powered-by-aptech--dwarka-sector-12': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
+    'lakme-academy-powered-by-aptech--karol-bagh': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
+    'lakme-academy-powered-by-aptech--new-krishna-park': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
+    'lakme-academy-powered-by-aptech--saket': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
+    'lakme-academy-powered-by-aptech--satya-niketan': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
+    'orane-international--najafgarh': 'Its own site could not be read for a photograph of this centre.',
+    'shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar': 'Its own site publishes only admission adverts and portraits.',
+    'wigp-model-training--karol-bagh': 'Its own site publishes only trainer portraits.',
+}
+for _k, _v in NOTE_APPEND.items():
+    NOTE_RAW[_k] = (NOTE_RAW.get(_k, '').rstrip() + ' ' + _v).strip()
+
 MAPS_FIX = {
     # 1 Jan: the Maps entry at 205 Barakhamba Road is a duplicate Google marks permanently
     # closed; the academy's own site gives 701, New Delhi House, which this row already carries.
@@ -1259,6 +1276,38 @@ MAPS_FIX = {
 }
 
 PHOTO_NOTE = {
+    # 1 Jan, the own-site pass on Makeup and Modelling: the lane's sentences for the thirty rows
+    # whose own site had no usable frame of the premises. Verbatim, one per row.
+    'delhi-govt-iti-hastsal--hastsal': 'No website of its own could be found for this ITI.',
+    'delhi-govt-iti-khichripur-mayur-vihar--mayur-vihar': "Its own site's photo gallery holds only convocation and group photographs.",
+    'delhi-govt-iti-mori-gate--mori-gate': 'No website of its own could be found for this ITI.',
+    'international-beauty-academy--pandav-nagar': 'Its own site publishes only stock photography.',
+    'jawed-habib-academy--prashant-vihar': 'Its own site publishes only franchise advertising and portraits of its founder.',
+    'lakme-academy-powered-by-aptech--dwarka-sector-12': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
+    'lakme-academy-powered-by-aptech--karol-bagh': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
+    'lakme-academy-powered-by-aptech--lajpat-nagar': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
+    'lakme-academy-powered-by-aptech--new-krishna-park': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
+    'lakme-academy-powered-by-aptech--preet-vihar': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
+    'lakme-academy-powered-by-aptech--saket': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
+    'lakme-academy-powered-by-aptech--satya-niketan': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
+    'new-delhi-ymca-iftd--connaught-place': 'Its own site has a photograph of the IFT building but only at 600 pixels wide, too small to use.',
+    'orane-international--najafgarh': 'Its own site could not be read for a photograph of this centre.',
+    'parul-garg-makeup-academy--moti-bagh': "Her own site's studio photographs are captioned for her Gurgaon and Delhi studios together, so none can be tied to this address.",
+    'shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar': 'Its own site publishes only admission adverts and portraits.',
+    'skillup-pace--rajouri-garden': 'No website of its own could be found.',
+    'skillup-pace--vikaspuri': 'No website of its own could be found.',
+    'us-international-beauty-school--rajouri-garden': 'Its own site uses stock photography.',
+    'vlcc-school-of-beauty--malviya-nagar': 'Its own centre page carries banners and course graphics, no photograph of the centre.',
+    'fima-frankfinn-institute-of-modelling-and-acting-janakpuri--janakpuri': 'Its own site publishes runway and studio shots, not its premises.',
+    'fima-frankfinn-institute-of-modelling-and-acting-tagore-gard--tagore-garden': 'Its own site publishes runway and studio shots, not its premises.',
+    'g-g-modeling-academy-gng-models--delhi-city': 'Its own site publishes only a collage of its models.',
+    'gleamdiva-academy--dwarka-sector-7': 'Its own site publishes only student and pageant photographs.',
+    'jdvc-janki-devi-vocational-centre--karol-bagh': 'Its own site publishes only convocation and event photographs.',
+    'new-talent-models-grooming-school--rajouri-garden': 'No website of its own could be found.',
+    'roxy-models--daya-basti': 'Its own site publishes only portfolio albums of its models.',
+    'sky-academy-modelling-certificate--pitampura': 'No website of its own could be found.',
+    'studio-19-modeling-academy--lajpat-nagar': 'Its own site carries only a company logo.',
+    'wigp-model-training--karol-bagh': 'Its own site publishes only trainer portraits.',
     # 1 Jan, the Sales trade: the photo lane's nine sentences, verbatim, for the rows it could
     # not frame. The Genpact row is here because its frame is held, not because none came back.
     'mrti-medical-representative-training-institute--mayur-vihar-phase-3': "The listing carries only two photographs, the institute's logo and a group photograph in a classroom, and its own website publishes stock photography rather than its premises; there is no picture of the building or a classroom to show.",
@@ -1600,6 +1649,12 @@ DROPPED_PHOTOS = {
 
 
 PHOTOS = {
+    # 1 Jan, the own-site pass on Makeup and Modelling. Four frames, three rows: the two ITIs are
+    # classrooms and workshops because that is where the course runs, and the Siri Fort frame ships at
+    # the 800x600 the government site publishes rather than being upscaled.
+    'delhi-govt-iti-mangolpuri--mangolpuri': ['photos/delhi-govt-iti-mangolpuri--mangolpuri-1.jpg', 'photos/delhi-govt-iti-mangolpuri--mangolpuri-2.jpg'],
+    'delhi-govt-iti-siri-fort--siri-fort': ['photos/delhi-govt-iti-siri-fort--siri-fort-1.jpg'],
+    'shivani-makeovers--dwarka': ['photos/shivani-makeovers--dwarka-1.jpg'],
     # 1 Jan, the Sales trade. Four frames came back from the photo lane; three go in. The fourth
     # was withdrawn after checking: it is Genpact's Noida campus, and the Tolstoy Marg office has
     # no Maps entry at all, so that row carries a sentence instead.
