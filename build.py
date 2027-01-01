@@ -990,9 +990,6 @@ SALES = [
       "12A, Ground Floor, Prakash Deep Building 7, Tolstoy Marg, New Delhi 110001",
       note="Hires graduates into finance-and-accounting and customer operations and trains them in-house rather than selling a course. The Delhi office is this address and its NCR floors are in Noida Sector 135. Its own careers page states it never requires applicants to pay to join its hiring process.",
       station="Barakhambha Road", km=None, basis="area", kind=FREE_HIRE),
-    e("Generation India", "gurugram-sector-54", "",
-      note="Free programmes run by a non-profit for people aged 18 to 29, the customer care executive course and a retail sales associate course, covering customer handling, voice and written communication and interview practice, with placement into customer support and retail roles. Training runs at its Gurugram centre and the admissions office is in Connaught Place.",
-      station="", km=None, basis="area", nometro=True, kind=FREE_COURSE),
     # --- Connaught Place and Barakhamba Road ---
     e("NTL Academy", "barakhamba-road",
       "701, New Delhi House, Barakhamba Road, New Delhi 110001",
@@ -1022,9 +1019,6 @@ SALES = [
       "Nigam Pratibha Vidyalaya, Janta Flats, GTB Enclave, Delhi 110093",
       note="Free employability training run by a corporate foundation inside a Delhi government school, with customer relationship and sales and BFSI among its courses. It is a foundation centre and not a commercial academy, and its certificate is the foundation's own.",
       station="Dilshad Garden", km=None, basis="area", kind=FREE_COURSE),
-    e("Concentrix", "gurugram", "",
-      note="Hires freshers and undergraduates for voice and non-voice customer support at its Gurugram site and trains them on the job. No street address is published on its own careers site, so this row carries no map link.",
-      station="", km=None, basis="area", nometro=True, kind=FREE_HIRE),
 ]
 
 CATEGORIES = [
@@ -1087,12 +1081,17 @@ FILLS = {
     'baba-haridass-college-of-nursing--jharoda-kalan': {'addr': 'Jharoda Kalan, Najafgarh, New Delhi 110072', 'phone': '', 'note': ''},
     'brahm-shakti-college-of-nursing--kanjhawala': {'addr': 'U-1/78, Budhi Vihar, Main Kanjhawala Road, Delhi 110086', 'phone': '', 'note': ''},
     'delhi-college-of-nursing--shyam-vihar': {'addr': 'Shyam Vihar Phase-I, New Delhi 110043', 'phone': '', 'note': ''},
-    'delhi-govt-iti-hastsal--hastsal': {'addr': '', 'phone': '011-28121086', 'note': 'No street address in the government directory. DTE lists "ITI (W) Hastsal, Delhi" with phones 011-28121086 and 011-28122402.'},
-    'delhi-govt-iti-jahangirpuri--jahangirpuri': {'addr': '', 'phone': '011-27637928', 'note': 'DTE lists "ITI Jahangirpuri" with phones 011-27637928 and 011-27634888. No street.'},
-    'delhi-govt-iti-mangolpuri--mangolpuri': {'addr': '', 'phone': '011-27291812', 'note': 'DTE lists "ITI, Mangolpuri, Delhi" with phones 011-272918121 and 011-272918122. No street.'},
+    # 1 Jan, main's catch: a government ITI with a NO ADDRESS tag reads as sloppy. Four of the six
+    # addresses come from the institute's own site; Mori Gate and Hastsal have no site of their own,
+    # so theirs come from the Directorate's list of government institutes, which gives the street.
+    'delhi-govt-iti-hastsal--hastsal': {'addr': 'Old Employment Exchange Building, Hastsal, New Delhi 110059', 'phone': '011-28121086', 'note': ''},
+    'delhi-govt-iti-jahangirpuri--jahangirpuri': {'addr': 'Main Jahangirpuri Road, Block A, Jahangirpuri, Delhi 110033', 'phone': '011-27637928', 'note': ''},
+    'delhi-govt-iti-mangolpuri--mangolpuri': {'addr': 'S-Block, Mangolpuri Industrial Area, Phase 1, near the Tata Power-DDL office, Delhi 110083', 'phone': '01127918121', 'note': ''},
     'delhi-govt-iti-mayur-vihar--mayur-vihar': {'addr': '', 'phone': '011-22753998', 'note': 'DTE lists it as "ITI Khichripur, Mayur Vihar, Delhi" with phones 011-22753998 and 011-22750621. No street number.'},
-    'delhi-govt-iti-mori-gate--mori-gate': {'addr': '', 'phone': '011-23967449', 'note': 'DTE lists "ITI (W) Mori Gate, Gokhle Road, Delhi" with phones 011-23967449 and 011-23929889. A road, no number.'},
-    'delhi-govt-iti-siri-fort--siri-fort': {'addr': '', 'phone': '011-26491842', 'note': 'DTE lists "ITI Siri Fort (W), New Delhi" with phones 011-26491842 and 011-26494358. No street.'},
+    # keyed on the pre-rename id: NAME_FIX renames this row to 'Khichripur (Mayur Vihar)' after FILLS runs
+    'delhi-govt-iti-mayur-vihar--mayur-vihar': {'addr': 'Dr. H.J. Bhabha ITI, Khichripur, Mayur Vihar Phase 1, Delhi 110091', 'phone': '01122753998', 'note': ''},
+    'delhi-govt-iti-mori-gate--mori-gate': {'addr': 'Savitri Bai Phule ITI for Women, Gokhale Road, Mori Gate, Delhi 110006', 'phone': '011-23967449', 'note': ''},
+    'delhi-govt-iti-siri-fort--siri-fort': {'addr': 'Jija Bai ITI for Women, August Kranti Marg, Siri Fort, near Siri Fort Auditorium, New Delhi 110049', 'phone': '011-26491842', 'note': ''},
     'dharamshila-narayana-college-of-nursing--vasundhara-enclave': {'addr': 'Vasundhara Enclave, New Delhi 110096', 'phone': '', 'note': ''},
     'dhmi-run-by-dpmi-vocational-institute--central-delhi': {'addr': '', 'phone': '', 'note': 'No address. Its site carries no Delhi branch address at all, and the Delhi branch is a franchise of a chain that also runs outside Delhi. Phone or an enquiry form is all there is.'},
     'dpmi-vocational-institute--new-ashok-nagar': {'addr': 'B-28 & B-5, New Ashok Nagar, Delhi 110096', 'phone': '', 'note': ''},
@@ -1238,6 +1237,14 @@ NOTE_RAW = {
 # for having no picture, from the Maps pass, and NOTE_RAW wins over PHOTO_NOTE. Where the new
 # finding adds a fact the old sentence did not have, it is appended to it rather than replacing
 # it; the ITI Khichripur row already said its gallery is event photographs only, so it is left.
+# 1 Jan: four of the ITI rows carried a sentence saying DTE gives no street, which stopped being
+# true the moment the address went in. The two that now carry a frame keep no note at all.
+NOTE_ADDRESS_FIX = {
+    'delhi-govt-iti-mangolpuri--mangolpuri': '',
+    'delhi-govt-iti-siri-fort--siri-fort': '',
+    'delhi-govt-iti-khichripur-mayur-vihar--mayur-vihar': "Its own site's photo gallery holds only convocation and group photographs, so there is no picture of the premises to show.",
+    'delhi-govt-iti-jahangirpuri--jahangirpuri': "Its own site carries no photograph of the building or a workshop, so there is no picture of the premises to show.",
+}
 NOTE_APPEND = {
     'lakme-academy-powered-by-aptech--dwarka-sector-12': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
     'lakme-academy-powered-by-aptech--karol-bagh': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
@@ -2864,6 +2871,15 @@ def _drop_photo_reason(note, photos):
         note = note.split("Photos left out on purpose")[0].strip()
     return note
 
+
+# The ITI address corrections run here, after every note table exists.
+for _k, _v in NOTE_ADDRESS_FIX.items():
+    if _v:
+        NOTE_RAW[_k] = _v
+    else:
+        NOTE_RAW.pop(_k, None)
+        PHOTO_NOTE.pop(_k, None)
+        PHOTO_APPEND.pop(_k, None)
 
 def build():
     carry = carried_photos()

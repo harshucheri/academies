@@ -1388,8 +1388,10 @@
       {
        "id": "delhi-govt-iti-hastsal--hastsal",
        "name": "Delhi Govt ITI, Hastsal",
-       "addr": "",
-       "addrs": [],
+       "addr": "Old Employment Exchange Building, Hastsal, New Delhi 110059",
+       "addrs": [
+        "Old Employment Exchange Building, Hastsal, New Delhi 110059"
+       ],
        "seats": "48",
        "note": "Cosmetology trade, NCVT-affiliated, 10th pass, girls only.",
        "worth": "",
@@ -1397,9 +1399,9 @@
        "metro": {
         "station": "Uttam Nagar West",
         "km": null,
-        "basis": "area"
+        "basis": "address"
        },
-       "maps": null,
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Hastsal%2C%20Old%20Employment%20Exchange%20Building%2C%20Hastsal%2C%20New%20Delhi%20110059%2C%20Hastsal%2C%20Delhi",
        "phone": "011-28121086",
        "addnote": "No website of its own could be found for this ITI. Photos left out on purpose, no Maps listing resolves under this name and no official site with a gallery was found, so there is no picture of this address to use.",
        "photos": [],
@@ -1420,8 +1422,10 @@
       {
        "id": "delhi-govt-iti-jahangirpuri--jahangirpuri",
        "name": "Delhi Govt ITI, Jahangirpuri",
-       "addr": "",
-       "addrs": [],
+       "addr": "Main Jahangirpuri Road, Block A, Jahangirpuri, Delhi 110033",
+       "addrs": [
+        "Main Jahangirpuri Road, Block A, Jahangirpuri, Delhi 110033"
+       ],
        "seats": "48",
        "note": "Cosmetology trade, NCVT-affiliated, 10th pass, girls only.",
        "worth": "",
@@ -1429,11 +1433,11 @@
        "metro": {
         "station": "Jahangirpuri",
         "km": null,
-        "basis": "area"
+        "basis": "address"
        },
-       "maps": null,
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Jahangirpuri%2C%20Main%20Jahangirpuri%20Road%2C%20Block%20A%2C%20Jahangirpuri%2C%20Delhi%20110033%2C%20Jahangirpuri%2C%20Delhi",
        "phone": "011-27637928",
-       "addnote": "DTE lists \"ITI Jahangirpuri\" with phones 011-27637928 and 011-27634888. No street.",
+       "addnote": "Its own site carries no photograph of the building or a workshop, so there is no picture of the premises to show.",
        "photos": [
         "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-1.jpg",
         "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-2.jpg",
@@ -1568,8 +1572,10 @@
       {
        "id": "delhi-govt-iti-mangolpuri--mangolpuri",
        "name": "Delhi Govt ITI, Mangolpuri",
-       "addr": "",
-       "addrs": [],
+       "addr": "S-Block, Mangolpuri Industrial Area, Phase 1, near the Tata Power-DDL office, Delhi 110083",
+       "addrs": [
+        "S-Block, Mangolpuri Industrial Area, Phase 1, near the Tata Power-DDL office, Delhi 110083"
+       ],
        "seats": "48",
        "note": "Cosmetology trade, NSQF Level 3.5, NCVT-affiliated, 10th pass, girls only. Published intake for 2025-26.",
        "worth": "",
@@ -1577,11 +1583,11 @@
        "metro": {
         "station": "Peeragarhi",
         "km": null,
-        "basis": "area"
+        "basis": "address"
        },
-       "maps": null,
-       "phone": "011-27291812",
-       "addnote": "DTE lists \"ITI, Mangolpuri, Delhi\" with phones 011-272918121 and 011-272918122. No street.",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Mangolpuri%2C%20S-Block%2C%20Mangolpuri%20Industrial%20Area%2C%20Phase%201%2C%20near%20the%20Tata%20Power-DDL%20office%2C%20Delhi%20110083%2C%20Mangolpuri%2C%20Delhi",
+       "phone": "01127918121",
+       "addnote": "",
        "photos": [
         "photos/delhi-govt-iti-mangolpuri--mangolpuri-1.jpg",
         "photos/delhi-govt-iti-mangolpuri--mangolpuri-2.jpg"
@@ -1603,8 +1609,10 @@
       {
        "id": "delhi-govt-iti-khichripur-mayur-vihar--mayur-vihar",
        "name": "Delhi Govt ITI, Khichripur (Mayur Vihar)",
-       "addr": "",
-       "addrs": [],
+       "addr": "Dr. H.J. Bhabha ITI, Khichripur, Mayur Vihar Phase 1, Delhi 110091",
+       "addrs": [
+        "Dr. H.J. Bhabha ITI, Khichripur, Mayur Vihar Phase 1, Delhi 110091"
+       ],
        "seats": "48",
        "note": "Cosmetology trade, NCVT-affiliated, 10th pass, girls only.",
        "worth": "",
@@ -1612,11 +1620,11 @@
        "metro": {
         "station": "Mayur Vihar Phase 1",
         "km": null,
-        "basis": "area"
+        "basis": "address"
        },
-       "maps": null,
-       "phone": "011-22753998",
-       "addnote": "DTE lists it as \"ITI Khichripur, Mayur Vihar, Delhi\" with phones 011-22753998 and 011-22750621. No street number. Photos left out on purpose, the official gallery is event photographs only, no frame of the venue, so none are used here.",
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Khichripur%20%28Mayur%20Vihar%29%2C%20Dr.%20H.J.%20Bhabha%20ITI%2C%20Khichripur%2C%20Mayur%20Vihar%20Phase%201%2C%20Delhi%20110091%2C%20Mayur%20Vihar%2C%20Delhi",
+       "phone": "01122753998",
+       "addnote": "Its own site's photo gallery holds only convocation and group photographs, so there is no picture of the premises to show.",
        "photos": [],
        "cats": [
         {
@@ -1672,8 +1680,10 @@
       {
        "id": "delhi-govt-iti-mori-gate--mori-gate",
        "name": "Delhi Govt ITI, Mori Gate",
-       "addr": "",
-       "addrs": [],
+       "addr": "Savitri Bai Phule ITI for Women, Gokhale Road, Mori Gate, Delhi 110006",
+       "addrs": [
+        "Savitri Bai Phule ITI for Women, Gokhale Road, Mori Gate, Delhi 110006"
+       ],
        "seats": "72",
        "note": "Cosmetology trade, NCVT-affiliated, 10th pass, girls only.",
        "worth": "",
@@ -1681,9 +1691,9 @@
        "metro": {
         "station": "Kashmere Gate",
         "km": null,
-        "basis": "area"
+        "basis": "address"
        },
-       "maps": null,
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Mori%20Gate%2C%20Savitri%20Bai%20Phule%20ITI%20for%20Women%2C%20Gokhale%20Road%2C%20Mori%20Gate%2C%20Delhi%20110006%2C%20Mori%20Gate%2C%20Delhi",
        "phone": "011-23967449",
        "addnote": "No website of its own could be found for this ITI. Photos left out on purpose, no Maps listing resolves under this name and the official site has no photo gallery, so there is no picture of this address to use.",
        "photos": [],
@@ -2195,8 +2205,10 @@
       {
        "id": "delhi-govt-iti-siri-fort--siri-fort",
        "name": "Delhi Govt ITI, Siri Fort",
-       "addr": "",
-       "addrs": [],
+       "addr": "Jija Bai ITI for Women, August Kranti Marg, Siri Fort, near Siri Fort Auditorium, New Delhi 110049",
+       "addrs": [
+        "Jija Bai ITI for Women, August Kranti Marg, Siri Fort, near Siri Fort Auditorium, New Delhi 110049"
+       ],
        "seats": "48",
        "note": "Cosmetology trade, NCVT-affiliated, 10th pass, girls only.",
        "worth": "",
@@ -2204,11 +2216,11 @@
        "metro": {
         "station": "Panchsheel Park",
         "km": null,
-        "basis": "area"
+        "basis": "address"
        },
-       "maps": null,
+       "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Siri%20Fort%2C%20Jija%20Bai%20ITI%20for%20Women%2C%20August%20Kranti%20Marg%2C%20Siri%20Fort%2C%20near%20Siri%20Fort%20Auditorium%2C%20New%20Delhi%20110049%2C%20Siri%20Fort%2C%20Delhi",
        "phone": "011-26491842",
-       "addnote": "DTE lists \"ITI Siri Fort W, New Delhi\" with phones 011-26491842 and 011-26494358. No street.",
+       "addnote": "",
        "photos": [
         "photos/delhi-govt-iti-siri-fort--siri-fort-1.jpg"
        ],
@@ -8055,9 +8067,9 @@
    "line": "Pharma MR, bank sales and the free employer routes",
    "blurb": "Pharma medical-representative schools, banking and insurance routes, BPO and retail sales courses, and the employers who hire you and train you for nothing.",
    "note": "Every row is one of two things, and the tag on it says which: an academy that teaches sales, or a route where a bank or an employer trains you and then employs you. The paid schools are not one cluster. The pharma ones sit on the Vikas Marg belt in Laxmi Nagar and Shakarpur, where the pharma job market is, and the banking and BPO courses are scattered from Connaught Place and Barakhamba Road out to Daryaganj, Dwarka, Uttam Nagar and Yamuna Vihar. The free routes split the same way. Some are city-wide, like the Axis Sales Academy, the LIC and SBI Life agent routes and the NIIT bank programme, and the rest are employer and foundation floors in the NCR and east Delhi, because that is where the BPO and bank operations actually sit. No certificate in this trade is worth more than the institute's own name: there is no regulator, no awarding body and no register to check one against, and the one qualification that does count, the IRDAI examination for an insurance agent, is a government exam rather than an academy's award. A row that publishes no address carries no map link rather than a guessed one. Three of the nineteen rows carry a photograph of the premises; every other row says in its own words why it carries none, rather than showing a logo, a stock image or another business.",
-   "count": 19,
-   "academies": 18,
-   "institutions": 19,
+   "count": 17,
+   "academies": 16,
+   "institutions": 17,
    "areas": [
     {
      "slug": "delhi-city",
@@ -8386,64 +8398,6 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Mindware%20Skill%20Development%20Centre%2C%20Dwarka%20Sector%2012%2C%20New%20Delhi%2C%20Dwarka%20Sector%2012%2C%20Delhi",
        "phone": "9717122688",
        "addnote": "No Google Maps listing exists under this centre's name, it has no website of its own. The only Mindware entries in Dwarka are an infotech company and a label printer. No photograph of the premises.",
-       "photos": [],
-       "cats": [
-        {
-         "slug": "sales",
-         "name": "Sales"
-        }
-       ]
-      }
-     ],
-     "count": 1
-    },
-    {
-     "slug": "gurugram",
-     "name": "Gurugram (NCR)",
-     "institutes": [
-      {
-       "id": "concentrix--gurugram",
-       "name": "Concentrix",
-       "addr": "",
-       "addrs": [],
-       "seats": "",
-       "note": "Hires freshers and undergraduates for voice and non-voice customer support at its Gurugram site and trains them on the job. No street address is published on its own careers site, so this row carries no map link.",
-       "worth": "",
-       "worthKind": "",
-       "kind": "Free, hires and trains",
-       "metro": null,
-       "maps": null,
-       "phone": "",
-       "addnote": "Photos left out on purpose, Concentrix publishes no street address for its Gurugram site, so there is no venue to photograph.",
-       "photos": [],
-       "cats": [
-        {
-         "slug": "sales",
-         "name": "Sales"
-        }
-       ]
-      }
-     ],
-     "count": 1
-    },
-    {
-     "slug": "gurugram-sector-54",
-     "name": "Gurugram Sector 54 (NCR)",
-     "institutes": [
-      {
-       "id": "generation-india--gurugram-sector-54",
-       "name": "Generation India",
-       "addr": "",
-       "addrs": [],
-       "seats": "",
-       "note": "Free programmes run by a non-profit for people aged 18 to 29, the customer care executive course and a retail sales associate course, covering customer handling, voice and written communication and interview practice, placement into customer support and retail roles. Training runs at its Gurugram centre and the admissions office is in Connaught Place.",
-       "worth": "",
-       "worthKind": "",
-       "kind": "Free course",
-       "metro": null,
-       "maps": null,
-       "phone": "",
-       "addnote": "Photos left out on purpose, the programme publishes no street address for its Gurugram training centre, so there is no venue to photograph.",
        "photos": [],
        "cats": [
         {
