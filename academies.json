@@ -8048,9 +8048,9 @@
    "line": "Pharma MR, bank sales and the free employer routes",
    "blurb": "Pharma medical-representative schools, bank and insurance sales routes, and the employers who hire you and train you for nothing.",
    "note": "Every row is one of two things, and the tag on it says which: an academy that teaches sales, or a route where a bank or an employer trains you and then employs you. The paid schools cluster on the Vikas Marg belt in Laxmi Nagar and Shakarpur, where the pharma and banking job market is; the free routes are mostly employer floors in the NCR, because that is where the BPO and bank operations sit. No certificate in this trade is worth more than the institute's own name: there is no regulator, no awarding body and no register to check one against, and the one qualification that does count, the IRDAI examination for an insurance agent, is a government exam rather than an academy's award. A row that publishes no address carries no map link rather than a guessed one. None of the rows added on 1 Jan carries a photograph yet, because the photo pass has not run on this trade.",
-   "count": 13,
-   "academies": 13,
-   "institutions": 13,
+   "count": 17,
+   "academies": 16,
+   "institutions": 17,
    "areas": [
     {
      "slug": "delhi-city",
@@ -8099,9 +8099,31 @@
          "name": "Sales"
         }
        ]
+      },
+      {
+       "id": "niit-ifbi-hdfc-bank-ace-banker-programme--delhi-city",
+       "name": "NIIT IFBI - HDFC Bank ACE Banker programme",
+       "addr": "",
+       "addrs": [],
+       "seats": "",
+       "note": "NIIT IFBI runs HDFC Bank's ACE Banker programme, which trains graduates for retail branch banking, customer service and sales, advertises an assured job as an assistant manager in the bank on completion. It is a paid programme run by NIIT rather than by the bank, no Delhi campus address is published, so this row carries no map link.",
+       "worth": "",
+       "worthKind": "",
+       "kind": "Paid hire-train",
+       "metro": null,
+       "maps": null,
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
       }
      ],
-     "count": 2
+     "count": 3
     },
     {
      "slug": "shakarpur",
@@ -8165,6 +8187,41 @@
       }
      ],
      "count": 2
+    },
+    {
+     "slug": "barakhamba-road",
+     "name": "Barakhamba Road",
+     "institutes": [
+      {
+       "id": "ntl-academy--barakhamba-road",
+       "name": "NTL Academy",
+       "addr": "701, New Delhi House, Barakhamba Road, New Delhi 110001",
+       "addrs": [
+        "701, New Delhi House, Barakhamba Road, New Delhi 110001"
+       ],
+       "seats": "",
+       "note": "Banking and finance diploma taught in a classroom and online, covering banking operations, financial products and customer relationship management, placement into banking roles. It is a finance course rather than a sales course, the certificate is the academy's own.",
+       "worth": "Nothing beyond its own certificate.",
+       "worthKind": "own",
+       "kind": "Paid academy",
+       "metro": {
+        "station": "Barakhamba Road",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=NTL%20Academy%2C%20701%2C%20New%20Delhi%20House%2C%20Barakhamba%20Road%2C%20New%20Delhi%20110001%2C%20Barakhamba%20Road%2C%20Delhi",
+       "phone": "8287535674",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 1
     },
     {
      "slug": "connaught-place",
@@ -8457,6 +8514,76 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=IGMPI%20-%20Institute%20of%20Good%20Manufacturing%20Practices%20India%2C%20C-6%2C%20Qutab%20Institutional%20Area%2C%20near%20Old%20JNU%20Campus%2C%20New%20Delhi%20110016%2C%20Qutab%20Institutional%20Area%2C%20Delhi",
        "phone": "01126512850",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "uttam-nagar",
+     "name": "Uttam Nagar",
+     "institutes": [
+      {
+       "id": "attitude-academy--uttam-nagar",
+       "name": "Attitude Academy",
+       "addr": "WZ-15B, near Electronic Mart pillar 655, Main Najafgarh Road, Uttam Nagar, Delhi 110059",
+       "addrs": [
+        "WZ-15B, near Electronic Mart pillar 655, Main Najafgarh Road, Uttam Nagar, Delhi 110059"
+       ],
+       "seats": "",
+       "note": "BPO and call-centre training covering CRM, telephonic etiquette, English speaking and voice-process practice, placement assistance. It is a computer-training institute that runs the BPO course alongside its other trades, its second branch is in Yamuna Vihar, the certificate is its own.",
+       "worth": "Nothing beyond its own certificate.",
+       "worthKind": "own",
+       "kind": "Paid academy",
+       "metro": {
+        "station": "Uttam Nagar West",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Attitude%20Academy%2C%20WZ-15B%2C%20near%20Electronic%20Mart%20pillar%20655%2C%20Main%20Najafgarh%20Road%2C%20Uttam%20Nagar%2C%20Delhi%20110059%2C%20Uttam%20Nagar%2C%20Delhi",
+       "phone": "01143522158",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "sales",
+         "name": "Sales"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "yamuna-vihar",
+     "name": "Yamuna Vihar",
+     "institutes": [
+      {
+       "id": "attitude-academy--yamuna-vihar",
+       "name": "Attitude Academy",
+       "addr": "B-2/19A, behind the B-block bus stand, Yamuna Vihar, Delhi 110053",
+       "addrs": [
+        "B-2/19A, behind the B-block bus stand, Yamuna Vihar, Delhi 110053"
+       ],
+       "seats": "",
+       "note": "BPO and call-centre training covering CRM, telephonic etiquette, English speaking and voice-process practice, placement assistance. It is the eastern branch of a computer-training institute that runs the BPO course alongside its other trades, the certificate is its own.",
+       "worth": "Nothing beyond its own certificate.",
+       "worthKind": "own",
+       "kind": "Paid academy",
+       "metro": {
+        "station": "Yamuna Vihar",
+        "km": null,
+        "basis": "area"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Attitude%20Academy%2C%20B-2/19A%2C%20behind%20the%20B-block%20bus%20stand%2C%20Yamuna%20Vihar%2C%20Delhi%20110053%2C%20Yamuna%20Vihar%2C%20Delhi",
+       "phone": "01143522158",
        "addnote": "",
        "photos": [],
        "cats": [

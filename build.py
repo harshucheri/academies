@@ -151,6 +151,8 @@ AREAS = {
     "motia-khan": ("Motia Khan", 28.6498, 77.2078),
     "mayur-vihar-phase-3": ("Mayur Vihar Phase 3", 28.6019, 77.3260),
     "darya-ganj": ("Daryaganj", 28.6461, 77.2430),
+    "uttam-nagar": ("Uttam Nagar", 28.6215, 77.0611),
+    "yamuna-vihar": ("Yamuna Vihar", 28.7004, 77.2728),
     # NCR points, used only for the employer floors that are genuinely part of the commute.
     "gurugram": ("Gurugram (NCR)", 28.4646, 77.0299),
     "gurugram-sector-54": ("Gurugram Sector 54 (NCR)", 28.4421, 77.1113),
@@ -927,6 +929,7 @@ PAID_ACADEMY = "Paid academy"
 FREE_HIRE = "Free, hires and trains"
 FREE_COMMISSION = "Free, commission only"
 FREE_COURSE = "Free course"
+PAID_HIRE = "Paid hire-train"
 OWN_ONLY = "Nothing beyond its own certificate."
 
 SALES = [
@@ -990,6 +993,27 @@ SALES = [
     e("Generation India", "gurugram-sector-54", "",
       note="Free customer care executive programme for people aged 18 to 29, run by a non-profit, covering customer handling, voice and written communication and interview practice, with placement into customer support roles. Training runs at its Gurugram centre and the admissions office is in Connaught Place.",
       station="", km=None, basis="area", nometro=True, kind=FREE_COURSE),
+    # --- Connaught Place and Barakhamba Road ---
+    e("NTL Academy", "barakhamba-road",
+      "701, New Delhi House, Barakhamba Road, New Delhi 110001",
+      note="Banking and finance diploma taught in a classroom and online, covering banking operations, financial products and customer relationship management, with placement into banking roles. It is a finance course rather than a sales course, and the certificate is the academy's own.",
+      station="Barakhambha Road", km=None, basis="area", kind=PAID_ACADEMY,
+      worth=OWN_ONLY, worth_kind="own"),
+    # --- the bank's own hire-train programme, run for it by NIIT ---
+    e("NIIT IFBI - HDFC Bank ACE Banker programme", "delhi-city", "",
+      note="NIIT IFBI runs HDFC Bank's ACE Banker programme, which trains graduates for retail branch banking, customer service and sales, and advertises an assured job as an assistant manager in the bank on completion. It is a paid programme run by NIIT rather than by the bank, and no Delhi campus address is published, so this row carries no map link.",
+      station="", km=None, basis="area", nometro=True, kind=PAID_HIRE),
+    # --- the two Attitude Academy branches, a computer institute that also runs BPO training ---
+    e("Attitude Academy", "uttam-nagar",
+      "WZ-15B, near Electronic Mart pillar 655, Main Najafgarh Road, Uttam Nagar, Delhi 110059",
+      note="BPO and call-centre training covering CRM, telephonic etiquette, English speaking and voice-process practice, with placement assistance. It is a computer-training institute that runs the BPO course alongside its other trades, its second branch is in Yamuna Vihar, and the certificate is its own.",
+      station="Uttam Nagar West", km=None, basis="area", kind=PAID_ACADEMY,
+      worth=OWN_ONLY, worth_kind="own"),
+    e("Attitude Academy", "yamuna-vihar",
+      "B-2/19A, behind the B-block bus stand, Yamuna Vihar, Delhi 110053",
+      note="BPO and call-centre training covering CRM, telephonic etiquette, English speaking and voice-process practice, with placement assistance. It is the eastern branch of a computer-training institute that runs the BPO course alongside its other trades, and the certificate is its own.",
+      station="Yamuna Vihar", km=None, basis="area", kind=PAID_ACADEMY,
+      worth=OWN_ONLY, worth_kind="own"),
     e("Concentrix", "gurugram", "",
       note="Hires freshers and undergraduates for voice and non-voice customer support at its Gurugram site and trains them on the job. No street address is published on its own careers site, so this row carries no map link.",
       station="", km=None, basis="area", nometro=True, kind=FREE_HIRE),
@@ -1035,6 +1059,9 @@ FILLS = {
     'mindware-skill-development-centre--dwarka-sector-12': {'addr': '', 'phone': '9717122688', 'note': ''},
     'igmpi-institute-of-good-manufacturing-practices-india--qutab-institutional-area': {'addr': '', 'phone': '01126512850', 'note': ''},
     'oorja-group-of-institute--darya-ganj': {'addr': '', 'phone': '8447701053', 'note': ''},
+    'ntl-academy--barakhamba-road': {'addr': '', 'phone': '8287535674', 'note': ''},
+    'attitude-academy--uttam-nagar': {'addr': '', 'phone': '01143522158', 'note': ''},
+    'attitude-academy--yamuna-vihar': {'addr': '', 'phone': '01143522158', 'note': ''},
     'riya-vashist-makeup-academy-studio--dwarka-sector-19': {'addr': 'Dwarka Sector 19, New Delhi', 'phone': '9953783110', 'note': ''},
     'tsl-institute--dwarka-sector-3': {'addr': 'K-1 Rajapuri Crossing, Sector 3, Dwarka, New Delhi 110059', 'phone': '01145575171', 'note': 'Hotel management diplomas and certificates run from this campus.'},
     'royal-institute-of-advanced-studies--dwarka-sector-4': {'addr': 'S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075', 'phone': '09910209909', 'note': ''},
