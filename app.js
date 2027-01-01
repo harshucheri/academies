@@ -19,7 +19,7 @@ let showAllAreas = false;
 /* One row: the name, a Maps button that is a button, and a strip of photographs.
    Everything else lives behind the name, for the reader who wants it. */
 function metroLabel(m) {
-  if (!m) return 'No address published';
+  if (!m) return 'Open in Maps';
   if (m.km == null) return m.station;
   const km = m.km < 0.2 ? 'under 0.2 km' : m.km + ' km';
   return `${m.station} \u00b7 ${m.basis === 'area' ? '~' + km : km}`;
@@ -140,7 +140,7 @@ function home() {
     <section class="trades">
       <div class="trades-head">
         <h2>The ${numWord(trades)} trades</h2>
-        <span class="micro">Delhi, ${DATA.built.split('-')[2]} Dec ${DATA.built.slice(0, 4)}</span>
+        <span class="micro">Delhi, ${new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</span>
       </div>
       <nav class="tradegrid" aria-label="Trades">${cards}</nav>
     </section>

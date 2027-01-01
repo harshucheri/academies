@@ -16,9 +16,9 @@
     "label": "Hotel",
     "href": "#/c/hotel-training/a/vishnu-garden"
    },
-   "count": 70,
-   "academies": 38,
-   "institutions": 70,
+   "count": 71,
+   "academies": 39,
+   "institutions": 71,
    "areas": [
     {
      "slug": "lajpat-nagar",
@@ -1346,6 +1346,40 @@
      "count": 1
     },
     {
+     "slug": "dwarka-sector-9",
+     "name": "Dwarka Sector 9",
+     "institutes": [
+      {
+       "id": "riya-vashist-makeup-academy-studio--dwarka-sector-9",
+       "name": "Riya Vashist Makeup Academy & Studio",
+       "addr": "A, Park Royal Apartments, Plot 10, Sector 9, Dwarka, New Delhi 110077",
+       "addrs": [
+        "A, Park Royal Apartments, Plot 10, Sector 9, Dwarka, New Delhi 110077"
+       ],
+       "seats": "",
+       "note": "Makeup and studio work taught from the academy's own studio in Sector 9.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 9",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Riya%20Vashist%20Makeup%20Academy%20%26%20Studio%2C%20A%2C%20Park%20Royal%20Apartments%2C%20Plot%2010%2C%20Sector%209%2C%20Dwarka%2C%20New%20Delhi%20110077%2C%20Dwarka%20Sector%209%2C%20Delhi",
+       "phone": "9953783110",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
      "slug": "hastsal",
      "name": "Hastsal",
      "institutes": [
@@ -2376,9 +2410,9 @@
    "line": "Cabin crew and air hostess",
    "blurb": "Cabin crew and air hostess training, not pilot schools.",
    "note": "Two chains run multi-centre here. There is no DGCA licence, exam or approval for cabin crew: airlines select crew themselves and train them after hiring, so an academy certificate is preparation for a selection day, not a qualification airlines require. Three on this list carry a 'DGCA recognised' badge and none of them can be. Only one publishes an intake number (Vision, 30 per track per year).",
-   "count": 35,
-   "academies": 25,
-   "institutions": 35,
+   "count": 36,
+   "academies": 26,
+   "institutions": 36,
    "areas": [
     {
      "slug": "dwarka-sector-7",
@@ -3141,6 +3175,49 @@
      "count": 1
     },
     {
+     "slug": "dwarka-sector-4",
+     "name": "Dwarka Sector 4",
+     "institutes": [
+      {
+       "id": "royal-institute-of-advanced-studies--dwarka-sector-4",
+       "name": "Royal Institute of Advanced Studies",
+       "addr": "S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075",
+       "addrs": [
+        "S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075"
+       ],
+       "seats": "",
+       "note": "Cabin crew training at the same campus as its hotel management courses.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Royal%20Institute%20of%20Advanced%20Studies%2C%20S-5-6%2C%20Manish%20Twin%20Plaza%2C%202nd%20Floor%2C%20Sector%204%2C%20Dwarka%2C%20New%20Delhi%20110075%2C%20Dwarka%20Sector%204%2C%20Delhi",
+       "phone": "09910209909",
+       "addnote": "",
+       "cross": {
+        "text": "The same campus also teaches media and travel and tourism courses, listed under",
+        "label": "Media",
+        "href": "#/c/media"
+       },
+       "photos": [],
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
      "slug": "kohat-enclave",
      "name": "Kohat Enclave",
      "institutes": [
@@ -3588,9 +3665,9 @@
    "line": "Food production, service, housekeeping",
    "blurb": "Craft and diploma training in food production, F&B service, housekeeping and front office.",
    "note": "Two publish an intake number: IHM Pusa and DIHM&CT. NCHMCT's own affiliated lists confirm only three Delhi institutes, Pusa, DIHM&CT and IHM Ashok; everything else in the independent list issues its own certificate.",
-   "count": 25,
-   "academies": 20,
-   "institutions": 25,
+   "count": 27,
+   "academies": 22,
+   "institutions": 27,
    "areas": [
     {
      "slug": "chanakyapuri",
@@ -3814,6 +3891,83 @@
         "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-3.jpg"
        ],
        "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka-sector-3",
+     "name": "Dwarka Sector 3",
+     "institutes": [
+      {
+       "id": "tsl-institute--dwarka-sector-3",
+       "name": "TSL Institute",
+       "addr": "K-1 Rajapuri Crossing, Sector 3, Dwarka, New Delhi 110059",
+       "addrs": [
+        "K-1 Rajapuri Crossing, Sector 3, Dwarka, New Delhi 110059"
+       ],
+       "seats": "",
+       "note": "Hotel management diplomas and certificates run from this campus.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 13",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=TSL%20Institute%2C%20K-1%20Rajapuri%20Crossing%2C%20Sector%203%2C%20Dwarka%2C%20New%20Delhi%20110059%2C%20Dwarka%20Sector%203%2C%20Delhi",
+       "phone": "01145575171",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka-sector-4",
+     "name": "Dwarka Sector 4",
+     "institutes": [
+      {
+       "id": "royal-institute-of-advanced-studies--dwarka-sector-4",
+       "name": "Royal Institute of Advanced Studies",
+       "addr": "S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075",
+       "addrs": [
+        "S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075"
+       ],
+       "seats": "",
+       "note": "Cabin crew and hotel management from one campus. The same address also teaches media and travel and tourism, which are cross-linked rather than counted again.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 12",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Royal%20Institute%20of%20Advanced%20Studies%2C%20S-5-6%2C%20Manish%20Twin%20Plaza%2C%202nd%20Floor%2C%20Sector%204%2C%20Dwarka%2C%20New%20Delhi%20110075%2C%20Dwarka%20Sector%204%2C%20Delhi",
+       "phone": "09910209909",
+       "addnote": "",
+       "cross": {
+        "text": "The same campus also teaches media and travel and tourism courses, listed under",
+        "label": "Media",
+        "href": "#/c/media"
+       },
+       "photos": [],
+       "cats": [
+        {
+         "slug": "cabin-crew",
+         "name": "Flight"
+        },
         {
          "slug": "hotel-training",
          "name": "Hotel"
@@ -8220,9 +8374,9 @@
    "line": "Film, music, dance, photography, radio and craft",
    "blurb": "One trade for the media crafts: filmmaking, music, dance, photography, anchoring and radio, dubbing, writing and action.",
    "note": "20 entries across eight crafts of very different depth. Filmmaking, music, dance and photography each have four to six institutes. Anchoring has two, and dubbing, script writing and stunt work have one each - all three resting on RKFMA for voice and script and Kalari Kendram for action, so a single closure would empty them. No fee or course length is carried; no institute in this trade publishes an intake number.",
-   "count": 20,
-   "academies": 20,
-   "institutions": 20,
+   "count": 21,
+   "academies": 21,
+   "institutions": 21,
    "areas": [
     {
      "slug": "mandi-house",
@@ -8419,6 +8573,40 @@
        "sub": [
         "anchoring",
         "filmmaking"
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "dwarka-sector-9",
+     "name": "Dwarka Sector 9",
+     "institutes": [
+      {
+       "id": "trinity-institute-of-professional-studies--dwarka-sector-9",
+       "name": "Trinity Institute of Professional Studies",
+       "addr": "Institutional Area, Sector 9, Dwarka, New Delhi 110077",
+       "addrs": [
+        "Institutional Area, Sector 9, Dwarka, New Delhi 110077"
+       ],
+       "seats": "",
+       "note": "GGSIPU college. Journalism and mass communication is its media course.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Dwarka Sector 9",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Trinity%20Institute%20of%20Professional%20Studies%2C%20Institutional%20Area%2C%20Sector%209%2C%20Dwarka%2C%20New%20Delhi%20110077%2C%20Dwarka%20Sector%209%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "media",
+         "name": "Media"
+        }
        ]
       }
      ],

@@ -43,6 +43,9 @@ AREAS = {
     "satya-niketan": ("South Campus", 28.5875, 77.1690),
     "dwarka": ("Dwarka", 28.6007, 77.0429),
     "dwarka-sector-7": ("Dwarka Sector 7", 28.5851, 77.0713),
+    "dwarka-sector-3": ("Dwarka Sector 3", 28.6077, 77.0403),
+    "dwarka-sector-4": ("Dwarka Sector 4", 28.5923, 77.0452),
+    "dwarka-sector-9": ("Dwarka Sector 9", 28.5743, 77.0653),
     "dwarka-sector-8": ("Dwarka Sector 8", 28.5717, 77.0732),
     "dwarka-sector-18": ("Dwarka Sector 18", 28.5660, 77.0560),
     "dwarka-sector-23": ("Dwarka Sector 23", 28.5450, 77.0350),
@@ -218,6 +221,9 @@ def e(name, area, addr="", seats="", note="", station=None, km=None, basis=None,
 
 
 MAKEUP = [
+    e("Riya Vashist Makeup Academy & Studio", "dwarka-sector-9",
+      "A, Park Royal Apartments, Plot 10, Sector 9, Dwarka, New Delhi 110077",
+      note="Makeup and studio work taught from the academy's own studio in Sector 9."),
     # --- Lajpat Nagar: eight in one market ---
     e("Lakme Academy powered by Aptech", "lajpat-nagar",
       "A-47, 2nd floor, A Block, Veer Savarkar Marg, above Kotak Mahindra Bank",
@@ -344,6 +350,9 @@ MAKEUP = [
 
 
 CABIN = [
+    e("Royal Institute of Advanced Studies", "dwarka-sector-4",
+      "S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075",
+      note="Cabin crew training at the same campus as its hotel management courses."),
     # --- Frankfinn, four Delhi centres from its own location guide ---
     e("Frankfinn Institute of Air Hostess Training", "vishal-enclave", "A-16, Vishal Enclave, Rajouri Garden",
       note="Aviation and hospitality services, cabin crew, ground services. 11 months typical, 2 hours a day. Trading since 1993."),
@@ -451,6 +460,11 @@ HOTEL = [
     e("Delhi Institute of Hotel Management & Tourism (DIHMT)", "guru-nanak-pura",
       "A-1/89, Raja Tower, Guru Nanak Pura, Laxmi Nagar",
       note="Diploma in hotel management and catering technology, two-year advanced diploma after Class 10, separate diplomas in food production and F&B service."),
+    e("TSL Institute", "dwarka-sector-3", "K-1 Rajapuri Crossing, Sector 3, Dwarka, New Delhi 110059",
+      note="Hotel management diplomas and certificates run from this campus."),
+    e("Royal Institute of Advanced Studies", "dwarka-sector-4",
+      "S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075",
+      note="Cabin crew and hotel management from one campus; the same address also teaches media and travel and tourism, which are cross-linked rather than counted again."),
     e("LBIIHM (Lakshya Bhartee Institute of International Hotel Management)", "rohini", "Rohini",
       note="Degree and diploma in hotel management; culinary competition results on its record."),
     e("British IHM", "nirman-vihar", "Nirman Vihar centre",
@@ -761,6 +775,9 @@ TATTOO = [
 ]
 
 MEDIA = [
+    e("Trinity Institute of Professional Studies", "dwarka-sector-9",
+      "Institutional Area, Sector 9, Dwarka, New Delhi 110077",
+      note="GGSIPU college; journalism and mass communication is its media course."),
     e("Delhi Film Academy", "mehrauli", "1092/1, Third Floor, near Agrawal Sweets, Mehrauli, New Delhi 110030",
       subs=["filmmaking", "photography"],
       note="Filmmaking and photography taught together: direction, cinematography, editing and post-production, with an AI-assisted production module added to the diploma. Certificate is the academy's own.",
@@ -920,6 +937,10 @@ CATEGORIES = [
 ]
 # ---- merged from the address pass and the Delhi Nursing Council seat set ----
 FILLS = {
+    'tsl-institute--dwarka-sector-3': {'addr': 'K-1 Rajapuri Crossing, Sector 3, Dwarka, New Delhi 110059', 'phone': '01145575171', 'note': 'Hotel management diplomas and certificates run from this campus.'},
+    'royal-institute-of-advanced-studies--dwarka-sector-4': {'addr': 'S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075', 'phone': '09910209909', 'note': ''},
+    'riya-vashist-makeup-academy-studio--dwarka-sector-9': {'addr': 'A, Park Royal Apartments, Plot 10, Sector 9, Dwarka, New Delhi 110077', 'phone': '9953783110', 'note': ''},
+    'trinity-institute-of-professional-studies--dwarka-sector-9': {'addr': 'Institutional Area, Sector 9, Dwarka, New Delhi 110077', 'phone': '', 'note': 'GGSIPU college; journalism and mass communication is its media course.'},
     'british-ihm--patel-nagar': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the operator publishes one set of images across its centres, and the two frames that came back for this address are the same files as the Rohini listing's, a hotel bar and a kitchen, with no sign, board or landmark in either that ties it to this building, so neither is used here."},
     'british-ihm--rohini': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, with no sign, board or landmark in either that ties it to this building, so neither is used here."},
     'ihm-ashok--chanakyapuri': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the gallery that came back for this address is Hotel Samrat's lobby, banquet hall and gardens, with no classroom, training restaurant or lab and no institute signage, so none of it is used here."},
@@ -1010,6 +1031,9 @@ FILLS = {
     'lakme-academy-powered-by-aptech--dwarka-sector-12': {'addr': '301-304 Pankaj Plaza, Plot-9, Sector 6 Main Market, Dwarka', 'phone': '8510827999', 'note': ''},
 }
 CROSS = {
+    'royal-institute-of-advanced-studies--dwarka-sector-4': {
+        'text': "The same campus also teaches media and travel and tourism courses, listed under",
+        'label': "Media", 'href': "#/c/media"},
     # A pointer between trades where one campus teaches in two of them. No
     # second row, so the centre count stays honest; the line does the work.
     'kalakriti-academy--vishnu-garden': {
