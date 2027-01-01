@@ -1056,17 +1056,17 @@ FILLS = {
     'tms-campus--laxmi-nagar': {'addr': '', 'phone': '9034034290', 'note': ''},
     'iimr-indian-institute-of-medical-representative--shakarpur': {'addr': '', 'phone': '8076905152', 'note': ''},
     'ipb-institute-of-professional-banking-delhi--shakarpur': {'addr': '', 'phone': '7272000034', 'note': ''},
-    'simm-saran-institute-of-medical-representative-and-managemen--motia-khan': {'addr': '', 'phone': '01142720200', 'note': ''},
+    'simm-saran-institute-of-medical-representative-and-managemen--motia-khan': {'addr': '', 'phone': '011-42720200', 'note': ''},
     'mrti-medical-representative-training-institute--mayur-vihar-phase-3': {'addr': '', 'phone': '9868448877', 'note': ''},
     'mindware-skill-development-centre--dwarka-sector-12': {'addr': '', 'phone': '9717122688', 'note': ''},
-    'igmpi-institute-of-good-manufacturing-practices-india--qutab-institutional-area': {'addr': '', 'phone': '01126512850', 'note': ''},
+    'igmpi-institute-of-good-manufacturing-practices-india--qutab-institutional-area': {'addr': '', 'phone': '011-26512850', 'note': ''},
     'oorja-group-of-institute--darya-ganj': {'addr': '', 'phone': '8447701053', 'note': ''},
     'ntl-academy--barakhamba-road': {'addr': '', 'phone': '8287535674', 'note': ''},
-    'attitude-academy--uttam-nagar': {'addr': '', 'phone': '01143522158', 'note': ''},
-    'attitude-academy--yamuna-vihar': {'addr': '', 'phone': '01143522158', 'note': ''},
+    'attitude-academy--uttam-nagar': {'addr': '', 'phone': '011-43522158', 'note': ''},
+    'attitude-academy--yamuna-vihar': {'addr': '', 'phone': '011-43522158', 'note': ''},
     'riya-vashist-makeup-academy-studio--dwarka-sector-19': {'addr': 'Dwarka Sector 19, New Delhi', 'phone': '9953783110', 'note': ''},
-    'tsl-institute--dwarka-sector-3': {'addr': 'K-1 Rajapuri Crossing, Sector 3, Dwarka, New Delhi 110059', 'phone': '01145575171', 'note': 'Hotel management diplomas and certificates run from this campus.'},
-    'royal-institute-of-advanced-studies--dwarka-sector-4': {'addr': 'S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075', 'phone': '09910209909', 'note': ''},
+    'tsl-institute--dwarka-sector-3': {'addr': 'K-1 Rajapuri Crossing, Sector 3, Dwarka, New Delhi 110059', 'phone': '011-45575171', 'note': 'Hotel management diplomas and certificates run from this campus.'},
+    'royal-institute-of-advanced-studies--dwarka-sector-4': {'addr': 'S-5-6, Manish Twin Plaza, 2nd Floor, Sector 4, Dwarka, New Delhi 110075', 'phone': '9910209909', 'note': ''},
     'trinity-institute-of-professional-studies--dwarka-sector-9': {'addr': 'Institutional Area, Sector 9, Dwarka, New Delhi 110077', 'phone': '', 'note': 'GGSIPU college; journalism and mass communication is its media course.'},
     'british-ihm--patel-nagar': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the operator publishes one set of images across its centres, and the two frames that came back for this address are the same files as the Rohini listing's, a hotel bar and a kitchen, with no sign, board or landmark in either that ties it to this building, so neither is used here."},
     'british-ihm--rohini': {'addr': '', 'phone': '', 'note': "Photos left out on purpose: the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, with no sign, board or landmark in either that ties it to this building, so neither is used here."},
@@ -1086,10 +1086,10 @@ FILLS = {
     # so theirs come from the Directorate's list of government institutes, which gives the street.
     'delhi-govt-iti-hastsal--hastsal': {'addr': 'Old Employment Exchange Building, Hastsal, New Delhi 110059', 'phone': '011-28121086', 'note': ''},
     'delhi-govt-iti-jahangirpuri--jahangirpuri': {'addr': 'Main Jahangirpuri Road, Block A, Jahangirpuri, Delhi 110033', 'phone': '011-27637928', 'note': ''},
-    'delhi-govt-iti-mangolpuri--mangolpuri': {'addr': 'S-Block, Mangolpuri Industrial Area, Phase 1, near the Tata Power-DDL office, Delhi 110083', 'phone': '01127918121', 'note': ''},
+    'delhi-govt-iti-mangolpuri--mangolpuri': {'addr': 'S-Block, Mangolpuri Industrial Area, Phase 1, near the Tata Power-DDL office, Delhi 110083', 'phone': '011-27918121', 'note': ''},
     'delhi-govt-iti-mayur-vihar--mayur-vihar': {'addr': '', 'phone': '011-22753998', 'note': 'DTE lists it as "ITI Khichripur, Mayur Vihar, Delhi" with phones 011-22753998 and 011-22750621. No street number.'},
     # keyed on the pre-rename id: NAME_FIX renames this row to 'Khichripur (Mayur Vihar)' after FILLS runs
-    'delhi-govt-iti-mayur-vihar--mayur-vihar': {'addr': 'Dr. H.J. Bhabha ITI, Khichripur, Mayur Vihar Phase 1, Delhi 110091', 'phone': '01122753998', 'note': ''},
+    'delhi-govt-iti-mayur-vihar--mayur-vihar': {'addr': 'Dr. H.J. Bhabha ITI, Khichripur, Mayur Vihar Phase 1, Delhi 110091', 'phone': '011-22753998', 'note': ''},
     'delhi-govt-iti-mori-gate--mori-gate': {'addr': 'Savitri Bai Phule ITI for Women, Gokhale Road, Mori Gate, Delhi 110006', 'phone': '011-23967449', 'note': ''},
     'delhi-govt-iti-siri-fort--siri-fort': {'addr': 'Jija Bai ITI for Women, August Kranti Marg, Siri Fort, near Siri Fort Auditorium, New Delhi 110049', 'phone': '011-26491842', 'note': ''},
     'dharamshila-narayana-college-of-nursing--vasundhara-enclave': {'addr': 'Vasundhara Enclave, New Delhi 110096', 'phone': '', 'note': ''},
@@ -1137,7 +1137,7 @@ FILLS = {
     'rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand': {'addr': 'Swami Dayanand Hospital, Dilshad Garden, Delhi 110095', 'phone': '', 'note': ''},
     'rufaida-college-of-nursing--jamia-hamdard': {'addr': 'Faculty of Nursing, Jamia Hamdard, Hamdard Nagar, New Delhi 110062', 'phone': '', 'note': ''},
     'rural-health-training-centre-najafgarh--najafgarh': {'addr': 'Rural Health Training Centre, Najafgarh, New Delhi 110073', 'phone': '', 'note': ''},
-    'sai-academy-makeup-hair-studio--lajpat-nagar': {'addr': 'J-2-B, below Hira Sweets, Central Market, Lajpat Nagar II, New Delhi 110024', 'phone': '09899441032', 'note': 'own site; phone 098994 41032'},
+    'sai-academy-makeup-hair-studio--lajpat-nagar': {'addr': 'J-2-B, below Hira Sweets, Central Market, Lajpat Nagar II, New Delhi 110024', 'phone': '9899441032', 'note': 'own site; phone 098994 41032'},
     'salokaya-college-of-nursing--rithala': {'addr': 'Plot No. 1147, near Rithala Metro Station, Delhi 110085', 'phone': '', 'note': ''},
     'sant-parmanand-college-of-nursing--burari': {'addr': 'Sant Nagar, Burari, Delhi 110084', 'phone': '', 'note': ''},
     'sarah-college-of-nursing--budhpur': {'addr': 'KH-241, 243 and 245, near Jain Mandir Smarak, GT Karnal Road, Budhpur, New Delhi 110036', 'phone': '', 'note': ''},
@@ -1227,7 +1227,6 @@ NOTE_RAW = {
     'tnc-aviation--nehru-place': "The gallery is a student standing against a wall of framed photographs, a group outdoors and the airport sculpture. No photograph of the premises.",
     'institute-of-bakery-culinary-arts-ibca--new-krishna-park': "The gallery is pastry and plated-dessert close-ups, a logo card and group photographs of students in uniform. No photograph of the premises.",
     'hawk-tattoo-school--hauz-khas': "The gallery is tattoo close-ups on arms, legs and backs, a tattooist at work, a printed design poster, the logo and two clients posing on a sofa. No photograph of the premises.",
-    'delhi-bakery-school--kohat-enclave': "The gallery is cakes, pastries and desserts in close-up and group photographs of chefs in whites behind a bench. No photograph of the premises.",
     'tgca-tedco-global-chefs-academy--connaught-place': "The gallery is plated dishes, desserts and pastries in close-up, the academy logo, and two chefs posing in front of a branded wall. No photograph of the premises.",
     'kalakriti-academy--vishnu-garden': "The gallery is a certification-ceremony collage, admission and logo posters, a stage performance, mannequin and cake product shots and a display table of bridal items for sale. No photograph of the premises.",
     'balajee-academy-of-talents--west-patel-nagar': "The gallery is stage performances, award-ceremony backdrops, an outdoor shoot and the logo. No photograph of the premises.",
@@ -1243,9 +1242,55 @@ NOTE_ADDRESS_FIX = {
     'delhi-govt-iti-mangolpuri--mangolpuri': '',
     'delhi-govt-iti-siri-fort--siri-fort': '',
     'delhi-govt-iti-khichripur-mayur-vihar--mayur-vihar': "Its own site's photo gallery holds only convocation and group photographs, so there is no picture of the premises to show.",
-    'delhi-govt-iti-jahangirpuri--jahangirpuri': "Its own site carries no photograph of the building or a workshop, so there is no picture of the premises to show.",
+    # 1 Jan: this row carries three frames from the Maps pass, so it no longer says it has none.
+    'delhi-govt-iti-jahangirpuri--jahangirpuri': '',
 }
 NOTE_APPEND = {
+    # 1 Jan, Nursing. These seven rows had no picture and already carried the Maps pass's reason;
+    # the own-site finding is added to it, because it is a different fact from the same pass.
+    'maharaja-agarsain-college-of-nursing--narela': 'Photos left out on purpose, the college publishes no photo gallery of its own, on its site or on its listing, so the row carries none rather than a borrowed picture. Its own site publishes admission posters and hospital stock imagery.',
+    'aiims-college-of-nursing--ansari-nagar': 'Photos left out on purpose, the listing that comes back for this name resolves to the AIIMS College of Nursing campus in Bhubaneswar, not the Delhi college, so none of those pictures are used here. Its own site has only a thin wide strip of the campus, not a usable photograph of the building.',
+    'ihbas-college-of-nursing--dilshad-garden': 'The Maps page returns two images and only one of them opens, a tree-lined road. Nothing of the college. Its own site shows the campus only inside a designed banner.',
+    'smt-j-r-t-moolchand-college-of-nursing--lajpat-nagar': "Maps ranks two other places above this college at this address and carries it under a longer name, so the button searches its name. Photos left out on purpose, no Maps listing resolves for this college, the only name match was Rajkumari Amrit Kaur College of Nursing's page, a different college, so none are used here. Its own site publishes stock patient-care photography.",
+    'shakuntla-college-of-nursing--jaunti': 'Maps lists this institute twice under the same name and neither listing carries any photos. Its own site carries a single banner image, no photograph of the building.',
+    'ginni-devi-action-college-of-nursing--paschim-vihar': "No Maps listing carries this name. The Paschim Vihar entries are Action Nursing Institute and Sri Balaji Action Medical Institute, a different name, so no photograph can be tied to this college. Its own site shows the hospital only on an 'opening soon' announcement card.",
+    # The other 34 of the delivered sentences belong to rows that already carry frames from the
+    # Maps pass. They still say what the institute's own site had, so they are appended as sent.
+    'ahilya-bai-college-of-nursing--lok-nayak': 'Its own site would not load when checked.',
+    'aim-s-college-of-nursing--jwalapuri': 'No website of its own could be found.',
+    'akanksha-college-of-nursing--gopal-nagar': 'Its own site uses stock nursing photography.',
+    'army-hospital-research-and-referral--delhi-cantt': 'Its own site would not load when checked.',
+    'baba-haridass-college-of-nursing--jharoda-kalan': 'No website of its own could be found.',
+    'brahm-shakti-college-of-nursing--kanjhawala': 'Its own site would not load when checked.',
+    'delhi-college-of-nursing--shyam-vihar': 'Its own site\'s classroom photograph is only 600 pixels wide, too small to use.',
+    'dharamshila-narayana-college-of-nursing--vasundhara-enclave': 'Its own site publishes treatment and staff photography, not the building.',
+    'dpmi-vocational-institute--new-ashok-nagar': 'Its own site publishes stock hospitality photography.',
+    'dr-rml-hospital--baba-kharak-singh-marg': 'Its own site publishes convocation and group photographs, not the building.',
+    'florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden': 'Its own site would not load when checked.',
+    'hindu-rao-college-of-nursing--malka-ganj': 'Its own site publishes hospital scenes framed as a logo collage.',
+    'indraprastha-apollo-college-of-nursing--sarita-vihar': 'Its own site\'s photograph of the building is only 300 pixels wide, too small to use.',
+    'institute-of-liver-and-biliary-sciences--vasant-kunj': 'Its own site shows the building only inside a designed banner.',
+    'institute-of-para-medical-technology--chhatarpur': 'Its own site publishes event and group photographs.',
+    'institute-of-paramedical-sciences-and-research--asola': 'No website of its own could be found.',
+    'institute-of-public-health-and-hygiene--mahipalpur': 'Its own site publishes group photographs of students holding banners.',
+    'lady-hardinge-medical-college--connaught-place': 'Its own site would not load when checked.',
+    'lady-reading-health-school--bara-hindu-rao': 'Its own site carries portraits and notices, no photograph of the building.',
+    'lakshmi-bai-batra-college-of-nursing--tughlakabad': 'Its own site shows the hospital only inside designed banners.',
+    'm-r-bharti-college-of-nursing--mundka': 'Its own site\'s photograph of the building carries a slogan band across it.',
+    'panna-dai-college-of-nursing-ddu-hospital--hari-nagar': 'Its own site shows the hospital only inside a designed collage.',
+    'rajiv-gandhi-cancer-institute-college-of-nursing--rohini-sector-5': 'Its own site shows the hospital only inside designed cards.',
+    'rajkumari-amrit-kaur-college-of-nursing--lajpat-nagar': 'Its own site publishes stock photography of students studying.',
+    'rufaida-college-of-nursing--jamia-hamdard': 'Its own site shows the campus only as a collage headed \'The Vibrant Campus\'.',
+    'rural-health-training-centre-najafgarh--najafgarh': 'Its own site carries portraits and a group photograph, no picture of the building.',
+    'salokaya-college-of-nursing--rithala': 'Its own site uses stock nursing photography.',
+    'sant-parmanand-college-of-nursing--burari': 'Its own site shows the nursing school only inside a designed banner.',
+    'sarah-college-of-nursing--budhpur': 'Its own site\'s classroom photographs are only 400 pixels square, too small to use.',
+    'saviour-college-of-nursing--ranhola': 'Its own site publishes portraits and a banner graphic.',
+    'shreem-college-of-nursing--roshanpura': 'No website of its own could be found.',
+    'sir-ganga-ram-college-of-nursing--rajinder-nagar': 'Its own site publishes award banners, not the building.',
+    'st-stephen-s-college-of-nursing--tis-hazari': 'Its own site\'s photograph of the college sign is a 1865 by 389 strip, too thin to use.',
+    'tirath-ram-shah-college-of-nursing--rajpur-road': 'Its own site would not load when checked.',
+    'max-college-of-nursing--saket': 'No Maps listing carries this name. The Saket entries are the Max hospitals and Max Institute of Allied and Paramedical Education, a different institution, so no photograph can be tied to this college. Its own site would not load when checked.',
     'lakme-academy-powered-by-aptech--dwarka-sector-12': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
     'lakme-academy-powered-by-aptech--karol-bagh': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
     'lakme-academy-powered-by-aptech--new-krishna-park': 'Its own centre page shows the same chain-wide gallery of models and events, not the centre.',
@@ -1254,9 +1299,58 @@ NOTE_APPEND = {
     'orane-international--najafgarh': 'Its own site could not be read for a photograph of this centre.',
     'shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar': 'Its own site publishes only admission adverts and portraits.',
     'wigp-model-training--karol-bagh': 'Its own site publishes only trainer portraits.',
+
+    # 1 Jan, Flight. Nine rows, no frames, and not one flight school photographs its own building.
+    'alaska-aviation-academy--dwarka-sector-7': 'Its own site carries no photograph of the premises.',
+    'alaska-aviation-academy--palam-village': 'Its own site carries no photograph of the premises.',
+    'aptech-aviation-academy--preet-vihar': 'Its own site would not load when checked.',
+    'camrin-airhostess--south-extension': 'Its own site carries no photograph of the premises.',
+    'cita-aviation-academy--dwarka-sector-23': 'Its own site\'s images are logo and visa-flag strips.',
+    'fly-aia--dwarka-sector-1': 'Its own site publishes a group photograph of students in uniform and a location map.',
+    'future-aviation-institute--dwarka-sector-18': 'Its own site would not load when checked.',
+    'international-cabin-crew-academy-itnl--dwarka-sector-8': 'Its own site would not load when checked.',
+    'tnc-aviation--aerocity': 'Its own site publishes team photographs and its logo.',
+
+    # 1 Jan, Travel and Tattoo. Twelve rows sent a sentence; only the two with no picture keep it.
+    'bird-education-society-for-travel-tourism--connaught-place': 'Its own site publishes course cards, not the premises.',
+    'frankfinn-institute-of-air-hostess-training--rajouri-garden': 'Its own site publishes placement and course banners.',
+    'hawk-tattoo-school--hauz-khas': 'Its own site\'s studio photographs show artists drawing at a desk, not the studio.',
+    # 1 Jan: Inkinn's own site sent two 768 px frames, the studio room and the corridor, so the
+    # sentence saying its photographs were too small to use is gone.
+    'manjeet-tattooz-academy--tilak-nagar': 'Its own site publishes watermarked tattoo photographs.',
+    'permanent-foundation-madhulika-upadhyay--lajpat-nagar': 'Its own site publishes studio portraits of models, not the studio.',
+    'pure-ink-tattoo-studio-training--vishnu-garden': 'Its own site publishes tattoo and piercing close-ups, all 768 pixels wide.',
+    'sea-of-ink-tattoos-academy--punjabi-bagh': 'Its own site publishes tattoo photographs, not the studio.',
+    'tattoosphere-tattoo-piercing-academy--surajmal-vihar': 'Its own site\'s home banner is a close-up of a tattoo being done.',
+    'the-ink-boy-tattoo-piercing-studio--lajpat-nagar': 'Its own site publishes tattoo designs and flash sheets.',
+    'the-tourism-school--connaught-place': 'Its own site carries no photograph of the premises.',
+    'tmi-academy--defence-colony': 'Its own site publishes aircraft and portrait stock imagery.',
+
+    # 1 Jan, Hotel and Bakery. Eight rows with no frame; the ninth, Delhi Bakery School, sent two
+    # pictures of its own teaching kitchen and carries those instead.
+    'british-ihm--patel-nagar': 'Its own site publishes teacher portraits and food styling shots, not the building.',
+    'british-ihm--rohini': 'Its own site publishes teacher portraits and food styling shots, not the building.',
+    'cook-bake-academy--paschim-vihar': 'Its own site publishes kitchen action and group photographs of chefs.',
+    'ihm-ashok--chanakyapuri': 'Its own site would not load when checked.',
+    'iica-international-institute-of-culinary-arts--hauz-khas': 'Its own site\'s course images are all 480 pixels, too small to use.',
+    'indian-hotel-academy-iha--vasant-kunj': 'Its own site publishes group photographs of students in uniform.',
+    'institute-of-bakery-culinary-arts-ibca--vikaspuri': 'Its own site publishes course poster images of plated food.',
+    'tgca-tedco-global-chefs-academy--connaught-place': 'Its own site\'s course images are all 400 pixels, too small to use.',
+    # 1 Jan, Spa and wellness. Nine rows, no frames sent; the sentence says what the own site had.
+    # Four of the nine already carry Maps frames, so the sentence sits under them as the own-site finding.
+    'aarya-beauty-wellness-academy--chhatarpur': 'Its own site publishes teaching-session photographs, not the building.',
+    'blossom-kochhar-college-of-creative-arts-design--greater-kailash': 'Its own site publishes masterclass and make-up look photography, not the college.',
+    'london-beauty-academy--paschim-vihar': 'Its own site publishes model portraits, not the premises.',
+    'orane-international--vikaspuri': 'Its own site publishes course graphics and make-up close-ups, not the centre.',
+    'pachouli-school-of-aesthetics-nutrition-and-wellness--karol-bagh': 'Its own site advertises treatments with banner cards, not the institute\'s premises.',
+    'pachouli-school-of-aesthetics-nutrition-and-wellness--model-town': 'Its own site advertises treatments with banner cards, not the institute\'s premises.',
+    'pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh': 'Its own site advertises treatments with banner cards, not the institute\'s premises.',
+    'sandhya-ramanadhar-foundation--bawana': 'Its own site publishes group demonstration photographs, not the building.',
+    'sushanto-institute-of-beauty-wellness--west-delhi': 'Its own site carries product and graphic imagery, not the institute.',
 }
-for _k, _v in NOTE_APPEND.items():
-    NOTE_RAW[_k] = (NOTE_RAW.get(_k, '').rstrip() + ' ' + _v).strip()
+# 1 Jan, the owner's rule: a row either shows the place or says why it cannot. These own-site
+# findings are therefore applied only to rows that carry no picture at all, at the point the
+# row is written out; a row with frames keeps its frames and loses the sentence.
 
 MAPS_FIX = {
     # 1 Jan: the Maps entry at 205 Barakhamba Road is a duplicate Google marks permanently
@@ -1390,8 +1484,8 @@ PHOTO_APPEND = {
     'lakme-academy-powered-by-aptech--preet-vihar': "Photos left out on purpose: the gallery that comes back for this branch is a project graphic, a student being styled on one side and a poster board on the other, with no frame of the branch itself, so none are used here.",
     'new-talent-models-grooming-school--rajouri-garden': 'Photos left out on purpose: the gallery that came back for this school is a student and a trainer holding a certificate against a backdrop, with none of the room, so none are used here.',
     'delhi-govt-iti-mangolpuri--mangolpuri': "Photos left out on purpose: the official gallery is event photographs only, with no frame of the venue, so none are used here.",
-    'delhi-govt-iti-hastsal--hastsal': "Photos left out on purpose: no Maps listing resolves under this name and no official site with a gallery was found, so there is no picture of this address to use.",
-    'delhi-govt-iti-mori-gate--mori-gate': "Photos left out on purpose: no Maps listing resolves under this name and the official site has no photo gallery, so there is no picture of this address to use.",
+    'delhi-govt-iti-hastsal--hastsal': "Photos left out on purpose: its Maps button searches the institute by name and area rather than opening a listing, and no gallery of the premises came back, so none are used here.",
+    'delhi-govt-iti-mori-gate--mori-gate': "Photos left out on purpose: its Maps button searches the institute by name and area rather than opening a listing, and no gallery of the premises came back, so none are used here.",
     'delhi-govt-iti-siri-fort--siri-fort': "Photos left out on purpose: no Maps listing resolves under this name, so there is no picture of this address to use.",
     # keyed on the pre-rename id: NAME_FIX recomputes the slug later in the build
     'delhi-govt-iti-mayur-vihar--mayur-vihar': "Photos left out on purpose: the official gallery is event photographs only, with no frame of the venue, so none are used here.",
@@ -1604,7 +1698,11 @@ DROPPED_PHOTOS = {
     'barry-john-acting-studio-delhi--lajpat-nagar': [2],
     'brahm-shakti-college-of-nursing--kanjhawala': [1],
     'camrin-airhostess--south-extension': [1],
-    'delhi-bakery-school--kohat-enclave': [1],
+    # 1 Jan: the drop on frame 1 is lifted; its own site sent a picture of the teaching kitchen.
+    'delhi-bakery-school--kohat-enclave': [],
+    # 1 Jan: brand imagery cannot be tied to the Dwarka branch, so the frame is dropped and the
+    # sentence stays. Same reason the photo lane turned down Lakme and Parul Garg.
+    'shivani-makeovers--dwarka': [1, 2, 3],
     'edu-brain-academy--okhla-phase-2': [3],
     'edu-brain-academy--ramesh-nagar': [3],
     'faculty-of-music-university-of-delhi--north-campus': [3],
@@ -1656,12 +1754,19 @@ DROPPED_PHOTOS = {
 
 
 PHOTOS = {
+    # 1 Jan, the own-site pass on Nursing. The four frames it sent replace the first picture on rows
+    # that already carried frames, so they are dropped into photos/ under the same names and the rows
+    # below already list them; only Rajmata needed its list written here. Holy Family already had
+    # three frames and keeps them.
+    'rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand': [
+        'photos/rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand-1.jpg',
+        'photos/rajmata-vijayaraje-scindia-college-of-nursing--swami-dayanand-2.jpg'],
     # 1 Jan, the own-site pass on Makeup and Modelling. Four frames, three rows: the two ITIs are
     # classrooms and workshops because that is where the course runs, and the Siri Fort frame ships at
     # the 800x600 the government site publishes rather than being upscaled.
     'delhi-govt-iti-mangolpuri--mangolpuri': ['photos/delhi-govt-iti-mangolpuri--mangolpuri-1.jpg', 'photos/delhi-govt-iti-mangolpuri--mangolpuri-2.jpg'],
     'delhi-govt-iti-siri-fort--siri-fort': ['photos/delhi-govt-iti-siri-fort--siri-fort-1.jpg'],
-    'shivani-makeovers--dwarka': ['photos/shivani-makeovers--dwarka-1.jpg'],
+    'shivani-makeovers--dwarka': [],
     # 1 Jan, the Sales trade. Four frames came back from the photo lane; three go in. The fourth
     # was withdrawn after checking: it is Genpact's Noida campus, and the Tolstoy Marg office has
     # no Maps entry at all, so that row carries a sentence instead.
@@ -2441,12 +2546,17 @@ PHOTOS = {
         'photos/cook-bake-academy--paschim-vihar-1.jpg',
     ],
 
+    'devil-z-tattooz-academy--greater-kailash': [
+        'photos/devil-z-tattooz-academy--greater-kailash-1.jpg',
+    ],
+
     'dcop-delhi-college-of-photography--kingsway-camp': [
         'photos/dcop-delhi-college-of-photography--kingsway-camp-1.jpg',
     ],
 
     'delhi-bakery-school--kohat-enclave': [
         'photos/delhi-bakery-school--kohat-enclave-1.jpg',
+        'photos/delhi-bakery-school--kohat-enclave-2.jpg',
     ],
 
     'frankfinn-institute-of-air-hostess-training--rajouri-garden': [
@@ -2865,6 +2975,14 @@ def _dedupe_ncr(rows):
     return kept
 
 
+def _own_site_note(rid, photos, base):
+    """A row that carries a picture never keeps the sentence saying where a picture was missing."""
+    note = NOTE_RAW.get(rid) if rid in NOTE_RAW else strip_commercial(base or "")
+    if not photos and NOTE_APPEND.get(rid):
+        note = (note.rstrip() + " " + NOTE_APPEND[rid]).strip()
+    return note
+
+
 def _drop_photo_reason(note, photos):
     """A row that carries a frame never keeps the sentence saying it has none."""
     if photos and note and "Photos left out on purpose" in note:
@@ -3043,7 +3161,7 @@ def build():
                 **({"kind": c["kind"]} if c.get("kind") else {}),
                 "metro": r["metro"], "maps": r["maps"],
                 "phone": r.get("phone", ""),
-                "addnote": _drop_photo_reason(NOTE_RAW.get(r["id"], strip_commercial(r.get("addnote", ""))), kept),
+                "addnote": _drop_photo_reason(_own_site_note(r["id"], kept, r.get("addnote", "")), kept),
                 **({"cross": CROSS[r["id"]]} if r["id"] in CROSS else {}),
                 "photos": kept[:3],
                 "cats": [{"slug": s, "name": cat_names[s]} for s in cat_names if s in r["cats"]],

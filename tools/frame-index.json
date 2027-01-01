@@ -1,5 +1,5 @@
 {
- "build": "e7c2a82f12",
+ "build": "b6e59b693d",
  "rows": {
   "aarya-beauty-wellness-academy--chhatarpur": [
    "aarya-beauty-wellness-academy--chhatarpur-1.jpg"
@@ -123,7 +123,10 @@
    "delhi-air-hostess-academy--lajpat-nagar-2.jpg",
    "delhi-air-hostess-academy--lajpat-nagar-3.jpg"
   ],
-  "delhi-bakery-school--kohat-enclave": [],
+  "delhi-bakery-school--kohat-enclave": [
+   "delhi-bakery-school--kohat-enclave-1.jpg",
+   "delhi-bakery-school--kohat-enclave-2.jpg"
+  ],
   "delhi-college-of-nursing--shyam-vihar": [
    "delhi-college-of-nursing--shyam-vihar-1.jpg",
    "delhi-college-of-nursing--shyam-vihar-2.jpg",
@@ -159,7 +162,9 @@
   ],
   "delhi-school-of-photography-patparganj--ip-extension": [],
   "delhi-school-of-photography-vasant-kunj--vasant-kunj": [],
-  "devil-z-tattooz-academy--greater-kailash": [],
+  "devil-z-tattooz-academy--greater-kailash": [
+   "devil-z-tattooz-academy--greater-kailash-1.jpg"
+  ],
   "dharamshila-narayana-college-of-nursing--vasundhara-enclave": [
    "dharamshila-narayana-college-of-nursing--vasundhara-enclave-1.jpg"
   ],
@@ -650,9 +655,7 @@
   ],
   "shakuntla-college-of-nursing--jaunti": [],
   "shiamak-davar-institute-for-the-performing-arts-sdipa-delhi--pitampura": [],
-  "shivani-makeovers--dwarka": [
-   "shivani-makeovers--dwarka-1.jpg"
-  ],
+  "shivani-makeovers--dwarka": [],
   "shreem-college-of-nursing--roshanpura": [
    "shreem-college-of-nursing--roshanpura-1.jpg",
    "shreem-college-of-nursing--roshanpura-2.jpg",

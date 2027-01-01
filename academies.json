@@ -129,7 +129,7 @@
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Sai%20Academy%20Makeup%20%26%20Hair%20Studio%2C%20J-2-B%2C%20below%20Hira%20Sweets%2C%20Central%20Market%2C%20Lajpat%20Nagar%20II%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
-       "phone": "09899441032",
+       "phone": "9899441032",
        "addnote": "",
        "photos": [
         "photos/sai-academy-makeup-hair-studio--lajpat-nagar-1.jpg",
@@ -826,7 +826,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Blossom%20Kochhar%20College%20of%20Creative%20Arts%20%26%20Design%2C%20R-67%2C%20Hansraj%20Gupta%20Road%2C%20Greater%20Kailash%20Part%201%2C%20Greater%20Kailash%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the two images are a lit-up tent walkway at night and a selfie in a car, neither of them the school, so none are used here.",
+       "addnote": "Photos left out on purpose, the two images are a lit-up tent walkway at night and a selfie in a car, neither of them the school, so none are used here. Its own site publishes masterclass and make-up look photography, not the college.",
        "photos": [],
        "cats": [
         {
@@ -1022,7 +1022,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20C-6%2C%20First%20Floor%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery is pageant and graduation event photographs plus nail art, no frame of the venue, so none are used here.",
+       "addnote": "Photos left out on purpose, the gallery is pageant and graduation event photographs plus nail art, no frame of the venue, so none are used here. Its own site publishes course graphics and make-up close-ups, not the centre.",
        "photos": [],
        "cats": [
         {
@@ -1261,9 +1261,7 @@
        "maps": null,
        "phone": "",
        "addnote": "Two Maps listings are named Shivani Makeovers and neither states Dwarka. No photograph that can be tied to this branch.",
-       "photos": [
-        "photos/shivani-makeovers--dwarka-1.jpg"
-       ],
+       "photos": [],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -1403,7 +1401,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Hastsal%2C%20Old%20Employment%20Exchange%20Building%2C%20Hastsal%2C%20New%20Delhi%20110059%2C%20Hastsal%2C%20Delhi",
        "phone": "011-28121086",
-       "addnote": "No website of its own could be found for this ITI. Photos left out on purpose, no Maps listing resolves under this name and no official site with a gallery was found, so there is no picture of this address to use.",
+       "addnote": "No website of its own could be found for this ITI. Photos left out on purpose, its Maps button searches the institute by name and area rather than opening a listing, no gallery of the premises came back, so none are used here.",
        "photos": [],
        "cats": [
         {
@@ -1437,7 +1435,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Jahangirpuri%2C%20Main%20Jahangirpuri%20Road%2C%20Block%20A%2C%20Jahangirpuri%2C%20Delhi%20110033%2C%20Jahangirpuri%2C%20Delhi",
        "phone": "011-27637928",
-       "addnote": "Its own site carries no photograph of the building or a workshop, so there is no picture of the premises to show.",
+       "addnote": "",
        "photos": [
         "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-1.jpg",
         "photos/delhi-govt-iti-jahangirpuri--jahangirpuri-2.jpg",
@@ -1586,7 +1584,7 @@
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Mangolpuri%2C%20S-Block%2C%20Mangolpuri%20Industrial%20Area%2C%20Phase%201%2C%20near%20the%20Tata%20Power-DDL%20office%2C%20Delhi%20110083%2C%20Mangolpuri%2C%20Delhi",
-       "phone": "01127918121",
+       "phone": "011-27918121",
        "addnote": "",
        "photos": [
         "photos/delhi-govt-iti-mangolpuri--mangolpuri-1.jpg",
@@ -1623,7 +1621,7 @@
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Khichripur%20%28Mayur%20Vihar%29%2C%20Dr.%20H.J.%20Bhabha%20ITI%2C%20Khichripur%2C%20Mayur%20Vihar%20Phase%201%2C%20Delhi%20110091%2C%20Mayur%20Vihar%2C%20Delhi",
-       "phone": "01122753998",
+       "phone": "011-22753998",
        "addnote": "Its own site's photo gallery holds only convocation and group photographs, so there is no picture of the premises to show.",
        "photos": [],
        "cats": [
@@ -1695,7 +1693,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Mori%20Gate%2C%20Savitri%20Bai%20Phule%20ITI%20for%20Women%2C%20Gokhale%20Road%2C%20Mori%20Gate%2C%20Delhi%20110006%2C%20Mori%20Gate%2C%20Delhi",
        "phone": "011-23967449",
-       "addnote": "No website of its own could be found for this ITI. Photos left out on purpose, no Maps listing resolves under this name and the official site has no photo gallery, so there is no picture of this address to use.",
+       "addnote": "No website of its own could be found for this ITI. Photos left out on purpose, its Maps button searches the institute by name and area rather than opening a listing, no gallery of the premises came back, so none are used here.",
        "photos": [],
        "cats": [
         {
@@ -2486,7 +2484,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Alaska%20Aviation%20Academy%2C%20B-173%2C%20Palam%20Extension%2C%20Ramphal%20Chowk%2C%20Sector%207%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery holds two placeholder tiles and no photographs, so none are used here.",
+       "addnote": "Photos left out on purpose, the gallery holds two placeholder tiles and no photographs, so none are used here. Its own site carries no photograph of the premises.",
        "photos": [],
        "cats": [
         {
@@ -2809,7 +2807,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Camrin%20Airhostess%2C%20G-10%2C%20South%20Extension%20Part%201%2C%20South%20Extension%2C%20Delhi",
        "phone": "",
-       "addnote": "The gallery is students posing inside the cabin mock-up, a group at a classroom table and a group outdoors. The mock cabin is never shown without people filling it.",
+       "addnote": "The gallery is students posing inside the cabin mock-up, a group at a classroom table and a group outdoors. The mock cabin is never shown without people filling it. Its own site carries no photograph of the premises.",
        "photos": [],
        "cats": [
         {
@@ -2907,7 +2905,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Fly%20AIA%2C%20Shop%202%2C%20Sector%201%2C%20Dwarka%2C%20Dwarka%20Sector%201%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery is selfies and letter tiles, the one room frame is 700px, under the 800px floor, so none are used here.",
+       "addnote": "Photos left out on purpose, the gallery is selfies and letter tiles, the one room frame is 700px, under the 800px floor, so none are used here. Its own site publishes a group photograph of students in uniform and a location map.",
        "photos": [],
        "cats": [
         {
@@ -3001,7 +2999,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=International+Cabin+Crew+Academy+ITNL",
        "phone": "",
-       "addnote": "Maps has no listing for this school at this address, so the button searches its name. Photos left out on purpose, the single image is a logo card for Ellan Cabin Crew Academy, a different school, so none is used here.",
+       "addnote": "Maps has no listing for this school at this address, so the button searches its name. Photos left out on purpose, the single image is a logo card for Ellan Cabin Crew Academy, a different school, so none is used here. Its own site would not load when checked.",
        "photos": [],
        "cats": [
         {
@@ -3035,7 +3033,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=TNC%20Aviation%2C%20Worldmark%201%2C%20Aerocity%2C%20Aerocity%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery is placeholder letter tiles, stock portraits and students photographed by another school's aircraft, no frame of this venue, so none are used here.",
+       "addnote": "Photos left out on purpose, the gallery is placeholder letter tiles, stock portraits and students photographed by another school's aircraft, no frame of this venue, so none are used here. Its own site publishes team photographs and its logo.",
        "photos": [],
        "cats": [
         {
@@ -3147,7 +3145,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Future+Aviation+Institute",
        "phone": "",
-       "addnote": "Maps has no listing for this school at this address, so the button searches its name. The Maps page at this address belongs to Bright Future Aviation Institute Pvt. Ltd., a different school registered in 2024, and all twelve pictures on it are Bright Future's, so the row has no photos.",
+       "addnote": "Maps has no listing for this school at this address, so the button searches its name. The Maps page at this address belongs to Bright Future Aviation Institute Pvt. Ltd., a different school registered in 2024, and all twelve pictures on it are Bright Future's, so the row has no photos. Its own site would not load when checked.",
        "photos": [],
        "cats": [
         {
@@ -3181,7 +3179,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=CITA%20Aviation%20Academy%2C%20Mahadev%20Tower%2C%20A-1/17/1%2C%20Sector%2023B%2C%20opposite%20Yashobhoomi%2C%20Dwarka%20Sector%2023%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the Maps gallery is a portrait headshot and a Costa Coffee panorama, neither of them this academy, so none are used here.",
+       "addnote": "Photos left out on purpose, the Maps gallery is a portrait headshot and a Costa Coffee panorama, neither of them this academy, so none are used here. Its own site's images are logo and visa-flag strips.",
        "photos": [],
        "cats": [
         {
@@ -3214,7 +3212,7 @@
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Royal+Institute+of+Advanced+Studies",
-       "phone": "09910209909",
+       "phone": "9910209909",
        "addnote": "",
        "cross": {
         "text": "The same campus also teaches media and travel and tourism courses, listed under",
@@ -3442,7 +3440,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Alaska%20Aviation%20Academy%2C%20WZ-303%2C%20Palam%20Village%2C%20Palam%20Village%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the Maps gallery is two letter tiles, no photograph of the venue, so none are used here.",
+       "addnote": "Photos left out on purpose, the Maps gallery is two letter tiles, no photograph of the venue, so none are used here. Its own site carries no photograph of the premises.",
        "photos": [],
        "cats": [
         {
@@ -3476,7 +3474,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Aptech%20Aviation%20Academy%2C%2081%2C%20Defence%20Enclave%2C%20Vikas%20Marg%2C%20Preet%20Vihar%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the Maps listing has no gallery, so there is no picture of this address to use.",
+       "addnote": "Photos left out on purpose, the Maps listing has no gallery, so there is no picture of this address to use. Its own site would not load when checked.",
        "photos": [],
        "cats": [
         {
@@ -3739,7 +3737,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=IHM%20Ashok%2C%20Inside%20Hotel%20Samrat%2C%20Chanakyapuri%2C%20Chanakyapuri%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery that came back for this address is Hotel Samrat's lobby, banquet hall and gardens, no classroom, training restaurant or lab and no institute signage, so none of it is used here.",
+       "addnote": "Photos left out on purpose, the gallery that came back for this address is Hotel Samrat's lobby, banquet hall and gardens, no classroom, training restaurant or lab and no institute signage, so none of it is used here. Its own site would not load when checked.",
        "photos": [],
        "cats": [
         {
@@ -3940,7 +3938,7 @@
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=TSL%20Institute%2C%20K-1%20Rajapuri%20Crossing%2C%20Sector%203%2C%20Dwarka%2C%20New%20Delhi%20110059%2C%20Dwarka%20Sector%203%2C%20Delhi",
-       "phone": "01145575171",
+       "phone": "011-45575171",
        "addnote": "",
        "photos": [
         "photos/tsl-institute--dwarka-sector-3-1.jpg",
@@ -3977,7 +3975,7 @@
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Royal+Institute+of+Advanced+Studies",
-       "phone": "09910209909",
+       "phone": "9910209909",
        "addnote": "",
        "cross": {
         "text": "The same campus also teaches media and travel and tourism courses, listed under",
@@ -4392,7 +4390,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=British%20IHM%2C%20Patel%20Nagar%20centre%2C%20Patel%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the operator publishes one set of images across its centres, the two frames that came back for this address are the same files as the Rohini listing's, a hotel bar and a kitchen, no sign, board or landmark in either that ties it to this building, so neither is used here.",
+       "addnote": "Photos left out on purpose, the operator publishes one set of images across its centres, the two frames that came back for this address are the same files as the Rohini listing's, a hotel bar and a kitchen, no sign, board or landmark in either that ties it to this building, so neither is used here. Its own site publishes teacher portraits and food styling shots, not the building.",
        "photos": [],
        "cats": [
         {
@@ -4501,7 +4499,7 @@
        },
        "maps": "https://www.google.com/maps/place/C-9%2F8,+Bhagwan+Mahavir+Marg,+Pocket+9,+Sector+8C,+Rohini,+Delhi,+110085/@28.704823,77.128458,17z/data=!3m1!4b1!4m6!3m5!1s0x390d03df0a170e21:0xb4187f89e2b3f7e5!8m2!3d28.704823!4d77.128458!16s%2Fg%2F11w8krwhfk",
        "phone": "",
-       "addnote": "Maps has no listing for the school, so the button opens its address. The operator also runs a site at Hotel City Park, KP Block, Poorvi Pitampura 110034, where it says classes are held inside the hotel. It lists that address under this Rohini branch, so confirm which site you would attend before paying. Photos left out on purpose, the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, no sign, board or landmark in either that ties it to this building, so neither is used here.",
+       "addnote": "Maps has no listing for the school, so the button opens its address. The operator also runs a site at Hotel City Park, KP Block, Poorvi Pitampura 110034, where it says classes are held inside the hotel. It lists that address under this Rohini branch, so confirm which site you would attend before paying. Photos left out on purpose, the two frames that came back for this address are the same files as the Patel Nagar listing's, a hotel bar and a kitchen, no sign, board or landmark in either that ties it to this building, so neither is used here. Its own site publishes teacher portraits and food styling shots, not the building.",
        "photos": [],
        "cats": [
         {
@@ -4571,7 +4569,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Indian%20Hotel%20Academy%20%28IHA%29%2C%20Vasant%20Vihar%20campus%2C%20Vasant%20Kunj%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery is award ceremonies and event photographs, a car advertisement and the logo, no frame of the venue, so none are used here.",
+       "addnote": "Photos left out on purpose, the gallery is award ceremonies and event photographs, a car advertisement and the logo, no frame of the venue, so none are used here. Its own site publishes group photographs of students in uniform.",
        "photos": [],
        "cats": [
         {
@@ -4605,7 +4603,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20WZ%2014A%2C%203rd%20floor%2C%20Mandap%20Banquet%20Building%2C%20DG-II%20Road%2C%20DDA%20Flats%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery that comes back for this address is the same twelve images that sit on the New Krishna Park row, the operator's other address, none of them shows a sign or a landmark that ties it to Vikaspuri, so none are used here.",
+       "addnote": "Photos left out on purpose, the gallery that comes back for this address is the same twelve images that sit on the New Krishna Park row, the operator's other address, none of them shows a sign or a landmark that ties it to Vikaspuri, so none are used here. Its own site publishes course poster images of plated food.",
        "photos": [],
        "cats": [
         {
@@ -4694,7 +4692,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Maharaja%20Agarsain%20College%20of%20Nursing%2C%20Bawana%20Road%2C%20Narela%2C%20Delhi%20110040%2C%20Narela%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the college publishes no photo gallery of its own, on its site or on its listing, so the row carries none rather than a borrowed picture.",
+       "addnote": "Photos left out on purpose, the college publishes no photo gallery of its own, on its site or on its listing, so the row carries none rather than a borrowed picture. Photos left out on purpose, the college publishes no photo gallery of its own, on its site or on its listing, so the row carries none rather than a borrowed picture. Its own site publishes admission posters and hospital stock imagery.",
        "photos": [],
        "cats": [
         {
@@ -4788,7 +4786,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=AIIMS%20College%20of%20Nursing%2C%20AIIMS%2C%20Sri%20Aurobindo%20Marg%2C%20Ansari%20Nagar%2C%20New%20Delhi%20110029%2C%20Ansari%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the listing that comes back for this name resolves to the AIIMS College of Nursing campus in Bhubaneswar, not the Delhi college, so none of those pictures are used here.",
+       "addnote": "Photos left out on purpose, the listing that comes back for this name resolves to the AIIMS College of Nursing campus in Bhubaneswar, not the Delhi college, so none of those pictures are used here. Photos left out on purpose, the listing that comes back for this name resolves to the AIIMS College of Nursing campus in Bhubaneswar, not the Delhi college, so none of those pictures are used here. Its own site has only a thin wide strip of the campus, not a usable photograph of the building.",
        "photos": [],
        "cats": [
         {
@@ -4883,7 +4881,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=IHBAS%20College%20of%20Nursing%2C%20IHBAS%2C%20Tahirpur%20Road%2C%20Dilshad%20Garden%2C%20Delhi%20110095%2C%20Dilshad%20Garden%2C%20Delhi",
        "phone": "",
-       "addnote": "The Maps page returns two images and only one of them opens, a tree-lined road. Nothing of the college.",
+       "addnote": "The Maps page returns two images and only one of them opens, a tree-lined road. Nothing of the college. The Maps page returns two images and only one of them opens, a tree-lined road. Nothing of the college. Its own site shows the campus only inside a designed banner.",
        "photos": [],
        "cats": [
         {
@@ -4947,7 +4945,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Smt+J+R+T+Moolchand+College+of+Nursing",
        "phone": "",
-       "addnote": "Maps ranks two other places above this college at this address and carries it under a longer name, so the button searches its name. Photos left out on purpose, no Maps listing resolves for this college, the only name match was Rajkumari Amrit Kaur College of Nursing's page, a different college, so none are used here.",
+       "addnote": "Maps ranks two other places above this college at this address and carries it under a longer name, so the button searches its name. Photos left out on purpose, no Maps listing resolves for this college, the only name match was Rajkumari Amrit Kaur College of Nursing's page, a different college, so none are used here. Maps ranks two other places above this college at this address and carries it under a longer name, so the button searches its name. Photos left out on purpose, no Maps listing resolves for this college, the only name match was Rajkumari Amrit Kaur College of Nursing's page, a different college, so none are used here. Its own site publishes stock patient-care photography.",
        "photos": [],
        "cats": [
         {
@@ -5430,7 +5428,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Shakuntla%20College%20of%20Nursing%2C%20Jaunti%2C%20Garhi%20Road%2C%20Jaunti%2C%20New%20Delhi%20110081%2C%20Jaunti%2C%20Delhi",
        "phone": "",
-       "addnote": "Maps lists this institute twice under the same name and neither listing carries any photos.",
+       "addnote": "Maps lists this institute twice under the same name and neither listing carries any photos. Maps lists this institute twice under the same name and neither listing carries any photos. Its own site carries a single banner image, no photograph of the building.",
        "photos": [],
        "cats": [
         {
@@ -5877,7 +5875,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Ginni%20Devi%20Action%20College%20of%20Nursing%2C%20FC-34-A-4%2C%20Paschim%20Vihar%2C%20New%20Delhi%20110063%2C%20Paschim%20Vihar%2C%20Delhi",
        "phone": "",
-       "addnote": "No Maps listing carries this name. The Paschim Vihar entries are Action Nursing Institute and Sri Balaji Action Medical Institute, a different name, so no photograph can be tied to this college.",
+       "addnote": "No Maps listing carries this name. The Paschim Vihar entries are Action Nursing Institute and Sri Balaji Action Medical Institute, a different name, so no photograph can be tied to this college. No Maps listing carries this name. The Paschim Vihar entries are Action Nursing Institute and Sri Balaji Action Medical Institute, a different name, so no photograph can be tied to this college. Its own site shows the hospital only on an 'opening soon' announcement card.",
        "photos": [],
        "cats": [
         {
@@ -6138,7 +6136,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Max%20College%20of%20Nursing%2C%20Max%20Super%20Speciality%20Hospital%2C%201%20Press%20Enclave%20Road%2C%20Saket%2C%20New%20Delhi%2C%20Saket%2C%20Delhi",
        "phone": "",
-       "addnote": "No Maps listing carries this name. The Saket entries are the Max hospitals and Max Institute of Allied and Paramedical Education, a different institution, so no photograph can be tied to this college.",
+       "addnote": "No Maps listing carries this name. The Saket entries are the Max hospitals and Max Institute of Allied and Paramedical Education, a different institution, so no photograph can be tied to this college. No Maps listing carries this name. The Saket entries are the Max hospitals and Max Institute of Allied and Paramedical Education, a different institution, so no photograph can be tied to this college. Its own site would not load when checked.",
        "photos": [],
        "cats": [
         {
@@ -6839,7 +6837,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=TGCA%20-%20Tedco%20Global%20Chefs%20Academy%2C%20M-72%2C%20Connaught%20Circus%2C%20Block%20M%2C%20Connaught%20Place%2C%20Connaught%20Place%2C%20Delhi",
        "phone": "",
-       "addnote": "The gallery is plated dishes, desserts and pastries in close-up, the academy logo, and two chefs posing in front of a branded wall. No photograph of the premises.",
+       "addnote": "The gallery is plated dishes, desserts and pastries in close-up, the academy logo, and two chefs posing in front of a branded wall. No photograph of the premises. Its own site's course images are all 400 pixels, too small to use.",
        "photos": [],
        "cats": [
         {
@@ -6909,8 +6907,11 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Bakery%20School%2C%20370%2C%20Kohat%20Enclave%2C%20Pitampura%2C%20opposite%20metro%20pillar%20342%2C%20Kohat%20Enclave%2C%20Delhi",
        "phone": "",
-       "addnote": "The gallery is cakes, pastries and desserts in close-up and group photographs of chefs in whites behind a bench. No photograph of the premises.",
-       "photos": [],
+       "addnote": "",
+       "photos": [
+        "photos/delhi-bakery-school--kohat-enclave-1.jpg",
+        "photos/delhi-bakery-school--kohat-enclave-2.jpg"
+       ],
        "cats": [
         {
          "slug": "bakery-and-culinary",
@@ -7017,7 +7018,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20WZ%2014A%2C%203rd%20floor%2C%20Mandap%20Banquet%20Building%2C%20DG-II%20Road%2C%20DDA%20Flats%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery that comes back for this address is the same twelve images that sit on the New Krishna Park row, the operator's other address, none of them shows a sign or a landmark that ties it to Vikaspuri, so none are used here.",
+       "addnote": "Photos left out on purpose, the gallery that comes back for this address is the same twelve images that sit on the New Krishna Park row, the operator's other address, none of them shows a sign or a landmark that ties it to Vikaspuri, so none are used here. Its own site publishes course poster images of plated food.",
        "photos": [],
        "cats": [
         {
@@ -7557,7 +7558,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Sandhya%20Ramanadhar%20Foundation%2C%20B-48%2C%20Sector%205%2C%20Bawana%20Industrial%20Area%2C%20Bawana%2C%20Delhi",
        "phone": "",
-       "addnote": "The gallery is an AGM in a hotel banquet hall, with chandeliers and a seated audience, plus group photos and a selfie. Nothing of the foundation's own premises.",
+       "addnote": "The gallery is an AGM in a hotel banquet hall, with chandeliers and a seated audience, plus group photos and a selfie. Nothing of the foundation's own premises. Its own site publishes group demonstration photographs, not the building.",
        "photos": [],
        "cats": [
         {
@@ -7668,7 +7669,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Blossom%20Kochhar%20College%20of%20Creative%20Arts%20%26%20Design%2C%20R-67%2C%20Hansraj%20Gupta%20Road%2C%20Greater%20Kailash%20Part%201%2C%20Greater%20Kailash%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the two images are a lit-up tent walkway at night and a selfie in a car, neither of them the school, so none are used here.",
+       "addnote": "Photos left out on purpose, the two images are a lit-up tent walkway at night and a selfie in a car, neither of them the school, so none are used here. Its own site publishes masterclass and make-up look photography, not the college.",
        "photos": [],
        "cats": [
         {
@@ -7821,7 +7822,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20Of%20Aesthetics%2C%20Nutrition%20%26%20Wellness%20Lok%20Vihar%20Pitampura",
        "phone": "",
-       "addnote": "The only listing for the school is Pachouli School Of Aesthetics, Nutrition & Wellness at Lok Vihar, Pitampura, and its single photo is 500 by 500 pixels, below the size this app uses.",
+       "addnote": "The only listing for the school is Pachouli School Of Aesthetics, Nutrition & Wellness at Lok Vihar, Pitampura, and its single photo is 500 by 500 pixels, below the size this app uses. Its own site advertises treatments with banner cards, not the institute's premises.",
        "photos": [],
        "cats": [
         {
@@ -8015,7 +8016,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20C-6%2C%20First%20Floor%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the gallery is pageant and graduation event photographs plus nail art, no frame of the venue, so none are used here.",
+       "addnote": "Photos left out on purpose, the gallery is pageant and graduation event photographs plus nail art, no frame of the venue, so none are used here. Its own site publishes course graphics and make-up close-ups, not the centre.",
        "photos": [],
        "cats": [
         {
@@ -8047,7 +8048,7 @@
        "metro": null,
        "maps": null,
        "phone": "",
-       "addnote": "No address. Its own page says the institute moved to West Delhi and gives no street. It also says the original Aerocity spa closed in 2017. Area-level only, as the app already shows. Three of the four images are placeholder letter tiles and the fourth is a portrait. No photograph of the institute.",
+       "addnote": "No address. Its own page says the institute moved to West Delhi and gives no street. It also says the original Aerocity spa closed in 2017. Area-level only, as the app already shows. Three of the four images are placeholder letter tiles and the fourth is a portrait. No photograph of the institute. Its own site carries product and graphic imagery, not the institute.",
        "photos": [],
        "cats": [
         {
@@ -8501,7 +8502,7 @@
         "basis": "area"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=SIMM%20-%20Saran%20Institute%20of%20Medical%20Representative%20and%20Management%2C%203rd%20floor%2C%2059%20Rani%20Jhansi%20Road%2C%20above%20Canara%20Bank%2C%20Motia%20Khan%2C%20Sadar%20Bazaar%2C%20New%20Delhi%20110055%2C%20Motia%20Khan%2C%20Delhi",
-       "phone": "01142720200",
+       "phone": "011-42720200",
        "addnote": "No Google Maps listing exists under this institute's name at its Motia Khan address, its own website does not resolve, so there are no photographs of it to show.",
        "photos": [],
        "cats": [
@@ -8536,7 +8537,7 @@
         "basis": "area"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=IGMPI%20-%20Institute%20of%20Good%20Manufacturing%20Practices%20India%2C%20C-6%2C%20Qutab%20Institutional%20Area%2C%20near%20Old%20JNU%20Campus%2C%20New%20Delhi%20110016%2C%20Qutab%20Institutional%20Area%2C%20Delhi",
-       "phone": "01126512850",
+       "phone": "011-26512850",
        "addnote": "The gallery is conference and award photographs, the IGMPI logo, a signboard among trees, its own website reuses the same award and event photographs. No photograph of the premises.",
        "photos": [],
        "cats": [
@@ -8571,7 +8572,7 @@
         "basis": "area"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Attitude%20Academy%2C%20WZ-15B%2C%20near%20Electronic%20Mart%20pillar%20655%2C%20Main%20Najafgarh%20Road%2C%20Uttam%20Nagar%2C%20Delhi%20110059%2C%20Uttam%20Nagar%2C%20Delhi",
-       "phone": "01143522158",
+       "phone": "011-43522158",
        "addnote": "The gallery is people holding certificates, course posters, the logo, one classroom frame stamped with a GPS Map Camera watermark, the chain's website publishes a banner collage and placed-student photographs. No clean photograph of this branch.",
        "photos": [],
        "cats": [
@@ -8606,7 +8607,7 @@
         "basis": "area"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Attitude%20Academy%2C%20B-2/19A%2C%20behind%20the%20B-block%20bus%20stand%2C%20Yamuna%20Vihar%2C%20Delhi%20110053%2C%20Yamuna%20Vihar%2C%20Delhi",
-       "phone": "01143522158",
+       "phone": "011-43522158",
        "addnote": "",
        "photos": [
         "photos/attitude-academy--yamuna-vihar-1.jpg"
@@ -8655,7 +8656,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Permanent%20Foundation%20-%20Madhulika%20Upadhyay%2C%20C-12%2C%20Lajpat%20Nagar%20Market%202%2C%20South%20Delhi%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, the two usable images are the artist's promotional portrait and a healed tattoo, no view of the studio, so neither is used here.",
+       "addnote": "Photos left out on purpose, the two usable images are the artist's promotional portrait and a healed tattoo, no view of the studio, so neither is used here. Its own site publishes studio portraits of models, not the studio.",
        "photos": [],
        "cats": [
         {
@@ -8718,8 +8719,10 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Devil%27z%20Tattooz%20Academy%2C%20M-37%2C%202nd%20Floor%2C%20above%20CCD%2C%20Greater%20Kailash%20Part%201%2C%20New%20Delhi%20110048%2C%20Greater%20Kailash%2C%20Delhi",
        "phone": "",
-       "addnote": "Photos left out on purpose, no gallery of the academy came back for this address, so there is no picture of it to use.",
-       "photos": [],
+       "addnote": "",
+       "photos": [
+        "photos/devil-z-tattooz-academy--greater-kailash-1.jpg"
+       ],
        "cats": [
         {
          "slug": "tattoo",
@@ -8752,7 +8755,7 @@
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Hawk%20Tattoo%20School%2C%20Building%20Number%2012%2C%20First%20Floor%2C%20Hauz%20Khas%20Village%2C%20New%20Delhi%20110016%2C%20Hauz%20Khas%2C%20Delhi",
        "phone": "",
-       "addnote": "The gallery is tattoo close-ups on arms, legs and backs, a tattooist at work, a printed design poster, the logo and two clients posing on a sofa. No photograph of the premises.",
+       "addnote": "The gallery is tattoo close-ups on arms, legs and backs, a tattooist at work, a printed design poster, the logo and two clients posing on a sofa. No photograph of the premises. Its own site's studio photographs show artists drawing at a desk, not the studio.",
        "photos": [],
        "cats": [
         {

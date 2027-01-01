@@ -42,9 +42,7 @@
   "camrin-airhostess--south-extension": [
    1
   ],
-  "delhi-bakery-school--kohat-enclave": [
-   1
-  ],
+  "delhi-bakery-school--kohat-enclave": [],
   "edu-brain-academy--okhla-phase-2": [
    3
   ],
@@ -191,6 +189,11 @@
   ],
   "vlcc-school-of-beauty--dwarka": [
    1
+  ],
+  "shivani-makeovers--dwarka": [
+   1,
+   2,
+   3
   ]
  },
  "photos": {
@@ -322,7 +325,8 @@
    "photos/delhi-air-hostess-academy--lajpat-nagar-3.jpg"
   ],
   "delhi-bakery-school--kohat-enclave": [
-   "photos/delhi-bakery-school--kohat-enclave-1.jpg"
+   "photos/delhi-bakery-school--kohat-enclave-1.jpg",
+   "photos/delhi-bakery-school--kohat-enclave-2.jpg"
   ],
   "delhi-college-of-nursing--shyam-vihar": [
    "photos/delhi-college-of-nursing--shyam-vihar-1.jpg",
@@ -991,6 +995,10 @@
   "ykg-aviation-academy--dwarka-sector-1": [
    "photos/ykg-aviation-academy--dwarka-sector-1-1.jpg",
    "photos/ykg-aviation-academy--dwarka-sector-1-2.jpg"
-  ]
+  ],
+  "devil-z-tattooz-academy--greater-kailash": [
+   "photos/devil-z-tattooz-academy--greater-kailash-1.jpg"
+  ],
+  "shivani-makeovers--dwarka": []
  }
 }
