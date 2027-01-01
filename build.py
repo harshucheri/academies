@@ -991,7 +991,7 @@ SALES = [
       note="Hires graduates into finance-and-accounting and customer operations and trains them in-house rather than selling a course. The Delhi office is this address and its NCR floors are in Noida Sector 135. Its own careers page states it never requires applicants to pay to join its hiring process.",
       station="Barakhambha Road", km=None, basis="area", kind=FREE_HIRE),
     e("Generation India", "gurugram-sector-54", "",
-      note="Free customer care executive programme for people aged 18 to 29, run by a non-profit, covering customer handling, voice and written communication and interview practice, with placement into customer support roles. Training runs at its Gurugram centre and the admissions office is in Connaught Place.",
+      note="Free programmes run by a non-profit for people aged 18 to 29, the customer care executive course and a retail sales associate course, covering customer handling, voice and written communication and interview practice, with placement into customer support and retail roles. Training runs at its Gurugram centre and the admissions office is in Connaught Place.",
       station="", km=None, basis="area", nometro=True, kind=FREE_COURSE),
     # --- Connaught Place and Barakhamba Road ---
     e("NTL Academy", "barakhamba-road",
@@ -1014,6 +1014,14 @@ SALES = [
       note="BPO and call-centre training covering CRM, telephonic etiquette, English speaking and voice-process practice, with placement assistance. It is the eastern branch of a computer-training institute that runs the BPO course alongside its other trades, and the certificate is its own.",
       station="Yamuna Vihar", km=None, basis="area", kind=PAID_ACADEMY,
       worth=OWN_ONLY, worth_kind="own"),
+    # --- the second insurance route, and a foundation floor in east Delhi ---
+    e("SBI Life - Life Mitra advisor route", "delhi-city", "",
+      note="The SBI Life route into selling its policies: apply online, send the documents, train with the insurer, then sit the examination and join as a Life Mitra. It is open to anyone 18 or over with a 10th pass, earnings are commission and performance incentives rather than a salary, and no training address is published, so this row carries no map link.",
+      station="", km=None, basis="area", nometro=True, kind=FREE_COMMISSION),
+    e("Tech Mahindra Foundation - ITEI Dilshad Garden", "dilshad-garden",
+      "Nigam Pratibha Vidyalaya, Janta Flats, GTB Enclave, Delhi 110093",
+      note="Free employability training run by a corporate foundation inside a Delhi government school, with customer relationship and sales and BFSI among its courses. It is a foundation centre and not a commercial academy, and its certificate is the foundation's own.",
+      station="Dilshad Garden", km=None, basis="area", kind=FREE_COURSE),
     e("Concentrix", "gurugram", "",
       note="Hires freshers and undergraduates for voice and non-voice customer support at its Gurugram site and trains them on the job. No street address is published on its own careers site, so this row carries no map link.",
       station="", km=None, basis="area", nometro=True, kind=FREE_HIRE),
@@ -1437,8 +1445,8 @@ NEW_CATEGORIES = [
 
 CATEGORIES.append(dict(slug="sales", name="Sales", entries=SALES,
     line="Pharma MR, bank sales and the free employer routes",
-    blurb="Pharma medical-representative schools, bank and insurance sales routes, and the employers who hire you and train you for nothing.",
-    note="Every row is one of two things, and the tag on it says which: an academy that teaches sales, or a route where a bank or an employer trains you and then employs you. The paid schools cluster on the Vikas Marg belt in Laxmi Nagar and Shakarpur, where the pharma and banking job market is; the free routes are mostly employer floors in the NCR, because that is where the BPO and bank operations sit. No certificate in this trade is worth more than the institute's own name: there is no regulator, no awarding body and no register to check one against, and the one qualification that does count, the IRDAI examination for an insurance agent, is a government exam rather than an academy's award. A row that publishes no address carries no map link rather than a guessed one. None of the rows added on 1 Jan carries a photograph yet, because the photo pass has not run on this trade."))
+    blurb="Pharma medical-representative schools, banking and insurance routes, BPO and retail sales courses, and the employers who hire you and train you for nothing.",
+    note="Every row is one of two things, and the tag on it says which: an academy that teaches sales, or a route where a bank or an employer trains you and then employs you. The paid schools are not one cluster. The pharma ones sit on the Vikas Marg belt in Laxmi Nagar and Shakarpur, where the pharma job market is, and the banking and BPO courses are scattered from Connaught Place and Barakhamba Road out to Daryaganj, Dwarka, Uttam Nagar and Yamuna Vihar. The free routes split the same way. Some are city-wide, like the Axis Sales Academy, the LIC and SBI Life agent routes and the NIIT bank programme, and the rest are employer and foundation floors in the NCR and east Delhi, because that is where the BPO and bank operations actually sit. No certificate in this trade is worth more than the institute's own name: there is no regulator, no awarding body and no register to check one against, and the one qualification that does count, the IRDAI examination for an insurance agent, is a government exam rather than an academy's award. A row that publishes no address carries no map link rather than a guessed one. None of the rows added on 1 Jan carries a photograph yet, because the photo pass has not run on this trade."))
 
 # Acting is researched and ready but not live: the owner only asked whether
 # acting academies exist in Delhi and has not said yes to the trade yet. Flip
