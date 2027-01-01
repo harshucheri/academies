@@ -1,5 +1,5 @@
 {
- "build": "c396535fe8",
+ "build": "e768c35186",
  "rows": {
   "aarya-beauty-wellness-academy--chhatarpur": [
    "aarya-beauty-wellness-academy--chhatarpur-1.jpg"
@@ -68,7 +68,9 @@
    "army-hospital-research-and-referral--delhi-cantt-3.jpg"
   ],
   "attitude-academy--uttam-nagar": [],
-  "attitude-academy--yamuna-vihar": [],
+  "attitude-academy--yamuna-vihar": [
+   "attitude-academy--yamuna-vihar-1.jpg"
+  ],
   "axis-sales-academy--delhi-city": [],
   "baba-haridass-college-of-nursing--jharoda-kalan": [
    "baba-haridass-college-of-nursing--jharoda-kalan-1.jpg",
@@ -291,7 +293,10 @@
    "iihm-delhi--mohan-cooperative-1.jpg",
    "iihm-delhi--mohan-cooperative-2.jpg"
   ],
-  "iimr-indian-institute-of-medical-representative--shakarpur": [],
+  "iimr-indian-institute-of-medical-representative--shakarpur": [
+   "iimr-indian-institute-of-medical-representative--shakarpur-1.jpg",
+   "iimr-indian-institute-of-medical-representative--shakarpur-2.jpg"
+  ],
   "impact-paramedical-and-health-institute--nangloi": [
    "impact-paramedical-and-health-institute--nangloi-1.jpg",
    "impact-paramedical-and-health-institute--nangloi-2.jpg",
@@ -465,7 +470,9 @@
    "nrai-school-of-mass-communication--gautam-nagar-1.jpg"
   ],
   "ntl-academy--barakhamba-road": [],
-  "oorja-group-of-institute--darya-ganj": [],
+  "oorja-group-of-institute--darya-ganj": [
+   "oorja-group-of-institute--darya-ganj-1.jpg"
+  ],
   "orane-international--aya-nagar": [
    "orane-international--aya-nagar-1.jpg",
    "orane-international--aya-nagar-2.jpg"

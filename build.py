@@ -1235,6 +1235,9 @@ NOTE_RAW = {
 }
 
 MAPS_FIX = {
+    # 1 Jan: the Maps entry at 205 Barakhamba Road is a duplicate Google marks permanently
+    # closed; the academy's own site gives 701, New Delhi House, which this row already carries.
+    'ntl-academy--barakhamba-road': "https://www.google.com/maps/search/?api=1&query=NTL%20Academy%2C%20701%2C%20New%20Delhi%20House%2C%20Barakhamba%20Road%2C%20New%20Delhi%20110001",
     # No place page resolves under this name, so the button searches the name and nothing else.
     'royal-institute-of-advanced-studies--dwarka-sector-4': "https://www.google.com/maps/search/?api=1&query=Royal+Institute+of+Advanced+Studies",
     'us-international-beauty-school--rajouri-garden': "https://www.google.com/maps/search/?api=1&query=US+International+Beauty+School",
@@ -1256,6 +1259,18 @@ MAPS_FIX = {
 }
 
 PHOTO_NOTE = {
+    # 1 Jan, the Sales trade: the photo lane's nine sentences, verbatim, for the rows it could
+    # not frame. The Genpact row is here because its frame is held, not because none came back.
+    'mrti-medical-representative-training-institute--mayur-vihar-phase-3': "The listing carries only two photographs, the institute's logo and a group photograph in a classroom, and its own website publishes stock photography rather than its premises; there is no picture of the building or a classroom to show.",
+    'igmpi-institute-of-good-manufacturing-practices-india--qutab-institutional-area': "The gallery is conference and award photographs, the IGMPI logo, and a signboard among trees, and its own website reuses the same award and event photographs; no photograph of the premises.",
+    'ipb-institute-of-professional-banking-delhi--shakarpur': "The Delhi Centre listing carries one photograph, a course poster, and its own website publishes trainer portraits and logos rather than its premises; no photograph of the premises.",
+    'attitude-academy--uttam-nagar': "The gallery is people holding certificates, course posters, the logo, and one classroom frame stamped with a GPS Map Camera watermark, and the chain's website publishes a banner collage and placed-student photographs; no clean photograph of this branch.",
+    'ntl-academy--barakhamba-road': "The Maps entry for this address carries no retrievable photographs and the academy's own site publishes none, so there is no picture of the premises to show.",
+    'tms-campus--laxmi-nagar': "The listing shows a photo button but serves the gallery only in the full view of Google Maps, and its own website does not resolve, so no photograph of the premises could be retrieved.",
+    'tech-mahindra-foundation-itei-dilshad-garden--dilshad-garden': "No Maps listing exists for the Dilshad Garden centre, and the foundation's website was unreachable when checked, so no photograph of the premises could be retrieved.",
+    'simm-saran-institute-of-medical-representative-and-managemen--motia-khan': "No Google Maps listing exists under this institute's name at its Motia Khan address, and its own website does not resolve, so there are no photographs of it to show.",
+    'mindware-skill-development-centre--dwarka-sector-12': "No Google Maps listing exists under this centre's name, and it has no website of its own; the only Mindware entries in Dwarka are an infotech company and a label printer. No photograph of the premises.",
+    'genpact--connaught-place': "The photograph that comes back for this address is a whole building carrying the Genpact sign rather than the Tolstoy Marg office the row names, so it is held rather than used.",
     # 1 Jan, the Sales trade: six routes with no premises of their own. Each one says why in
     # place of a picture, so an empty row reads as a fact and not as an oversight.
     'axis-sales-academy--delhi-city': "Photos left out on purpose: this is a bank's hire-train programme with no campus of its own, so there is no building to photograph.",
@@ -1454,7 +1469,7 @@ NEW_CATEGORIES = [
 CATEGORIES.append(dict(slug="sales", name="Sales", entries=SALES,
     line="Pharma MR, bank sales and the free employer routes",
     blurb="Pharma medical-representative schools, banking and insurance routes, BPO and retail sales courses, and the employers who hire you and train you for nothing.",
-    note="Every row is one of two things, and the tag on it says which: an academy that teaches sales, or a route where a bank or an employer trains you and then employs you. The paid schools are not one cluster. The pharma ones sit on the Vikas Marg belt in Laxmi Nagar and Shakarpur, where the pharma job market is, and the banking and BPO courses are scattered from Connaught Place and Barakhamba Road out to Daryaganj, Dwarka, Uttam Nagar and Yamuna Vihar. The free routes split the same way. Some are city-wide, like the Axis Sales Academy, the LIC and SBI Life agent routes and the NIIT bank programme, and the rest are employer and foundation floors in the NCR and east Delhi, because that is where the BPO and bank operations actually sit. No certificate in this trade is worth more than the institute's own name: there is no regulator, no awarding body and no register to check one against, and the one qualification that does count, the IRDAI examination for an insurance agent, is a government exam rather than an academy's award. A row that publishes no address carries no map link rather than a guessed one. None of the rows added on 1 Jan carries a photograph yet, because the photo pass has not run on this trade."))
+    note="Every row is one of two things, and the tag on it says which: an academy that teaches sales, or a route where a bank or an employer trains you and then employs you. The paid schools are not one cluster. The pharma ones sit on the Vikas Marg belt in Laxmi Nagar and Shakarpur, where the pharma job market is, and the banking and BPO courses are scattered from Connaught Place and Barakhamba Road out to Daryaganj, Dwarka, Uttam Nagar and Yamuna Vihar. The free routes split the same way. Some are city-wide, like the Axis Sales Academy, the LIC and SBI Life agent routes and the NIIT bank programme, and the rest are employer and foundation floors in the NCR and east Delhi, because that is where the BPO and bank operations actually sit. No certificate in this trade is worth more than the institute's own name: there is no regulator, no awarding body and no register to check one against, and the one qualification that does count, the IRDAI examination for an insurance agent, is a government exam rather than an academy's award. A row that publishes no address carries no map link rather than a guessed one. Three of the nineteen rows carry a photograph of the premises; every other row says in its own words why it carries none, rather than showing a logo, a stock image or another business."))
 
 # Acting is researched and ready but not live: the owner only asked whether
 # acting academies exist in Delhi and has not said yes to the trade yet. Flip
@@ -1585,6 +1600,16 @@ DROPPED_PHOTOS = {
 
 
 PHOTOS = {
+    # 1 Jan, the Sales trade. Four frames came back from the photo lane; three go in and the
+    # Genpact one is held (see the note on that row) because the building it shows carries a
+    # corporate campus sign rather than the Tolstoy Marg office the row names.
+    'iimr-indian-institute-of-medical-representative--shakarpur': [
+        'photos/iimr-indian-institute-of-medical-representative--shakarpur-1.jpg',
+        'photos/iimr-indian-institute-of-medical-representative--shakarpur-2.jpg'],
+    'oorja-group-of-institute--darya-ganj': [
+        'photos/oorja-group-of-institute--darya-ganj-1.jpg'],
+    'attitude-academy--yamuna-vihar': [
+        'photos/attitude-academy--yamuna-vihar-1.jpg'],
     'trinity-institute-of-professional-studies--dwarka-sector-9': [
         'photos/trinity-institute-of-professional-studies--dwarka-sector-9-1.jpg',
         'photos/trinity-institute-of-professional-studies--dwarka-sector-9-2.jpg',
