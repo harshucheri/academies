@@ -621,5 +621,79 @@
   "lon": 77.1779257,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "pachouli-school-of-aesthetics--karol-bagh": {
+  "km": 0.45,
+  "lat": 28.7050411,
+  "lon": 77.1901879,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "delhi-govt-iti-hastsal--hastsal": {
+  "km": 1.12,
+  "lat": 28.6344171,
+  "lon": 77.0616856,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Uttam Nagar East"
+ },
+ "delhi-govt-iti-jahangirpuri--jahangirpuri": {
+  "km": 0.55,
+  "lat": 28.7330042,
+  "lon": 77.1714322,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Bhalaswa"
+ },
+ "mbj-makeup-studio-and-salon--janakpuri": {
+  "km": 0.66,
+  "lat": 28.6215486,
+  "lon": 77.0865605,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "delhi-govt-iti-mangolpuri--mangolpuri": {
+  "km": 0.48,
+  "lat": 28.6851958,
+  "lon": 77.0823697,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "pachouli-school-of-aesthetics--model-town": {
+  "km": 0.45,
+  "lat": 28.7050411,
+  "lon": 77.1901879,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Model Town"
+ },
+ "delhi-govt-iti-mori-gate--mori-gate": {
+  "km": 0.42,
+  "lat": 28.6659158,
+  "lon": 77.2242758,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "orane-international--najafgarh": {
+  "km": 0.52,
+  "lat": 28.609296,
+  "lon": 76.9828855,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "orane-international--patel-nagar": {
+  "km": 0.52,
+  "lat": 28.64913,
+  "lon": 77.1628097,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Shadipur"
+ },
+ "pachouli-school-of-aesthetics--punjabi-bagh": {
+  "km": 0.45,
+  "lat": 28.7050411,
+  "lon": 77.1901879,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }

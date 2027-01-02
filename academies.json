@@ -949,7 +949,7 @@
        "worthKind": "",
        "metro": {
         "station": "Karol Bagh",
-        "km": null,
+        "km": 0.45,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%2039%2C%20Samyak%20Tower%2C%20Pusa%20Road%2C%20Karol%20Bagh%2C%20New%20Delhi%20110005%2C%20Karol%20Bagh%2C%20Delhi",
@@ -1396,9 +1396,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Uttam Nagar West",
-        "km": null,
-        "basis": "address"
+        "station": "Uttam Nagar East",
+        "km": 1.12,
+        "basis": "address",
+        "wasStation": "Uttam Nagar West"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Hastsal%2C%20Old%20Employment%20Exchange%20Building%2C%20Hastsal%2C%20New%20Delhi%20110059%2C%20Hastsal%2C%20Delhi",
        "phone": "011-28121086",
@@ -1430,9 +1431,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Jahangirpuri",
-        "km": null,
-        "basis": "address"
+        "station": "Bhalaswa",
+        "km": 0.55,
+        "basis": "address",
+        "wasStation": "Jahangirpuri"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Jahangirpuri%2C%20Main%20Jahangirpuri%20Road%2C%20Block%20A%2C%20Jahangirpuri%2C%20Delhi%20110033%2C%20Jahangirpuri%2C%20Delhi",
        "phone": "011-27637928",
@@ -1469,7 +1471,7 @@
        "worthKind": "",
        "metro": {
         "station": "Dabri Mor - Janakpuri South",
-        "km": null,
+        "km": 0.66,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=MBJ%20Makeup%20Studio%20and%20Salon%2C%2086A%2C%20Block%20C2B%2C%20Janakpuri%2C%20New%20Delhi%20110058%2C%20Janakpuri%2C%20Delhi",
@@ -1581,7 +1583,7 @@
        "worthKind": "",
        "metro": {
         "station": "Peeragarhi",
-        "km": null,
+        "km": 0.48,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Mangolpuri%2C%20S-Block%2C%20Mangolpuri%20Industrial%20Area%2C%20Phase%201%2C%20near%20the%20Tata%20Power-DDL%20office%2C%20Delhi%20110083%2C%20Mangolpuri%2C%20Delhi",
@@ -1651,9 +1653,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Azadpur",
-        "km": null,
-        "basis": "address"
+        "station": "Model Town",
+        "km": 0.45,
+        "basis": "address",
+        "wasStation": "Azadpur"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20B-7%2C%20First%20Floor%2C%20Model%20Town%20Phase%202%2C%20New%20Delhi%20110009%2C%20Model%20Town%2C%20Delhi",
        "phone": "",
@@ -1689,7 +1692,7 @@
        "worthKind": "",
        "metro": {
         "station": "Kashmere Gate",
-        "km": null,
+        "km": 0.42,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Mori%20Gate%2C%20Savitri%20Bai%20Phule%20ITI%20for%20Women%2C%20Gokhale%20Road%2C%20Mori%20Gate%2C%20Delhi%20110006%2C%20Mori%20Gate%2C%20Delhi",
@@ -1755,7 +1758,7 @@
        "worthKind": "",
        "metro": {
         "station": "Dhansa Bus Stand",
-        "km": null,
+        "km": 0.52,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20First%20Floor%2C%201643%2C%20opposite%20Najafgarh%20Thana%20Road%2C%20above%20IndusInd%20Bank%2C%20Todarmal%20Colony%2C%20Najafgarh%2C%20Delhi%20110043%2C%20Najafgarh%2C%20Delhi",
@@ -1890,9 +1893,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Patel Nagar",
-        "km": null,
-        "basis": "address"
+        "station": "Shadipur",
+        "km": 0.52,
+        "basis": "address",
+        "wasStation": "Patel Nagar"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20West%20Patel%20Road%2C%20Patel%20Nagar%2C%20Patel%20Nagar%2C%20Delhi",
        "phone": "",
@@ -1961,7 +1965,7 @@
        "worthKind": "",
        "metro": {
         "station": "Shivaji Park",
-        "km": null,
+        "km": 0.45,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%2030%20NWA%2C%20Club%20Road%2C%20West%20Punjabi%20Bagh%2C%20New%20Delhi%20110026%2C%20Punjabi%20Bagh%2C%20Delhi",
