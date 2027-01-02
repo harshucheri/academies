@@ -2897,6 +2897,7 @@ NOTE_APPEND = {
     'blossom-kochhar-college-of-creative-arts-design--greater-kailash': "Its own site publishes masterclass and make-up look photography, not the college.",
     'orane-international--vikaspuri': "Its own site publishes course graphics and make-up close-ups, not the centre.",
     'sandhya-ramanadhar-foundation--bawana': "Its own site publishes group demonstration photographs, not the building.",
+    'sushanto-institute-of-beauty-wellness--kirti-nagar': "No photograph of the institute: its own site publishes three placeholder letter tiles and a portrait, and nothing of the premises.",
     'aarya-beauty-wellness-academy--chhatarpur': "Its own site publishes teaching-session photographs, not the building.",
     'pachouli-school-of-aesthetics-nutrition-and-wellness--karol-bagh': "Its own site advertises treatments with banner cards, not the institute's premises.",
     'pachouli-school-of-aesthetics-nutrition-and-wellness--model-town': "Its own site advertises treatments with banner cards, not the institute's premises.",
