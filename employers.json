@@ -568,6 +568,24 @@
    ]
   },
   {
+   "slug": "dr-baba-saheb-ambedkar-hospital",
+   "name": "Dr. Baba Saheb Ambedkar Hospital",
+   "al": "Rohini West",
+   "lat": 28.714957,
+   "lon": 77.115385,
+   "employers": [
+    {
+     "id": "westside-unity-one-mall-rohini--dr-baba-saheb-ambedkar-hospital",
+     "n": "Westside, Unity One Mall Rohini",
+     "s": "retail-and-mall",
+     "a": "Unity One Mall, Rohini West, New Delhi 110085",
+     "src": "https://www.westside.com/apps/s/storelocator/delhi/newdelhi/unity-one-mall-rohini-w104",
+     "st": "dr-baba-saheb-ambedkar-hospital",
+     "stn": "Dr. Baba Saheb Ambedkar Hospital"
+    }
+   ]
+  },
+  {
    "slug": "durgabai-deshmukh-south-campus",
    "name": "Durgabai Deshmukh South Campus",
    "al": "",
@@ -676,6 +694,24 @@
      "st": "ghitorni",
      "stn": "Ghitorni",
      "note": "The sales and marketing head office as the company gives it."
+    }
+   ]
+  },
+  {
+   "slug": "greater-kailash",
+   "name": "Greater Kailash",
+   "al": "",
+   "lat": 28.541908,
+   "lon": 77.238493,
+   "employers": [
+    {
+     "id": "l-opera-greater-kailash-ii--greater-kailash",
+     "n": "L'Opera, Greater Kailash II",
+     "s": "bakery",
+     "a": "M-37, M Block Market, Greater Kailash II, New Delhi 110048",
+     "src": "https://loperaindia.com/pages/greater-kailash-2",
+     "st": "greater-kailash",
+     "stn": "Greater Kailash"
     }
    ]
   },
@@ -1358,6 +1394,15 @@
      "src": "https://www.newdelhitattoo.com/",
      "st": "karol-bagh",
      "stn": "Karol Bagh"
+    },
+    {
+     "id": "westside-pusa-road--karol-bagh",
+     "n": "Westside, Pusa Road",
+     "s": "retail-and-mall",
+     "a": "Plot No 30, Pusa Road, Karol Bagh, near Metro Pillar 110, New Delhi 110005",
+     "src": "https://www.westside.com/apps/s/storelocator/delhi/delhi/delhi-pusa-road-w350",
+     "st": "karol-bagh",
+     "stn": "Karol Bagh"
     }
    ]
   },
@@ -1409,6 +1454,15 @@
      "km": 0.5,
      "min": 9,
      "fix": "residential"
+    },
+    {
+     "id": "l-opera-bikaner-house--khan-market",
+     "n": "L'Opera, Bikaner House",
+     "s": "bakery",
+     "a": "Bikaner House Complex, Pandara Road, India Gate, New Delhi 110003",
+     "src": "https://loperaindia.com/pages/bikaner-house",
+     "st": "khan-market",
+     "stn": "Khan Market"
     },
     {
      "id": "gulati--khan-market",
@@ -2415,6 +2469,15 @@
      "km": 0.9,
      "min": 16,
      "fix": "neighbourhood"
+    },
+    {
+     "id": "westside-south-extension--south-extension",
+     "n": "Westside, South Extension",
+     "s": "retail-and-mall",
+     "a": "Plot No 5, Block M-2, next to HP petrol pump, South Extension I, New Delhi 110049",
+     "src": "https://www.westside.com/apps/s/storelocator/delhi/newdelhi/south-extn-w088",
+     "st": "south-extension",
+     "stn": "South Extension"
     }
    ]
   },
@@ -2444,6 +2507,15 @@
      "stn": "Tagore Garden"
     },
     {
+     "id": "lifestyle-pacific-mall-tagore-garden--tagore-garden",
+     "n": "Lifestyle, Pacific Mall Tagore Garden",
+     "s": "retail-and-mall",
+     "a": "Pacific Mall, Tagore Garden, New Delhi 110018",
+     "src": "https://stores.lifestylestores.com/lifestyle-stores-pacific-mall-shopping-centre-tagore-garden-new-delhi-68804/Home",
+     "st": "tagore-garden",
+     "stn": "Tagore Garden"
+    },
+    {
      "id": "pacific-mall-tagore-garden--tagore-garden",
      "n": "Pacific Mall Tagore Garden",
      "s": "retail-and-mall",
@@ -2464,6 +2536,15 @@
    "lat": 28.695077,
    "lon": 77.214746,
    "employers": [
+    {
+     "id": "westside-kamala-nagar--vishwa-vidyalaya",
+     "n": "Westside, Kamala Nagar",
+     "s": "retail-and-mall",
+     "a": "U005, 115-A Kamala Nagar, Bichcha Mal Building, near Pachranga Achar, Delhi 110007",
+     "src": "https://www.westside.com/apps/s/storelocator/delhi/delhi/bichcha-mal-building-kamala-nagar",
+     "st": "vishwa-vidyalaya",
+     "stn": "Vishwa Vidyalaya"
+    },
     {
      "id": "hansraj-college--vishwa-vidyalaya",
      "n": "Hansraj College",
