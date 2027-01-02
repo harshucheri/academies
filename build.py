@@ -1489,6 +1489,12 @@ PHOTO_NOTE['esic-medical-college-and-hospital--basaidarapur'] = (
     "rather than the building. The college's own site timed out on every attempt, so no picture of the "
     "place could be confirmed.")
 
+try:
+    with open(os.path.join(HERE, "tools", "metro_measures.json"), encoding="utf-8") as _mfh:
+        METRO_MEASURES = json.load(_mfh)
+except Exception:
+    METRO_MEASURES = {}
+
 STATION_LABEL = {
     "Barakhambha Road": "Barakhamba Road",
     "Mayur Vihar - I": "Mayur Vihar-I",
@@ -3166,6 +3172,12 @@ def build():
                           "basis": "address" if _slug else "area"}
             if _lab != _raw:
                 r["metro"]["was"] = _raw
+        # Doors measured one at a time off the venue's own place page. These beat any
+        # area centroid: the number is the walk from the station to the door.
+        _mm = METRO_MEASURES.get(r["id"])
+        if _mm and r.get("metro"):
+            r["metro"]["km"] = _mm["km"]
+            r["metro"]["basis"] = _mm.get("basis", "address")
         r["maps"] = maps_url(r["name"], r["addrs"][0] if r["addrs"] else "", r["areaName"]) if r["addrs"] else None
         _mf = by_id(MAPS_FIX, r["id"], _prev)
         if _mf:

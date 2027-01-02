@@ -268,5 +268,23 @@
   "lon": 77.22203,
   "place": "Kake-Da-Hotel, Outer Circle, Connaught Place (OSM fast_food, name matches the row)",
   "why": "kake,connaught"
+ },
+ "Enrich Salon, Lajpat Nagar": {
+  "lat": 28.5750893,
+  "lon": 77.2421449,
+  "place": "Enrich Salon, Shop E-182 Banphul Marg, Krishna Market, Lajpat Nagar I (Google Maps place page, 2 Jan 2027)",
+  "why": "enrich,lajpat nagar"
+ },
+ "Angels in My Kitchen": {
+  "lat": 28.5738697,
+  "lon": 77.2304764,
+  "place": "Angels in My Kitchen, Shop 31 Main Market, Defence Colony (Google Maps place page, 2 Jan 2027)",
+  "why": "angels,defence colony"
+ },
+ "Tribal Ink Tattoos": {
+  "lat": 28.5699262,
+  "lon": 77.2381182,
+  "place": "Tribal Ink Tattoos, A-13 Basement, Block A, Lajpat Nagar II (Google Maps place page, 2 Jan 2027)",
+  "why": "tribal ink,lajpat nagar"
  }
 }

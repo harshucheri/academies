@@ -1491,7 +1491,10 @@
      "src": "https://www.bharatibiz.com/en/enrich_69U-088009-98738",
      "st": "lajpat-nagar",
      "stn": "Lajpat Nagar",
-     "note": "Directory listing."
+     "note": "Directory listing.",
+     "km": 0.7,
+     "min": 13,
+     "fix": "place"
     },
     {
      "id": "angels-in-my-kitchen--lajpat-nagar",
@@ -1501,8 +1504,8 @@
      "src": "https://www.zomato.com/ncr/angels-in-my-kitchen-1-defence-colony-new-delhi",
      "st": "lajpat-nagar",
      "stn": "Lajpat Nagar",
-     "km": 0.8,
-     "min": 14,
+     "km": 0.9,
+     "min": 17,
      "fix": "place"
     },
     {
@@ -1530,7 +1533,10 @@
      "a": "A-13, Basement, Block A, Lajpat Nagar II, New Delhi 110024",
      "src": "https://www.tribalinktattoos.com/best-tattoo-studio-delhi",
      "st": "lajpat-nagar",
-     "stn": "Lajpat Nagar"
+     "stn": "Lajpat Nagar",
+     "km": 0.1,
+     "min": 1,
+     "fix": "place"
     },
     {
      "id": "lady-shri-ram-college-for-women--lajpat-nagar",

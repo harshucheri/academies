@@ -1,0 +1,72 @@
+{
+ "orane-international--lajpat-nagar": {
+  "km": 0.12,
+  "lat": 28.5703165,
+  "lon": 77.2375522,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "sai-academy-makeup-hair-studio--lajpat-nagar": {
+  "km": 0.46,
+  "lat": 28.568011,
+  "lon": 77.2429114,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "shweta-gaur-makeup-artist-bollywood-makeup-school--lajpat-nagar": {
+  "km": 0.25,
+  "lat": 28.571553,
+  "lon": 77.237274,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "taran-virdi--lajpat-nagar": {
+  "km": 0.25,
+  "lat": 28.571778,
+  "lon": 77.2382122,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "uk-international-london-beauty-school--lajpat-nagar": {
+  "km": 0.27,
+  "lat": 28.5718419,
+  "lon": 77.2374114,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "vlcc-school-of-beauty--lajpat-nagar": {
+  "km": 0.25,
+  "lat": 28.5717322,
+  "lon": 77.2377508,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "alroz-aviation--lajpat-nagar": {
+  "km": 0.69,
+  "lat": 28.5757612,
+  "lon": 77.239201,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "skylark-institute-of-travel--lajpat-nagar": {
+  "km": 0.55,
+  "lat": 28.5744208,
+  "lon": 77.2396958,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "studio-19-modeling-academy--lajpat-nagar": {
+  "km": 0.7,
+  "lat": 28.5758118,
+  "lon": 77.2391504,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "permanent-foundation-madhulika-upadhyay--lajpat-nagar": {
+  "km": 0.18,
+  "lat": 28.5709932,
+  "lon": 77.2394709,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ }
+}

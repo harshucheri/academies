@@ -93,7 +93,7 @@
        "worthKind": "",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": null,
+        "km": 0.12,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20A-22%2C%201st%20and%202nd%20floor%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
@@ -154,7 +154,7 @@
        "worthKind": "",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": null,
+        "km": 0.46,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Sai%20Academy%20Makeup%20%26%20Hair%20Studio%2C%20J-2-B%2C%20below%20Hira%20Sweets%2C%20Central%20Market%2C%20Lajpat%20Nagar%20II%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
@@ -184,7 +184,7 @@
        "worthKind": "",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": null,
+        "km": 0.25,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Shweta%20Gaur%20Makeup%20Artist%20/%20Bollywood%20Makeup%20School%2C%20A-44%2C%20Veer%20Savarkar%20Marg%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
@@ -211,7 +211,7 @@
        "worthKind": "",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": null,
+        "km": 0.25,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Taran%20Virdi%2C%20Lower%20Ground%20Floor%2C%20B-70%2C%20Block%20B%2C%20Lajpat%20Nagar%20II%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
@@ -242,7 +242,7 @@
        "worthKind": "",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": null,
+        "km": 0.27,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=UK%20International%20London%20Beauty%20School%2C%202nd%20Floor%2C%20B-6%2C%20Block%20B%2C%20Lajpat%20Nagar%20II%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
@@ -271,7 +271,7 @@
        "worthKind": "",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": null,
+        "km": 0.25,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20Plot%20No%202%2C%20Block%20B%2C%20Veer%20Savarkar%20Marg%2C%20near%20Axis%20Bank%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
@@ -2702,7 +2702,7 @@
        "worthKind": "",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": null,
+        "km": 0.69,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Alroz%20Aviation%2C%20B-113%2C%20Lajpat%20Nagar%201%2C%201st%20floor%2C%20Lajpat%20Nagar%2C%20Delhi",
@@ -2762,7 +2762,7 @@
        "worthKind": "",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": null,
+        "km": 0.55,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Skylark%20Institute%20of%20Travel%2C%20C-1/108%2C%20Lajpat%20Nagar%201%2C%20Lajpat%20Nagar%2C%20Delhi",
@@ -6630,7 +6630,7 @@
        "worthKind": "own",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": null,
+        "km": 0.55,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Skylark%20Institute%20of%20Travel%2C%20C-1/108%2C%20Lajpat%20Nagar%201%2C%20Lajpat%20Nagar%2C%20Delhi",
@@ -7277,8 +7277,8 @@
        "worthKind": "",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": null,
-        "basis": "area"
+        "km": 0.7,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Studio%2019%20Modeling%20Academy%2C%20B-113%2C%20Lajpat%20Nagar%201%2C%201st%20Floor%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
@@ -7720,7 +7720,7 @@
        "worthKind": "own",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": null,
+        "km": 0.25,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20Plot%20No%202%2C%20Block%20B%2C%20Veer%20Savarkar%20Marg%2C%20near%20Axis%20Bank%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
@@ -8079,8 +8079,8 @@
        "worthKind": "",
        "metro": {
         "station": "Lajpat Nagar",
-        "km": null,
-        "basis": "area"
+        "km": 0.18,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Permanent%20Foundation%20-%20Madhulika%20Upadhyay%2C%20C-12%2C%20Lajpat%20Nagar%20Market%202%2C%20South%20Delhi%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
