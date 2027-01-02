@@ -671,6 +671,29 @@ ROWS = [
     ("Karol Bagh", "tattoo-studio", "New Delhi Tattoo",
      "16A/2, W.E.A., Karol Bagh, New Delhi 110060",
      "https://www.newdelhitattoo.com/", ""),
+    # ---- Studios and production: each address read off the studio's own site.
+    ("Jasola Apollo", "studio-and-production", "Maestro Film and Music Studios",
+     "B25, First Floor, Pocket B, Okhla Phase I, Okhla Industrial Estate, Delhi 110020",
+     "https://maestrofilmandmusicstudios.in/about-us/", ""),
+    ("Harkesh Nagar Okhla", "studio-and-production", "Manndakini Universal Studios",
+     "A/127, First Floor, Okhla Phase II, New Delhi 110020",
+     "https://manndakiniuniversalstudio.in/",
+     "The map listing gives the same building as A-127, DDA Shed, Block A, Okhla Phase II."),
+    ("Harkesh Nagar Okhla", "studio-and-production", "SW Studios",
+     "E-40/7, Second Floor, Okhla Phase 2, New Delhi 110020",
+     "https://swstudios.in/",
+     "The map listing gives the same building as E-40/7, Pocket D, Okhla Phase II."),
+    ("Malviya Nagar", "studio-and-production", "Studio309",
+     "A-11, Geetanjali Marg, Shivalik, New Delhi 110017",
+     "https://studio309.in/contact_us.html",
+     "An ad film house with offices in Delhi, Mumbai and Bangalore. The walk time is measured to the address point for A-11 Geetanjali Marg; the studio itself has no place listing on the map."),
+    ("Okhla NSIC", "studio-and-production", "Pixel Film Production",
+     "211, Okhla Industrial Estate, Phase III, New Delhi 110020",
+     "https://www.pixelfilmproduction.com/contacts",
+     "The walk time is measured to the address point for 211, Okhla Industrial Estate Phase 3 Road; the company itself has no place listing on the map. Its own site also lists a studio at 40/10, Basement, C R Park, which is not this row."),
+    ("Sarita Vihar", "studio-and-production", "Studiomaker",
+     "F-32, Okhla Industrial Area, Phase-I, New Delhi 110020",
+     "https://studiomaker.in/contact/", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
@@ -791,7 +814,7 @@ def main():
                 if pkm <= 2.5:
                     row["km"] = round(pkm, 1)
                     row["min"] = max(1, int(round(pkm * 1.35 / 0.075)))
-                    row["fix"] = "place"
+                    row["fix"] = "address" if pl.get("kind") == "address-point" else "place"
                     row["pt"] = [pl["lat"], pl["lon"]]
                     st["employers"].append(row)
                     continue

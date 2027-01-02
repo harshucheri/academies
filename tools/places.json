@@ -298,5 +298,43 @@
   "lon": 77.2464088,
   "place": "Tattoo Villa, 2nd Floor K100, Central Market, Lajpat Nagar II (Google Maps place page, 2 Jan 2027)",
   "why": "tattoo villa,lajpat nagar"
+ },
+ "Maestro Film and Music Studios": {
+  "lat": 28.5328604,
+  "lon": 77.2794015,
+  "place": "Maestro Film and Music Studios",
+  "why": "maestro,okhla"
+ },
+ "Manndakini Universal Studios": {
+  "lat": 28.5318336,
+  "lon": 77.2714714,
+  "place": "Manndakini Universal Studios",
+  "why": "manndakini"
+ },
+ "SW Studios": {
+  "lat": 28.5371594,
+  "lon": 77.2705805,
+  "place": "SW Studios",
+  "why": "sw,studios"
+ },
+ "Studio309": {
+  "lat": 28.5328001,
+  "lon": 77.2057776,
+  "place": "A-11, Geetanjali Marg, Block A, Shivalik Colony",
+  "why": "geetanjali",
+  "kind": "address-point"
+ },
+ "Pixel Film Production": {
+  "lat": 28.5518319,
+  "lon": 77.2687443,
+  "place": "211, Okhla Industrial Estate Phase 3 Rd",
+  "why": "okhla,phase3",
+  "kind": "address-point"
+ },
+ "Studiomaker": {
+  "lat": 28.519005,
+  "lon": 77.2810983,
+  "place": "Studiomaker",
+  "why": "studiomaker"
  }
 }

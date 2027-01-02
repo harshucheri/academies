@@ -935,6 +935,23 @@
      "fix": "commercial"
     },
     {
+     "id": "manndakini-universal-studios--harkesh-nagar-okhla",
+     "n": "Manndakini Universal Studios",
+     "s": "studio-and-production",
+     "a": "A/127, First Floor, Okhla Phase II, New Delhi 110020",
+     "src": "https://manndakiniuniversalstudio.in/",
+     "st": "harkesh-nagar-okhla",
+     "stn": "Harkesh Nagar Okhla",
+     "note": "The map listing gives the same building as A-127, DDA Shed, Block A, Okhla Phase II.",
+     "km": 1.3,
+     "min": 23,
+     "fix": "place",
+     "pt": [
+      28.5318336,
+      77.2714714
+     ]
+    },
+    {
      "id": "okhla-industrial-and-studio-pocket--harkesh-nagar-okhla",
      "n": "Okhla industrial and studio pocket",
      "s": "studio-and-production",
@@ -944,6 +961,23 @@
      "stn": "Harkesh Nagar Okhla",
      "note": "A cluster: print, packaging and production units with post-production and audio studios through Phases I to III. Tenants are not named here because none was verified one by one.",
      "cluster": true
+    },
+    {
+     "id": "sw-studios--harkesh-nagar-okhla",
+     "n": "SW Studios",
+     "s": "studio-and-production",
+     "a": "E-40/7, Second Floor, Okhla Phase 2, New Delhi 110020",
+     "src": "https://swstudios.in/",
+     "st": "harkesh-nagar-okhla",
+     "stn": "Harkesh Nagar Okhla",
+     "note": "The map listing gives the same building as E-40/7, Pocket D, Okhla Phase II.",
+     "km": 0.8,
+     "min": 14,
+     "fix": "place",
+     "pt": [
+      28.5371594,
+      77.2705805
+     ]
     }
    ],
    "nearby": [
@@ -1348,6 +1382,22 @@
      "src": "https://www.elloracreations.com/contactus.html",
      "st": "jasola-apollo",
      "stn": "Jasola Apollo"
+    },
+    {
+     "id": "maestro-film-and-music-studios--jasola-apollo",
+     "n": "Maestro Film and Music Studios",
+     "s": "studio-and-production",
+     "a": "B25, First Floor, Pocket B, Okhla Phase I, Okhla Industrial Estate, Delhi 110020",
+     "src": "https://maestrofilmandmusicstudios.in/about-us/",
+     "st": "jasola-apollo",
+     "stn": "Jasola Apollo",
+     "km": 0.7,
+     "min": 13,
+     "fix": "place",
+     "pt": [
+      28.5328604,
+      77.2794015
+     ]
     }
    ],
    "nearby": [
@@ -1586,7 +1636,16 @@
      ]
     }
    ],
-   "nearby": []
+   "nearby": [
+    {
+     "id": "pixel-film-production--okhla-nsic",
+     "n": "Pixel Film Production",
+     "s": "studio-and-production",
+     "km": 1.0,
+     "stn": "Okhla NSIC",
+     "slug": "okhla-nsic"
+    }
+   ]
   },
   {
    "slug": "karkarduma",
@@ -1916,6 +1975,23 @@
    "lon": 77.204824,
    "employers": [
     {
+     "id": "studio309--malviya-nagar",
+     "n": "Studio309",
+     "s": "studio-and-production",
+     "a": "A-11, Geetanjali Marg, Shivalik, New Delhi 110017",
+     "src": "https://studio309.in/contact_us.html",
+     "st": "malviya-nagar",
+     "stn": "Malviya Nagar",
+     "note": "An ad film house with offices in Delhi, Mumbai and Bangalore. The walk time is measured to the address point for A-11 Geetanjali Marg; the studio itself has no place listing on the map.",
+     "km": 0.4,
+     "min": 8,
+     "fix": "address",
+     "pt": [
+      28.5328001,
+      77.2057776
+     ]
+    },
+    {
      "id": "swastika-films-post-production--malviya-nagar",
      "n": "Swastika Films (post production)",
      "s": "studio-and-production",
@@ -2184,6 +2260,23 @@
      "src": "https://culturekarkhana.com/contact/",
      "st": "okhla-nsic",
      "stn": "Okhla NSIC"
+    },
+    {
+     "id": "pixel-film-production--okhla-nsic",
+     "n": "Pixel Film Production",
+     "s": "studio-and-production",
+     "a": "211, Okhla Industrial Estate, Phase III, New Delhi 110020",
+     "src": "https://www.pixelfilmproduction.com/contacts",
+     "st": "okhla-nsic",
+     "stn": "Okhla NSIC",
+     "note": "The walk time is measured to the address point for 211, Okhla Industrial Estate Phase 3 Road; the company itself has no place listing on the map. Its own site also lists a studio at 40/10, Basement, C R Park, which is not this row.",
+     "km": 0.5,
+     "min": 9,
+     "fix": "address",
+     "pt": [
+      28.5518319,
+      77.2687443
+     ]
     }
    ],
    "nearby": []
@@ -2851,6 +2944,41 @@
     }
    ],
    "nearby": []
+  },
+  {
+   "slug": "sarita-vihar",
+   "name": "Sarita Vihar",
+   "al": "",
+   "lat": 28.52864,
+   "lon": 77.28835,
+   "employers": [
+    {
+     "id": "studiomaker--sarita-vihar",
+     "n": "Studiomaker",
+     "s": "studio-and-production",
+     "a": "F-32, Okhla Industrial Area, Phase-I, New Delhi 110020",
+     "src": "https://studiomaker.in/contact/",
+     "st": "sarita-vihar",
+     "stn": "Sarita Vihar",
+     "km": 1.3,
+     "min": 23,
+     "fix": "place",
+     "pt": [
+      28.519005,
+      77.2810983
+     ]
+    }
+   ],
+   "nearby": [
+    {
+     "id": "maestro-film-and-music-studios--jasola-apollo",
+     "n": "Maestro Film and Music Studios",
+     "s": "studio-and-production",
+     "km": 1.0,
+     "stn": "Jasola Apollo",
+     "slug": "jasola-apollo"
+    }
+   ]
   },
   {
    "slug": "seva-teerth",
