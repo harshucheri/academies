@@ -510,6 +510,30 @@ ROWS = [
     ("Karol Bagh", "spa", "Fabio Spa",
      "1st Floor, 15A/61, Ajmal Khan Road, Block 15A, W.E.A., Karol Bagh, New Delhi 110005",
      "https://fabiospa.com/contact-us/", ""),
+
+    # ---- bakeries, outlet addresses from the chain's own store locator
+    ("Rajiv Chowk", "bakery", "Theobroma, Connaught Place",
+     "D-28, Ground Floor, Inner Circle, Connaught Place, New Delhi 110001",
+     "https://theobroma.in/store-locator/new-delhi/connaught-place-new-delhi", ""),
+    ("Lajpat Nagar", "bakery", "Theobroma, Lajpat Nagar",
+     "K-98, Ground Floor, Lajpat Nagar II, New Delhi 110024",
+     "https://theobroma.in/store-locator/new-delhi/theobroma-lajpat-nagar-new-delhi", ""),
+
+    # ---- studios and production, addresses from each studio's own contact page
+    ("Okhla NSIC", "studio-and-production", "Citrus Studio",
+     "E-48/3, 2nd Floor, Okhla Industrial Estate Phase 2, New Delhi 110020",
+     "https://citrusstudio.in/contact", ""),
+    ("Okhla NSIC", "studio-and-production", "Culture Karkhana",
+     "D-9/2, Pocket D, Okhla Phase I, Okhla Industrial Estate, New Delhi 110020",
+     "https://culturekarkhana.com/contact/", ""),
+    ("Jasola Apollo", "studio-and-production", "Ellora Creations",
+     "F-23/1, Okhla Industrial Area Phase II, New Delhi 110020",
+     "https://www.elloracreations.com/contactus.html", ""),
+
+    # ---- sales and call centres, address from the company's own locations page
+    ("Barakhambha Road", "sales-and-call-centres", "Genpact",
+     "12A, Ground Floor, Prakash Deep Building 7, Tolstoy Marg, New Delhi 110001",
+     "https://www.genpact.com/about-us/locations", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}

@@ -232,5 +232,11 @@
   "lon": 77.2234847,
   "place": "The Taj Mahal Hotel, Motilal Nehru Marg / Mansingh Road, New Delhi (OSM tourism=hotel)",
   "why": "taj,mansingh,motilal nehru marg"
+ },
+ "Theobroma, Connaught Place": {
+  "lat": 28.63387,
+  "lon": 77.22152,
+  "place": "Theobroma, Middle Circle, Connaught Place, New Delhi (OSM shop=pastry)",
+  "why": "theobroma,inner circle,connaught place"
  }
 }
