@@ -3038,7 +3038,7 @@
        "worthKind": "",
        "metro": {
         "station": "Delhi Aerocity",
-        "km": null,
+        "km": 0.24,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=TNC%20Aviation%2C%20Worldmark%201%2C%20Aerocity%2C%20Aerocity%2C%20Delhi",
@@ -3072,7 +3072,7 @@
        "worthKind": "",
        "metro": {
         "station": "Barakhamba Road",
-        "km": null,
+        "km": 0.2,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Air%20Grace%20Aviation%20Academy%2C%20514%2C%205th%20floor%20and%20208%2C%202nd%20floor%2C%20New%20Delhi%20House%2C%20Barakhamba%20Road%2C%20near%20metro%20gate%206%2C%20Barakhamba%20Road%2C%20Delhi",
@@ -3183,9 +3183,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Yashobhoomi Dwarka Sector 25",
-        "km": null,
-        "basis": "area"
+        "station": "Dwarka Sector 21",
+        "km": 0.05,
+        "basis": "address",
+        "wasStation": "Yashobhoomi Dwarka Sector 25"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=CITA%20Aviation%20Academy%2C%20Mahadev%20Tower%2C%20A-1/17/1%2C%20Sector%2023B%2C%20opposite%20Yashobhoomi%2C%20Dwarka%20Sector%2023%2C%20Delhi",
        "phone": "",
@@ -3298,8 +3299,8 @@
        "worthKind": "",
        "metro": {
         "station": "Laxmi Nagar",
-        "km": null,
-        "basis": "area"
+        "km": 0.28,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=CEA%20Aviation%2C%20H-58%2C%20upper%20ground%20floor%2C%20Main%20Vikas%20Marg%2C%20near%20metro%20pillar%2037%2C%20Laxmi%20Nagar%2C%20Delhi",
        "phone": "",
@@ -3335,7 +3336,7 @@
        "worthKind": "",
        "metro": {
         "station": "Dashrath Puri",
-        "km": null,
+        "km": 0.41,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Skylynn%20Aviation%2C%20E-9%2C%20Mahavir%20Enclave%20Part%201%2C%20Mahavir%20Enclave%2C%20Delhi",
@@ -6530,7 +6531,7 @@
        "worthKind": "own",
        "metro": {
         "station": "Barakhamba Road",
-        "km": null,
+        "km": 0.2,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Air%20Grace%20Aviation%20Academy%2C%20514%2C%205th%20floor%20and%20208%2C%202nd%20floor%2C%20New%20Delhi%20House%2C%20Barakhamba%20Road%2C%20near%20metro%20gate%206%2C%20Barakhamba%20Road%2C%20Delhi",

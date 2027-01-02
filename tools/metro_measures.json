@@ -695,5 +695,41 @@
   "lon": 77.1901879,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "tnc-aviation--aerocity": {
+  "km": 0.24,
+  "lat": 28.5506426,
+  "lon": 77.1221288,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "air-grace-aviation-academy--barakhamba-road": {
+  "km": 0.2,
+  "lat": 28.6298603,
+  "lon": 77.2229918,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "cita-aviation-academy--dwarka-sector-23": {
+  "km": 0.05,
+  "lat": 28.5519906,
+  "lon": 77.0580654,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Dwarka Sector 21"
+ },
+ "cea-aviation--laxmi-nagar": {
+  "km": 0.28,
+  "lat": 28.6322469,
+  "lon": 77.2797068,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "skylynn-aviation--mahavir-enclave": {
+  "km": 0.41,
+  "lat": 28.5982233,
+  "lon": 77.0813804,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }
