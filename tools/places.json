@@ -348,5 +348,41 @@
   "lon": 77.2233635,
   "place": "Riya - The Travel Expert | New Delhi",
   "why": "riya,barakhamba"
+ },
+ "Lakme Salon, Chittaranjan Park": {
+  "lat": 28.5419116,
+  "lon": 77.2476919,
+  "place": "Lakme Salon CR Park",
+  "why": "lakme"
+ },
+ "Lakme Salon, Ramphal Chowk Sector 7 Dwarka": {
+  "lat": 28.5843177,
+  "lon": 77.0711011,
+  "place": "Lakme Salon Ramphal Chowk",
+  "why": "lakme"
+ },
+ "Lakme Salon, Greater Kailash II": {
+  "lat": 28.5335245,
+  "lon": 77.2440022,
+  "place": "Lakme Salon GK2",
+  "why": "lakme"
+ },
+ "Lakme Salon, South Extension II": {
+  "lat": 28.5683701,
+  "lon": 77.219159,
+  "place": "Lakme Salon South Ex",
+  "why": "lakme"
+ },
+ "Lakme Salon, Vasant Vihar": {
+  "lat": 28.5585253,
+  "lon": 77.1641093,
+  "place": "Lakme Salon Basant Lok",
+  "why": "lakme"
+ },
+ "Lakme Salon, Janakpuri": {
+  "lat": 28.621738,
+  "lon": 77.0857751,
+  "place": "Lakme Salon Janakpuri",
+  "why": "lakme"
  }
 }

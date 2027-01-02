@@ -702,6 +702,26 @@ ROWS = [
      "119, New Delhi House, 27 Barakhamba Road, Connaught Place, New Delhi 110001",
      "https://riyagroup.travel/contact-us",
      "The map listing gives the same building as 1st Floor, 27, Barakhamba Road."),
+    # ---- Lakme Salon: branches listed on the brand's own Delhi salon locator.
+    ("Nehru Enclave", "salon", "Lakme Salon, Chittaranjan Park",
+     "No B/315, Upper Ground Floor, Block B, Chittaranjan Park, New Delhi 110019",
+     "https://salons.lakmesalon.in/location/delhi", ""),
+    ("Dwarka Sector 9", "salon", "Lakme Salon, Ramphal Chowk Sector 7 Dwarka",
+     "D-415, 1st Floor, Ramphal Chowk Road, Sector 7, Dwarka, New Delhi 110045",
+     "https://salons.lakmesalon.in/location/delhi",
+     "The map listing gives the same building as First Floor, D-415, Ramphal Chowk Rd, Block D, Palam Extension, Sector 7 Dwarka, and puts it in PIN 110077 rather than the locator's 110045."),
+    ("Greater Kailash", "salon", "Lakme Salon, Greater Kailash II",
+     "No M/61, Ground Floor, M Block Market, Greater Kailash II, New Delhi 110048",
+     "https://salons.lakmesalon.in/location/delhi", ""),
+    ("South Extension", "salon", "Lakme Salon, South Extension II",
+     "No E/32, 2nd Floor, Part 2, South Extension, New Delhi 110049",
+     "https://salons.lakmesalon.in/location/delhi", "Above McDonald's."),
+    ("Vasant Vihar", "salon", "Lakme Salon, Vasant Vihar",
+     "No 13, Community Centre, Basant Lok, Vasant Vihar, New Delhi 110057",
+     "https://salons.lakmesalon.in/location/delhi", ""),
+    ("Dabri Mor - Janakpuri South", "salon", "Lakme Salon, Janakpuri",
+     "No 240, Block C2A, Lal Sai Mandir Marg, Janakpuri, New Delhi 110058",
+     "https://salons.lakmesalon.in/location/delhi", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
