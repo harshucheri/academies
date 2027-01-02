@@ -6,9 +6,10 @@
   {
    "slug": "sales-and-call-centres",
    "name": "Sales and call centres",
-   "line": "Sales branches, call centres, tele-sales, policy and customer service.",
+   "line": "Sales branches, call centres, BPO delivery floors, tele-sales and customer service.",
    "syn": [
     "sales",
+    "bpo",
     "call centre",
     "call center",
     "tele sales",
@@ -16,8 +17,13 @@
     "insurance",
     "outbound",
     "customer support",
+    "customer service",
     "policy",
-    "branch"
+    "branch",
+    "back office",
+    "voice",
+    "delivery floor",
+    "process"
    ],
    "pin": 1
   },
@@ -198,20 +204,6 @@
     "school",
     "training"
    ]
-  },
-  {
-   "slug": "bpo-and-sales",
-   "name": "BPO and sales offices",
-   "line": "Sales, delivery floors, voice, back office.",
-   "syn": [
-    "sales",
-    "bpo",
-    "call centre",
-    "call center",
-    "back office",
-    "voice",
-    "customer support"
-   ]
   }
  ],
  "stations": [
@@ -270,6 +262,15 @@
    "lat": 28.629768,
    "lon": 77.225005,
    "employers": [
+    {
+     "id": "exl-service--barakhambha-road",
+     "n": "EXL Service",
+     "s": "sales-and-call-centres",
+     "a": "101-102, 1st Floor, New Delhi House, 27 Barakhamba Road, New Delhi 110001",
+     "src": "https://exlcares.exlservice.com/home/contact/connect-with-us",
+     "st": "barakhambha-road",
+     "stn": "Barakhambha Road"
+    },
     {
      "id": "sbi-life-insurance-amba-deep-building--barakhambha-road",
      "n": "SBI Life Insurance, Amba Deep Building",
@@ -342,15 +343,6 @@
      "km": 0.1,
      "min": 2,
      "fix": "bus_stop"
-    },
-    {
-     "id": "exl-service--barakhambha-road",
-     "n": "EXL Service",
-     "s": "bpo-and-sales",
-     "a": "101-102, 1st Floor, New Delhi House, 27 Barakhamba Road, New Delhi 110001",
-     "src": "https://exlcares.exlservice.com/home/contact/connect-with-us",
-     "st": "barakhambha-road",
-     "stn": "Barakhambha Road"
     }
    ]
   },
@@ -393,6 +385,18 @@
    "lon": 77.120795,
    "employers": [
     {
+     "id": "accenture--delhi-aerocity",
+     "n": "Accenture",
+     "s": "sales-and-call-centres",
+     "a": "Worldmark 3, 5th Floor, Aerocity Hospitality District, New Delhi 110037",
+     "src": "https://www.accenture.com/en/about/location",
+     "st": "delhi-aerocity",
+     "stn": "Delhi Aerocity",
+     "km": 0.3,
+     "min": 5,
+     "fix": "building"
+    },
+    {
      "id": "andaz-delhi--delhi-aerocity",
      "n": "Andaz Delhi",
      "s": "hotel",
@@ -427,18 +431,6 @@
      "km": 0.3,
      "min": 5,
      "fix": "hotel"
-    },
-    {
-     "id": "accenture--delhi-aerocity",
-     "n": "Accenture",
-     "s": "bpo-and-sales",
-     "a": "Worldmark 3, 5th Floor, Aerocity Hospitality District, New Delhi 110037",
-     "src": "https://www.accenture.com/en/about/location",
-     "st": "delhi-aerocity",
-     "stn": "Delhi Aerocity",
-     "km": 0.3,
-     "min": 5,
-     "fix": "building"
     }
    ]
   },

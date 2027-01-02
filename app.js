@@ -422,7 +422,7 @@ function renderEmpBody() {
   const sectors = EMP.sectors.slice().sort((a, b) => (a.pin || 99) - (b.pin || 99));
   body.innerHTML = sectors.map((s) => {
     const rows = empAll().filter((e) => e.s === s.slug)
-      .sort((a, b) => (b.lead ? 1 : 0) - (a.lead ? 1 : 0));
+      .sort((a, b) => ((b.lead ? 1 : 0) - (a.lead ? 1 : 0)) || a.n.localeCompare(b.n));
     if (!rows.length) return '';
     return `<section class="emp-block${s.pin ? ' is-pinned' : ''}">
       <h2 class="emp-h2">${esc(s.name)} <span class="emp-count">${rows.length}</span></h2>

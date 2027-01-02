@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 SECTORS = [
     ("sales-and-call-centres", "Sales and call centres",
-     "Sales branches, call centres, tele-sales, policy and customer service."),
+     "Sales branches, call centres, BPO delivery floors, tele-sales and customer service."),
     ("hospital-and-diagnostics", "Hospitals and diagnostics", "Nursing, wards, theatres, labs, imaging, front desk."),
     ("hotel", "Hotels", "Front office, housekeeping, kitchens, banquets."),
     ("salon", "Salons and barbershops", "Makeup, beauty, hair, skin, nails, grooming."),
@@ -28,7 +28,6 @@ SECTORS = [
     ("retail-and-mall", "Retail and malls", "Stores, mall operations, visual merchandising."),
     ("corporate-office", "Corporate offices", "Head offices and registered offices."),
     ("education-and-training", "Education and training", "Colleges, universities, institutes."),
-    ("bpo-and-sales", "BPO and sales offices", "Sales, delivery floors, voice, back office."),
 ]
 
 # (station, sector, name, address, source, note)
@@ -77,7 +76,7 @@ ROWS = [
     ("Barakhambha Road", "media-and-broadcast", "Hindustan Times (HT House)",
      "Hindustan Times House, 18-20 Kasturba Gandhi Marg, New Delhi 110001",
      "https://www.hindustantimes.com/contact-us", ""),
-    ("Barakhambha Road", "bpo-and-sales", "EXL Service",
+    ("Barakhambha Road", "sales-and-call-centres", "EXL Service",
      "101-102, 1st Floor, New Delhi House, 27 Barakhamba Road, New Delhi 110001",
      "https://exlcares.exlservice.com/home/contact/connect-with-us", ""),
 
@@ -261,7 +260,7 @@ ROWS = [
      "https://www.maxhealthcare.in/hospital-network/blk-max-super-speciality-hospital-delhi", ""),
 
     # ---- Delhi Aerocity
-    ("Delhi Aerocity", "bpo-and-sales", "Accenture",
+    ("Delhi Aerocity", "sales-and-call-centres", "Accenture",
      "Worldmark 3, 5th Floor, Aerocity Hospitality District, New Delhi 110037",
      "https://www.accenture.com/en/about/location", ""),
     ("Delhi Aerocity", "hotel", "Pullman New Delhi Aerocity",
@@ -436,11 +435,10 @@ PIN_ORDER = ["sales-and-call-centres", "hospital-and-diagnostics", "salon", "tra
 # these beside the sector's own name, so "cabin crew" finds Travel and airlines
 # without a second taxonomy existing anywhere.
 SYNS = {
-    "sales-and-call-centres": ["sales", "call centre", "call center", "tele sales", "telesales", "insurance", "outbound", "customer support", "policy", "branch"],
+    "sales-and-call-centres": ["sales", "bpo", "call centre", "call center", "tele sales", "telesales", "insurance", "outbound", "customer support", "customer service", "policy", "branch", "back office", "voice", "delivery floor", "process"],
     "hospital-and-diagnostics": ["nursing", "nurse", "hospital", "diagnostics", "medical", "ward"],
     "salon": ["makeup", "make up", "beauty", "salon", "hair", "barber", "grooming", "nail"],
     "travel-and-airline": ["flight attendant", "cabin crew", "air hostess", "aviation", "airline", "travel", "ticketing"],
-    "bpo-and-sales": ["sales", "bpo", "call centre", "call center", "back office", "voice", "customer support"],
     "hotel": ["hotel", "hospitality", "front office", "housekeeping", "banquet"],
     "spa": ["spa", "wellness", "massage", "therapy"],
     "bakery": ["bakery", "baker", "patisserie", "cake"],
