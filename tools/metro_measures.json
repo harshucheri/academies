@@ -1059,5 +1059,12 @@
   "lon": 77.2342542,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "pachouli-school-of-aesthetics-nutrition-and-wellness--shivalik": {
+  "km": 0.43,
+  "lat": 28.532816,
+  "lon": 77.205666,
+  "basis": "address",
+  "src": "Branch address from pachouli.in/locations, point read off that address, 2 Jan 2027"
  }
 }

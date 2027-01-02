@@ -2182,7 +2182,7 @@
        "worthKind": "",
        "metro": {
         "station": "Malviya Nagar",
-        "km": null,
+        "km": 0.43,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%20A-13%2C%20Geetanjali%20Marg%2C%20Shivalik%2C%20Shivalik%2C%20Delhi",
@@ -7967,7 +7967,7 @@
        "worthKind": "",
        "metro": {
         "station": "Malviya Nagar",
-        "km": null,
+        "km": 0.43,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%20A-13%2C%20Geetanjali%20Marg%2C%20Shivalik%2C%20Shivalik%2C%20Delhi",
