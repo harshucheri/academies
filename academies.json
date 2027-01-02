@@ -492,7 +492,7 @@
        "worthKind": "",
        "metro": {
         "station": "Preet Vihar",
-        "km": null,
+        "km": 0.37,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20C-51%2C%20Preet%20Vihar%2C%20Preet%20Vihar%2C%20Delhi",
@@ -552,7 +552,7 @@
        "worthKind": "",
        "metro": {
         "station": "Preet Vihar",
-        "km": null,
+        "km": 0.19,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=iForever%20International%20Academy%2C%20G85%2C%20Preet%20Vihar%2C%20near%20Preet%20Vihar%20metro%2C%20Preet%20Vihar%2C%20Delhi",
@@ -985,7 +985,7 @@
        "worthKind": "",
        "metro": {
         "station": "Malviya Nagar",
-        "km": null,
+        "km": 0.37,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%2012/168%2C%20Block%20E%2C%20Malviya%20Nagar%2C%20Malviya%20Nagar%2C%20Delhi",
@@ -3475,8 +3475,8 @@
        "worthKind": "",
        "metro": {
         "station": "Preet Vihar",
-        "km": null,
-        "basis": "area"
+        "km": 0.49,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Aptech%20Aviation%20Academy%2C%2081%2C%20Defence%20Enclave%2C%20Vikas%20Marg%2C%20Preet%20Vihar%2C%20Delhi",
        "phone": "",
@@ -7084,8 +7084,8 @@
        "worthKind": "",
        "metro": {
         "station": "Karol Bagh",
-        "km": null,
-        "basis": "area"
+        "km": 0.72,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=JDVC%20-%20Janki%20Devi%20Vocational%20Centre%2C%20Janki%20Devi%20Memorial%20College%2C%20Sir%20Ganga%20Ram%20Hospital%20Marg%2C%20near%20Karol%20Bagh%20Metro%20Station%2C%20New%20Delhi%20110060%2C%20Karol%20Bagh%2C%20Delhi",
        "phone": "",
@@ -7111,8 +7111,8 @@
        "worthKind": "",
        "metro": {
         "station": "Karol Bagh",
-        "km": null,
-        "basis": "area"
+        "km": 0.98,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=WIGP%20-%20model%20training%2C%203345-46%2C%20Pyarelal%20Road%2C%20near%20R%20C%20Jewellers%20and%20Karol%20Bagh%20Police%20Station%2C%20Block%2044Q%2C%20Christian%20Colony%2C%20Karol%20Bagh%2C%20New%20Delhi%20110005%2C%20Karol%20Bagh%2C%20Delhi",
        "phone": "",
@@ -7321,8 +7321,8 @@
        "worthKind": "",
        "metro": {
         "station": "Malviya Nagar",
-        "km": null,
-        "basis": "area"
+        "km": 0.73,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=HKMT%20Models%20-%20Hemant%20Kaila%20Model%20Trainer%2C%20C-15%2C%20Basement%2C%20Malviya%20Nagar%20Main%20Market%2C%20near%20Haldiram%2C%20New%20Delhi%20110017%2C%20Malviya%20Nagar%2C%20Delhi",
        "phone": "",
@@ -8581,8 +8581,8 @@
        "worthKind": "",
        "metro": {
         "station": "Dwarka Sector 9",
-        "km": null,
-        "basis": "area"
+        "km": 0.46,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Apeejay%20Institute%20of%20Mass%20Communication%20%28AIMC%29%2C%20Institutional%20Area%2C%20Sector%208%2C%20Dwarka%2C%20near%20Dwarka%20Sector%209%20Metro%20Station%2C%20New%20Delhi%20110077%2C%20Dwarka%20Sector%208%2C%20Delhi",
        "phone": "",
@@ -8623,7 +8623,7 @@
        "worthKind": "",
        "metro": {
         "station": "Dwarka Sector 9",
-        "km": null,
+        "km": 0.52,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Trinity%20Institute%20of%20Professional%20Studies%2C%20Institutional%20Area%2C%20Sector%209%2C%20Dwarka%2C%20New%20Delhi%20110077%2C%20Dwarka%20Sector%209%2C%20Delhi",
@@ -8903,9 +8903,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Karol Bagh",
-        "km": null,
-        "basis": "area"
+        "station": "Rajendra Place",
+        "km": 0.42,
+        "basis": "address",
+        "wasStation": "Karol Bagh"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=RKFMA%20-%20R%20K%20Films%20and%20Media%20Academy%2C%208A/8%2C%20W.E.A.%2C%20Karol%20Bagh%2C%20behind%20MTNL%20Telephone%20Exchange%20on%20Pusa%20Road%2C%20New%20Delhi%20110005%2C%20Karol%20Bagh%2C%20Delhi",
        "phone": "",
@@ -9609,9 +9610,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Karol Bagh",
-        "km": null,
-        "basis": "area"
+        "station": "Rajendra Place",
+        "km": 0.42,
+        "basis": "address",
+        "wasStation": "Karol Bagh"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=RKFMA%20-%20R%20K%20Films%20and%20Media%20Academy%2C%208A/8%2C%20W.E.A.%2C%20Karol%20Bagh%2C%20behind%20MTNL%20Telephone%20Exchange%20on%20Pusa%20Road%2C%20New%20Delhi%20110005%2C%20Karol%20Bagh%2C%20Delhi",
        "phone": "",

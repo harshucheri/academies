@@ -514,5 +514,76 @@
   "lon": 77.2324302,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "orane-international--preet-vihar": {
+  "km": 0.37,
+  "lat": 28.6391722,
+  "lon": 77.2925474,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "iforever-international-academy--preet-vihar": {
+  "km": 0.19,
+  "lat": 28.6424087,
+  "lon": 77.2968899,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "orane-international--malviya-nagar": {
+  "km": 0.37,
+  "lat": 28.6391722,
+  "lon": 77.2925474,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "aptech-aviation-academy--preet-vihar": {
+  "km": 0.49,
+  "lat": 28.641853,
+  "lon": 77.29028,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "jdvc-janki-devi-vocational-centre--karol-bagh": {
+  "km": 0.72,
+  "lat": 28.6376201,
+  "lon": 77.1899213,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "wigp-model-training--karol-bagh": {
+  "km": 0.98,
+  "lat": 28.6524557,
+  "lon": 77.1914621,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "hkmt-models-hemant-kaila-model-trainer--malviya-nagar": {
+  "km": 0.73,
+  "lat": 28.5341698,
+  "lon": 77.2094506,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "apeejay-institute-of-mass-communication-aimc--dwarka-sector-8": {
+  "km": 0.46,
+  "lat": 28.5751734,
+  "lon": 77.0699161,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "trinity-institute-of-professional-studies--dwarka-sector-9": {
+  "km": 0.52,
+  "lat": 28.5778071,
+  "lon": 77.0618218,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "rkfma-r-k-films-and-media-academy--karol-bagh": {
+  "km": 0.42,
+  "lat": 28.6441923,
+  "lon": 77.1821566,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Rajendra Place"
  }
 }
