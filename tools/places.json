@@ -596,5 +596,23 @@
   "lon": 77.2273045,
   "place": "Toni & Guy",
   "why": "shop-in-mall"
+ },
+ "Bikanervala, Sector 12 Dwarka": {
+  "lat": 28.5966087,
+  "lon": 77.0417524,
+  "place": "Bikanervala | Dwarka Delhi",
+  "why": "bikanervala"
+ },
+ "Barbeque Nation, Rajouri Garden": {
+  "lat": 28.6484131,
+  "lon": 77.1222522,
+  "place": "Barbeque Nation Rajouri Garden",
+  "why": "bbq"
+ },
+ "Maruti Suzuki India": {
+  "lat": 28.5399032,
+  "lon": 77.1541331,
+  "place": "Maruti Suzuki India Head Office",
+  "why": "maruti"
  }
 }

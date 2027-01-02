@@ -879,6 +879,41 @@
    "nearby": []
   },
   {
+   "slug": "dwarka-sector-12",
+   "name": "Dwarka Sector 12",
+   "al": "",
+   "lat": 28.592236,
+   "lon": 77.040732,
+   "employers": [
+    {
+     "id": "bikanervala-sector-12-dwarka--dwarka-sector-12",
+     "n": "Bikanervala, Sector 12 Dwarka",
+     "s": "bakery",
+     "a": "Plot No. 10, Block A, Sector 12, Dwarka, New Delhi 110075",
+     "src": "https://bikanervala.com/pages/delhi",
+     "st": "dwarka-sector-12",
+     "stn": "Dwarka Sector 12",
+     "km": 0.5,
+     "min": 9,
+     "fix": "place",
+     "pt": [
+      28.5966087,
+      77.0417524
+     ]
+    }
+   ],
+   "nearby": [
+    {
+     "id": "o2-spa-radisson-blu--dwarka-sector-13",
+     "n": "O2 Spa, Radisson Blu",
+     "s": "spa",
+     "km": 0.6,
+     "stn": "Dwarka Sector 13",
+     "slug": "dwarka-sector-13"
+    }
+   ]
+  },
+  {
    "slug": "dwarka-sector-13",
    "name": "Dwarka Sector 13",
    "al": "",
@@ -910,6 +945,14 @@
      "km": 0.6,
      "stn": "Dwarka Sector 14",
      "slug": "dwarka-sector-14"
+    },
+    {
+     "id": "bikanervala-sector-12-dwarka--dwarka-sector-12",
+     "n": "Bikanervala, Sector 12 Dwarka",
+     "s": "bakery",
+     "km": 0.8,
+     "stn": "Dwarka Sector 12",
+     "slug": "dwarka-sector-12"
     }
    ]
   },
@@ -3498,6 +3541,22 @@
      "st": "rajouri-garden",
      "stn": "Rajouri Garden",
      "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
+    },
+    {
+     "id": "barbeque-nation-rajouri-garden--rajouri-garden",
+     "n": "Barbeque Nation, Rajouri Garden",
+     "s": "restaurant-and-kitchen",
+     "a": "A2/41, 3rd Floor, Block A, Rajouri Garden, New Delhi 110027",
+     "src": "https://www.barbequenation.com/restaurants/new-delhi/block-a-rajouri-garden",
+     "st": "rajouri-garden",
+     "stn": "Rajouri Garden",
+     "km": 0.4,
+     "min": 7,
+     "fix": "place",
+     "pt": [
+      28.6484131,
+      77.1222522
+     ]
     }
    ],
    "nearby": []
@@ -3926,6 +3985,23 @@
      "pt": [
       28.5585253,
       77.1641093
+     ]
+    },
+    {
+     "id": "maruti-suzuki-india--vasant-vihar",
+     "n": "Maruti Suzuki India",
+     "s": "corporate-office",
+     "a": "1, Nelson Mandela Road, Vasant Kunj, New Delhi 110070",
+     "src": "https://www.marutisuzuki.com/corporate/reach-us",
+     "st": "vasant-vihar",
+     "stn": "Vasant Vihar",
+     "note": "Registered office and head office, read off the company's own reach-us page.",
+     "km": 2.1,
+     "min": 38,
+     "fix": "place",
+     "pt": [
+      28.5399032,
+      77.1541331
      ]
     }
    ],

@@ -750,6 +750,17 @@ ROWS = [
      "3rd Floor, 9 & 10 Bahadur Shah Zafar Marg, New Delhi 110002",
      "https://theprint.in/contact/",
      "The same building as the Indian Express; ThePrint occupies the 3rd floor."),
+    # ---- The last three: one bakery, one restaurant, one corporate office.
+    ("Dwarka Sector 12", "bakery", "Bikanervala, Sector 12 Dwarka",
+     "Plot No. 10, Block A, Sector 12, Dwarka, New Delhi 110075",
+     "https://bikanervala.com/pages/delhi", ""),
+    ("Rajouri Garden", "restaurant-and-kitchen", "Barbeque Nation, Rajouri Garden",
+     "A2/41, 3rd Floor, Block A, Rajouri Garden, New Delhi 110027",
+     "https://www.barbequenation.com/restaurants/new-delhi/block-a-rajouri-garden", ""),
+    ("Vasant Vihar", "corporate-office", "Maruti Suzuki India",
+     "1, Nelson Mandela Road, Vasant Kunj, New Delhi 110070",
+     "https://www.marutisuzuki.com/corporate/reach-us",
+     "Registered office and head office, read off the company's own reach-us page."),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
