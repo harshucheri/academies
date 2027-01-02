@@ -614,5 +614,17 @@
   "lon": 77.1541331,
   "place": "Maruti Suzuki India Head Office",
   "why": "maruti"
+ },
+ "Tattva Wellness Spa, Hyatt Centric Janakpuri": {
+  "lat": 28.6290266,
+  "lon": 77.0784734,
+  "place": "Tattva Wellness Spa & Massage Therapy - District Centre",
+  "why": "tattva"
+ },
+ "Tattva Wellness Spa, Radisson Blu Paschim Vihar": {
+  "lat": 28.6673079,
+  "lon": 77.0915186,
+  "place": "Tattva Wellness Spa & Massage Therapy - Paschim Vihar",
+  "why": "tattva"
  }
 }

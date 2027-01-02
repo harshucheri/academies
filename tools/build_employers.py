@@ -27,7 +27,7 @@ SECTORS = [
     ("studio-and-production", "Studios and production", "Shoot floors, post, audio, sets."),
     ("theatre", "Theatre and performing arts", "Stage, light, sound, front of house."),
     ("tattoo-studio", "Tattoo studios", "Artists, piercers, front desk. Most Delhi studios publish only an Instagram page, so a studio appears here only when it publishes a street address."),
-    ("travel-and-airline", "Travel and airlines", "Cabin crew and flight attendant, ticketing, city offices."),
+    ("travel-and-airline", "Travel and airlines", "Cabin crew and flight attendant, ticketing, city offices. Delhi-proper holds few airline city offices: most sit at the airport or across the NCR border, so this list is short by fact, not by omission."),
     ("retail-and-mall", "Retail and malls", "Stores, mall operations, visual merchandising."),
     ("corporate-office", "Corporate offices", "Head offices and registered offices."),
     ("education-and-training", "Education and training", "Colleges, universities, institutes."),
@@ -761,6 +761,13 @@ ROWS = [
      "1, Nelson Mandela Road, Vasant Kunj, New Delhi 110070",
      "https://www.marutisuzuki.com/corporate/reach-us",
      "Registered office and head office, read off the company's own reach-us page."),
+    # ---- Spa filled to twelve: two more Tattva outlets, each on its own page.
+    ("Janakpuri West", "spa", "Tattva Wellness Spa, Hyatt Centric Janakpuri",
+     "Tattva Wellness Spa, Hyatt Centric, District Centre, Janakpuri, New Delhi 110058",
+     "https://tattvaspa.com/locations/day-spa-in-delhi/tattva-wellness-spa-district-centre-janakpuri-delhi/", ""),
+    ("Peeragarhi", "spa", "Tattva Wellness Spa, Radisson Blu Paschim Vihar",
+     "Tattva Wellness Spa, Radisson Blu Hotel, Outer Ring Road, Sunder Vihar, Paschim Vihar, New Delhi 110087",
+     "https://tattvaspa.com/locations/day-spa-in-delhi/tattva-wellness-spa-outer-ring-rd-paschim-vihar-delhi/", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}

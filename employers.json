@@ -60,7 +60,7 @@
   {
    "slug": "travel-and-airline",
    "name": "Travel and airlines",
-   "line": "Cabin crew and flight attendant, ticketing, city offices.",
+   "line": "Cabin crew and flight attendant, ticketing, city offices. Delhi-proper holds few airline city offices: most sit at the airport or across the NCR border, so this list is short by fact, not by omission.",
    "syn": [
     "flight attendant",
     "cabin crew",
@@ -1639,7 +1639,16 @@
      ]
     }
    ],
-   "nearby": []
+   "nearby": [
+    {
+     "id": "tattva-wellness-spa-hyatt-centric-janakpuri--janakpuri-west",
+     "n": "Tattva Wellness Spa, Hyatt Centric Janakpuri",
+     "s": "spa",
+     "km": 0.9,
+     "stn": "Janakpuri West",
+     "slug": "janakpuri-west"
+    }
+   ]
   },
   {
    "slug": "janakpuri-west",
@@ -1663,6 +1672,22 @@
      "pt": [
       28.6292912,
       77.0694268
+     ]
+    },
+    {
+     "id": "tattva-wellness-spa-hyatt-centric-janakpuri--janakpuri-west",
+     "n": "Tattva Wellness Spa, Hyatt Centric Janakpuri",
+     "s": "spa",
+     "a": "Tattva Wellness Spa, Hyatt Centric, District Centre, Janakpuri, New Delhi 110058",
+     "src": "https://tattvaspa.com/locations/day-spa-in-delhi/tattva-wellness-spa-district-centre-janakpuri-delhi/",
+     "st": "janakpuri-west",
+     "stn": "Janakpuri West",
+     "km": 0.1,
+     "min": 1,
+     "fix": "place",
+     "pt": [
+      28.6290266,
+      77.0784734
      ]
     }
    ],
@@ -3142,6 +3167,32 @@
      "pt": [
       28.6487452,
       77.1576522
+     ]
+    }
+   ],
+   "nearby": []
+  },
+  {
+   "slug": "peeragarhi",
+   "name": "Peeragarhi",
+   "al": "Peera Garhi",
+   "lat": 28.679807,
+   "lon": 77.092679,
+   "employers": [
+    {
+     "id": "tattva-wellness-spa-radisson-blu-paschim-vihar--peeragarhi",
+     "n": "Tattva Wellness Spa, Radisson Blu Paschim Vihar",
+     "s": "spa",
+     "a": "Tattva Wellness Spa, Radisson Blu Hotel, Outer Ring Road, Sunder Vihar, Paschim Vihar, New Delhi 110087",
+     "src": "https://tattvaspa.com/locations/day-spa-in-delhi/tattva-wellness-spa-outer-ring-rd-paschim-vihar-delhi/",
+     "st": "peeragarhi",
+     "stn": "Peeragarhi",
+     "km": 1.4,
+     "min": 25,
+     "fix": "place",
+     "pt": [
+      28.6673079,
+      77.0915186
      ]
     }
    ],
