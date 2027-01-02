@@ -1561,6 +1561,32 @@
    "nearby": []
   },
   {
+   "slug": "janakpuri-east",
+   "name": "Janakpuri East",
+   "al": "",
+   "lat": 28.633021,
+   "lon": 77.086757,
+   "employers": [
+    {
+     "id": "theobroma-vikas-puri--janakpuri-east",
+     "n": "Theobroma, Vikas Puri",
+     "s": "bakery",
+     "a": "MID Flat No-91, Ground Floor, Block/Pocket KG-1, Housing Estate, Vikas Puri, New Delhi 110018",
+     "src": "https://theobroma.in/store-locator/new-delhi/theobroma-vikas-puri-new-delhi",
+     "st": "janakpuri-east",
+     "stn": "Janakpuri East",
+     "km": 1.0,
+     "min": 19,
+     "fix": "place",
+     "pt": [
+      28.6385132,
+      77.0782598
+     ]
+    }
+   ],
+   "nearby": []
+  },
+  {
    "slug": "janakpuri-west",
    "name": "Janakpuri West",
    "al": "",
@@ -3780,15 +3806,6 @@
    "lat": 28.643726,
    "lon": 77.11282,
    "employers": [
-    {
-     "id": "theobroma-vikas-puri--tagore-garden",
-     "n": "Theobroma, Vikas Puri",
-     "s": "bakery",
-     "a": "MID Flat No-91, Ground Floor, Block/Pocket KG-1, Housing Estate, Vikas Puri, New Delhi 110018",
-     "src": "https://theobroma.in/store-locator/new-delhi/theobroma-vikas-puri-new-delhi",
-     "st": "tagore-garden",
-     "stn": "Tagore Garden"
-    },
     {
      "id": "decathlon-pacific-mall-tagore-garden--tagore-garden",
      "n": "Decathlon, Pacific Mall Tagore Garden",

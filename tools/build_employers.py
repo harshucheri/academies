@@ -598,7 +598,7 @@ ROWS = [
     ("Rajouri Garden", "bakery", "Theobroma, Rajouri Garden",
      "J-13/56, Ground Floor, Rajouri Garden, New Delhi 110027",
      "https://theobroma.in/store-locator/new-delhi/theobroma-rajouri-garden-new-delhi", ""),
-    ("Tagore Garden", "bakery", "Theobroma, Vikas Puri",
+    ("Janakpuri East", "bakery", "Theobroma, Vikas Puri",
      "MID Flat No-91, Ground Floor, Block/Pocket KG-1, Housing Estate, Vikas Puri, New Delhi 110018",
      "https://theobroma.in/store-locator/new-delhi/theobroma-vikas-puri-new-delhi", ""),
 
