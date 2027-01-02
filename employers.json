@@ -1119,6 +1119,24 @@
      "km": 0.6,
      "min": 11,
      "fix": "hospital"
+    },
+    {
+     "id": "fabio-spa--karol-bagh",
+     "n": "Fabio Spa",
+     "s": "spa",
+     "a": "1st Floor, 15A/61, Ajmal Khan Road, Block 15A, W.E.A., Karol Bagh, New Delhi 110005",
+     "src": "https://fabiospa.com/contact-us/",
+     "st": "karol-bagh",
+     "stn": "Karol Bagh"
+    },
+    {
+     "id": "illume-luxury-spa--karol-bagh",
+     "n": "Illume Luxury Spa",
+     "s": "spa",
+     "a": "15-A/57, Ground Floor, W.E.A., Karol Bagh, New Delhi 110005",
+     "src": "https://illumeluxuryspa.com/contact-us/",
+     "st": "karol-bagh",
+     "stn": "Karol Bagh"
     }
    ]
   },
@@ -1181,6 +1199,24 @@
      "km": 0.8,
      "min": 14,
      "fix": "place"
+    },
+    {
+     "id": "tattoo-villa--lajpat-nagar",
+     "n": "Tattoo Villa",
+     "s": "tattoo-studio",
+     "a": "K-100B, 2nd Floor, Central Market, Lajpat Nagar II, New Delhi 110024",
+     "src": "https://tattooartistindelhi.com/contact-us/",
+     "st": "lajpat-nagar",
+     "stn": "Lajpat Nagar"
+    },
+    {
+     "id": "tribal-ink-tattoos--lajpat-nagar",
+     "n": "Tribal Ink Tattoos",
+     "s": "tattoo-studio",
+     "a": "A-13, Basement, Block A, Lajpat Nagar II, New Delhi 110024",
+     "src": "https://www.tribalinktattoos.com/best-tattoo-studio-delhi",
+     "st": "lajpat-nagar",
+     "stn": "Lajpat Nagar"
     }
    ]
   },

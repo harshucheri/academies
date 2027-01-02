@@ -494,6 +494,22 @@ ROWS = [
     ("Delhi Aerocity", "hotel", "Novotel New Delhi Aerocity",
      "Asset No 2, Aerocity Hospitality District, IGI Airport, New Delhi 110037",
      "https://all.accor.com/hotel/7560/index.en.shtml", ""),
+
+    # ---- tattoo studios, addresses from each studio's own site
+    ("Lajpat Nagar", "tattoo-studio", "Tribal Ink Tattoos",
+     "A-13, Basement, Block A, Lajpat Nagar II, New Delhi 110024",
+     "https://www.tribalinktattoos.com/best-tattoo-studio-delhi", ""),
+    ("Lajpat Nagar", "tattoo-studio", "Tattoo Villa",
+     "K-100B, 2nd Floor, Central Market, Lajpat Nagar II, New Delhi 110024",
+     "https://tattooartistindelhi.com/contact-us/", ""),
+
+    # ---- spas, addresses from each spa's own site
+    ("Karol Bagh", "spa", "Illume Luxury Spa",
+     "15-A/57, Ground Floor, W.E.A., Karol Bagh, New Delhi 110005",
+     "https://illumeluxuryspa.com/contact-us/", ""),
+    ("Karol Bagh", "spa", "Fabio Spa",
+     "1st Floor, 15A/61, Ajmal Khan Road, Block 15A, W.E.A., Karol Bagh, New Delhi 110005",
+     "https://fabiospa.com/contact-us/", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
