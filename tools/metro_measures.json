@@ -958,5 +958,42 @@
   "lon": 77.2503008,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "hawk-tattoo-school--hauz-khas": {
+  "km": 1.43,
+  "lat": 28.529568,
+  "lon": 77.2201721,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "listing": "FF-40, 1st Floor, MGF Metropolitan Mall, Saket District Centre"
+ },
+ "manjeet-tattooz-academy--tilak-nagar": {
+  "km": 0.37,
+  "lat": 28.6334023,
+  "lon": 77.0976723,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "actor-prepares-delhi--safdarjung-enclave": {
+  "km": 0.99,
+  "lat": 28.5673192,
+  "lon": 77.1974416,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "listing": "Block A-1, Nauroji Nagar, Safdarjung Enclave"
+ },
+ "all-india-institute-of-medical-sciences-aiims--ansari-nagar": {
+  "km": 0.24,
+  "lat": 28.5671937,
+  "lon": 77.2102608,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "atal-bihari-vajpayee-institute-of-medical-sciences-and-dr-rm--baba-kharak-singh-marg": {
+  "km": 1.27,
+  "lat": 28.625442,
+  "lon": 77.1989419,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }

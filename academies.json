@@ -8197,8 +8197,8 @@
        "worthKind": "",
        "metro": {
         "station": "Hauz Khas",
-        "km": null,
-        "basis": "area"
+        "km": 1.43,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Hawk%20Tattoo%20School%2C%20Building%20Number%2012%2C%20First%20Floor%2C%20Hauz%20Khas%20Village%2C%20New%20Delhi%20110016%2C%20Hauz%20Khas%2C%20Delhi",
        "phone": "",
@@ -8344,8 +8344,8 @@
        "worthKind": "",
        "metro": {
         "station": "Tilak Nagar",
-        "km": null,
-        "basis": "area"
+        "km": 0.37,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Manjeet%20Tattooz%20Academy%2C%20E-11%2C%201st%20Floor%2C%20Main%20Jail%20Road%2C%20Tilak%20Nagar%2C%20New%20Delhi%20110018%2C%20Tilak%20Nagar%2C%20Delhi",
        "phone": "",
@@ -9733,8 +9733,8 @@
        "worthKind": "",
        "metro": {
         "station": "Bhikaji Cama Place",
-        "km": null,
-        "basis": "area"
+        "km": 0.99,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Actor%20Prepares%20-%20Delhi%2C%20Saraswati%20Music%20College%20building%2C%20A-1/226%2C%20Block%20A1%2C%20Nauroji%20Nagar%2C%20Safdarjung%20Enclave%2C%20New%20Delhi%2C%20Safdarjung%20Enclave%2C%20Delhi",
        "phone": "",
@@ -9821,7 +9821,7 @@
        "kind": "Government college",
        "metro": {
         "station": "AIIMS",
-        "km": null,
+        "km": 0.24,
         "basis": "address",
         "was": "A.I.I.M.S."
        },
@@ -9890,7 +9890,7 @@
        "kind": "Government college",
        "metro": {
         "station": "Shivaji Stadium",
-        "km": null,
+        "km": 1.27,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Atal%20Bihari%20Vajpayee%20Institute%20of%20Medical%20Sciences%20and%20Dr%20RML%20Hospital%2C%20Baba%20Kharak%20Singh%20Marg%2C%20near%20Gurudwara%20Bangla%20Sahib%2C%20New%20Delhi%20110001%2C%20Baba%20Kharak%20Singh%20Marg%2C%20Delhi",
