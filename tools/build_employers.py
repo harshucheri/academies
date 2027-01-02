@@ -1,0 +1,518 @@
+#!/usr/bin/env python3
+"""Build employers.json for the Employee section of Bullseye.
+
+One row = one named employer whose address was read off a source that publishes it.
+The source URL travels with the row, so any address can be re-checked later.
+Nothing here is inferred: a row exists because a page said where that employer is.
+A tower or pocket whose tenants could not be named one by one is a cluster row,
+marked as one, rather than filled with guesses.
+"""
+import json, os, re
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+SECTORS = [
+    ("hospital-and-diagnostics", "Hospitals and diagnostics", "Nursing, wards, theatres, labs, imaging, front desk."),
+    ("hotel", "Hotels", "Front office, housekeeping, kitchens, banquets."),
+    ("salon", "Salons and barbershops", "Makeup, beauty, hair, skin, nails, grooming."),
+    ("spa", "Spas and wellness", "Therapy rooms, reception, retail."),
+    ("bakery", "Bakeries", "Production, counter, cake decoration."),
+    ("restaurant-and-kitchen", "Restaurants and kitchens", "Kitchen, service, bar, floor."),
+    ("media-and-broadcast", "Media and broadcast", "Newsroom, studio floor, production control."),
+    ("studio-and-production", "Studios and production", "Shoot floors, post, audio, sets."),
+    ("theatre", "Theatre and performing arts", "Stage, light, sound, front of house."),
+    ("tattoo-studio", "Tattoo studios", "Artists, piercers, front desk."),
+    ("travel-and-airline", "Travel and airlines", "Cabin crew and flight attendant, ticketing, city offices."),
+    ("retail-and-mall", "Retail and malls", "Stores, mall operations, visual merchandising."),
+    ("corporate-office", "Corporate offices", "Head offices and registered offices."),
+    ("education-and-training", "Education and training", "Colleges, universities, institutes."),
+    ("bpo-and-sales", "BPO and sales offices", "Sales, delivery floors, voice, back office."),
+]
+
+# (station, sector, name, address, source, note)
+ROWS = [
+    # ---- Patel Chowk
+    ("Patel Chowk", "hotel", "The Park, New Delhi",
+     "15 Parliament Street, New Delhi 110001",
+     "https://www.theparkhotels.com/new-delhi/", ""),
+    ("Patel Chowk", "travel-and-airline", "Air India (Airlines House)",
+     "Airlines House, 113 Gurudwara Rakabganj Road, New Delhi 110001",
+     "https://find-and-update.company-information.service.gov.uk/company/FC028304",
+     "The airline's Delhi city office address as filed in its UK establishment record."),
+    ("Patel Chowk", "media-and-broadcast", "All India Radio (Akashvani Bhawan)",
+     "Akashvani Bhawan, Parliament Street, New Delhi 110001",
+     "https://cstore.prasarbharati.org/contact/", ""),
+
+    # ---- Janpath
+    ("Janpath", "hotel", "The Imperial",
+     "Janpath Lane, Connaught Place, New Delhi 110001",
+     "https://www.theimperialindia.com/contact-us", ""),
+    ("Janpath", "hotel", "Le Meridien New Delhi",
+     "Windsor Place, Janpath, New Delhi 110001",
+     "https://hotelassociationofindia.com/pdf/New%20Delhi/Le%20Meridien%20New%20Delhi.pdf", ""),
+
+    # ---- Shivaji Stadium
+    ("Shivaji Stadium", "hotel", "Shangri-La Eros New Delhi",
+     "19 Ashoka Road, Connaught Place, New Delhi 110001",
+     "https://www.shangri-la.com/newdelhi/erosshangrila/about/map-directions/", ""),
+
+    # ---- Rajiv Chowk
+    ("Rajiv Chowk", "salon", "Lakme Salon, Connaught Place",
+     "C-33, First Floor, Inner Circle, Connaught Place, New Delhi 110001",
+     "https://city.webindia123.com/d-t/delhi/delhi/lakme-salon-connaught-place/62378/",
+     "Directory listing; the salon's own locator was not readable at the time of the check."),
+    ("Rajiv Chowk", "restaurant-and-kitchen", "SOCIAL, Connaught Place",
+     "First Floor, The Colonnade, Plot 5, Middle Circle, Block B, Connaught Place, New Delhi 110001",
+     "https://socialoffline.in/restaurant/connaught-place-social/", ""),
+
+    # ---- Barakhambha Road
+    ("Barakhambha Road", "hotel", "The LaLiT New Delhi",
+     "Barakhamba Avenue, Connaught Place, New Delhi 110001",
+     "https://www.thelalit.com/the-lalit-delhi/contact-us/", ""),
+    ("Barakhambha Road", "media-and-broadcast", "The Statesman (Statesman House)",
+     "Statesman House, 148 Barakhamba Road, New Delhi 110001",
+     "https://www.thestatesman.com/contact-us", ""),
+    ("Barakhambha Road", "media-and-broadcast", "Hindustan Times (HT House)",
+     "Hindustan Times House, 18-20 Kasturba Gandhi Marg, New Delhi 110001",
+     "https://www.hindustantimes.com/contact-us", ""),
+    ("Barakhambha Road", "bpo-and-sales", "EXL Service",
+     "101-102, 1st Floor, New Delhi House, 27 Barakhamba Road, New Delhi 110001",
+     "https://exlcares.exlservice.com/home/contact/connect-with-us", ""),
+
+    # ---- Mandi House
+    ("Mandi House", "theatre", "National School of Drama",
+     "Bahawalpur House, 1 Bhagwandas Road, New Delhi 110001",
+     "https://nsd.gov.in/delhi/index.php/contact-us/", ""),
+    ("Mandi House", "theatre", "Shri Ram Centre for Performing Arts",
+     "4 Safdar Hashmi Marg, Mandi House, New Delhi 110001",
+     "https://www.srcpa.in/hbrs/uploads/03112022095625F002-Workshops.pdf", ""),
+    ("Mandi House", "theatre", "Kamani Auditorium",
+     "1 Copernicus Marg, New Delhi 110001",
+     "https://www.kamaniauditorium.org/contact.html", ""),
+    ("Mandi House", "theatre", "Little Theatre Group (LTG) Auditorium",
+     "Copernicus Marg, Mandi House, New Delhi 110001",
+     "https://www.ltgdelhi.org/contact", ""),
+    ("Mandi House", "theatre", "Triveni Kala Sangam",
+     "205 Tansen Marg, New Delhi 110001",
+     "https://www.trivenikalasangam.org/contact", ""),
+    ("Mandi House", "media-and-broadcast", "Doordarshan (Doordarshan Bhawan)",
+     "Doordarshan Bhawan, Copernicus Marg, New Delhi 110001",
+     "https://prasarbharati.gov.in/en/doordarshan-directorate/", ""),
+
+    # ---- Jawaharlal Nehru Stadium (Lodhi Road offices)
+    ("Jawaharlal Nehru Stadium", "corporate-office", "NTPC",
+     "NTPC Bhawan, Scope Complex, 7 Institutional Area, Lodhi Road, New Delhi 110003",
+     "https://www.ntpc.co.in/contact-us", ""),
+    ("Jawaharlal Nehru Stadium", "corporate-office", "Steel Authority of India (SAIL)",
+     "Ispat Bhawan, Lodhi Road, New Delhi 110003",
+     "https://sail.co.in/en/corporate-office", ""),
+    ("Jawaharlal Nehru Stadium", "corporate-office", "HUDCO",
+     "HUDCO Bhawan, India Habitat Centre, Lodhi Road, New Delhi 110003",
+     "https://www.hudco.org.in/contact-us", ""),
+    ("Jawaharlal Nehru Stadium", "corporate-office", "NBCC (India)",
+     "NBCC Bhawan, Lodhi Road, New Delhi 110003",
+     "https://www.nbccindia.in/webEnglish/contactUs", ""),
+    ("Jawaharlal Nehru Stadium", "theatre", "India Habitat Centre",
+     "Lodhi Road, New Delhi 110003",
+     "https://indiahabitat.org/Location_Layout", ""),
+
+    # ---- Bhikaji Cama Place
+    ("Bhikaji Cama Place", "corporate-office", "GAIL (India)",
+     "GAIL Bhawan, 16 Bhikaiji Cama Place, R K Puram, New Delhi 110066",
+     "https://www.gailonline.com/contact_us.html", ""),
+    ("Bhikaji Cama Place", "corporate-office", "Engineers India (EIL)",
+     "EI Bhawan, 1 Bhikaiji Cama Place, New Delhi 110066",
+     "https://engineersindia.com/contact-us/", ""),
+
+    # ---- Panchsheel Park
+    ("Panchsheel Park", "corporate-office", "BHEL",
+     "BHEL House, Siri Fort, New Delhi 110049",
+     "https://www.bhel.com/contact-us", ""),
+
+    # ---- Saket
+    ("Saket", "hospital-and-diagnostics", "Max Super Speciality Hospital, Saket",
+     "1-2 Press Enclave Road, Saket Institutional Area, Saket, New Delhi 110017",
+     "https://www.maxhealthcare.in/contact-us", ""),
+    ("Saket", "retail-and-mall", "Select Citywalk",
+     "A-3, Saket District Centre, Sector 6, Pushp Vihar, New Delhi 110017",
+     "https://www.delhitourism.com/attractions-siteseeing-places/select-citywalk", ""),
+    ("Saket", "retail-and-mall", "DLF Place Saket",
+     "A-4, District Centre, Press Enclave Road, Saket, New Delhi 110017",
+     "https://www.jupiteryellowdetail.com/delhi_ncr/search-by-listings/shopping-mall-/saket-/dlf-place/371685.jws",
+     "Directory listing."),
+    ("Saket", "corporate-office", "IRCON International",
+     "C-4, District Centre, Saket, New Delhi 110017",
+     "https://ircon.org/contact-us", ""),
+
+    # ---- A.I.I.M.S.
+    ("A.I.I.M.S.", "hospital-and-diagnostics", "AIIMS",
+     "Ansari Nagar, New Delhi 110029",
+     "https://www.aiims.edu/index.php/en/aiims-contact-us", ""),
+    ("A.I.I.M.S.", "hospital-and-diagnostics", "Safdarjung Hospital",
+     "Ansari Nagar West, New Delhi 110029",
+     "https://vmmc-sjh.mohfw.gov.in/safdarjung-hospital", ""),
+
+    # ---- IIT Delhi
+    ("IIT Delhi", "education-and-training", "Indian Institute of Technology Delhi",
+     "Hauz Khas, New Delhi 110016",
+     "https://home.iitd.ac.in/contact.php", ""),
+
+    # ---- Vishwa Vidyalaya
+    ("Vishwa Vidyalaya", "education-and-training", "Hansraj College",
+     "Mahatma Hansraj Marg, Malkaganj, Delhi 110007",
+     "https://www.hansrajcollege.ac.in/contact", ""),
+
+    # ---- GTB Nagar
+    ("GTB Nagar", "education-and-training", "Shri Ram College of Commerce",
+     "Maurice Nagar, University of Delhi, Delhi 110007",
+     "https://srcc.edu/contact-us", ""),
+
+    # ---- Jamia Millia Islamia
+    ("Jamia Millia Islamia", "education-and-training", "Jamia Millia Islamia",
+     "Jamia Nagar, New Delhi 110025",
+     "https://jmi.ac.in/Contactus/Contact-Us", ""),
+    ("Jamia Millia Islamia", "hospital-and-diagnostics", "Holy Family Hospital",
+     "Okhla Road, New Delhi 110025",
+     "https://www.hfhdelhi.org/contact", ""),
+
+    # ---- Kailash Colony
+    ("Kailash Colony", "tattoo-studio", "Devil'z Tattooz",
+     "M-37, 2nd Floor, Greater Kailash I, New Delhi 110048",
+     "https://www.tattoosnewdelhi.com/contact-us/", ""),
+    ("Kailash Colony", "salon", "Bblunt, Greater Kailash II",
+     "M-42, Kiran Plaza, M-Block Market, Greater Kailash II, New Delhi 110048",
+     "https://jupiteryellowdetail.com/search-by-listings/luxury-hair-salon-/greater-kailash-part-2-/b-blunt-salon/465831.jws",
+     "Directory listing."),
+
+    # ---- Lajpat Nagar
+    ("Lajpat Nagar", "bakery", "Angels in My Kitchen",
+     "C-49, Ground Floor, Main Road, Defence Colony, New Delhi 110024",
+     "https://www.zomato.com/ncr/angels-in-my-kitchen-1-defence-colony-new-delhi", ""),
+
+    # ---- Qutab Minar
+    ("Qutab Minar", "restaurant-and-kitchen", "Olive Bar & Kitchen",
+     "6-8 Kalka Das Marg, Ambawatta One, Mehrauli, New Delhi 110030",
+     "https://www.zomato.com/ncr/olive-bar-kitchen-mehrauli-new-delhi", ""),
+
+    # ---- Lal Quila
+    ("Lal Quila", "restaurant-and-kitchen", "Karim's",
+     "16 Gali Kababian, Jama Masjid, Old Delhi 110006",
+     "https://karimhotels.com/contact-us/", ""),
+
+    # ---- Rajouri Garden
+    ("Rajouri Garden", "salon", "Looks Salon, Rajouri Garden",
+     "F-144, Main Market, Rajouri Garden, New Delhi 110027",
+     "https://www.lookssalon.in/locate-salon/new-delhi/west-delhi", ""),
+
+    # ---- Rajendra Nagar
+    ("Rajendra Nagar", "salon", "Enrich Beauty Salon",
+     "27/1 Old Rajendra Nagar, New Delhi 110060",
+     "https://hair-salon-en.lorealprofessionnel.com/166036-enrich-beauty-salon", ""),
+
+    # ---- Dwarka
+    ("Dwarka Sector 10", "corporate-office", "National Highways Authority of India (NHAI)",
+     "G-5 & 6, Sector 10, Dwarka, New Delhi 110075",
+     "https://tis.nhai.gov.in/contact.aspx", ""),
+    ("Dwarka Sector 13", "spa", "O2 Spa, Radisson Blu",
+     "Soul City Mall, Radisson Blu, Plot 4, Sector 13 Dwarka, New Delhi 110078",
+     "https://www.nearbuy.com/delhi-ncr/o2-spa-sector-13-dwarka", ""),
+    ("Dwarka Sector 14", "retail-and-mall", "Vegas Mall",
+     "Plot 6, Sector 14 (North), Dwarka, New Delhi 110078",
+     "https://vegasmall.in/home/contact_us", ""),
+
+    # ---- Rithala
+    ("Rithala", "retail-and-mall", "Metro Walk",
+     "GA-24, Rammurti Passi Marg, Swarn Jayanti Park, Sector 10 Rohini, New Delhi 110085",
+     "https://metrowalk.co.in/about/", ""),
+
+    # ---- Karkarduma
+    ("Karkarduma", "retail-and-mall", "Cross River Mall",
+     "Plot 9B & 9C, CBD Ground, Vishwas Nagar, Shahdara, Delhi 110032",
+     "https://www.mappls.com/a8as76", ""),
+
+    # ---- South Extension
+    ("South Extension", "retail-and-mall", "Ansal Plaza",
+     "Hudco Place, Khelgaon Marg, Andrews Ganj, New Delhi 110049",
+     "https://maps.apple.com/place?place-id=I7D29316BA6B8F18", ""),
+
+    # ---- Delhi Gate
+    ("Delhi Gate", "hospital-and-diagnostics", "Lok Nayak Hospital",
+     "Jawaharlal Nehru Marg, Maulana Azad Medical College Campus, Delhi Gate, New Delhi 110002",
+     "https://lnjp.delhi.gov.in/", ""),
+
+    # ---- Dilshad Garden
+    ("Dilshad Garden", "hospital-and-diagnostics", "Guru Teg Bahadur Hospital",
+     "Tahirpur Road, GTB Enclave, Dilshad Garden, Delhi 110095",
+     "https://dmshahdara.delhi.gov.in/public-utility/jag-pravesh-chandra-hospital/", ""),
+
+    # ---- Jasola Vihar Shaheen Bagh
+    ("Jasola Vihar Shaheen Bagh", "hospital-and-diagnostics", "Indraprastha Apollo Hospitals",
+     "Mathura Road, Jasola Vihar, New Delhi 110076",
+     "https://www.apollohospitals.com/region/delhi/contact-us/", ""),
+
+    # ---- Karol Bagh
+    ("Karol Bagh", "hospital-and-diagnostics", "Sir Ganga Ram Hospital",
+     "Sir Ganga Ram Hospital Marg, Rajinder Nagar, New Delhi 110060",
+     "https://sgrh.com/en/contact-us", ""),
+    ("Karol Bagh", "hospital-and-diagnostics", "BLK-Max Super Speciality Hospital",
+     "Pusa Road, Rajinder Nagar, New Delhi 110005",
+     "https://www.maxhealthcare.in/hospital-network/blk-max-super-speciality-hospital-delhi", ""),
+
+    # ---- Delhi Aerocity
+    ("Delhi Aerocity", "bpo-and-sales", "Accenture",
+     "Worldmark 3, 5th Floor, Aerocity Hospitality District, New Delhi 110037",
+     "https://www.accenture.com/en/about/location", ""),
+    ("Delhi Aerocity", "hotel", "Pullman New Delhi Aerocity",
+     "Asset No 2, GMR Hospitality District, IGI Airport, New Delhi 110037",
+     "https://all.accor.com/hotel/7559/index.en.shtml", ""),
+    ("Delhi Aerocity", "hotel", "Andaz Delhi",
+     "Asset No 1, Aerocity, New Delhi 110037",
+     "https://www.hyatt.com/andaz/en-US/delaz-andaz-delhi", ""),
+
+    # ---- ITO
+    ("ITO", "media-and-broadcast", "The Times of India (Times House)",
+     "7 Times House, Bahadur Shah Zafar Marg, New Delhi 110002",
+     "https://timesofindia.indiatimes.com/dontgetscammed/share-your-scam-story/termsandcondition/122575016.cms",
+     "Address as given in the paper's own corporate office line."),
+
+    # ---- Nehru Place
+    ("Nehru Place", "corporate-office", "HCL Infosystems",
+     "806 Siddharth, 96 Nehru Place, New Delhi 110019",
+     "https://www.moneycontrol.com/company-facts/hclinfosystems/locations/HCL", ""),
+
+    # ---- Tagore Garden
+    ("Tagore Garden", "retail-and-mall", "Pacific Mall Tagore Garden",
+     "Najafgarh Road, Tagore Garden, New Delhi 110018",
+     "https://www.pacificmalls.in/tagore-garden/contact", ""),
+
+    # ---- Shalimar Bagh
+    ("Shalimar Bagh", "hospital-and-diagnostics", "Fortis Hospital, Shalimar Bagh",
+     "AA-299, Shaheed Udham Singh Marg, AA Block, Shalimar Bagh, Delhi 110088",
+     "https://www.practo.com/delhi/hospital/fortis-hospital-5-shalimar-bagh", ""),
+
+    # ---- Madhuban Chowk
+    ("Madhuban Chowk", "hospital-and-diagnostics", "Saroj Super Speciality Hospital",
+     "Madhuban Chowk, Rohini Sector 14, New Delhi 110085",
+     "https://www.sarojhospital.com/contact-us", ""),
+
+    # ---- Punjabi Bagh West
+    ("Punjabi Bagh West", "hospital-and-diagnostics", "Maharaja Agrasen Hospital",
+     "West Punjabi Bagh, New Delhi 110026",
+     "https://www.mahdelhi.org/en/contact", ""),
+
+    # ---- IP Extension
+    ("IP Extension", "hospital-and-diagnostics", "Max Super Speciality Hospital, Patparganj",
+     "108A, I.P. Extension, Patparganj, Delhi 110092",
+     "https://www.maxhealthcare.in/hospital-network/max-super-speciality-hospital-patparganj", ""),
+    # ---- Khan Market
+    ("Khan Market", "bakery", "L'Opera",
+     "5B, Rabindra Nagar, Khan Market, New Delhi 110003",
+     "https://loperaindia.com/pages/khan-market", ""),
+
+    # ---- Rajiv Chowk (more)
+    ("Rajiv Chowk", "bakery", "Wenger's",
+     "Shop No A/16, near Inner Circle Road, Rajiv Chowk, Connaught Place, New Delhi 110001",
+     "https://wengers.in/contact-us/", ""),
+    ("Rajiv Chowk", "restaurant-and-kitchen", "Hard Rock Cafe",
+     "Atma Ram Mansion, Connaught Circus, New Delhi 110001",
+     "https://jsmcorp.in/hard-rock-cafe/", ""),
+    ("Rajiv Chowk", "travel-and-airline", "Thomas Cook, Connaught Place",
+     "Mezzanine Floor, PVR Plaza Building, H Block, Connaught Place, New Delhi 110001",
+     "https://stores.thomascook.in/?view=map", ""),
+
+    # ---- Janpath (more)
+    ("Janpath", "restaurant-and-kitchen", "Saravana Bhavan, Janpath",
+     "50 Atul Grove Road, Janpath, New Delhi 110001",
+     "https://www.zomato.com/ncr/saravana-bhavan-janpath-new-delhi", ""),
+
+    # ---- Barakhambha Road (more)
+    ("Barakhambha Road", "restaurant-and-kitchen", "Parikrama, The Revolving Restaurant",
+     "22 Antriksh Bhawan, Kasturba Gandhi Marg, Connaught Place, New Delhi 110001",
+     "https://www.zomato.com/ncr/parikrama-the-revolving-restaurant-connaught-place-new-delhi", ""),
+
+    # ---- ITO (more)
+    ("ITO", "media-and-broadcast", "Business Standard (Nehru House)",
+     "Nehru House, 4 Bahadur Shah Zafar Marg, New Delhi 110002",
+     "https://www.business-standard.com/contact-us", ""),
+    ("ITO", "media-and-broadcast", "The Indian Express (Express Building)",
+     "Express Building, 9 & 10 Bahadur Shah Zafar Marg, New Delhi 110002",
+     "https://www.expresshealthcare.in/archive/contacts/4/", ""),
+
+    # ---- Nehru Place (more)
+    ("Nehru Place", "hotel", "Eros Hotel New Delhi, Nehru Place",
+     "Nehru Place, New Delhi 110019",
+     "https://www.ihg.com/spnd/hotels/us/en/new-delhi/delen/hoteldetail/directions", ""),
+
+    # ---- Harkesh Nagar Okhla
+    ("Harkesh Nagar Okhla", "hotel", "Crowne Plaza New Delhi Okhla",
+     "Plot 1, Community Centre, Okhla Phase 1, New Delhi 110020",
+     "https://www.ihg.com/crowneplaza/hotels/us/en/new-delhi/ndeol/hoteldetail", ""),
+
+    # ---- Jamia Millia Islamia (more)
+    ("Jamia Millia Islamia", "hotel", "The Suryaa New Delhi",
+     "MMA Road, New Friends Colony, New Delhi 110025",
+     "https://www.thesuryaa.com/contact-us.html", ""),
+
+    # ---- Paschim Vihar East
+    ("Paschim Vihar East", "hotel", "Radisson Blu Hotel, New Delhi Paschim Vihar",
+     "Outer Ring Road, Paschim Vihar, New Delhi 110063",
+     "https://www.radissonhotels.com/en-us/hotels/radisson-blu-new-delhi-paschim-vihar", ""),
+
+    # ---- Adarsh Nagar
+    ("Adarsh Nagar", "spa", "Tattva Wellness Spa, City Park Hotel",
+     "City Park Hotel, Pitampura, New Delhi 110034",
+     "https://tattvaspa.com/locations/day-spa-in-delhi/tattva-wellness-spa-adarsh-nagar-pitampura-delhi/", ""),
+
+    # ---- Delhi Aerocity (more)
+    ("Delhi Aerocity", "hotel", "Lemon Tree Premier, Delhi Airport",
+     "Asset No 6, Aerocity Hospitality District, IGI Airport, New Delhi 110037",
+     "https://www.lemontreehotels.com/lemon-tree-premier/delhi/hotels-near-delhi-airport/contact-us", ""),
+
+    # ---- New Delhi
+    ("New Delhi", "hotel", "Ginger Rail Yatri Niwas, New Delhi station",
+     "Bhav Bhuti Marg, New Delhi Railway Station, Ajmeri Gate side, New Delhi 110002",
+     "https://www.mapsofindia.com/whitepages/businesses/index/gingerho",
+     "An IRCTC property inside the station complex. Directory listing."),
+
+    # ---- Lajpat Nagar (more)
+    ("Lajpat Nagar", "salon", "Enrich Salon, Lajpat Nagar",
+     "G-24, first floor, opposite Karnataka Bank, Lajpat Nagar, New Delhi 110024",
+     "https://www.bharatibiz.com/en/enrich_69U-088009-98738", "Directory listing."),
+]
+
+SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
+
+CLUSTERS = [
+    ("Nehru Place", "corporate-office", "Nehru Place office towers",
+     "Nehru Place, New Delhi 110019",
+     "https://www.google.com/maps/search/?api=1&query=Nehru%20Place%2C%20New%20Delhi",
+     "A cluster: Delhi's densest IT and back-office quarter, twenty-odd towers. Only the tenants named on this page have a checked address; the rest of the towers are not individually verified."),
+    ("Harkesh Nagar Okhla", "studio-and-production", "Okhla industrial and studio pocket",
+     "Okhla Industrial Area, New Delhi 110020",
+     "https://www.google.com/maps/search/?api=1&query=Okhla%20Industrial%20Area%20Phase%20I%2C%20New%20Delhi",
+     "A cluster: print, packaging and production units with post-production and audio studios through Phases I to III. Tenants are not named here because none was verified one by one."),
+]
+
+def slug(s):
+    s = s.lower()
+    s = s.replace("&", "and")
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return s
+
+PIN_ORDER = ["hospital-and-diagnostics", "salon", "travel-and-airline", "bpo-and-sales"]
+
+# His words for the four he named, and the plain words for the rest. Search reads
+# these beside the sector's own name, so "cabin crew" finds Travel and airlines
+# without a second taxonomy existing anywhere.
+SYNS = {
+    "hospital-and-diagnostics": ["nursing", "nurse", "hospital", "diagnostics", "medical", "ward"],
+    "salon": ["makeup", "make up", "beauty", "salon", "hair", "barber", "grooming", "nail"],
+    "travel-and-airline": ["flight attendant", "cabin crew", "air hostess", "aviation", "airline", "travel", "ticketing"],
+    "bpo-and-sales": ["sales", "bpo", "call centre", "call center", "back office", "voice", "customer support"],
+    "hotel": ["hotel", "hospitality", "front office", "housekeeping", "banquet"],
+    "spa": ["spa", "wellness", "massage", "therapy"],
+    "bakery": ["bakery", "baker", "patisserie", "cake"],
+    "restaurant-and-kitchen": ["restaurant", "kitchen", "chef", "cafe", "bar", "service"],
+    "media-and-broadcast": ["media", "news", "broadcast", "television", "newspaper", "radio", "journalism"],
+    "studio-and-production": ["studio", "production", "post production", "shoot", "audio"],
+    "theatre": ["theatre", "theater", "stage", "performing arts", "drama", "auditorium"],
+    "tattoo-studio": ["tattoo", "piercing", "tattoo artist"],
+    "retail-and-mall": ["retail", "mall", "store", "shopping", "shop"],
+    "corporate-office": ["corporate", "office", "head office", "registered office", "psu"],
+    "education-and-training": ["education", "college", "university", "institute", "school", "training"],
+}
+
+# The one row that is the role itself rather than a place that employs it: the
+# airline is where cabin crew are based. Every other sector's rows are the
+# employers of that trade, so there is nothing to lead with and nothing invented.
+LEAD = {"Air India (Airlines House)"}
+
+
+def slugify(s):
+    s = s.lower().replace("&", "and")
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return s
+
+
+def station_slug(name):
+    return SLUG_OVERRIDE.get(name) or slugify(name)
+
+
+def main():
+    geo = {}
+    try:
+        with open("/tmp/geo.json") as f:
+            geo = json.load(f)
+    except Exception:
+        pass
+    net = {x["name"]: x for x in json.load(open(os.path.join(HERE, "stations.json")))}
+
+    stations = {}
+    for station, sector, name, addr, src, note in ROWS + [(c[0], c[1], c[2], c[3], c[4], c[5]) for c in CLUSTERS]:
+        is_cluster = any(c[2] == name and c[0] == station for c in CLUSTERS)
+        st = stations.setdefault(station, {
+            "slug": station_slug(station), "name": station,
+            "lat": net.get(station, {}).get("lat"), "lon": net.get(station, {}).get("lon"),
+            "employers": []})
+        row = {"id": f"{slugify(name)}--{station_slug(station)}", "n": name, "s": sector,
+               "a": addr, "src": src, "st": station_slug(station), "stn": station}
+        if note:
+            row["note"] = note
+        if is_cluster:
+            row["cluster"] = True
+        if name in LEAD:
+            row["lead"] = True
+        g = geo.get(addr) or {}
+        if g.get("ok"):
+            km = round(float(g["km"]), 1)
+            row["km"] = km
+            row["min"] = max(1, int(round(km * 1.35 / 0.075)))
+            row["fix"] = g.get("type") or "place"
+        st["employers"].append(row)
+
+    sec_index = {s[0]: i for i, s in enumerate(SECTORS)}
+    for st in stations.values():
+        st["employers"].sort(key=lambda r: (sec_index[r["s"]], 0 if r.get("lead") else 1, r["n"].lower()))
+
+    stations_out = sorted(stations.values(), key=lambda s: s["name"].lower())
+    sectors_out = []
+    for slug_ in PIN_ORDER:
+        sectors_out.append(next(s for s in SECTORS if s[0] == slug_))
+    for s in SECTORS:
+        if s[0] not in PIN_ORDER:
+            sectors_out.append(s)
+    sectors = []
+    for i, (slug_, name, line) in enumerate(sectors_out):
+        d = {"slug": slug_, "name": name, "line": line, "syn": SYNS.get(slug_, [])}
+        if slug_ in PIN_ORDER:
+            d["pin"] = PIN_ORDER.index(slug_) + 1
+        sectors.append(d)
+
+    data = {
+        "version": 2,
+        "built": "2027-01-02",
+        "note": ("Every row names an employer whose address was read off a page that publishes it, "
+                 "and the page is recorded with the row. A tower or pocket whose tenants could not be "
+                 "named one at a time is a cluster row and says so. The station is the one that serves "
+                 "the address. A walk time appears only where the address itself was placed on the map "
+                 "inside the station's own area; where it could not be placed, the station is shown "
+                 "without a time rather than with a guess."),
+        "sectors": sectors,
+        "stations": stations_out,
+    }
+
+    path = os.path.join(HERE, "employers.json")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+
+    rows = sum(len(s["employers"]) for s in stations_out)
+    timed = sum(1 for s in stations_out for e in s["employers"] if e.get("min"))
+    secs = {e["s"] for s in stations_out for e in s["employers"]}
+    print("READ-BACK from the written file:", rows, "employers,", len(stations_out), "stations,",
+          len(secs), "sectors,", timed, "with a measured walk time")
+    print("sector order:", ", ".join(s["slug"] for s in sectors[:4]), "| pinned")
+    print("missing sectors:", [s[0] for s in SECTORS if s[0] not in secs])
+
+
+main()

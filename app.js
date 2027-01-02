@@ -221,11 +221,6 @@ const empSectorCount = () => {
 };
 const sectorName = (slug) => EMP_SECTOR[slug] || slug;
 
-function empMaps(e) {
-  if (e.cluster) return e.src;
-  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(e.n + ', ' + e.a);
-}
-
 function empMissing() {
   view.innerHTML = `<div class="wrap"><a class="back" href="#/">${arrow}Sections</a>
     <h1 class="group">Not loaded</h1><p class="stand">The employer data did not load. Reload the app; if it still does not, the file is missing from the build.</p></div>`;
@@ -259,39 +254,182 @@ function doors() {
   </div>`;
 }
 
-function empIndex() {
+/* ---------- Employee: one page, two routes through the same records ----------
+   Station and Sector are two ways of reading one list, so there is one list.
+   The employer record is the row in employers.json; both routes render that
+   row and the employer page renders it again, never a copy of it. */
+
+const EMP_MODE_KEY = 'bullseye.empMode';
+let empMode = 'station';
+let empQuery = '';
+let geoStation = null;
+let geoAsked = false;
+
+try {
+  const saved = localStorage.getItem(EMP_MODE_KEY);
+  if (saved === 'sector' || saved === 'station') empMode = saved;
+} catch (err) { /* storage blocked: the default stands */ }
+
+const empSector = (slug) => (EMP ? EMP.sectors.find((s) => s.slug === slug) : null);
+const empAll = () => (EMP ? EMP.stations.reduce((a, s) => a.concat(s.employers), []) : []);
+const empById = (id) => empAll().find((e) => e.id === id);
+const walkText = (e) => (e.min ? `\u2248${e.min} min walk` : 'walk time not measured');
+
+function mapsFor(e) {
+  if (e.cluster) return e.src;
+  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(e.n + ', ' + e.a);
+}
+
+function nearestStationTo(lat, lon) {
+  let best = null;
+  let bestKm = Infinity;
+  (EMP ? EMP.stations : []).forEach((s) => {
+    if (s.lat == null || s.lon == null) return;
+    const km = haversine(lat, lon, s.lat, s.lon);
+    if (km < bestKm) { bestKm = km; best = s; }
+  });
+  return bestKm <= 80 ? best : null;
+}
+
+function haversine(a1, o1, a2, o2) {
+  const r = 6371;
+  const p1 = a1 * Math.PI / 180, p2 = a2 * Math.PI / 180;
+  const dp = p2 - p1, dl = (o2 - o1) * Math.PI / 180;
+  const h = Math.sin(dp / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2;
+  return 2 * r * Math.asin(Math.sqrt(h));
+}
+
+/* His words for a sector, and the sector's own words, in one haystack. */
+function sectorHay(e) {
+  const s = empSector(e.s);
+  return s ? `${s.name} ${(s.syn || []).join(' ')}` : e.s;
+}
+
+function matchEmployers(q) {
+  const needle = q.trim().toLowerCase();
+  return empAll().filter((e) => `${e.n} ${e.a} ${e.stn} ${sectorHay(e)}`.toLowerCase().includes(needle));
+}
+
+function matchStations(q) {
+  const needle = q.trim().toLowerCase();
+  return (EMP ? EMP.stations : []).filter((s) => s.name.toLowerCase().includes(needle));
+}
+
+function employerRow(e, show) {
+  const s = empSector(e.s);
+  const meta = show === 'sector'
+    ? `${e.stn} &middot; ${walkText(e)}`
+    : `${s ? esc(s.name) : esc(e.s)} &middot; ${walkText(e)}`;
+  return `<a class="er" href="#/emp/e/${esc(e.id)}">
+    <span class="er-name">${esc(e.n)}</span>
+    <span class="er-meta">${meta}</span>
+  </a>`;
+}
+
+function empHome() {
   if (!EMP) return empMissing();
-  const stations = empStations();
-  const rows = stations.map((s) => {
-    const secs = [...new Set(s.employers.map((e) => e.s))].map(sectorName);
-    const chips = secs.slice(0, 3).map((n) => `<span class="chip">${esc(n)}</span>`).join('')
-      + (secs.length > 3 ? `<span class="chip more">+${secs.length - 3}</span>` : '');
-    return `<a class="strow" href="#/emp/s/${esc(s.slug)}">
-      <span class="strow-name">${esc(s.name)}</span>
-      <span class="strow-count"><b>${s.employers.length}</b> ${s.employers.length === 1 ? 'employer' : 'employers'}</span>
-      <span class="strow-chips">${chips}</span>
-    </a>`;
-  }).join('');
   view.innerHTML = `<div class="wrap fade">
-    <section class="masthead emp-mast">
-      <span class="masthead-mark">${MARK}</span>
-      <h1 class="masthead-word">EMPLOYEE</h1>
-      <p class="masthead-line">Who hires in Delhi, nearest metro station first. Pick the station you can reach, then the sector, then the name.</p>
+    <section class="emp-head">
+      <h1 class="group">Employee</h1>
+      <p class="emp-line">Who hires in Delhi. Search a station, an area, an employer or a sector; the list narrows as you type.</p>
     </section>
-    <dl class="figures">
-      <div class="figure"><dt>Employers</dt><dd>${empRows()}</dd></div>
-      <div class="figure"><dt>Stations</dt><dd>${stations.length}</dd></div>
-      <div class="figure"><dt>Sectors</dt><dd>${empSectorCount()}</dd></div>
-    </dl>
-    <section class="trades">
-      <div class="trades-head">
-        <h2>The stations</h2>
-        <span class="micro">Delhi, ${new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</span>
+    <div class="emp-controls">
+      <input id="empq" class="emp-q" type="search" autocomplete="off" spellcheck="false"
+        placeholder="Station, area, employer or sector" aria-label="Search the employer list" value="${esc(empQuery)}">
+      <div class="emp-chips" role="group" aria-label="Group by">
+        <button type="button" class="emp-chip${empMode === 'station' ? ' is-on' : ''}" data-mode="station">Station</button>
+        <button type="button" class="emp-chip${empMode === 'sector' ? ' is-on' : ''}" data-mode="sector">Sector</button>
       </div>
-      <nav class="stindex" aria-label="Stations">${rows}</nav>
-    </section>
-    <div class="note">${esc(EMP.note)} This is a first pass: the stations below are the ones whose employers are checked so far, and it grows station by station. A station missing here is not empty in the city, it is not yet read.</div>
+    </div>
+    <div id="empbody"></div>
   </div>`;
+  const input = document.getElementById('empq');
+  input.addEventListener('input', (ev) => { empQuery = ev.target.value; renderEmpBody(); });
+  view.querySelectorAll('.emp-chip').forEach((b) => {
+    b.addEventListener('click', () => {
+      empMode = b.dataset.mode;
+      try { localStorage.setItem(EMP_MODE_KEY, empMode); } catch (err) { /* storage blocked */ }
+      try { history.replaceState(null, '', empMode === 'sector' ? '#/emp/sector' : '#/emp'); } catch (err) { /* older browsers */ }
+      view.querySelectorAll('.emp-chip').forEach((x) => x.classList.toggle('is-on', x === b));
+      renderEmpBody();
+    });
+  });
+  renderEmpBody();
+  askGeo();
+}
+
+function askGeo() {
+  if (geoAsked || !navigator.geolocation) return;
+  geoAsked = true;
+  try {
+  navigator.geolocation.getCurrentPosition((pos) => {
+    const s = nearestStationTo(pos.coords.latitude, pos.coords.longitude);
+    if (!s) return;
+    geoStation = s;
+    if (document.getElementById('empbody')) renderEmpBody();
+  }, () => { /* refused or unavailable: the alphabetical default stands */ }, { timeout: 8000, maximumAge: 600000 });
+  } catch (err) { /* no location on this origin: the alphabetical default stands */ }
+}
+
+function renderEmpBody() {
+  const body = document.getElementById('empbody');
+  if (!body) return;
+  const q = empQuery.trim();
+
+  if (q) {
+    const hits = matchEmployers(q);
+    const stations = matchStations(q);
+    if (!hits.length && !stations.length) {
+      body.innerHTML = `<p class="emp-none">Nothing matches &ldquo;${esc(q)}&rdquo;. Try a metro station, an area, an employer's name, or a sector such as makeup, nursing, cabin crew or sales.</p>`;
+      return;
+    }
+    body.innerHTML = `${stations.length ? `<section class="emp-block">
+        <h2 class="emp-h2">Stations <span class="emp-count">${stations.length}</span></h2>
+        <div class="stindex emp-stindex">${stations.map((s) => `<a class="strow" href="#/emp/s/${esc(s.slug)}">
+          <span class="strow-name">${esc(s.name)}</span>
+          <span class="strow-count"><b>${s.employers.length}</b> ${s.employers.length === 1 ? 'employer' : 'employers'}</span>
+        </a>`).join('')}</div>
+      </section>` : ''}
+      ${hits.length ? `<section class="emp-block">
+        <h2 class="emp-h2">Employers <span class="emp-count">${hits.length}</span></h2>
+        <div class="erlist">${hits.slice(0, 200).map((e) => employerRow(e, 'sector')).join('')}</div>
+      </section>` : ''}`;
+    return;
+  }
+
+  if (empMode === 'station') {
+    const stations = EMP.stations.filter((s) => s.employers.length);
+    const near = geoStation || stations[0];
+    body.innerHTML = `<section class="emp-block">
+        <h2 class="emp-h2">${geoStation ? 'Nearest station to you' : 'First station alphabetically'} <span class="emp-count">${esc(near.name)}</span></h2>
+        <div class="erlist">${near.employers.map((e) => employerRow(e, 'station')).join('')}</div>
+        <a class="emp-more" href="#/emp/s/${esc(near.slug)}">All of ${esc(near.name)} &rarr;</a>
+      </section>
+      <section class="emp-block">
+        <h2 class="emp-h2">Every station <span class="emp-count">${stations.length}</span></h2>
+        <div class="stindex">${stations.map((s) => `<a class="strow" href="#/emp/s/${esc(s.slug)}">
+          <span class="strow-name">${esc(s.name)}</span>
+          <span class="strow-count"><b>${s.employers.length}</b> ${s.employers.length === 1 ? 'employer' : 'employers'}</span>
+          <span class="strow-chips">${[...new Set(s.employers.map((e) => e.s))].slice(0, 3).map((slug) => {
+            const sec = empSector(slug);
+            return `<span class="chip">${esc(sec ? sec.name : slug)}</span>`;
+          }).join('')}</span>
+        </a>`).join('')}</div>
+      </section>`;
+    return;
+  }
+
+  const sectors = EMP.sectors.slice().sort((a, b) => (a.pin || 99) - (b.pin || 99));
+  body.innerHTML = sectors.map((s) => {
+    const rows = empAll().filter((e) => e.s === s.slug)
+      .sort((a, b) => (b.lead ? 1 : 0) - (a.lead ? 1 : 0));
+    if (!rows.length) return '';
+    return `<section class="emp-block${s.pin ? ' is-pinned' : ''}">
+      <h2 class="emp-h2">${esc(s.name)} <span class="emp-count">${rows.length}</span></h2>
+      <p class="emp-sub">${esc(s.line)}</p>
+      <div class="erlist">${rows.map((e) => employerRow(e, 'sector')).join('')}</div>
+    </section>`;
+  }).join('');
 }
 
 function stationPage(slug) {
@@ -307,18 +445,45 @@ function stationPage(slug) {
       <h2 class="sblock-name">${esc(sec.name)}</h2>
       <div class="erows">${rows.map((e) => `<article class="erow${e.cluster ? ' is-cluster' : ''}">
         <div class="erow-main">
-          <h3 class="erow-name">${esc(e.n)}${e.cluster ? '<span class="erow-tag">Cluster</span>' : ''}</h3>
+          <h3 class="erow-name"><a href="#/emp/e/${esc(e.id)}">${esc(e.n)}</a>${e.cluster ? '<span class="erow-tag">Cluster</span>' : ''}</h3>
           <p class="erow-addr">${esc(e.a)}</p>
+          <p class="erow-walk">${e.min ? `<b>\u2248${e.min} min walk</b> from ${esc(st.name)}` : `Walk time not measured for this address`}</p>
           ${e.note ? `<p class="erow-note">${esc(e.note)}</p>` : ''}
         </div>
-        <a class="erow-map" href="${esc(empMaps(e))}" target="_blank" rel="noopener noreferrer">Maps<span aria-hidden="true">${'↗'}</span></a>
+        <a class="erow-map" href="${esc(mapsFor(e))}" target="_blank" rel="noopener noreferrer">Maps<span aria-hidden="true">${'\u2197'}</span></a>
       </article>`).join('')}</div>
     </section>`).join('');
+  const timed = st.employers.filter((e) => e.min).length;
   view.innerHTML = `<div class="wrap fade">
-    <a class="back" href="#/emp">${arrow}All stations</a>
+    <a class="back" href="#/emp">${arrow}Employee</a>
     <h1 class="group">${esc(st.name)}</h1>
-    <p class="meta"><b>${st.employers.length} ${st.employers.length === 1 ? 'employer' : 'employers'}</b> &middot; ${blocks.length} ${blocks.length === 1 ? 'sector' : 'sectors'} &middot; metro station</p>
+    <p class="meta"><b>${st.employers.length} ${st.employers.length === 1 ? 'employer' : 'employers'}</b> &middot; ${blocks.length} ${blocks.length === 1 ? 'sector' : 'sectors'} &middot; ${timed} walk time${timed === 1 ? '' : 's'} measured</p>
     ${html}
+    <p class="emp-foot-note">Walk times are measured from the station to the address's own map point at walking pace, with a street factor. Where the address could not be placed, the row says so rather than showing a guess.</p>
+  </div>`;
+}
+
+function employerPage(id) {
+  if (!EMP) return empMissing();
+  const e = empById(id);
+  if (!e) return notFound();
+  const sec = empSector(e.s);
+  const st = EMP.stations.find((s) => s.slug === e.st);
+  const host = (() => { try { return new URL(e.src).hostname.replace(/^www\./, ''); } catch (err) { return 'the source page'; } })();
+  view.innerHTML = `<div class="wrap fade">
+    <a class="back" href="${st ? `#/emp/s/${esc(st.slug)}` : '#/emp'}">${arrow}${st ? esc(st.name) : 'Employee'}</a>
+    <h1 class="group">${esc(e.n)}</h1>
+    <p class="meta">${sec ? `<b>${esc(sec.name)}</b>` : ''} &middot; ${st ? esc(st.name) : 'station not set'}${e.min ? ` &middot; \u2248${e.min} min walk` : ''}</p>
+    <div class="emp-detail">
+      <p class="emp-addr">${esc(e.a)}</p>
+      ${e.cluster ? '<p class="emp-note">A cluster: the tenants here are not individually checked, so this is the pocket rather than a single employer.</p>' : ''}
+      ${e.note ? `<p class="emp-note">${esc(e.note)}</p>` : ''}
+      ${e.min ? '' : '<p class="emp-note">Walk time is not measured for this address: it could not be placed on the map inside the station\'s own area, and a guessed time would be worse than none.</p>'}
+      <p class="emp-src">Address from <a href="${esc(e.src)}" target="_blank" rel="noopener noreferrer">${esc(host)}</a>.</p>
+      <a class="emp-mapbtn" href="${esc(mapsFor(e))}" target="_blank" rel="noopener noreferrer">Open in Maps<span aria-hidden="true">${'\u2197'}</span></a>
+    </div>
+    ${sec ? `<div class="emp-also"><span class="micro">More in ${esc(sec.name)}</span>
+      <div class="erlist">${empAll().filter((x) => x.s === e.s && x.id !== e.id).slice(0, 6).map((x) => employerRow(x, 'sector')).join('')}</div></div>` : ''}
   </div>`;
 }
 
@@ -378,10 +543,13 @@ function route() {
     sec.hidden = !label;
     sec.className = 'brand-sec' + (inEmp ? ' is-emp' : '');
   }
+  if (inEmp && parts[1] === 'sector') { empMode = 'sector'; try { localStorage.setItem(EMP_MODE_KEY, 'sector'); } catch (err) { /* blocked */ } }
+  else if (inEmp && parts[1] === 'station') { empMode = 'station'; try { localStorage.setItem(EMP_MODE_KEY, 'station'); } catch (err) { /* blocked */ } }
   if (atDoor) doors();
   else if (parts[0] === 'intern') home();
   else if (inEmp && parts[1] === 's' && parts[2]) stationPage(parts[2]);
-  else if (inEmp) empIndex();
+  else if (inEmp && parts[1] === 'e' && parts[2]) employerPage(parts[2]);
+  else if (inEmp) empHome();
   else if (parts[0] === 'c' && parts[1] && parts[2] === 'a' && parts[3]) areaPage(parts[1], parts[3]);
   else if (parts[0] === 'c' && parts[1]) categoryPage(parts[1]);
   else notFound();
@@ -415,9 +583,15 @@ Promise.all([
     EMP = e;
     if (EMP && EMP.sectors) EMP.sectors.forEach((s) => { EMP_SECTOR[s.slug] = s.name; });
     window.addEventListener('hashchange', () => { showAllAreas = false; route(); });
-    route();
+    try { route(); } catch (err) {
+      console.error('BULLSEYE: a page failed to render', err);
+      view.innerHTML = '<div class="wrap"><p class="stand">That page failed to render. Reload the app.</p></div>';
+    }
   })
-  .catch(() => { view.innerHTML = '<div class="wrap"><p class="stand">The dataset did not load.</p></div>'; });
+  .catch((err) => {
+    console.error('BULLSEYE: the dataset did not load', err);
+    view.innerHTML = '<div class="wrap"><p class="stand">The dataset did not load.</p></div>';
+  });
 
 // Installable app: cache the shell so it opens offline. If the browser has no
 // service worker support, or the page is opened from a file, nothing changes.

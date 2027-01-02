@@ -1,861 +1,1476 @@
 {
- "version": 1,
+ "version": 2,
  "built": "2027-01-02",
- "note": "Every row names an employer whose address was read off a page that publishes it, and the page is recorded with the row. A tower or pocket whose tenants could not be named one at a time is a cluster row and says so. The station is the one that serves the address, not a distance measured from the door.",
+ "note": "Every row names an employer whose address was read off a page that publishes it, and the page is recorded with the row. A tower or pocket whose tenants could not be named one at a time is a cluster row and says so. The station is the one that serves the address. A walk time appears only where the address itself was placed on the map inside the station's own area; where it could not be placed, the station is shown without a time rather than with a guess.",
  "sectors": [
   {
    "slug": "hospital-and-diagnostics",
    "name": "Hospitals and diagnostics",
-   "line": "Wards, theatres, labs, imaging, front desk."
-  },
-  {
-   "slug": "hotel",
-   "name": "Hotels",
-   "line": "Front office, housekeeping, kitchens, banquets."
+   "line": "Nursing, wards, theatres, labs, imaging, front desk.",
+   "syn": [
+    "nursing",
+    "nurse",
+    "hospital",
+    "diagnostics",
+    "medical",
+    "ward"
+   ],
+   "pin": 1
   },
   {
    "slug": "salon",
    "name": "Salons and barbershops",
-   "line": "Hair, skin, nails, grooming."
-  },
-  {
-   "slug": "spa",
-   "name": "Spas and wellness",
-   "line": "Therapy rooms, reception, retail."
-  },
-  {
-   "slug": "bakery",
-   "name": "Bakeries",
-   "line": "Production, counter, cake decoration."
-  },
-  {
-   "slug": "restaurant-and-kitchen",
-   "name": "Restaurants and kitchens",
-   "line": "Kitchen, service, bar, floor."
-  },
-  {
-   "slug": "media-and-broadcast",
-   "name": "Media and broadcast",
-   "line": "Newsroom, studio floor, production control."
-  },
-  {
-   "slug": "studio-and-production",
-   "name": "Studios and production",
-   "line": "Shoot floors, post, audio, sets."
-  },
-  {
-   "slug": "theatre",
-   "name": "Theatre and performing arts",
-   "line": "Stage, light, sound, front of house."
-  },
-  {
-   "slug": "tattoo-studio",
-   "name": "Tattoo studios",
-   "line": "Artists, piercers, front desk."
+   "line": "Makeup, beauty, hair, skin, nails, grooming.",
+   "syn": [
+    "makeup",
+    "make up",
+    "beauty",
+    "salon",
+    "hair",
+    "barber",
+    "grooming",
+    "nail"
+   ],
+   "pin": 2
   },
   {
    "slug": "travel-and-airline",
    "name": "Travel and airlines",
-   "line": "City offices, ticketing, crew bases."
-  },
-  {
-   "slug": "retail-and-mall",
-   "name": "Retail and malls",
-   "line": "Stores, mall operations, visual merchandising."
-  },
-  {
-   "slug": "corporate-office",
-   "name": "Corporate offices",
-   "line": "Head offices and registered offices."
-  },
-  {
-   "slug": "education-and-training",
-   "name": "Education and training",
-   "line": "Colleges, universities, institutes."
+   "line": "Cabin crew and flight attendant, ticketing, city offices.",
+   "syn": [
+    "flight attendant",
+    "cabin crew",
+    "air hostess",
+    "aviation",
+    "airline",
+    "travel",
+    "ticketing"
+   ],
+   "pin": 3
   },
   {
    "slug": "bpo-and-sales",
    "name": "BPO and sales offices",
-   "line": "Delivery floors, voice, back office."
+   "line": "Sales, delivery floors, voice, back office.",
+   "syn": [
+    "sales",
+    "bpo",
+    "call centre",
+    "call center",
+    "back office",
+    "voice",
+    "customer support"
+   ],
+   "pin": 4
+  },
+  {
+   "slug": "hotel",
+   "name": "Hotels",
+   "line": "Front office, housekeeping, kitchens, banquets.",
+   "syn": [
+    "hotel",
+    "hospitality",
+    "front office",
+    "housekeeping",
+    "banquet"
+   ]
+  },
+  {
+   "slug": "spa",
+   "name": "Spas and wellness",
+   "line": "Therapy rooms, reception, retail.",
+   "syn": [
+    "spa",
+    "wellness",
+    "massage",
+    "therapy"
+   ]
+  },
+  {
+   "slug": "bakery",
+   "name": "Bakeries",
+   "line": "Production, counter, cake decoration.",
+   "syn": [
+    "bakery",
+    "baker",
+    "patisserie",
+    "cake"
+   ]
+  },
+  {
+   "slug": "restaurant-and-kitchen",
+   "name": "Restaurants and kitchens",
+   "line": "Kitchen, service, bar, floor.",
+   "syn": [
+    "restaurant",
+    "kitchen",
+    "chef",
+    "cafe",
+    "bar",
+    "service"
+   ]
+  },
+  {
+   "slug": "media-and-broadcast",
+   "name": "Media and broadcast",
+   "line": "Newsroom, studio floor, production control.",
+   "syn": [
+    "media",
+    "news",
+    "broadcast",
+    "television",
+    "newspaper",
+    "radio",
+    "journalism"
+   ]
+  },
+  {
+   "slug": "studio-and-production",
+   "name": "Studios and production",
+   "line": "Shoot floors, post, audio, sets.",
+   "syn": [
+    "studio",
+    "production",
+    "post production",
+    "shoot",
+    "audio"
+   ]
+  },
+  {
+   "slug": "theatre",
+   "name": "Theatre and performing arts",
+   "line": "Stage, light, sound, front of house.",
+   "syn": [
+    "theatre",
+    "theater",
+    "stage",
+    "performing arts",
+    "drama",
+    "auditorium"
+   ]
+  },
+  {
+   "slug": "tattoo-studio",
+   "name": "Tattoo studios",
+   "line": "Artists, piercers, front desk.",
+   "syn": [
+    "tattoo",
+    "piercing",
+    "tattoo artist"
+   ]
+  },
+  {
+   "slug": "retail-and-mall",
+   "name": "Retail and malls",
+   "line": "Stores, mall operations, visual merchandising.",
+   "syn": [
+    "retail",
+    "mall",
+    "store",
+    "shopping",
+    "shop"
+   ]
+  },
+  {
+   "slug": "corporate-office",
+   "name": "Corporate offices",
+   "line": "Head offices and registered offices.",
+   "syn": [
+    "corporate",
+    "office",
+    "head office",
+    "registered office",
+    "psu"
+   ]
+  },
+  {
+   "slug": "education-and-training",
+   "name": "Education and training",
+   "line": "Colleges, universities, institutes.",
+   "syn": [
+    "education",
+    "college",
+    "university",
+    "institute",
+    "school",
+    "training"
+   ]
   }
  ],
  "stations": [
   {
    "slug": "aiims",
    "name": "A.I.I.M.S.",
+   "lat": 28.56686,
+   "lon": 77.207806,
    "employers": [
     {
+     "id": "aiims--aiims",
      "n": "AIIMS",
      "s": "hospital-and-diagnostics",
      "a": "Ansari Nagar, New Delhi 110029",
-     "src": "https://www.aiims.edu/index.php/en/aiims-contact-us"
+     "src": "https://www.aiims.edu/index.php/en/aiims-contact-us",
+     "st": "aiims",
+     "stn": "A.I.I.M.S.",
+     "km": 1.4,
+     "min": 25,
+     "fix": "station"
     },
     {
+     "id": "safdarjung-hospital--aiims",
      "n": "Safdarjung Hospital",
      "s": "hospital-and-diagnostics",
      "a": "Ansari Nagar West, New Delhi 110029",
-     "src": "https://vmmc-sjh.mohfw.gov.in/safdarjung-hospital"
+     "src": "https://vmmc-sjh.mohfw.gov.in/safdarjung-hospital",
+     "st": "aiims",
+     "stn": "A.I.I.M.S.",
+     "km": 0.6,
+     "min": 11,
+     "fix": "neighbourhood"
     }
    ]
   },
   {
    "slug": "adarsh-nagar",
    "name": "Adarsh Nagar",
+   "lat": 28.71658,
+   "lon": 77.170422,
    "employers": [
     {
+     "id": "tattva-wellness-spa-city-park-hotel--adarsh-nagar",
      "n": "Tattva Wellness Spa, City Park Hotel",
      "s": "spa",
      "a": "City Park Hotel, Pitampura, New Delhi 110034",
-     "src": "https://tattvaspa.com/locations/day-spa-in-delhi/tattva-wellness-spa-adarsh-nagar-pitampura-delhi/"
+     "src": "https://tattvaspa.com/locations/day-spa-in-delhi/tattva-wellness-spa-adarsh-nagar-pitampura-delhi/",
+     "st": "adarsh-nagar",
+     "stn": "Adarsh Nagar"
     }
    ]
   },
   {
    "slug": "barakhambha-road",
    "name": "Barakhambha Road",
+   "lat": 28.629768,
+   "lon": 77.225005,
    "employers": [
     {
+     "id": "the-lalit-new-delhi--barakhambha-road",
      "n": "The LaLiT New Delhi",
      "s": "hotel",
      "a": "Barakhamba Avenue, Connaught Place, New Delhi 110001",
-     "src": "https://www.thelalit.com/the-lalit-delhi/contact-us/"
+     "src": "https://www.thelalit.com/the-lalit-delhi/contact-us/",
+     "st": "barakhambha-road",
+     "stn": "Barakhambha Road",
+     "km": 0.0,
+     "min": 1,
+     "fix": "station"
     },
     {
+     "id": "parikrama-the-revolving-restaurant--barakhambha-road",
      "n": "Parikrama, The Revolving Restaurant",
      "s": "restaurant-and-kitchen",
      "a": "22 Antriksh Bhawan, Kasturba Gandhi Marg, Connaught Place, New Delhi 110001",
-     "src": "https://www.zomato.com/ncr/parikrama-the-revolving-restaurant-connaught-place-new-delhi"
+     "src": "https://www.zomato.com/ncr/parikrama-the-revolving-restaurant-connaught-place-new-delhi",
+     "st": "barakhambha-road",
+     "stn": "Barakhambha Road",
+     "km": 0.9,
+     "min": 16,
+     "fix": "bus_stop"
     },
     {
+     "id": "hindustan-times-ht-house--barakhambha-road",
      "n": "Hindustan Times (HT House)",
      "s": "media-and-broadcast",
      "a": "Hindustan Times House, 18-20 Kasturba Gandhi Marg, New Delhi 110001",
-     "src": "https://www.hindustantimes.com/contact-us"
+     "src": "https://www.hindustantimes.com/contact-us",
+     "st": "barakhambha-road",
+     "stn": "Barakhambha Road"
     },
     {
+     "id": "the-statesman-statesman-house--barakhambha-road",
      "n": "The Statesman (Statesman House)",
      "s": "media-and-broadcast",
      "a": "Statesman House, 148 Barakhamba Road, New Delhi 110001",
-     "src": "https://www.thestatesman.com/contact-us"
+     "src": "https://www.thestatesman.com/contact-us",
+     "st": "barakhambha-road",
+     "stn": "Barakhambha Road",
+     "km": 0.1,
+     "min": 2,
+     "fix": "bus_stop"
     },
     {
+     "id": "exl-service--barakhambha-road",
      "n": "EXL Service",
      "s": "bpo-and-sales",
      "a": "101-102, 1st Floor, New Delhi House, 27 Barakhamba Road, New Delhi 110001",
-     "src": "https://exlcares.exlservice.com/home/contact/connect-with-us"
+     "src": "https://exlcares.exlservice.com/home/contact/connect-with-us",
+     "st": "barakhambha-road",
+     "stn": "Barakhambha Road"
     }
    ]
   },
   {
    "slug": "bhikaji-cama-place",
    "name": "Bhikaji Cama Place",
+   "lat": 28.570262,
+   "lon": 77.187871,
    "employers": [
     {
+     "id": "engineers-india-eil--bhikaji-cama-place",
      "n": "Engineers India (EIL)",
      "s": "corporate-office",
      "a": "EI Bhawan, 1 Bhikaiji Cama Place, New Delhi 110066",
-     "src": "https://engineersindia.com/contact-us/"
+     "src": "https://engineersindia.com/contact-us/",
+     "st": "bhikaji-cama-place",
+     "stn": "Bhikaji Cama Place",
+     "km": 0.2,
+     "min": 4,
+     "fix": "commercial"
     },
     {
+     "id": "gail-india--bhikaji-cama-place",
      "n": "GAIL (India)",
      "s": "corporate-office",
      "a": "GAIL Bhawan, 16 Bhikaiji Cama Place, R K Puram, New Delhi 110066",
-     "src": "https://www.gailonline.com/contact_us.html"
+     "src": "https://www.gailonline.com/contact_us.html",
+     "st": "bhikaji-cama-place",
+     "stn": "Bhikaji Cama Place",
+     "km": 0.2,
+     "min": 4,
+     "fix": "commercial"
     }
    ]
   },
   {
    "slug": "delhi-aerocity",
    "name": "Delhi Aerocity",
+   "lat": 28.548779,
+   "lon": 77.120795,
    "employers": [
     {
+     "id": "andaz-delhi--delhi-aerocity",
      "n": "Andaz Delhi",
      "s": "hotel",
      "a": "Asset No 1, Aerocity, New Delhi 110037",
-     "src": "https://www.hyatt.com/andaz/en-US/delaz-andaz-delhi"
+     "src": "https://www.hyatt.com/andaz/en-US/delaz-andaz-delhi",
+     "st": "delhi-aerocity",
+     "stn": "Delhi Aerocity",
+     "km": 0.6,
+     "min": 11,
+     "fix": "hotel"
     },
     {
+     "id": "lemon-tree-premier-delhi-airport--delhi-aerocity",
      "n": "Lemon Tree Premier, Delhi Airport",
      "s": "hotel",
      "a": "Asset No 6, Aerocity Hospitality District, IGI Airport, New Delhi 110037",
-     "src": "https://www.lemontreehotels.com/lemon-tree-premier/delhi/hotels-near-delhi-airport/contact-us"
+     "src": "https://www.lemontreehotels.com/lemon-tree-premier/delhi/hotels-near-delhi-airport/contact-us",
+     "st": "delhi-aerocity",
+     "stn": "Delhi Aerocity",
+     "km": 0.3,
+     "min": 5,
+     "fix": "hotel"
     },
     {
+     "id": "pullman-new-delhi-aerocity--delhi-aerocity",
      "n": "Pullman New Delhi Aerocity",
      "s": "hotel",
      "a": "Asset No 2, GMR Hospitality District, IGI Airport, New Delhi 110037",
-     "src": "https://all.accor.com/hotel/7559/index.en.shtml"
+     "src": "https://all.accor.com/hotel/7559/index.en.shtml",
+     "st": "delhi-aerocity",
+     "stn": "Delhi Aerocity",
+     "km": 0.3,
+     "min": 5,
+     "fix": "hotel"
     },
     {
+     "id": "accenture--delhi-aerocity",
      "n": "Accenture",
      "s": "bpo-and-sales",
      "a": "Worldmark 3, 5th Floor, Aerocity Hospitality District, New Delhi 110037",
-     "src": "https://www.accenture.com/en/about/location"
+     "src": "https://www.accenture.com/en/about/location",
+     "st": "delhi-aerocity",
+     "stn": "Delhi Aerocity",
+     "km": 0.3,
+     "min": 5,
+     "fix": "building"
     }
    ]
   },
   {
    "slug": "delhi-gate",
    "name": "Delhi Gate",
+   "lat": 28.639217,
+   "lon": 77.24078,
    "employers": [
     {
+     "id": "lok-nayak-hospital--delhi-gate",
      "n": "Lok Nayak Hospital",
      "s": "hospital-and-diagnostics",
      "a": "Jawaharlal Nehru Marg, Maulana Azad Medical College Campus, Delhi Gate, New Delhi 110002",
-     "src": "https://lnjp.delhi.gov.in/"
+     "src": "https://lnjp.delhi.gov.in/",
+     "st": "delhi-gate",
+     "stn": "Delhi Gate",
+     "km": 1.6,
+     "min": 29,
+     "fix": "railway"
     }
    ]
   },
   {
    "slug": "dilshad-garden",
    "name": "Dilshad Garden",
+   "lat": null,
+   "lon": null,
    "employers": [
     {
+     "id": "guru-teg-bahadur-hospital--dilshad-garden",
      "n": "Guru Teg Bahadur Hospital",
      "s": "hospital-and-diagnostics",
      "a": "Tahirpur Road, GTB Enclave, Dilshad Garden, Delhi 110095",
-     "src": "https://dmshahdara.delhi.gov.in/public-utility/jag-pravesh-chandra-hospital/"
+     "src": "https://dmshahdara.delhi.gov.in/public-utility/jag-pravesh-chandra-hospital/",
+     "st": "dilshad-garden",
+     "stn": "Dilshad Garden"
     }
    ]
   },
   {
    "slug": "dwarka-sector-10",
    "name": "Dwarka Sector 10",
+   "lat": 28.581058,
+   "lon": 77.0575,
    "employers": [
     {
+     "id": "national-highways-authority-of-india-nhai--dwarka-sector-10",
      "n": "National Highways Authority of India (NHAI)",
      "s": "corporate-office",
      "a": "G-5 & 6, Sector 10, Dwarka, New Delhi 110075",
-     "src": "https://tis.nhai.gov.in/contact.aspx"
+     "src": "https://tis.nhai.gov.in/contact.aspx",
+     "st": "dwarka-sector-10",
+     "stn": "Dwarka Sector 10",
+     "km": 1.9,
+     "min": 34,
+     "fix": "residential"
     }
    ]
   },
   {
    "slug": "dwarka-sector-13",
    "name": "Dwarka Sector 13",
+   "lat": 28.597009,
+   "lon": 77.033541,
    "employers": [
     {
+     "id": "o2-spa-radisson-blu--dwarka-sector-13",
      "n": "O2 Spa, Radisson Blu",
      "s": "spa",
      "a": "Soul City Mall, Radisson Blu, Plot 4, Sector 13 Dwarka, New Delhi 110078",
-     "src": "https://www.nearbuy.com/delhi-ncr/o2-spa-sector-13-dwarka"
+     "src": "https://www.nearbuy.com/delhi-ncr/o2-spa-sector-13-dwarka",
+     "st": "dwarka-sector-13",
+     "stn": "Dwarka Sector 13"
     }
    ]
   },
   {
    "slug": "dwarka-sector-14",
    "name": "Dwarka Sector 14",
+   "lat": 28.602222,
+   "lon": 77.025976,
    "employers": [
     {
+     "id": "vegas-mall--dwarka-sector-14",
      "n": "Vegas Mall",
      "s": "retail-and-mall",
      "a": "Plot 6, Sector 14 (North), Dwarka, New Delhi 110078",
-     "src": "https://vegasmall.in/home/contact_us"
+     "src": "https://vegasmall.in/home/contact_us",
+     "st": "dwarka-sector-14",
+     "stn": "Dwarka Sector 14"
     }
    ]
   },
   {
    "slug": "gtb-nagar",
    "name": "GTB Nagar",
+   "lat": 28.698133,
+   "lon": 77.2064,
    "employers": [
     {
+     "id": "shri-ram-college-of-commerce--gtb-nagar",
      "n": "Shri Ram College of Commerce",
      "s": "education-and-training",
      "a": "Maurice Nagar, University of Delhi, Delhi 110007",
-     "src": "https://srcc.edu/contact-us"
+     "src": "https://srcc.edu/contact-us",
+     "st": "gtb-nagar",
+     "stn": "GTB Nagar",
+     "km": 1.6,
+     "min": 29,
+     "fix": "college"
     }
    ]
   },
   {
    "slug": "harkesh-nagar-okhla",
    "name": "Harkesh Nagar Okhla",
+   "lat": 28.542934,
+   "lon": 77.275041,
    "employers": [
     {
+     "id": "crowne-plaza-new-delhi-okhla--harkesh-nagar-okhla",
      "n": "Crowne Plaza New Delhi Okhla",
      "s": "hotel",
      "a": "Plot 1, Community Centre, Okhla Phase 1, New Delhi 110020",
-     "src": "https://www.ihg.com/crowneplaza/hotels/us/en/new-delhi/ndeol/hoteldetail"
+     "src": "https://www.ihg.com/crowneplaza/hotels/us/en/new-delhi/ndeol/hoteldetail",
+     "st": "harkesh-nagar-okhla",
+     "stn": "Harkesh Nagar Okhla",
+     "km": 1.2,
+     "min": 22,
+     "fix": "commercial"
+    },
+    {
+     "id": "okhla-industrial-and-studio-pocket--harkesh-nagar-okhla",
+     "n": "Okhla industrial and studio pocket",
+     "s": "studio-and-production",
+     "a": "Okhla Industrial Area, New Delhi 110020",
+     "src": "https://www.google.com/maps/search/?api=1&query=Okhla%20Industrial%20Area%20Phase%20I%2C%20New%20Delhi",
+     "st": "harkesh-nagar-okhla",
+     "stn": "Harkesh Nagar Okhla",
+     "note": "A cluster: print, packaging and production units with post-production and audio studios through Phases I to III. Tenants are not named here because none was verified one by one.",
+     "cluster": true
     }
    ]
   },
   {
    "slug": "iit-delhi",
    "name": "IIT Delhi",
+   "lat": 28.547012,
+   "lon": 77.194555,
    "employers": [
     {
+     "id": "indian-institute-of-technology-delhi--iit-delhi",
      "n": "Indian Institute of Technology Delhi",
      "s": "education-and-training",
      "a": "Hauz Khas, New Delhi 110016",
-     "src": "https://home.iitd.ac.in/contact.php"
+     "src": "https://home.iitd.ac.in/contact.php",
+     "st": "iit-delhi",
+     "stn": "IIT Delhi",
+     "km": 0.7,
+     "min": 13,
+     "fix": "guest_house"
     }
    ]
   },
   {
    "slug": "ip-extension",
    "name": "IP Extension",
+   "lat": 28.631903,
+   "lon": 77.310718,
    "employers": [
     {
+     "id": "max-super-speciality-hospital-patparganj--ip-extension",
      "n": "Max Super Speciality Hospital, Patparganj",
      "s": "hospital-and-diagnostics",
      "a": "108A, I.P. Extension, Patparganj, Delhi 110092",
-     "src": "https://www.maxhealthcare.in/hospital-network/max-super-speciality-hospital-patparganj"
+     "src": "https://www.maxhealthcare.in/hospital-network/max-super-speciality-hospital-patparganj",
+     "st": "ip-extension",
+     "stn": "IP Extension"
     }
    ]
   },
   {
    "slug": "ito",
    "name": "ITO",
+   "lat": 28.628191,
+   "lon": 77.241044,
    "employers": [
     {
+     "id": "business-standard-nehru-house--ito",
      "n": "Business Standard (Nehru House)",
      "s": "media-and-broadcast",
      "a": "Nehru House, 4 Bahadur Shah Zafar Marg, New Delhi 110002",
-     "src": "https://www.business-standard.com/contact-us"
+     "src": "https://www.business-standard.com/contact-us",
+     "st": "ito",
+     "stn": "ITO",
+     "km": 0.2,
+     "min": 4,
+     "fix": "commercial"
     },
     {
+     "id": "the-indian-express-express-building--ito",
      "n": "The Indian Express (Express Building)",
      "s": "media-and-broadcast",
      "a": "Express Building, 9 & 10 Bahadur Shah Zafar Marg, New Delhi 110002",
-     "src": "https://www.expresshealthcare.in/archive/contacts/4/"
+     "src": "https://www.expresshealthcare.in/archive/contacts/4/",
+     "st": "ito",
+     "stn": "ITO",
+     "km": 0.5,
+     "min": 9,
+     "fix": "commercial"
     },
     {
+     "id": "the-times-of-india-times-house--ito",
      "n": "The Times of India (Times House)",
      "s": "media-and-broadcast",
      "a": "7 Times House, Bahadur Shah Zafar Marg, New Delhi 110002",
      "src": "https://timesofindia.indiatimes.com/dontgetscammed/share-your-scam-story/termsandcondition/122575016.cms",
-     "note": "Address as given in the paper's own corporate office line."
+     "st": "ito",
+     "stn": "ITO",
+     "note": "Address as given in the paper's own corporate office line.",
+     "km": 0.4,
+     "min": 7,
+     "fix": "commercial"
     }
    ]
   },
   {
    "slug": "jamia-millia-islamia",
    "name": "Jamia Millia Islamia",
+   "lat": 28.563049,
+   "lon": 77.286339,
    "employers": [
     {
+     "id": "holy-family-hospital--jamia-millia-islamia",
      "n": "Holy Family Hospital",
      "s": "hospital-and-diagnostics",
      "a": "Okhla Road, New Delhi 110025",
-     "src": "https://www.hfhdelhi.org/contact"
+     "src": "https://www.hfhdelhi.org/contact",
+     "st": "jamia-millia-islamia",
+     "stn": "Jamia Millia Islamia",
+     "km": 0.6,
+     "min": 11,
+     "fix": "station"
     },
     {
+     "id": "the-suryaa-new-delhi--jamia-millia-islamia",
      "n": "The Suryaa New Delhi",
      "s": "hotel",
      "a": "MMA Road, New Friends Colony, New Delhi 110025",
-     "src": "https://www.thesuryaa.com/contact-us.html"
+     "src": "https://www.thesuryaa.com/contact-us.html",
+     "st": "jamia-millia-islamia",
+     "stn": "Jamia Millia Islamia",
+     "km": 2.3,
+     "min": 41,
+     "fix": "bus_stop"
     },
     {
+     "id": "jamia-millia-islamia--jamia-millia-islamia",
      "n": "Jamia Millia Islamia",
      "s": "education-and-training",
      "a": "Jamia Nagar, New Delhi 110025",
-     "src": "https://jmi.ac.in/Contactus/Contact-Us"
+     "src": "https://jmi.ac.in/Contactus/Contact-Us",
+     "st": "jamia-millia-islamia",
+     "stn": "Jamia Millia Islamia",
+     "km": 1.0,
+     "min": 18,
+     "fix": "place_of_worship"
     }
    ]
   },
   {
    "slug": "janpath",
    "name": "Janpath",
+   "lat": 28.624049,
+   "lon": 77.219259,
    "employers": [
     {
+     "id": "le-meridien-new-delhi--janpath",
      "n": "Le Meridien New Delhi",
      "s": "hotel",
      "a": "Windsor Place, Janpath, New Delhi 110001",
-     "src": "https://hotelassociationofindia.com/pdf/New%20Delhi/Le%20Meridien%20New%20Delhi.pdf"
+     "src": "https://hotelassociationofindia.com/pdf/New%20Delhi/Le%20Meridien%20New%20Delhi.pdf",
+     "st": "janpath",
+     "stn": "Janpath",
+     "km": 0.7,
+     "min": 13,
+     "fix": "bus_stop"
     },
     {
+     "id": "the-imperial--janpath",
      "n": "The Imperial",
      "s": "hotel",
      "a": "Janpath Lane, Connaught Place, New Delhi 110001",
-     "src": "https://www.theimperialindia.com/contact-us"
+     "src": "https://www.theimperialindia.com/contact-us",
+     "st": "janpath",
+     "stn": "Janpath",
+     "km": 0.2,
+     "min": 4,
+     "fix": "tertiary"
     },
     {
+     "id": "saravana-bhavan-janpath--janpath",
      "n": "Saravana Bhavan, Janpath",
      "s": "restaurant-and-kitchen",
      "a": "50 Atul Grove Road, Janpath, New Delhi 110001",
-     "src": "https://www.zomato.com/ncr/saravana-bhavan-janpath-new-delhi"
+     "src": "https://www.zomato.com/ncr/saravana-bhavan-janpath-new-delhi",
+     "st": "janpath",
+     "stn": "Janpath",
+     "km": 0.3,
+     "min": 5,
+     "fix": "residential"
     }
    ]
   },
   {
    "slug": "jasola-vihar-shaheen-bagh",
    "name": "Jasola Vihar Shaheen Bagh",
+   "lat": 28.545828,
+   "lon": 77.296658,
    "employers": [
     {
+     "id": "indraprastha-apollo-hospitals--jasola-vihar-shaheen-bagh",
      "n": "Indraprastha Apollo Hospitals",
      "s": "hospital-and-diagnostics",
      "a": "Mathura Road, Jasola Vihar, New Delhi 110076",
-     "src": "https://www.apollohospitals.com/region/delhi/contact-us/"
+     "src": "https://www.apollohospitals.com/region/delhi/contact-us/",
+     "st": "jasola-vihar-shaheen-bagh",
+     "stn": "Jasola Vihar Shaheen Bagh"
     }
    ]
   },
   {
    "slug": "jawaharlal-nehru-stadium",
    "name": "Jawaharlal Nehru Stadium",
+   "lat": 28.588235,
+   "lon": 77.233783,
    "employers": [
     {
+     "id": "india-habitat-centre--jawaharlal-nehru-stadium",
      "n": "India Habitat Centre",
      "s": "theatre",
      "a": "Lodhi Road, New Delhi 110003",
-     "src": "https://indiahabitat.org/Location_Layout"
+     "src": "https://indiahabitat.org/Location_Layout",
+     "st": "jawaharlal-nehru-stadium",
+     "stn": "Jawaharlal Nehru Stadium",
+     "km": 1.6,
+     "min": 29,
+     "fix": "secondary"
     },
     {
+     "id": "hudco--jawaharlal-nehru-stadium",
      "n": "HUDCO",
      "s": "corporate-office",
      "a": "HUDCO Bhawan, India Habitat Centre, Lodhi Road, New Delhi 110003",
-     "src": "https://www.hudco.org.in/contact-us"
+     "src": "https://www.hudco.org.in/contact-us",
+     "st": "jawaharlal-nehru-stadium",
+     "stn": "Jawaharlal Nehru Stadium"
     },
     {
+     "id": "nbcc-india--jawaharlal-nehru-stadium",
      "n": "NBCC (India)",
      "s": "corporate-office",
      "a": "NBCC Bhawan, Lodhi Road, New Delhi 110003",
-     "src": "https://www.nbccindia.in/webEnglish/contactUs"
+     "src": "https://www.nbccindia.in/webEnglish/contactUs",
+     "st": "jawaharlal-nehru-stadium",
+     "stn": "Jawaharlal Nehru Stadium"
     },
     {
+     "id": "ntpc--jawaharlal-nehru-stadium",
      "n": "NTPC",
      "s": "corporate-office",
      "a": "NTPC Bhawan, Scope Complex, 7 Institutional Area, Lodhi Road, New Delhi 110003",
-     "src": "https://www.ntpc.co.in/contact-us"
+     "src": "https://www.ntpc.co.in/contact-us",
+     "st": "jawaharlal-nehru-stadium",
+     "stn": "Jawaharlal Nehru Stadium"
     },
     {
+     "id": "steel-authority-of-india-sail--jawaharlal-nehru-stadium",
      "n": "Steel Authority of India (SAIL)",
      "s": "corporate-office",
      "a": "Ispat Bhawan, Lodhi Road, New Delhi 110003",
-     "src": "https://sail.co.in/en/corporate-office"
+     "src": "https://sail.co.in/en/corporate-office",
+     "st": "jawaharlal-nehru-stadium",
+     "stn": "Jawaharlal Nehru Stadium",
+     "km": 0.6,
+     "min": 11,
+     "fix": "bus_stop"
     }
    ]
   },
   {
    "slug": "kailash-colony",
    "name": "Kailash Colony",
+   "lat": 28.55533,
+   "lon": 77.241964,
    "employers": [
     {
+     "id": "bblunt-greater-kailash-ii--kailash-colony",
      "n": "Bblunt, Greater Kailash II",
      "s": "salon",
      "a": "M-42, Kiran Plaza, M-Block Market, Greater Kailash II, New Delhi 110048",
      "src": "https://jupiteryellowdetail.com/search-by-listings/luxury-hair-salon-/greater-kailash-part-2-/b-blunt-salon/465831.jws",
+     "st": "kailash-colony",
+     "stn": "Kailash Colony",
      "note": "Directory listing."
     },
     {
+     "id": "devil-z-tattooz--kailash-colony",
      "n": "Devil'z Tattooz",
      "s": "tattoo-studio",
      "a": "M-37, 2nd Floor, Greater Kailash I, New Delhi 110048",
-     "src": "https://www.tattoosnewdelhi.com/contact-us/"
+     "src": "https://www.tattoosnewdelhi.com/contact-us/",
+     "st": "kailash-colony",
+     "stn": "Kailash Colony"
     }
    ]
   },
   {
    "slug": "karkarduma",
    "name": "Karkarduma",
+   "lat": 28.649343,
+   "lon": 77.306069,
    "employers": [
     {
+     "id": "cross-river-mall--karkarduma",
      "n": "Cross River Mall",
      "s": "retail-and-mall",
      "a": "Plot 9B & 9C, CBD Ground, Vishwas Nagar, Shahdara, Delhi 110032",
-     "src": "https://www.mappls.com/a8as76"
+     "src": "https://www.mappls.com/a8as76",
+     "st": "karkarduma",
+     "stn": "Karkarduma"
     }
    ]
   },
   {
    "slug": "karol-bagh",
    "name": "Karol Bagh",
+   "lat": 28.644012,
+   "lon": 77.188524,
    "employers": [
     {
+     "id": "blk-max-super-speciality-hospital--karol-bagh",
      "n": "BLK-Max Super Speciality Hospital",
      "s": "hospital-and-diagnostics",
      "a": "Pusa Road, Rajinder Nagar, New Delhi 110005",
-     "src": "https://www.maxhealthcare.in/hospital-network/blk-max-super-speciality-hospital-delhi"
+     "src": "https://www.maxhealthcare.in/hospital-network/blk-max-super-speciality-hospital-delhi",
+     "st": "karol-bagh",
+     "stn": "Karol Bagh",
+     "km": 1.0,
+     "min": 18,
+     "fix": "amenity"
     },
     {
+     "id": "sir-ganga-ram-hospital--karol-bagh",
      "n": "Sir Ganga Ram Hospital",
      "s": "hospital-and-diagnostics",
      "a": "Sir Ganga Ram Hospital Marg, Rajinder Nagar, New Delhi 110060",
-     "src": "https://sgrh.com/en/contact-us"
+     "src": "https://sgrh.com/en/contact-us",
+     "st": "karol-bagh",
+     "stn": "Karol Bagh",
+     "km": 0.6,
+     "min": 11,
+     "fix": "hospital"
     }
    ]
   },
   {
    "slug": "khan-market",
    "name": "Khan Market",
+   "lat": 28.602245,
+   "lon": 77.229128,
    "employers": [
     {
+     "id": "l-opera--khan-market",
      "n": "L'Opera",
      "s": "bakery",
      "a": "5B, Rabindra Nagar, Khan Market, New Delhi 110003",
-     "src": "https://loperaindia.com/pages/khan-market"
+     "src": "https://loperaindia.com/pages/khan-market",
+     "st": "khan-market",
+     "stn": "Khan Market",
+     "km": 0.5,
+     "min": 9,
+     "fix": "residential"
     }
    ]
   },
   {
    "slug": "lajpat-nagar",
    "name": "Lajpat Nagar",
+   "lat": 28.56958,
+   "lon": 77.238506,
    "employers": [
     {
+     "id": "enrich-salon-lajpat-nagar--lajpat-nagar",
      "n": "Enrich Salon, Lajpat Nagar",
      "s": "salon",
      "a": "G-24, first floor, opposite Karnataka Bank, Lajpat Nagar, New Delhi 110024",
      "src": "https://www.bharatibiz.com/en/enrich_69U-088009-98738",
+     "st": "lajpat-nagar",
+     "stn": "Lajpat Nagar",
      "note": "Directory listing."
     },
     {
+     "id": "angels-in-my-kitchen--lajpat-nagar",
      "n": "Angels in My Kitchen",
      "s": "bakery",
      "a": "C-49, Ground Floor, Main Road, Defence Colony, New Delhi 110024",
-     "src": "https://www.zomato.com/ncr/angels-in-my-kitchen-1-defence-colony-new-delhi"
+     "src": "https://www.zomato.com/ncr/angels-in-my-kitchen-1-defence-colony-new-delhi",
+     "st": "lajpat-nagar",
+     "stn": "Lajpat Nagar",
+     "km": 0.8,
+     "min": 14,
+     "fix": "place"
     }
    ]
   },
   {
    "slug": "lal-quila",
    "name": "Lal Quila",
+   "lat": 28.657483,
+   "lon": 77.236661,
    "employers": [
     {
+     "id": "karim-s--lal-quila",
      "n": "Karim's",
      "s": "restaurant-and-kitchen",
      "a": "16 Gali Kababian, Jama Masjid, Old Delhi 110006",
-     "src": "https://karimhotels.com/contact-us/"
+     "src": "https://karimhotels.com/contact-us/",
+     "st": "lal-quila",
+     "stn": "Lal Quila"
     }
    ]
   },
   {
    "slug": "madhuban-chowk",
    "name": "Madhuban Chowk",
+   "lat": 28.703268,
+   "lon": 77.13225,
    "employers": [
     {
+     "id": "saroj-super-speciality-hospital--madhuban-chowk",
      "n": "Saroj Super Speciality Hospital",
      "s": "hospital-and-diagnostics",
      "a": "Madhuban Chowk, Rohini Sector 14, New Delhi 110085",
-     "src": "https://www.sarojhospital.com/contact-us"
+     "src": "https://www.sarojhospital.com/contact-us",
+     "st": "madhuban-chowk",
+     "stn": "Madhuban Chowk",
+     "km": 0.0,
+     "min": 1,
+     "fix": "station"
     }
    ]
   },
   {
    "slug": "mandi-house",
    "name": "Mandi House",
+   "lat": 28.625612,
+   "lon": 77.234197,
    "employers": [
     {
+     "id": "doordarshan-doordarshan-bhawan--mandi-house",
      "n": "Doordarshan (Doordarshan Bhawan)",
      "s": "media-and-broadcast",
      "a": "Doordarshan Bhawan, Copernicus Marg, New Delhi 110001",
-     "src": "https://prasarbharati.gov.in/en/doordarshan-directorate/"
+     "src": "https://prasarbharati.gov.in/en/doordarshan-directorate/",
+     "st": "mandi-house",
+     "stn": "Mandi House",
+     "km": 0.2,
+     "min": 4,
+     "fix": "government"
     },
     {
+     "id": "kamani-auditorium--mandi-house",
      "n": "Kamani Auditorium",
      "s": "theatre",
      "a": "1 Copernicus Marg, New Delhi 110001",
-     "src": "https://www.kamaniauditorium.org/contact.html"
+     "src": "https://www.kamaniauditorium.org/contact.html",
+     "st": "mandi-house",
+     "stn": "Mandi House",
+     "km": 0.4,
+     "min": 7,
+     "fix": "theatre"
     },
     {
+     "id": "little-theatre-group-ltg-auditorium--mandi-house",
      "n": "Little Theatre Group (LTG) Auditorium",
      "s": "theatre",
      "a": "Copernicus Marg, Mandi House, New Delhi 110001",
-     "src": "https://www.ltgdelhi.org/contact"
+     "src": "https://www.ltgdelhi.org/contact",
+     "st": "mandi-house",
+     "stn": "Mandi House",
+     "km": 0.8,
+     "min": 14,
+     "fix": "tertiary"
     },
     {
+     "id": "national-school-of-drama--mandi-house",
      "n": "National School of Drama",
      "s": "theatre",
      "a": "Bahawalpur House, 1 Bhagwandas Road, New Delhi 110001",
-     "src": "https://nsd.gov.in/delhi/index.php/contact-us/"
+     "src": "https://nsd.gov.in/delhi/index.php/contact-us/",
+     "st": "mandi-house",
+     "stn": "Mandi House"
     },
     {
+     "id": "shri-ram-centre-for-performing-arts--mandi-house",
      "n": "Shri Ram Centre for Performing Arts",
      "s": "theatre",
      "a": "4 Safdar Hashmi Marg, Mandi House, New Delhi 110001",
-     "src": "https://www.srcpa.in/hbrs/uploads/03112022095625F002-Workshops.pdf"
+     "src": "https://www.srcpa.in/hbrs/uploads/03112022095625F002-Workshops.pdf",
+     "st": "mandi-house",
+     "stn": "Mandi House",
+     "km": 0.2,
+     "min": 4,
+     "fix": "unclassified"
     },
     {
+     "id": "triveni-kala-sangam--mandi-house",
      "n": "Triveni Kala Sangam",
      "s": "theatre",
      "a": "205 Tansen Marg, New Delhi 110001",
-     "src": "https://www.trivenikalasangam.org/contact"
+     "src": "https://www.trivenikalasangam.org/contact",
+     "st": "mandi-house",
+     "stn": "Mandi House",
+     "km": 0.2,
+     "min": 4,
+     "fix": "gallery"
     }
    ]
   },
   {
    "slug": "nehru-place",
    "name": "Nehru Place",
+   "lat": 28.551417,
+   "lon": 77.251739,
    "employers": [
     {
+     "id": "eros-hotel-new-delhi-nehru-place--nehru-place",
      "n": "Eros Hotel New Delhi, Nehru Place",
      "s": "hotel",
      "a": "Nehru Place, New Delhi 110019",
-     "src": "https://www.ihg.com/spnd/hotels/us/en/new-delhi/delen/hoteldetail/directions"
+     "src": "https://www.ihg.com/spnd/hotels/us/en/new-delhi/delen/hoteldetail/directions",
+     "st": "nehru-place",
+     "stn": "Nehru Place",
+     "km": 0.3,
+     "min": 5,
+     "fix": "administrative"
     },
     {
+     "id": "hcl-infosystems--nehru-place",
      "n": "HCL Infosystems",
      "s": "corporate-office",
      "a": "806 Siddharth, 96 Nehru Place, New Delhi 110019",
-     "src": "https://www.moneycontrol.com/company-facts/hclinfosystems/locations/HCL"
+     "src": "https://www.moneycontrol.com/company-facts/hclinfosystems/locations/HCL",
+     "st": "nehru-place",
+     "stn": "Nehru Place",
+     "km": 0.4,
+     "min": 7,
+     "fix": "electronics"
     },
     {
+     "id": "nehru-place-office-towers--nehru-place",
      "n": "Nehru Place office towers",
      "s": "corporate-office",
      "a": "Nehru Place, New Delhi 110019",
      "src": "https://www.google.com/maps/search/?api=1&query=Nehru%20Place%2C%20New%20Delhi",
+     "st": "nehru-place",
+     "stn": "Nehru Place",
+     "note": "A cluster: Delhi's densest IT and back-office quarter, twenty-odd towers. Only the tenants named on this page have a checked address; the rest of the towers are not individually verified.",
      "cluster": true,
-     "note": "A cluster: Delhi's densest IT and back-office quarter, twenty-odd towers. Only the tenants named on this page have a checked address; the rest of the towers are not individually verified."
+     "km": 0.3,
+     "min": 5,
+     "fix": "administrative"
     }
    ]
   },
   {
    "slug": "new-delhi",
    "name": "New Delhi",
+   "lat": 28.643483,
+   "lon": 77.222742,
    "employers": [
     {
+     "id": "ginger-rail-yatri-niwas-new-delhi-station--new-delhi",
      "n": "Ginger Rail Yatri Niwas, New Delhi station",
      "s": "hotel",
      "a": "Bhav Bhuti Marg, New Delhi Railway Station, Ajmeri Gate side, New Delhi 110002",
      "src": "https://www.mapsofindia.com/whitepages/businesses/index/gingerho",
-     "note": "An IRCTC property inside the station complex. Directory listing."
-    }
-   ]
-  },
-  {
-   "slug": "okhla",
-   "name": "Okhla",
-   "employers": [
-    {
-     "n": "Okhla industrial and studio pocket",
-     "s": "studio-and-production",
-     "a": "Okhla Industrial Area, New Delhi 110020",
-     "src": "https://www.google.com/maps/search/?api=1&query=Okhla%20Industrial%20Area%20Phase%20I%2C%20New%20Delhi",
-     "cluster": true,
-     "note": "A cluster: print, packaging and production units with post-production and audio studios through Phases I to III. Tenants are not named here because none was verified one by one."
+     "st": "new-delhi",
+     "stn": "New Delhi",
+     "note": "An IRCTC property inside the station complex. Directory listing.",
+     "km": 0.0,
+     "min": 1,
+     "fix": "station"
     }
    ]
   },
   {
    "slug": "panchsheel-park",
    "name": "Panchsheel Park",
+   "lat": 28.542375,
+   "lon": 77.221092,
    "employers": [
     {
+     "id": "bhel--panchsheel-park",
      "n": "BHEL",
      "s": "corporate-office",
      "a": "BHEL House, Siri Fort, New Delhi 110049",
-     "src": "https://www.bhel.com/contact-us"
+     "src": "https://www.bhel.com/contact-us",
+     "st": "panchsheel-park",
+     "stn": "Panchsheel Park"
     }
    ]
   },
   {
    "slug": "paschim-vihar-east",
    "name": "Paschim Vihar East",
+   "lat": 28.677356,
+   "lon": 77.112282,
    "employers": [
     {
+     "id": "radisson-blu-hotel-new-delhi-paschim-vihar--paschim-vihar-east",
      "n": "Radisson Blu Hotel, New Delhi Paschim Vihar",
      "s": "hotel",
      "a": "Outer Ring Road, Paschim Vihar, New Delhi 110063",
-     "src": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-new-delhi-paschim-vihar"
+     "src": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-new-delhi-paschim-vihar",
+     "st": "paschim-vihar-east",
+     "stn": "Paschim Vihar East",
+     "km": 1.8,
+     "min": 32,
+     "fix": "primary"
     }
    ]
   },
   {
    "slug": "patel-chowk",
    "name": "Patel Chowk",
+   "lat": 28.622966,
+   "lon": 77.214031,
    "employers": [
     {
+     "id": "the-park-new-delhi--patel-chowk",
      "n": "The Park, New Delhi",
      "s": "hotel",
      "a": "15 Parliament Street, New Delhi 110001",
-     "src": "https://www.theparkhotels.com/new-delhi/"
+     "src": "https://www.theparkhotels.com/new-delhi/",
+     "st": "patel-chowk",
+     "stn": "Patel Chowk",
+     "km": 0.6,
+     "min": 11,
+     "fix": "office"
     },
     {
+     "id": "all-india-radio-akashvani-bhawan--patel-chowk",
      "n": "All India Radio (Akashvani Bhawan)",
      "s": "media-and-broadcast",
      "a": "Akashvani Bhawan, Parliament Street, New Delhi 110001",
-     "src": "https://cstore.prasarbharati.org/contact/"
+     "src": "https://cstore.prasarbharati.org/contact/",
+     "st": "patel-chowk",
+     "stn": "Patel Chowk",
+     "km": 1.8,
+     "min": 32,
+     "fix": "government"
     },
     {
+     "id": "air-india-airlines-house--patel-chowk",
      "n": "Air India (Airlines House)",
      "s": "travel-and-airline",
      "a": "Airlines House, 113 Gurudwara Rakabganj Road, New Delhi 110001",
      "src": "https://find-and-update.company-information.service.gov.uk/company/FC028304",
-     "note": "The airline's Delhi city office address as filed in its UK establishment record."
+     "st": "patel-chowk",
+     "stn": "Patel Chowk",
+     "note": "The airline's Delhi city office address as filed in its UK establishment record.",
+     "lead": true,
+     "km": 0.8,
+     "min": 14,
+     "fix": "government"
     }
    ]
   },
   {
    "slug": "punjabi-bagh-west",
    "name": "Punjabi Bagh West",
+   "lat": 28.672767,
+   "lon": 77.139198,
    "employers": [
     {
+     "id": "maharaja-agrasen-hospital--punjabi-bagh-west",
      "n": "Maharaja Agrasen Hospital",
      "s": "hospital-and-diagnostics",
      "a": "West Punjabi Bagh, New Delhi 110026",
-     "src": "https://www.mahdelhi.org/en/contact"
+     "src": "https://www.mahdelhi.org/en/contact",
+     "st": "punjabi-bagh-west",
+     "stn": "Punjabi Bagh West",
+     "km": 0.0,
+     "min": 1,
+     "fix": "station"
     }
    ]
   },
   {
    "slug": "qutab-minar",
    "name": "Qutab Minar",
+   "lat": 28.512951,
+   "lon": 77.186453,
    "employers": [
     {
+     "id": "olive-bar-and-kitchen--qutab-minar",
      "n": "Olive Bar & Kitchen",
      "s": "restaurant-and-kitchen",
      "a": "6-8 Kalka Das Marg, Ambawatta One, Mehrauli, New Delhi 110030",
-     "src": "https://www.zomato.com/ncr/olive-bar-kitchen-mehrauli-new-delhi"
+     "src": "https://www.zomato.com/ncr/olive-bar-kitchen-mehrauli-new-delhi",
+     "st": "qutab-minar",
+     "stn": "Qutab Minar"
     }
    ]
   },
   {
    "slug": "rajendra-nagar",
    "name": "Rajendra Nagar",
+   "lat": 28.677611,
+   "lon": 77.358143,
    "employers": [
     {
+     "id": "enrich-beauty-salon--rajendra-nagar",
      "n": "Enrich Beauty Salon",
      "s": "salon",
      "a": "27/1 Old Rajendra Nagar, New Delhi 110060",
-     "src": "https://hair-salon-en.lorealprofessionnel.com/166036-enrich-beauty-salon"
+     "src": "https://hair-salon-en.lorealprofessionnel.com/166036-enrich-beauty-salon",
+     "st": "rajendra-nagar",
+     "stn": "Rajendra Nagar"
     }
    ]
   },
   {
    "slug": "rajiv-chowk",
    "name": "Rajiv Chowk",
+   "lat": 28.632706,
+   "lon": 77.219312,
    "employers": [
     {
+     "id": "lakme-salon-connaught-place--rajiv-chowk",
      "n": "Lakme Salon, Connaught Place",
      "s": "salon",
      "a": "C-33, First Floor, Inner Circle, Connaught Place, New Delhi 110001",
      "src": "https://city.webindia123.com/d-t/delhi/delhi/lakme-salon-connaught-place/62378/",
-     "note": "Directory listing; the salon's own locator was not readable at the time of the check."
+     "st": "rajiv-chowk",
+     "stn": "Rajiv Chowk",
+     "note": "Directory listing; the salon's own locator was not readable at the time of the check.",
+     "km": 0.2,
+     "min": 4,
+     "fix": "retail"
     },
     {
+     "id": "wenger-s--rajiv-chowk",
      "n": "Wenger's",
      "s": "bakery",
      "a": "Shop No A/16, near Inner Circle Road, Rajiv Chowk, Connaught Place, New Delhi 110001",
-     "src": "https://wengers.in/contact-us/"
+     "src": "https://wengers.in/contact-us/",
+     "st": "rajiv-chowk",
+     "stn": "Rajiv Chowk"
     },
     {
+     "id": "hard-rock-cafe--rajiv-chowk",
      "n": "Hard Rock Cafe",
      "s": "restaurant-and-kitchen",
      "a": "Atma Ram Mansion, Connaught Circus, New Delhi 110001",
-     "src": "https://jsmcorp.in/hard-rock-cafe/"
+     "src": "https://jsmcorp.in/hard-rock-cafe/",
+     "st": "rajiv-chowk",
+     "stn": "Rajiv Chowk",
+     "km": 0.3,
+     "min": 5,
+     "fix": "restaurant"
     },
     {
+     "id": "social-connaught-place--rajiv-chowk",
      "n": "SOCIAL, Connaught Place",
      "s": "restaurant-and-kitchen",
      "a": "First Floor, The Colonnade, Plot 5, Middle Circle, Block B, Connaught Place, New Delhi 110001",
-     "src": "https://socialoffline.in/restaurant/connaught-place-social/"
+     "src": "https://socialoffline.in/restaurant/connaught-place-social/",
+     "st": "rajiv-chowk",
+     "stn": "Rajiv Chowk"
     },
     {
+     "id": "thomas-cook-connaught-place--rajiv-chowk",
      "n": "Thomas Cook, Connaught Place",
      "s": "travel-and-airline",
      "a": "Mezzanine Floor, PVR Plaza Building, H Block, Connaught Place, New Delhi 110001",
-     "src": "https://stores.thomascook.in/?view=map"
+     "src": "https://stores.thomascook.in/?view=map",
+     "st": "rajiv-chowk",
+     "stn": "Rajiv Chowk"
     }
    ]
   },
   {
    "slug": "rajouri-garden",
    "name": "Rajouri Garden",
+   "lat": 28.65119,
+   "lon": 77.12426,
    "employers": [
     {
+     "id": "looks-salon-rajouri-garden--rajouri-garden",
      "n": "Looks Salon, Rajouri Garden",
      "s": "salon",
      "a": "F-144, Main Market, Rajouri Garden, New Delhi 110027",
-     "src": "https://www.lookssalon.in/locate-salon/new-delhi/west-delhi"
+     "src": "https://www.lookssalon.in/locate-salon/new-delhi/west-delhi",
+     "st": "rajouri-garden",
+     "stn": "Rajouri Garden",
+     "km": 0.7,
+     "min": 13,
+     "fix": "supermarket"
     }
    ]
   },
   {
    "slug": "rithala",
    "name": "Rithala",
+   "lat": 28.720806,
+   "lon": 77.107181,
    "employers": [
     {
+     "id": "metro-walk--rithala",
      "n": "Metro Walk",
      "s": "retail-and-mall",
      "a": "GA-24, Rammurti Passi Marg, Swarn Jayanti Park, Sector 10 Rohini, New Delhi 110085",
-     "src": "https://metrowalk.co.in/about/"
+     "src": "https://metrowalk.co.in/about/",
+     "st": "rithala",
+     "stn": "Rithala",
+     "km": 1.4,
+     "min": 25,
+     "fix": "place"
     }
    ]
   },
   {
    "slug": "saket",
    "name": "Saket",
+   "lat": 28.521168,
+   "lon": 77.202224,
    "employers": [
     {
+     "id": "max-super-speciality-hospital-saket--saket",
      "n": "Max Super Speciality Hospital, Saket",
      "s": "hospital-and-diagnostics",
      "a": "1-2 Press Enclave Road, Saket Institutional Area, Saket, New Delhi 110017",
-     "src": "https://www.maxhealthcare.in/contact-us"
+     "src": "https://www.maxhealthcare.in/contact-us",
+     "st": "saket",
+     "stn": "Saket",
+     "km": 0.8,
+     "min": 14,
+     "fix": "secondary"
     },
     {
+     "id": "dlf-place-saket--saket",
      "n": "DLF Place Saket",
      "s": "retail-and-mall",
      "a": "A-4, District Centre, Press Enclave Road, Saket, New Delhi 110017",
      "src": "https://www.jupiteryellowdetail.com/delhi_ncr/search-by-listings/shopping-mall-/saket-/dlf-place/371685.jws",
+     "st": "saket",
+     "stn": "Saket",
      "note": "Directory listing."
     },
     {
+     "id": "select-citywalk--saket",
      "n": "Select Citywalk",
      "s": "retail-and-mall",
      "a": "A-3, Saket District Centre, Sector 6, Pushp Vihar, New Delhi 110017",
-     "src": "https://www.delhitourism.com/attractions-siteseeing-places/select-citywalk"
+     "src": "https://www.delhitourism.com/attractions-siteseeing-places/select-citywalk",
+     "st": "saket",
+     "stn": "Saket"
     },
     {
+     "id": "ircon-international--saket",
      "n": "IRCON International",
      "s": "corporate-office",
      "a": "C-4, District Centre, Saket, New Delhi 110017",
-     "src": "https://ircon.org/contact-us"
+     "src": "https://ircon.org/contact-us",
+     "st": "saket",
+     "stn": "Saket",
+     "km": 1.6,
+     "min": 29,
+     "fix": "commercial"
     }
    ]
   },
   {
    "slug": "shalimar-bagh",
    "name": "Shalimar Bagh",
+   "lat": 28.701957,
+   "lon": 77.165432,
    "employers": [
     {
+     "id": "fortis-hospital-shalimar-bagh--shalimar-bagh",
      "n": "Fortis Hospital, Shalimar Bagh",
      "s": "hospital-and-diagnostics",
      "a": "AA-299, Shaheed Udham Singh Marg, AA Block, Shalimar Bagh, Delhi 110088",
-     "src": "https://www.practo.com/delhi/hospital/fortis-hospital-5-shalimar-bagh"
+     "src": "https://www.practo.com/delhi/hospital/fortis-hospital-5-shalimar-bagh",
+     "st": "shalimar-bagh",
+     "stn": "Shalimar Bagh"
     }
    ]
   },
   {
    "slug": "shivaji-stadium",
    "name": "Shivaji Stadium",
+   "lat": 28.628896,
+   "lon": 77.211322,
    "employers": [
     {
+     "id": "shangri-la-eros-new-delhi--shivaji-stadium",
      "n": "Shangri-La Eros New Delhi",
      "s": "hotel",
      "a": "19 Ashoka Road, Connaught Place, New Delhi 110001",
-     "src": "https://www.shangri-la.com/newdelhi/erosshangrila/about/map-directions/"
+     "src": "https://www.shangri-la.com/newdelhi/erosshangrila/about/map-directions/",
+     "st": "shivaji-stadium",
+     "stn": "Shivaji Stadium",
+     "km": 0.5,
+     "min": 9,
+     "fix": "secondary"
     }
    ]
   },
   {
    "slug": "south-extension",
    "name": "South Extension",
+   "lat": 28.568566,
+   "lon": 77.220568,
    "employers": [
     {
+     "id": "ansal-plaza--south-extension",
      "n": "Ansal Plaza",
      "s": "retail-and-mall",
      "a": "Hudco Place, Khelgaon Marg, Andrews Ganj, New Delhi 110049",
-     "src": "https://maps.apple.com/place?place-id=I7D29316BA6B8F18"
+     "src": "https://maps.apple.com/place?place-id=I7D29316BA6B8F18",
+     "st": "south-extension",
+     "stn": "South Extension",
+     "km": 0.9,
+     "min": 16,
+     "fix": "neighbourhood"
     }
    ]
   },
   {
    "slug": "tagore-garden",
    "name": "Tagore Garden",
+   "lat": 28.643726,
+   "lon": 77.11282,
    "employers": [
     {
+     "id": "pacific-mall-tagore-garden--tagore-garden",
      "n": "Pacific Mall Tagore Garden",
      "s": "retail-and-mall",
      "a": "Najafgarh Road, Tagore Garden, New Delhi 110018",
-     "src": "https://www.pacificmalls.in/tagore-garden/contact"
+     "src": "https://www.pacificmalls.in/tagore-garden/contact",
+     "st": "tagore-garden",
+     "stn": "Tagore Garden"
     }
    ]
   },
   {
    "slug": "vishwa-vidyalaya",
    "name": "Vishwa Vidyalaya",
+   "lat": 28.695077,
+   "lon": 77.214746,
    "employers": [
     {
+     "id": "hansraj-college--vishwa-vidyalaya",
      "n": "Hansraj College",
      "s": "education-and-training",
      "a": "Mahatma Hansraj Marg, Malkaganj, Delhi 110007",
-     "src": "https://www.hansrajcollege.ac.in/contact"
+     "src": "https://www.hansrajcollege.ac.in/contact",
+     "st": "vishwa-vidyalaya",
+     "stn": "Vishwa Vidyalaya",
+     "km": 1.9,
+     "min": 34,
+     "fix": "tertiary"
     }
    ]
   }
