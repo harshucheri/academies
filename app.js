@@ -14,6 +14,7 @@ const qin = document.getElementById('q');
 const footCounts = document.getElementById('footcounts');
 
 let DATA = null;
+let EMP = null;
 let showAllAreas = false;
 
 /* One row: the name, a Maps button that is a button, and a strip of photographs.
@@ -195,8 +196,125 @@ function areaPage(slug, areaSlug) {
   });
 }
 
+/* ---------- the two sections ---------- */
+
+const EMP_SECTOR = {};
+const empStations = () => (EMP ? EMP.stations.filter((s) => s.employers.length) : []);
+const empRows = () => (EMP ? EMP.stations.reduce((n, s) => n + s.employers.length, 0) : 0);
+const empSectorCount = () => {
+  if (!EMP) return 0;
+  const set = new Set();
+  EMP.stations.forEach((s) => s.employers.forEach((e) => set.add(e.s)));
+  return set.size;
+};
+const sectorName = (slug) => EMP_SECTOR[slug] || slug;
+
+function empMaps(e) {
+  if (e.cluster) return e.src;
+  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(e.n + ', ' + e.a);
+}
+
+function empMissing() {
+  view.innerHTML = `<div class="wrap"><a class="back" href="#/">${arrow}Sections</a>
+    <h1 class="group">Not loaded</h1><p class="stand">The employer data did not load. Reload the app; if it still does not, the file is missing from the build.</p></div>`;
+}
+
+function doors() {
+  const centres = DATA ? DATA.categories.reduce((n, c) => n + c.count, 0) : 0;
+  const trades = DATA ? DATA.categories.length : 0;
+  const areas = new Set();
+  if (DATA) DATA.categories.forEach((c) => c.areas.forEach((a) => areas.add(a.name)));
+  const st = empStations().length;
+  view.innerHTML = `<div class="wrap fade">
+    <section class="doors-mast">
+      <span class="masthead-mark">${MARK}</span>
+      <h1 class="doors-word">BULLSEYE</h1>
+      <p class="masthead-line">Two maps of one city. Where you train, and who hires you once you are trained.</p>
+    </section>
+    <nav class="doors" aria-label="The two sections">
+      <a class="door door-intern" href="#/intern">
+        <span class="door-k">Section one</span>
+        <span class="door-name">Intern</span>
+        <span class="door-line">Every training academy in Delhi, by trade and by area, with the nearest metro station and a map link.</span>
+        <span class="door-figs">${trades} trades &middot; ${centres} centres &middot; ${areas.size} areas</span>
+        <span class="door-go">Open Intern ${'→'}</span>
+      </a>
+      <a class="door door-employee" href="#/emp">
+        <span class="door-k">Section two</span>
+        <span class="door-name">Employee</span>
+        <span class="door-line">Who hires in Delhi, station by station: the hospitals, hotels, offices, malls, studios and kitchens that take people trained in these trades.</span>
+        <span class="door-figs">${empRows()} employers &middot; ${st} stations &middot; ${empSectorCount()} sectors</span>
+        <span class="door-go">Open Employee ${'→'}</span>
+      </a>
+    </nav>
+  </div>`;
+}
+
+function empIndex() {
+  if (!EMP) return empMissing();
+  const stations = empStations();
+  const rows = stations.map((s) => {
+    const secs = [...new Set(s.employers.map((e) => e.s))].map(sectorName);
+    const chips = secs.slice(0, 3).map((n) => `<span class="chip">${esc(n)}</span>`).join('')
+      + (secs.length > 3 ? `<span class="chip more">+${secs.length - 3}</span>` : '');
+    return `<a class="strow" href="#/emp/s/${esc(s.slug)}">
+      <span class="strow-name">${esc(s.name)}</span>
+      <span class="strow-count"><b>${s.employers.length}</b> ${s.employers.length === 1 ? 'employer' : 'employers'}</span>
+      <span class="strow-chips">${chips}</span>
+    </a>`;
+  }).join('');
+  view.innerHTML = `<div class="wrap fade">
+    <section class="masthead emp-mast">
+      <span class="masthead-mark">${MARK}</span>
+      <h1 class="masthead-word">EMPLOYEE</h1>
+      <p class="masthead-line">Who hires in Delhi, nearest metro station first. Pick the station you can reach, then the sector, then the name.</p>
+    </section>
+    <dl class="figures">
+      <div class="figure"><dt>Employers</dt><dd>${empRows()}</dd></div>
+      <div class="figure"><dt>Stations</dt><dd>${stations.length}</dd></div>
+      <div class="figure"><dt>Sectors</dt><dd>${empSectorCount()}</dd></div>
+    </dl>
+    <section class="trades">
+      <div class="trades-head">
+        <h2>The stations</h2>
+        <span class="micro">Delhi, ${new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</span>
+      </div>
+      <nav class="stindex" aria-label="Stations">${rows}</nav>
+    </section>
+    <div class="note">${esc(EMP.note)} This is a first pass: the stations below are the ones whose employers are checked so far, and it grows station by station. A station missing here is not empty in the city, it is not yet read.</div>
+  </div>`;
+}
+
+function stationPage(slug) {
+  if (!EMP) return empMissing();
+  const st = EMP.stations.find((s) => s.slug === slug);
+  if (!st) return notFound();
+  const blocks = [];
+  EMP.sectors.forEach((sec) => {
+    const rows = st.employers.filter((e) => e.s === sec.slug);
+    if (rows.length) blocks.push([sec, rows]);
+  });
+  const html = blocks.map(([sec, rows]) => `<section class="sblock">
+      <h2 class="sblock-name">${esc(sec.name)}</h2>
+      <div class="erows">${rows.map((e) => `<article class="erow${e.cluster ? ' is-cluster' : ''}">
+        <div class="erow-main">
+          <h3 class="erow-name">${esc(e.n)}${e.cluster ? '<span class="erow-tag">Cluster</span>' : ''}</h3>
+          <p class="erow-addr">${esc(e.a)}</p>
+          ${e.note ? `<p class="erow-note">${esc(e.note)}</p>` : ''}
+        </div>
+        <a class="erow-map" href="${esc(empMaps(e))}" target="_blank" rel="noopener noreferrer">Maps<span aria-hidden="true">${'↗'}</span></a>
+      </article>`).join('')}</div>
+    </section>`).join('');
+  view.innerHTML = `<div class="wrap fade">
+    <a class="back" href="#/emp">${arrow}All stations</a>
+    <h1 class="group">${esc(st.name)}</h1>
+    <p class="meta"><b>${st.employers.length} ${st.employers.length === 1 ? 'employer' : 'employers'}</b> &middot; ${blocks.length} ${blocks.length === 1 ? 'sector' : 'sectors'} &middot; metro station</p>
+    ${html}
+  </div>`;
+}
+
 function notFound() {
-  view.innerHTML = `<div class="wrap"><a class="back" href="#/">${arrow}All ${numWord(DATA.categories.length)}</a>
+  view.innerHTML = `<div class="wrap"><a class="back" href="#/">${arrow}Sections</a>
     <h1 class="group">Not here</h1><p class="stand">That page is not in the dataset.</p></div>`;
 }
 
@@ -205,18 +323,31 @@ function search(q) {
   const needle = q.trim().toLowerCase();
   if (!needle) { qres.hidden = true; qin.setAttribute('aria-expanded', 'false'); return; }
   const hits = [];
-  for (const c of DATA.categories) {
-    for (const a of c.areas) {
-      for (const e of a.institutes) {
-        const hay = `${e.name} ${a.name} ${e.addr} ${c.name}`.toLowerCase();
-        if (hay.includes(needle)) hits.push({ c, a, e });
+  if (DATA) {
+    for (const c of DATA.categories) {
+      for (const a of c.areas) {
+        for (const e of a.institutes) {
+          const hay = `${e.name} ${a.name} ${e.addr} ${c.name}`.toLowerCase();
+          if (hay.includes(needle)) hits.push({ href: `#/c/${c.slug}/a/${a.slug}`, name: e.name, meta: `${a.name} \u00b7 ${c.name} \u00b7 Intern` });
+        }
+      }
+    }
+  }
+  if (EMP) {
+    for (const s of EMP.stations) {
+      for (const e of s.employers) {
+        const hay = `${e.n} ${e.a} ${sectorName(e.s)} ${s.name}`.toLowerCase();
+        if (hay.includes(needle)) hits.push({ href: `#/emp/s/${s.slug}`, name: e.n, meta: `${sectorName(e.s)} \u00b7 ${s.name} \u00b7 Employee` });
+      }
+      if (s.name.toLowerCase().includes(needle) && s.employers.length) {
+        hits.push({ href: `#/emp/s/${s.slug}`, name: s.name, meta: `Station \u00b7 ${s.employers.length} ${s.employers.length === 1 ? 'employer' : 'employers'} \u00b7 Employee` });
       }
     }
   }
   qres.innerHTML = hits.length
-    ? hits.slice(0, 12).map(({ c, a, e }) => `<a class="qhit" href="#/c/${esc(c.slug)}/a/${esc(a.slug)}">
-        <span class="qhit-name">${esc(e.name)}</span>
-        <span class="qhit-meta">${esc(a.name)} &middot; ${esc(c.name)}</span></a>`).join('')
+    ? hits.slice(0, 14).map((h) => `<a class="qhit" href="${esc(h.href)}">
+        <span class="qhit-name">${esc(h.name)}</span>
+        <span class="qhit-meta">${esc(h.meta)}</span></a>`).join('')
     : '<div class="qhit"><span class="qhit-name">Nothing matches that</span></div>';
   qres.hidden = false;
   qin.setAttribute('aria-expanded', 'true');
@@ -224,17 +355,38 @@ function search(q) {
 
 /* ---------- router ---------- */
 function route() {
-  document.body.classList.toggle('on-home', !location.hash || location.hash === '#/');
   const h = location.hash.replace(/^#\/?/, '');
   const parts = h.split('/').filter(Boolean);
-  if (parts[0] === 'c' && parts[1] && parts[2] === 'a' && parts[3]) areaPage(parts[1], parts[3]);
+  const inEmp = parts[0] === 'emp';
+  const atDoor = !parts.length;
+  const atInternHome = parts[0] === 'intern' && parts.length === 1;
+  document.body.classList.toggle('emp', inEmp);
+  document.body.classList.toggle('on-home', atDoor || atInternHome);
+  const sec = document.getElementById('brandsec');
+  if (sec) {
+    const label = inEmp ? 'Employee' : (parts[0] === 'intern' || parts[0] === 'c' ? 'Intern' : '');
+    sec.textContent = label;
+    sec.hidden = !label;
+    sec.className = 'brand-sec' + (inEmp ? ' is-emp' : '');
+  }
+  if (atDoor) doors();
+  else if (parts[0] === 'intern') home();
+  else if (inEmp && parts[1] === 's' && parts[2]) stationPage(parts[2]);
+  else if (inEmp) empIndex();
+  else if (parts[0] === 'c' && parts[1] && parts[2] === 'a' && parts[3]) areaPage(parts[1], parts[3]);
   else if (parts[0] === 'c' && parts[1]) categoryPage(parts[1]);
-  else home();
+  else notFound();
+  footer();
   window.scrollTo(0, 0);
   qres.hidden = true;
 }
 
 function footer() {
+  if (!DATA) { footCounts.textContent = ''; return; }
+  if (document.body.classList.contains('emp')) {
+    footCounts.textContent = `${empRows()} employers \u00b7 ${empStations().length} stations \u00b7 ${empSectorCount()} sectors \u00b7 addresses checked 2 Jan 2027`;
+    return;
+  }
   const entries = DATA.categories.reduce((n, c) => n + c.count, 0);
   const areas = new Set();
   DATA.categories.forEach((c) => c.areas.forEach((a) => areas.add(a.name)));
@@ -246,11 +398,14 @@ qin.addEventListener('focus', (ev) => { if (ev.target.value) search(ev.target.va
 document.addEventListener('click', (ev) => { if (!ev.target.closest('.searchwrap')) qres.hidden = true; });
 document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') { qres.hidden = true; qin.blur(); } });
 
-fetch('./academies.json')
-  .then((r) => r.json())
-  .then((d) => {
-    DATA = d;
-    footer();
+Promise.all([
+  fetch('./academies.json').then((r) => r.json()).catch(() => null),
+  fetch('./employers.json').then((r) => r.json()).catch(() => null),
+])
+  .then(([a, e]) => {
+    DATA = a;
+    EMP = e;
+    if (EMP && EMP.sectors) EMP.sectors.forEach((s) => { EMP_SECTOR[s.slug] = s.name; });
     window.addEventListener('hashchange', () => { showAllAreas = false; route(); });
     route();
   })

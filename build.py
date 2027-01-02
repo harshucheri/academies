@@ -2499,6 +2499,7 @@ const SHELL = [
   './styles.css',
   './app.js',
   './academies.json',
+  './employers.json',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -2567,7 +2568,7 @@ self.addEventListener('fetch', (event) => {
 
 
 SHELL_FILES = [
-    "index.html", "styles.css", "app.js", "academies.json", "manifest.webmanifest",
+    "index.html", "styles.css", "app.js", "academies.json", "employers.json", "manifest.webmanifest",
     "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png",
     "icons/apple-touch-icon-180.png",
     "newsreader-400.woff2", "inter-400.woff2", "inter-500.woff2", "inter-600.woff2",
