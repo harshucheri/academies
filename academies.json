@@ -4035,7 +4035,7 @@
        "worthKind": "",
        "metro": {
         "station": "Kalkaji Mandir",
-        "km": null,
+        "km": 0.38,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Banarsidas%20Chandiwala%20Institute%20of%20Hotel%20Management%2C%20Kalkaji%2C%20Kalkaji%2C%20Delhi",
@@ -4072,7 +4072,7 @@
        "worthKind": "",
        "metro": {
         "station": "Moulsari Avenue",
-        "km": null,
+        "km": 3.39,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=The%20Hotel%20School%20%28THS%29%2C%20989%2C%20near%20Oberoi%20Farm%2C%20Kapashera%2C%20Kapashera%2C%20Delhi",
@@ -4185,7 +4185,7 @@
        "worthKind": "",
        "metro": {
         "station": "Subhash Nagar",
-        "km": null,
+        "km": 0.16,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Indian%20Hotel%20Academy%20%28IHA%29%2C%20112A%2C%20Meenakshi%20Garden%2C%20Najafgarh%20Road%2C%20Subhash%20Nagar%2C%20Meenakshi%20Garden%2C%20Delhi",
@@ -4221,7 +4221,7 @@
        "worthKind": "",
        "metro": {
         "station": "Mohan Estate",
-        "km": null,
+        "km": 0.18,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=IIHM%20Delhi%2C%20B-2/70%2C%20Mohan%20Cooperative%20Industrial%20Estate%2C%20Mathura%20Road%2C%20Mohan%20Cooperative%2C%20Delhi",
@@ -4258,8 +4258,8 @@
        "worthKind": "",
        "metro": {
         "station": "New Ashok Nagar",
-        "km": null,
-        "basis": "walk"
+        "km": 0.44,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=DHMI%20%28run%20by%20DPMI%20Vocational%20Institute%29%2C%20B-20%2C%20New%20Ashok%20Nagar%2C%20Delhi%20110096%2C%20New%20Ashok%20Nagar%2C%20Delhi",
        "phone": "",
@@ -4370,7 +4370,7 @@
        "worthKind": "",
        "metro": {
         "station": "Harkesh Nagar Okhla",
-        "km": null,
+        "km": 1.09,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Edu%20Brain%20Academy%2C%20A-13%2C%20FIEE%20Complex%2C%20Okhla%20Phase%202%2C%20Okhla%20Phase%202%2C%20Delhi",
@@ -4407,7 +4407,7 @@
        "worthKind": "",
        "metro": {
         "station": "Patel Nagar",
-        "km": null,
+        "km": 0.03,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=British%20IHM%2C%20Patel%20Nagar%20centre%2C%20Patel%20Nagar%2C%20Delhi",
@@ -4551,7 +4551,7 @@
        "worthKind": "",
        "metro": {
         "station": "Vidhan Sabha",
-        "km": null,
+        "km": 0.3,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=The%20Oberoi%20Centre%20of%20Learning%20and%20Development%20%28OCLD%29%2C%207%2C%20Sham%20Nath%20Marg%2C%20Sham%20Nath%20Marg%2C%20Delhi",
@@ -4587,8 +4587,8 @@
        "worthKind": "",
        "metro": {
         "station": "Chhatarpur",
-        "km": null,
-        "basis": "area"
+        "km": 1.53,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Indian%20Hotel%20Academy%20%28IHA%29%2C%20Vasant%20Vihar%20campus%2C%20Vasant%20Kunj%2C%20Delhi",
        "phone": "",
@@ -4659,7 +4659,7 @@
        "worthKind": "",
        "metro": {
         "station": "Subhash Nagar",
-        "km": null,
+        "km": 0.79,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Kalakriti%20Academy%2C%20M-5%20and%206%2C%20Shayam%20Nagar%2C%20Vishnu%20Garden%2C%20near%20Subhash%20Nagar%20metro%2C%20Vishnu%20Garden%2C%20Delhi",

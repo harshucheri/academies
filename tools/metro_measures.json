@@ -731,5 +731,75 @@
   "lon": 77.0813804,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "banarsidas-chandiwala-institute-of-hotel-management--kalkaji": {
+  "km": 0.38,
+  "lat": 28.5441539,
+  "lon": 77.2681037,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "the-hotel-school-ths--kapashera": {
+  "km": 3.39,
+  "lat": 28.5266389,
+  "lon": 77.0762779,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "indian-hotel-academy-iha--meenakshi-garden": {
+  "km": 0.16,
+  "lat": 28.6396194,
+  "lon": 77.1038693,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "iihm-delhi--mohan-cooperative": {
+  "km": 0.18,
+  "lat": 28.494862,
+  "lon": 77.3026048,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "dhmi-run-by-dpmi-vocational-institute--new-ashok-nagar": {
+  "km": 0.44,
+  "lat": 28.5923,
+  "lon": 77.3042048,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "edu-brain-academy--okhla-phase-2": {
+  "km": 1.09,
+  "lat": 28.5346741,
+  "lon": 77.2689807,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "british-ihm--patel-nagar": {
+  "km": 0.03,
+  "lat": 28.6451782,
+  "lon": 77.1690965,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "the-oberoi-centre-of-learning-and-development-ocld--sham-nath-marg": {
+  "km": 0.3,
+  "lat": 28.67438,
+  "lon": 77.226212,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "indian-hotel-academy-iha--vasant-kunj": {
+  "km": 1.53,
+  "lat": 28.571483,
+  "lon": 77.1502269,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "kalakriti-academy--vishnu-garden": {
+  "km": 0.79,
+  "lat": 28.6474913,
+  "lon": 77.1039655,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }
