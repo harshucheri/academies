@@ -4,6 +4,24 @@
  "note": "Every row names an employer whose address was read off a page that publishes it, and the page is recorded with the row. A tower or pocket whose tenants could not be named one at a time is a cluster row and says so. The station is the one that serves the address. A walk time appears only where the address itself was placed on the map inside the station's own area; where it could not be placed, the station is shown without a time rather than with a guess.",
  "sectors": [
   {
+   "slug": "sales-and-call-centres",
+   "name": "Sales and call centres",
+   "line": "Sales branches, call centres, tele-sales, policy and customer service.",
+   "syn": [
+    "sales",
+    "call centre",
+    "call center",
+    "tele sales",
+    "telesales",
+    "insurance",
+    "outbound",
+    "customer support",
+    "policy",
+    "branch"
+   ],
+   "pin": 1
+  },
+  {
    "slug": "hospital-and-diagnostics",
    "name": "Hospitals and diagnostics",
    "line": "Nursing, wards, theatres, labs, imaging, front desk.",
@@ -15,7 +33,7 @@
     "medical",
     "ward"
    ],
-   "pin": 1
+   "pin": 2
   },
   {
    "slug": "salon",
@@ -31,7 +49,7 @@
     "grooming",
     "nail"
    ],
-   "pin": 2
+   "pin": 3
   },
   {
    "slug": "travel-and-airline",
@@ -45,21 +63,6 @@
     "airline",
     "travel",
     "ticketing"
-   ],
-   "pin": 3
-  },
-  {
-   "slug": "bpo-and-sales",
-   "name": "BPO and sales offices",
-   "line": "Sales, delivery floors, voice, back office.",
-   "syn": [
-    "sales",
-    "bpo",
-    "call centre",
-    "call center",
-    "back office",
-    "voice",
-    "customer support"
    ],
    "pin": 4
   },
@@ -195,6 +198,20 @@
     "school",
     "training"
    ]
+  },
+  {
+   "slug": "bpo-and-sales",
+   "name": "BPO and sales offices",
+   "line": "Sales, delivery floors, voice, back office.",
+   "syn": [
+    "sales",
+    "bpo",
+    "call centre",
+    "call center",
+    "back office",
+    "voice",
+    "customer support"
+   ]
   }
  ],
  "stations": [
@@ -254,6 +271,31 @@
    "lon": 77.225005,
    "employers": [
     {
+     "id": "sbi-life-insurance-amba-deep-building--barakhambha-road",
+     "n": "SBI Life Insurance, Amba Deep Building",
+     "s": "sales-and-call-centres",
+     "a": "901-911, 9th Floor, Amba Deep Building, 14 Kasturba Gandhi Marg, New Delhi 110001",
+     "src": "https://branches.sbilife.co.in/location/delhi",
+     "st": "barakhambha-road",
+     "stn": "Barakhambha Road",
+     "km": 0.3,
+     "min": 5,
+     "fix": "place"
+    },
+    {
+     "id": "sbi-life-insurance-statesman-house--barakhambha-road",
+     "n": "SBI Life Insurance, Statesman House",
+     "s": "sales-and-call-centres",
+     "a": "2nd Floor, B-201A to B-201G, The Statesman House, Barakhamba Road, New Delhi 110001",
+     "src": "https://branches.sbilife.co.in/location/delhi",
+     "st": "barakhambha-road",
+     "stn": "Barakhambha Road",
+     "note": "The insurer's own locator places it at Barakhamba Road metro.",
+     "km": 0.3,
+     "min": 5,
+     "fix": "place"
+    },
+    {
      "id": "the-lalit-new-delhi--barakhambha-road",
      "n": "The LaLiT New Delhi",
      "s": "hotel",
@@ -284,7 +326,10 @@
      "a": "Hindustan Times House, 18-20 Kasturba Gandhi Marg, New Delhi 110001",
      "src": "https://www.hindustantimes.com/contact-us",
      "st": "barakhambha-road",
-     "stn": "Barakhambha Road"
+     "stn": "Barakhambha Road",
+     "km": 0.3,
+     "min": 5,
+     "fix": "place"
     },
     {
      "id": "the-statesman-statesman-house--barakhambha-road",
@@ -404,6 +449,18 @@
    "lon": 77.24078,
    "employers": [
     {
+     "id": "sbi-life-insurance-asaf-ali-road--delhi-gate",
+     "n": "SBI Life Insurance, Asaf Ali Road",
+     "s": "sales-and-call-centres",
+     "a": "1st Floor, 4/10 and 4/11 Asaf Ali Road, New Delhi 110002",
+     "src": "https://branches.sbilife.co.in/location/delhi",
+     "st": "delhi-gate",
+     "stn": "Delhi Gate",
+     "km": 0.6,
+     "min": 10,
+     "fix": "place"
+    },
+    {
      "id": "lok-nayak-hospital--delhi-gate",
      "n": "Lok Nayak Hospital",
      "s": "hospital-and-diagnostics",
@@ -467,7 +524,10 @@
      "a": "Soul City Mall, Radisson Blu, Plot 4, Sector 13 Dwarka, New Delhi 110078",
      "src": "https://www.nearbuy.com/delhi-ncr/o2-spa-sector-13-dwarka",
      "st": "dwarka-sector-13",
-     "stn": "Dwarka Sector 13"
+     "stn": "Dwarka Sector 13",
+     "km": 0.3,
+     "min": 5,
+     "fix": "place"
     }
    ]
   },
@@ -484,7 +544,10 @@
      "a": "Plot 6, Sector 14 (North), Dwarka, New Delhi 110078",
      "src": "https://vegasmall.in/home/contact_us",
      "st": "dwarka-sector-14",
-     "stn": "Dwarka Sector 14"
+     "stn": "Dwarka Sector 14",
+     "km": 0.4,
+     "min": 7,
+     "fix": "place"
     }
    ]
   },
@@ -572,7 +635,10 @@
      "a": "108A, I.P. Extension, Patparganj, Delhi 110092",
      "src": "https://www.maxhealthcare.in/hospital-network/max-super-speciality-hospital-patparganj",
      "st": "ip-extension",
-     "stn": "IP Extension"
+     "stn": "IP Extension",
+     "km": 0.2,
+     "min": 3,
+     "fix": "place"
     }
    ]
   },
@@ -722,7 +788,10 @@
      "a": "Mathura Road, Jasola Vihar, New Delhi 110076",
      "src": "https://www.apollohospitals.com/region/delhi/contact-us/",
      "st": "jasola-vihar-shaheen-bagh",
-     "stn": "Jasola Vihar Shaheen Bagh"
+     "stn": "Jasola Vihar Shaheen Bagh",
+     "km": 1.4,
+     "min": 26,
+     "fix": "place"
     }
    ]
   },
@@ -751,7 +820,10 @@
      "a": "HUDCO Bhawan, India Habitat Centre, Lodhi Road, New Delhi 110003",
      "src": "https://www.hudco.org.in/contact-us",
      "st": "jawaharlal-nehru-stadium",
-     "stn": "Jawaharlal Nehru Stadium"
+     "stn": "Jawaharlal Nehru Stadium",
+     "km": 0.9,
+     "min": 16,
+     "fix": "place"
     },
     {
      "id": "nbcc-india--jawaharlal-nehru-stadium",
@@ -760,7 +832,10 @@
      "a": "NBCC Bhawan, Lodhi Road, New Delhi 110003",
      "src": "https://www.nbccindia.in/webEnglish/contactUs",
      "st": "jawaharlal-nehru-stadium",
-     "stn": "Jawaharlal Nehru Stadium"
+     "stn": "Jawaharlal Nehru Stadium",
+     "km": 0.5,
+     "min": 9,
+     "fix": "place"
     },
     {
      "id": "ntpc--jawaharlal-nehru-stadium",
@@ -769,7 +844,10 @@
      "a": "NTPC Bhawan, Scope Complex, 7 Institutional Area, Lodhi Road, New Delhi 110003",
      "src": "https://www.ntpc.co.in/contact-us",
      "st": "jawaharlal-nehru-stadium",
-     "stn": "Jawaharlal Nehru Stadium"
+     "stn": "Jawaharlal Nehru Stadium",
+     "km": 0.4,
+     "min": 8,
+     "fix": "place"
     },
     {
      "id": "steel-authority-of-india-sail--jawaharlal-nehru-stadium",
@@ -808,7 +886,10 @@
      "a": "M-37, 2nd Floor, Greater Kailash I, New Delhi 110048",
      "src": "https://www.tattoosnewdelhi.com/contact-us/",
      "st": "kailash-colony",
-     "stn": "Kailash Colony"
+     "stn": "Kailash Colony",
+     "km": 0.8,
+     "min": 15,
+     "fix": "place"
     }
    ]
   },
@@ -825,7 +906,10 @@
      "a": "Plot 9B & 9C, CBD Ground, Vishwas Nagar, Shahdara, Delhi 110032",
      "src": "https://www.mappls.com/a8as76",
      "st": "karkarduma",
-     "stn": "Karkarduma"
+     "stn": "Karkarduma",
+     "km": 1.0,
+     "min": 18,
+     "fix": "place"
     }
    ]
   },
@@ -997,7 +1081,10 @@
      "a": "Bahawalpur House, 1 Bhagwandas Road, New Delhi 110001",
      "src": "https://nsd.gov.in/delhi/index.php/contact-us/",
      "st": "mandi-house",
-     "stn": "Mandi House"
+     "stn": "Mandi House",
+     "km": 0.1,
+     "min": 2,
+     "fix": "place"
     },
     {
      "id": "shri-ram-centre-for-performing-arts--mandi-house",
@@ -1022,6 +1109,43 @@
      "km": 0.2,
      "min": 4,
      "fix": "gallery"
+    }
+   ]
+  },
+  {
+   "slug": "model-town",
+   "name": "Model Town",
+   "lat": 28.702714,
+   "lon": 77.193991,
+   "employers": [
+    {
+     "id": "sbi-life-insurance-model-town--model-town",
+     "n": "SBI Life Insurance, Model Town",
+     "s": "sales-and-call-centres",
+     "a": "2nd Floor, G-3, Phase III, Model Town, New Delhi 110009",
+     "src": "https://branches.sbilife.co.in/location/delhi",
+     "st": "model-town",
+     "stn": "Model Town"
+    }
+   ]
+  },
+  {
+   "slug": "moti-nagar",
+   "name": "Moti Nagar",
+   "lat": 28.657859,
+   "lon": 77.142429,
+   "employers": [
+    {
+     "id": "bajaj-allianz-life-insurance-moti-nagar--moti-nagar",
+     "n": "Bajaj Allianz Life Insurance, Moti Nagar",
+     "s": "sales-and-call-centres",
+     "a": "15, 716, 721 and 742, 7th Floor, DLF Tower, Shivaji Marg, Moti Nagar, New Delhi 110015",
+     "src": "https://branch.bajajlifeinsurance.com/bajaj-life-insurance-life-insurance-moti-nagar-new-delhi-162828/Home",
+     "st": "moti-nagar",
+     "stn": "Moti Nagar",
+     "km": 1.8,
+     "min": 32,
+     "fix": "place"
     }
    ]
   },
@@ -1105,7 +1229,10 @@
      "a": "BHEL House, Siri Fort, New Delhi 110049",
      "src": "https://www.bhel.com/contact-us",
      "st": "panchsheel-park",
-     "stn": "Panchsheel Park"
+     "stn": "Panchsheel Park",
+     "km": 1.4,
+     "min": 24,
+     "fix": "place"
     }
    ]
   },
@@ -1115,6 +1242,18 @@
    "lat": 28.677356,
    "lon": 77.112282,
    "employers": [
+    {
+     "id": "axis-max-life-insurance-paschim-vihar--paschim-vihar-east",
+     "n": "Axis Max Life Insurance, Paschim Vihar",
+     "s": "sales-and-call-centres",
+     "a": "1st, 2nd and 3rd Floor, A-29 Gupta Towers, Community Centre, Paschim Vihar, New Delhi 110063",
+     "src": "https://www.axismaxlife.com/branches/delhi",
+     "st": "paschim-vihar-east",
+     "stn": "Paschim Vihar East",
+     "km": 1.2,
+     "min": 22,
+     "fix": "place"
+    },
     {
      "id": "radisson-blu-hotel-new-delhi-paschim-vihar--paschim-vihar-east",
      "n": "Radisson Blu Hotel, New Delhi Paschim Vihar",
@@ -1176,6 +1315,43 @@
    ]
   },
   {
+   "slug": "patel-nagar",
+   "name": "Patel Nagar",
+   "lat": 28.645013,
+   "lon": 77.169282,
+   "employers": [
+    {
+     "id": "sbi-life-insurance-east-patel-nagar--patel-nagar",
+     "n": "SBI Life Insurance, East Patel Nagar",
+     "s": "sales-and-call-centres",
+     "a": "1st Floor, 13/30 East Patel Nagar, New Delhi 110008",
+     "src": "https://branches.sbilife.co.in/location/delhi",
+     "st": "patel-nagar",
+     "stn": "Patel Nagar"
+    }
+   ]
+  },
+  {
+   "slug": "pul-bangash",
+   "name": "Pul Bangash",
+   "lat": 28.666407,
+   "lon": 77.207416,
+   "employers": [
+    {
+     "id": "sbi-life-insurance-roshanara-road--pul-bangash",
+     "n": "SBI Life Insurance, Roshanara Road",
+     "s": "sales-and-call-centres",
+     "a": "1st Floor, 3953, 3966 and 3967, Roshanara Road, Subzi Mandi, New Delhi 110007",
+     "src": "https://branches.sbilife.co.in/location/delhi",
+     "st": "pul-bangash",
+     "stn": "Pul Bangash",
+     "km": 0.2,
+     "min": 3,
+     "fix": "place"
+    }
+   ]
+  },
+  {
    "slug": "punjabi-bagh-west",
    "name": "Punjabi Bagh West",
    "lat": 28.672767,
@@ -1208,7 +1384,10 @@
      "a": "6-8 Kalka Das Marg, Ambawatta One, Mehrauli, New Delhi 110030",
      "src": "https://www.zomato.com/ncr/olive-bar-kitchen-mehrauli-new-delhi",
      "st": "qutab-minar",
-     "stn": "Qutab Minar"
+     "stn": "Qutab Minar",
+     "km": 1.5,
+     "min": 27,
+     "fix": "place"
     }
    ]
   },
@@ -1236,6 +1415,16 @@
    "lon": 77.219312,
    "employers": [
     {
+     "id": "icici-prudential-life-insurance-connaught-place--rajiv-chowk",
+     "n": "ICICI Prudential Life Insurance, Connaught Place",
+     "s": "sales-and-call-centres",
+     "a": "Plot B/39, 2nd Floor, Middle Circle, Connaught Place, New Delhi 110001",
+     "src": "https://www.sulekha.com/icici-prudential-life-insurance-co-connaught-place-delhi-contact-address",
+     "st": "rajiv-chowk",
+     "stn": "Rajiv Chowk",
+     "note": "Directory listing."
+    },
+    {
      "id": "lakme-salon-connaught-place--rajiv-chowk",
      "n": "Lakme Salon, Connaught Place",
      "s": "salon",
@@ -1255,7 +1444,10 @@
      "a": "Shop No A/16, near Inner Circle Road, Rajiv Chowk, Connaught Place, New Delhi 110001",
      "src": "https://wengers.in/contact-us/",
      "st": "rajiv-chowk",
-     "stn": "Rajiv Chowk"
+     "stn": "Rajiv Chowk",
+     "km": 0.1,
+     "min": 3,
+     "fix": "place"
     },
     {
      "id": "hard-rock-cafe--rajiv-chowk",
@@ -1276,7 +1468,10 @@
      "a": "First Floor, The Colonnade, Plot 5, Middle Circle, Block B, Connaught Place, New Delhi 110001",
      "src": "https://socialoffline.in/restaurant/connaught-place-social/",
      "st": "rajiv-chowk",
-     "stn": "Rajiv Chowk"
+     "stn": "Rajiv Chowk",
+     "km": 0.2,
+     "min": 4,
+     "fix": "place"
     },
     {
      "id": "thomas-cook-connaught-place--rajiv-chowk",
@@ -1285,7 +1480,10 @@
      "a": "Mezzanine Floor, PVR Plaza Building, H Block, Connaught Place, New Delhi 110001",
      "src": "https://stores.thomascook.in/?view=map",
      "st": "rajiv-chowk",
-     "stn": "Rajiv Chowk"
+     "stn": "Rajiv Chowk",
+     "km": 0.3,
+     "min": 5,
+     "fix": "place"
     }
    ]
   },
@@ -1355,7 +1553,10 @@
      "src": "https://www.jupiteryellowdetail.com/delhi_ncr/search-by-listings/shopping-mall-/saket-/dlf-place/371685.jws",
      "st": "saket",
      "stn": "Saket",
-     "note": "Directory listing."
+     "note": "Directory listing.",
+     "km": 1.6,
+     "min": 29,
+     "fix": "place"
     },
     {
      "id": "select-citywalk--saket",
@@ -1364,7 +1565,10 @@
      "a": "A-3, Saket District Centre, Sector 6, Pushp Vihar, New Delhi 110017",
      "src": "https://www.delhitourism.com/attractions-siteseeing-places/select-citywalk",
      "st": "saket",
-     "stn": "Saket"
+     "stn": "Saket",
+     "km": 1.8,
+     "min": 33,
+     "fix": "place"
     },
     {
      "id": "ircon-international--saket",
@@ -1393,7 +1597,10 @@
      "a": "AA-299, Shaheed Udham Singh Marg, AA Block, Shalimar Bagh, Delhi 110088",
      "src": "https://www.practo.com/delhi/hospital/fortis-hospital-5-shalimar-bagh",
      "st": "shalimar-bagh",
-     "stn": "Shalimar Bagh"
+     "stn": "Shalimar Bagh",
+     "km": 1.0,
+     "min": 17,
+     "fix": "place"
     }
    ]
   },
@@ -1450,7 +1657,10 @@
      "a": "Najafgarh Road, Tagore Garden, New Delhi 110018",
      "src": "https://www.pacificmalls.in/tagore-garden/contact",
      "st": "tagore-garden",
-     "stn": "Tagore Garden"
+     "stn": "Tagore Garden",
+     "km": 0.6,
+     "min": 12,
+     "fix": "place"
     }
    ]
   },

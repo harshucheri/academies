@@ -12,6 +12,8 @@ import json, math, os, re
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 SECTORS = [
+    ("sales-and-call-centres", "Sales and call centres",
+     "Sales branches, call centres, tele-sales, policy and customer service."),
     ("hospital-and-diagnostics", "Hospitals and diagnostics", "Nursing, wards, theatres, labs, imaging, front desk."),
     ("hotel", "Hotels", "Front office, housekeeping, kitchens, banquets."),
     ("salon", "Salons and barbershops", "Makeup, beauty, hair, skin, nails, grooming."),
@@ -378,6 +380,35 @@ ROWS = [
     ("Lajpat Nagar", "salon", "Enrich Salon, Lajpat Nagar",
      "G-24, first floor, opposite Karnataka Bank, Lajpat Nagar, New Delhi 110024",
      "https://www.bharatibiz.com/en/enrich_69U-088009-98738", "Directory listing."),
+    # ---- Sales and call centres
+    ("Barakhambha Road", "sales-and-call-centres", "SBI Life Insurance, Amba Deep Building",
+     "901-911, 9th Floor, Amba Deep Building, 14 Kasturba Gandhi Marg, New Delhi 110001",
+     "https://branches.sbilife.co.in/location/delhi", ""),
+    ("Barakhambha Road", "sales-and-call-centres", "SBI Life Insurance, Statesman House",
+     "2nd Floor, B-201A to B-201G, The Statesman House, Barakhamba Road, New Delhi 110001",
+     "https://branches.sbilife.co.in/location/delhi", "The insurer's own locator places it at Barakhamba Road metro."),
+    ("Delhi Gate", "sales-and-call-centres", "SBI Life Insurance, Asaf Ali Road",
+     "1st Floor, 4/10 and 4/11 Asaf Ali Road, New Delhi 110002",
+     "https://branches.sbilife.co.in/location/delhi", ""),
+    ("Pul Bangash", "sales-and-call-centres", "SBI Life Insurance, Roshanara Road",
+     "1st Floor, 3953, 3966 and 3967, Roshanara Road, Subzi Mandi, New Delhi 110007",
+     "https://branches.sbilife.co.in/location/delhi", ""),
+    ("Patel Nagar", "sales-and-call-centres", "SBI Life Insurance, East Patel Nagar",
+     "1st Floor, 13/30 East Patel Nagar, New Delhi 110008",
+     "https://branches.sbilife.co.in/location/delhi", ""),
+    ("Model Town", "sales-and-call-centres", "SBI Life Insurance, Model Town",
+     "2nd Floor, G-3, Phase III, Model Town, New Delhi 110009",
+     "https://branches.sbilife.co.in/location/delhi", ""),
+    ("Rajiv Chowk", "sales-and-call-centres", "ICICI Prudential Life Insurance, Connaught Place",
+     "Plot B/39, 2nd Floor, Middle Circle, Connaught Place, New Delhi 110001",
+     "https://www.sulekha.com/icici-prudential-life-insurance-co-connaught-place-delhi-contact-address",
+     "Directory listing."),
+    ("Moti Nagar", "sales-and-call-centres", "Bajaj Allianz Life Insurance, Moti Nagar",
+     "15, 716, 721 and 742, 7th Floor, DLF Tower, Shivaji Marg, Moti Nagar, New Delhi 110015",
+     "https://branch.bajajlifeinsurance.com/bajaj-life-insurance-life-insurance-moti-nagar-new-delhi-162828/Home", ""),
+    ("Paschim Vihar East", "sales-and-call-centres", "Axis Max Life Insurance, Paschim Vihar",
+     "1st, 2nd and 3rd Floor, A-29 Gupta Towers, Community Centre, Paschim Vihar, New Delhi 110063",
+     "https://www.axismaxlife.com/branches/delhi", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
@@ -399,12 +430,13 @@ def slug(s):
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
     return s
 
-PIN_ORDER = ["hospital-and-diagnostics", "salon", "travel-and-airline", "bpo-and-sales"]
+PIN_ORDER = ["sales-and-call-centres", "hospital-and-diagnostics", "salon", "travel-and-airline"]
 
 # His words for the four he named, and the plain words for the rest. Search reads
 # these beside the sector's own name, so "cabin crew" finds Travel and airlines
 # without a second taxonomy existing anywhere.
 SYNS = {
+    "sales-and-call-centres": ["sales", "call centre", "call center", "tele sales", "telesales", "insurance", "outbound", "customer support", "policy", "branch"],
     "hospital-and-diagnostics": ["nursing", "nurse", "hospital", "diagnostics", "medical", "ward"],
     "salon": ["makeup", "make up", "beauty", "salon", "hair", "barber", "grooming", "nail"],
     "travel-and-airline": ["flight attendant", "cabin crew", "air hostess", "aviation", "airline", "travel", "ticketing"],
