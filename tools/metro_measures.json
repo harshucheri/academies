@@ -68,5 +68,53 @@
   "lon": 77.2394709,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "keywest-academy--lajpat-nagar": {
+  "km": 0.52,
+  "lat": 28.5655311,
+  "lon": 77.2439945,
+  "station": "Vinobapuri",
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "preste-beauty-aesthetics-institute--lajpat-nagar": {
+  "km": 0.66,
+  "lat": 28.5771376,
+  "lon": 77.2390158,
+  "station": "Jangpura",
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "delhi-air-hostess-academy--lajpat-nagar": {
+  "km": 0.28,
+  "lat": 28.5671522,
+  "lon": 77.246874,
+  "station": "Vinobapuri",
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "delhi-institute-of-hotel-management-catering-technology-dihm--lajpat-nagar": {
+  "km": 0.53,
+  "lat": 28.5613211,
+  "lon": 77.2384267,
+  "station": "Moolchand",
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "the-ink-boy-tattoo-piercing-studio--lajpat-nagar": {
+  "km": 0.56,
+  "lat": 28.562851,
+  "lon": 77.244669,
+  "station": "Vinobapuri",
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "barry-john-acting-studio-delhi--lajpat-nagar": {
+  "km": 0.12,
+  "lat": 28.5650743,
+  "lon": 77.2484714,
+  "station": "Vinobapuri",
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }

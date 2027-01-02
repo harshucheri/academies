@@ -36,9 +36,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Lajpat Nagar",
-        "km": null,
-        "basis": "address"
+        "station": "Vinobapuri",
+        "km": 0.52,
+        "basis": "address",
+        "wasStation": "Lajpat Nagar"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Keywest%20Academy%2C%20Building%20No.%2063%2C%201st%20floor%2C%20Ring%20Road%2C%20Block%20L%2C%20Lajpat%20Nagar%20III%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
@@ -122,9 +123,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Lajpat Nagar",
-        "km": null,
-        "basis": "address"
+        "station": "Jangpura",
+        "km": 0.66,
+        "basis": "address",
+        "wasStation": "Lajpat Nagar"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Preste%20Beauty%20Aesthetics%20%26%20Institute%2C%20Lajpat%20Nagar-1%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
@@ -2730,9 +2732,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Lajpat Nagar",
-        "km": null,
-        "basis": "address"
+        "station": "Vinobapuri",
+        "km": 0.28,
+        "basis": "address",
+        "wasStation": "Lajpat Nagar"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Air%20Hostess%20Academy%2C%20O-13%2C%203rd%20floor%2C%20Lajpat%20Nagar%20II%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
@@ -4094,9 +4097,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Lajpat Nagar",
-        "km": null,
-        "basis": "address"
+        "station": "Moolchand",
+        "km": 0.53,
+        "basis": "address",
+        "wasStation": "Lajpat Nagar"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Institute%20of%20Hotel%20Management%20%26%20Catering%20Technology%20%28DIHM%26CT%29%2C%20Lajpat%20Nagar%20IV%2C%20near%20LSR%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
@@ -8105,9 +8109,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Lajpat Nagar",
-        "km": null,
-        "basis": "area"
+        "station": "Vinobapuri",
+        "km": 0.56,
+        "basis": "address",
+        "wasStation": "Lajpat Nagar"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=The%20Ink%20Boy%20Tattoo%20%26%20Piercing%20Studio%2C%20C-34%2C%201st%20Floor%2C%20above%20The%20Chick%20Choice%2C%20Main%20Market%2C%20Amar%20Colony%2C%20Lajpat%20Nagar%204%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
@@ -9367,9 +9372,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Lajpat Nagar",
-        "km": null,
-        "basis": "area"
+        "station": "Vinobapuri",
+        "km": 0.12,
+        "basis": "address",
+        "wasStation": "Lajpat Nagar"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Barry%20John%20Acting%20Studio%20-%20Delhi%2C%2032%20Ring%20Road%2C%20First%20Floor%2C%20Lajpat%20Nagar%20IV%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",

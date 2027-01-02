@@ -286,5 +286,17 @@
   "lon": 77.2381182,
   "place": "Tribal Ink Tattoos, A-13 Basement, Block A, Lajpat Nagar II (Google Maps place page, 2 Jan 2027)",
   "why": "tribal ink,lajpat nagar"
+ },
+ "Theobroma, Lajpat Nagar": {
+  "lat": 28.5662575,
+  "lon": 77.2498317,
+  "place": "Theobroma, ground floor 98, Block K, Lajpat Nagar II (Google Maps place page, 2 Jan 2027)",
+  "why": "theobroma,lajpat nagar"
+ },
+ "Tattoo Villa": {
+  "lat": 28.5670815,
+  "lon": 77.2464088,
+  "place": "Tattoo Villa, 2nd Floor K100, Central Market, Lajpat Nagar II (Google Maps place page, 2 Jan 2027)",
+  "why": "tattoo villa,lajpat nagar"
  }
 }

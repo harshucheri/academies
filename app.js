@@ -211,7 +211,7 @@ function areaPage(slug, areaSlug) {
 /* ---------- the two sections ---------- */
 
 const EMP_SECTOR = {};
-const empStations = () => (EMP ? EMP.stations.filter((s) => s.employers.length) : []);
+const empStations = () => (EMP ? EMP.stations.filter((s) => s.employers.length || (s.nearby || []).length) : []);
 const empRows = () => (EMP ? EMP.stations.reduce((n, s) => n + s.employers.length, 0) : 0);
 const empSectorCount = () => {
   if (!EMP) return 0;
@@ -398,7 +398,7 @@ function renderEmpBody() {
   }
 
   if (empMode === 'station') {
-    const stations = EMP.stations.filter((s) => s.employers.length);
+    const stations = EMP.stations.filter((s) => s.employers.length || (s.nearby || []).length);
     const near = geoStation || stations[0];
     body.innerHTML = `<section class="emp-block">
         <h2 class="emp-h2">${geoStation ? 'Nearest station to you' : 'First station alphabetically'} <span class="emp-count">${esc(near.name)}</span></h2>
@@ -459,12 +459,24 @@ function stationPage(slug) {
         <a class="erow-map" href="${esc(mapsFor(e))}" target="_blank" rel="noopener noreferrer">Maps<span aria-hidden="true">${'\u2197'}</span></a>
       </article>`).join('')}</div>
     </section>`).join('');
+  const near = (st.nearby || []).filter((n) => n.km <= 1);
+  const nearHTML = near.length ? `<section class="sblock">
+      <h2 class="sblock-name">Nearby, filed at another station</h2>
+      <div class="erows">${near.map((n) => `<article class="erow">
+        <div class="erow-main">
+          <h3 class="erow-name"><a href="#/emp/e/${esc(n.id)}">${esc(n.n)}</a></h3>
+          <p class="erow-walk"><b>\u2248${Math.max(1, Math.round(n.km * 1.35 / 0.075))} min walk</b> from ${esc(st.name)} &middot; filed under ${esc(n.stn)}</p>
+        </div>
+      </article>`).join('')}</div>
+      <p class="emp-foot-note">Filed under another station, but within a kilometre of this one, so they appear here too with their walk from ${esc(st.name)}.</p>
+    </section>` : '';
   const timed = st.employers.filter((e) => e.min).length;
   view.innerHTML = `<div class="wrap fade">
     <a class="back" href="#/emp">${arrow}Employee</a>
     <h1 class="group">${esc(st.name)}</h1>
     <p class="meta"><b>${st.employers.length} ${st.employers.length === 1 ? 'employer' : 'employers'}</b> &middot; ${blocks.length} ${blocks.length === 1 ? 'sector' : 'sectors'} &middot; ${timed} walk time${timed === 1 ? '' : 's'} measured</p>
     ${html}
+    ${nearHTML}
     <p class="emp-foot-note">Walk times are measured from the station to the address's own map point at walking pace, with a street factor. Where the address could not be placed, the row says so rather than showing a guess.</p>
   </div>`;
 }

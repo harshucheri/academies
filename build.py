@@ -1489,6 +1489,13 @@ PHOTO_NOTE['esic-medical-college-and-hospital--basaidarapur'] = (
     "rather than the building. The college's own site timed out on every attempt, so no picture of the "
     "place could be confirmed.")
 
+# Where a venue's own page and its current map listing give different addresses,
+# both are kept: the published one stays in the row, the listing's version in the note.
+LISTING_DISAGREES = {
+    "the-ink-boy-tattoo-and-piercing-studio--lajpat-nagar":
+        "Address as the studio publishes it. Its current map listing gives 1st Floor, C-8, above Lenskart, Main Market, Block C, Amar Colony.",
+}
+
 try:
     with open(os.path.join(HERE, "tools", "metro_measures.json"), encoding="utf-8") as _mfh:
         METRO_MEASURES = json.load(_mfh)
@@ -3174,10 +3181,16 @@ def build():
                 r["metro"]["was"] = _raw
         # Doors measured one at a time off the venue's own place page. These beat any
         # area centroid: the number is the walk from the station to the door.
+        _ld = LISTING_DISAGREES.get(r["id"])
+        if _ld:
+            r["note"] = (_ld if not r.get("note") else r["note"] + " " + _ld)
         _mm = METRO_MEASURES.get(r["id"])
         if _mm and r.get("metro"):
             r["metro"]["km"] = _mm["km"]
             r["metro"]["basis"] = _mm.get("basis", "address")
+            if _mm.get("station") and _mm["station"] != r["metro"]["station"]:
+                r["metro"]["wasStation"] = r["metro"]["station"]
+                r["metro"]["station"] = _mm["station"]
         r["maps"] = maps_url(r["name"], r["addrs"][0] if r["addrs"] else "", r["areaName"]) if r["addrs"] else None
         _mf = by_id(MAPS_FIX, r["id"], _prev)
         if _mf:

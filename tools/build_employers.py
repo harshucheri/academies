@@ -381,7 +381,8 @@ ROWS = [
     # ---- Lajpat Nagar (more)
     ("Lajpat Nagar", "salon", "Enrich Salon, Lajpat Nagar",
      "G-24, first floor, opposite Karnataka Bank, Lajpat Nagar, New Delhi 110024",
-     "https://www.bharatibiz.com/en/enrich_69U-088009-98738", "Directory listing."),
+     "https://www.bharatibiz.com/en/enrich_69U-088009-98738",
+     "Directory listing. Its current map listing gives Shop E-182, Banphul Marg, Krishna Market, Lajpat Nagar I; the address here is the one the directory publishes."),
     # ---- Sales and call centres
     ("Barakhambha Road", "sales-and-call-centres", "SBI Life Insurance, Amba Deep Building",
      "901-911, 9th Floor, Amba Deep Building, 14 Kasturba Gandhi Marg, New Delhi 110001",
@@ -502,9 +503,10 @@ ROWS = [
     ("Lajpat Nagar", "tattoo-studio", "Tribal Ink Tattoos",
      "A-13, Basement, Block A, Lajpat Nagar II, New Delhi 110024",
      "https://www.tribalinktattoos.com/best-tattoo-studio-delhi", ""),
-    ("Lajpat Nagar", "tattoo-studio", "Tattoo Villa",
+    ("Vinobapuri", "tattoo-studio", "Tattoo Villa",
      "K-100B, 2nd Floor, Central Market, Lajpat Nagar II, New Delhi 110024",
-     "https://tattooartistindelhi.com/contact-us/", ""),
+     "https://tattooartistindelhi.com/contact-us/",
+     "Address as the studio publishes it. Its current map listing gives 2nd Floor, K100, opposite Domino's Pizza, Central Market."),
 
     # ---- spas, addresses from each spa's own site
     ("Karol Bagh", "spa", "Illume Luxury Spa",
@@ -518,7 +520,7 @@ ROWS = [
     ("Rajiv Chowk", "bakery", "Theobroma, Connaught Place",
      "D-28, Ground Floor, Inner Circle, Connaught Place, New Delhi 110001",
      "https://theobroma.in/store-locator/new-delhi/connaught-place-new-delhi", ""),
-    ("Lajpat Nagar", "bakery", "Theobroma, Lajpat Nagar",
+    ("Vinobapuri", "bakery", "Theobroma, Lajpat Nagar",
      "K-98, Ground Floor, Lajpat Nagar II, New Delhi 110024",
      "https://theobroma.in/store-locator/new-delhi/theobroma-lajpat-nagar-new-delhi", ""),
 
@@ -539,7 +541,7 @@ ROWS = [
      "https://www.genpact.com/about-us/locations", ""),
 
     # ---- colleges outside North Campus, addresses from each college's own site
-    ("Lajpat Nagar", "education-and-training", "Lady Shri Ram College for Women",
+    ("Kailash Colony", "education-and-training", "Lady Shri Ram College for Women",
      "Lajpat Nagar IV, New Delhi 110024",
      "https://lsr.edu.in/contact/", ""),
     ("Panchsheel Park", "education-and-training", "Kamala Nehru College",
@@ -790,6 +792,7 @@ def main():
                     row["km"] = round(pkm, 1)
                     row["min"] = max(1, int(round(pkm * 1.35 / 0.075)))
                     row["fix"] = "place"
+                    row["pt"] = [pl["lat"], pl["lon"]]
                     st["employers"].append(row)
                     continue
         g = geo.get(addr) or {}
@@ -817,6 +820,28 @@ def main():
         if slug_ in PIN_ORDER:
             d["pin"] = PIN_ORDER.index(slug_) + 1
         sectors.append(d)
+
+    # A row moved to its true nearest station still has to be findable from the
+    # station he would look on first: anything within a kilometre of another
+    # station is listed there too, with its distance, and links to its own row.
+    by_name = {s["name"]: s for s in stations_out}
+    for s in stations_out:
+        s["nearby"] = []
+    for s in stations_out:
+        for row in s["employers"]:
+            pt = row.get("pt")
+            if not pt:
+                continue
+            for other in stations_out:
+                if other is s or other.get("lat") is None:
+                    continue
+                d = haversine(pt[0], pt[1], other["lat"], other["lon"])
+                if d <= 1.0:
+                    other["nearby"].append({
+                        "id": row["id"], "n": row["n"], "s": row["s"],
+                        "km": round(d, 1), "stn": s["name"], "slug": s["slug"]})
+    for s in stations_out:
+        s["nearby"].sort(key=lambda r: r["km"])
 
     data = {
         "version": 2,

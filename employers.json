@@ -223,6 +223,16 @@
      "st": "adarsh-nagar",
      "stn": "Adarsh Nagar"
     }
+   ],
+   "nearby": [
+    {
+     "id": "fortis-hospital-shalimar-bagh--shalimar-bagh",
+     "n": "Fortis Hospital, Shalimar Bagh",
+     "s": "hospital-and-diagnostics",
+     "km": 0.8,
+     "stn": "Shalimar Bagh",
+     "slug": "shalimar-bagh"
+    }
    ]
   },
   {
@@ -256,7 +266,8 @@
      "min": 11,
      "fix": "neighbourhood"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "barakhamba-road",
@@ -293,7 +304,11 @@
      "stn": "Barakhamba Road",
      "km": 0.3,
      "min": 5,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6304256,
+      77.2223122
+     ]
     },
     {
      "id": "sbi-life-insurance-statesman-house--barakhamba-road",
@@ -306,7 +321,11 @@
      "note": "The insurer's own locator places it at Barakhamba Road metro.",
      "km": 0.3,
      "min": 5,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6304256,
+      77.22231219999999
+     ]
     },
     {
      "id": "the-lalit-new-delhi--barakhamba-road",
@@ -351,7 +370,11 @@
      "stn": "Barakhamba Road",
      "km": 0.3,
      "min": 5,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6280006,
+      77.2231746
+     ]
     },
     {
      "id": "the-statesman-statesman-house--barakhamba-road",
@@ -364,6 +387,56 @@
      "km": 0.1,
      "min": 2,
      "fix": "bus_stop"
+    }
+   ],
+   "nearby": [
+    {
+     "id": "theobroma-connaught-place--rajiv-chowk",
+     "n": "Theobroma, Connaught Place",
+     "s": "bakery",
+     "km": 0.6,
+     "stn": "Rajiv Chowk",
+     "slug": "rajiv-chowk"
+    },
+    {
+     "id": "kake-da-hotel--rajiv-chowk",
+     "n": "Kake Da Hotel",
+     "s": "restaurant-and-kitchen",
+     "km": 0.6,
+     "stn": "Rajiv Chowk",
+     "slug": "rajiv-chowk"
+    },
+    {
+     "id": "wenger-s--rajiv-chowk",
+     "n": "Wenger's",
+     "s": "bakery",
+     "km": 0.8,
+     "stn": "Rajiv Chowk",
+     "slug": "rajiv-chowk"
+    },
+    {
+     "id": "social-connaught-place--rajiv-chowk",
+     "n": "SOCIAL, Connaught Place",
+     "s": "restaurant-and-kitchen",
+     "km": 0.8,
+     "stn": "Rajiv Chowk",
+     "slug": "rajiv-chowk"
+    },
+    {
+     "id": "sotc-connaught-place--rajiv-chowk",
+     "n": "SOTC, Connaught Place",
+     "s": "travel-and-airline",
+     "km": 0.8,
+     "stn": "Rajiv Chowk",
+     "slug": "rajiv-chowk"
+    },
+    {
+     "id": "thomas-cook-connaught-place--rajiv-chowk",
+     "n": "Thomas Cook, Connaught Place",
+     "s": "travel-and-airline",
+     "km": 0.8,
+     "stn": "Rajiv Chowk",
+     "slug": "rajiv-chowk"
     }
    ]
   },
@@ -442,7 +515,8 @@
      "min": 4,
      "fix": "commercial"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "delhi-aerocity",
@@ -511,7 +585,8 @@
      "min": 5,
      "fix": "hotel"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "delhi-gate",
@@ -530,7 +605,11 @@
      "stn": "Delhi Gate",
      "km": 0.6,
      "min": 10,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.641272999999998,
+      77.2352861
+     ]
     },
     {
      "id": "lok-nayak-hospital--delhi-gate",
@@ -544,7 +623,8 @@
      "min": 29,
      "fix": "railway"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "dilshad-garden",
@@ -563,9 +643,14 @@
      "stn": "Dilshad Garden",
      "km": 1.5,
      "min": 27,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6839467,
+      77.3093745
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "dr-baba-saheb-ambedkar-hospital",
@@ -583,7 +668,8 @@
      "st": "dr-baba-saheb-ambedkar-hospital",
      "stn": "Dr. Baba Saheb Ambedkar Hospital"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "durgabai-deshmukh-south-campus",
@@ -601,7 +687,8 @@
      "st": "durgabai-deshmukh-south-campus",
      "stn": "Durgabai Deshmukh South Campus"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "dwarka-sector-10",
@@ -622,7 +709,8 @@
      "min": 34,
      "fix": "residential"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "dwarka-sector-13",
@@ -641,7 +729,21 @@
      "stn": "Dwarka Sector 13",
      "km": 0.3,
      "min": 5,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.5964764,
+      77.0362777
+     ]
+    }
+   ],
+   "nearby": [
+    {
+     "id": "vegas-mall--dwarka-sector-14",
+     "n": "Vegas Mall",
+     "s": "retail-and-mall",
+     "km": 0.6,
+     "stn": "Dwarka Sector 14",
+     "slug": "dwarka-sector-14"
     }
    ]
   },
@@ -674,9 +776,14 @@
      "stn": "Dwarka Sector 14",
      "km": 0.4,
      "min": 7,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6011548,
+      77.0297233
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "ghitorni",
@@ -695,7 +802,8 @@
      "stn": "Ghitorni",
      "note": "The sales and marketing head office as the company gives it."
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "greater-kailash",
@@ -712,6 +820,16 @@
      "src": "https://loperaindia.com/pages/greater-kailash-2",
      "st": "greater-kailash",
      "stn": "Greater Kailash"
+    }
+   ],
+   "nearby": [
+    {
+     "id": "devil-z-tattooz--kailash-colony",
+     "n": "Devil'z Tattooz",
+     "s": "tattoo-studio",
+     "km": 0.9,
+     "stn": "Kailash Colony",
+     "slug": "kailash-colony"
     }
    ]
   },
@@ -730,6 +848,24 @@
      "src": "https://alunaluxuryspa.com/contact.php",
      "st": "green-park",
      "stn": "Green Park"
+    }
+   ],
+   "nearby": [
+    {
+     "id": "bhel--panchsheel-park",
+     "n": "BHEL",
+     "s": "corporate-office",
+     "km": 0.9,
+     "stn": "Panchsheel Park",
+     "slug": "panchsheel-park"
+    },
+    {
+     "id": "kamala-nehru-college--panchsheel-park",
+     "n": "Kamala Nehru College",
+     "s": "education-and-training",
+     "km": 1.0,
+     "stn": "Panchsheel Park",
+     "slug": "panchsheel-park"
     }
    ]
   },
@@ -764,7 +900,8 @@
      "min": 29,
      "fix": "college"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "harkesh-nagar-okhla",
@@ -807,6 +944,16 @@
      "stn": "Harkesh Nagar Okhla",
      "note": "A cluster: print, packaging and production units with post-production and audio studios through Phases I to III. Tenants are not named here because none was verified one by one.",
      "cluster": true
+    }
+   ],
+   "nearby": [
+    {
+     "id": "indraprastha-apollo-hospitals--jasola-vihar-shaheen-bagh",
+     "n": "Indraprastha Apollo Hospitals",
+     "s": "hospital-and-diagnostics",
+     "km": 0.8,
+     "stn": "Jasola Vihar Shaheen Bagh",
+     "slug": "jasola-vihar-shaheen-bagh"
     }
    ]
   },
@@ -854,7 +1001,11 @@
      "stn": "Hauz Khas",
      "km": 0.9,
      "min": 17,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.5473134,
+      77.2154056
+     ]
     },
     {
      "id": "sea-of-ink-tattoos-hauz-khas--hauz-khas",
@@ -864,6 +1015,16 @@
      "src": "https://seaofinktattoos.com/contact-us",
      "st": "hauz-khas",
      "stn": "Hauz Khas"
+    }
+   ],
+   "nearby": [
+    {
+     "id": "swastika-films-post-production--malviya-nagar",
+     "n": "Swastika Films (post production)",
+     "s": "studio-and-production",
+     "km": 1.0,
+     "stn": "Malviya Nagar",
+     "slug": "malviya-nagar"
     }
    ]
   },
@@ -895,7 +1056,8 @@
      "min": 13,
      "fix": "guest_house"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "ip-extension",
@@ -914,9 +1076,14 @@
      "stn": "IP Extension",
      "km": 0.2,
      "min": 3,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6332162,
+      77.30963729999999
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "ito",
@@ -971,6 +1138,16 @@
      "min": 7,
      "fix": "commercial"
     }
+   ],
+   "nearby": [
+    {
+     "id": "national-school-of-drama--mandi-house",
+     "n": "National School of Drama",
+     "s": "theatre",
+     "km": 0.8,
+     "stn": "Mandi House",
+     "slug": "mandi-house"
+    }
    ]
   },
   {
@@ -989,6 +1166,24 @@
      "st": "jama-masjid",
      "stn": "Jama Masjid",
      "note": "Address from the Zomato listing; the restaurant's own site publishes no address."
+    }
+   ],
+   "nearby": [
+    {
+     "id": "karim-s--lal-qila",
+     "n": "Karim's",
+     "s": "restaurant-and-kitchen",
+     "km": 0.4,
+     "stn": "Lal Qila",
+     "slug": "lal-qila"
+    },
+    {
+     "id": "sbi-life-insurance-asaf-ali-road--delhi-gate",
+     "n": "SBI Life Insurance, Asaf Ali Road",
+     "s": "sales-and-call-centres",
+     "km": 1.0,
+     "stn": "Delhi Gate",
+     "slug": "delhi-gate"
     }
    ]
   },
@@ -1035,7 +1230,8 @@
      "min": 18,
      "fix": "place_of_worship"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "janakpuri-west",
@@ -1053,7 +1249,8 @@
      "st": "janakpuri-west",
      "stn": "Janakpuri West"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "janpath",
@@ -1108,6 +1305,32 @@
      "stn": "Janpath",
      "note": "Registered office, not a crew base or a workplace floor."
     }
+   ],
+   "nearby": [
+    {
+     "id": "hindustan-times-ht-house--barakhamba-road",
+     "n": "Hindustan Times (HT House)",
+     "s": "media-and-broadcast",
+     "km": 0.6,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
+     "id": "sbi-life-insurance-amba-deep-building--barakhamba-road",
+     "n": "SBI Life Insurance, Amba Deep Building",
+     "s": "sales-and-call-centres",
+     "km": 0.8,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
+     "id": "sbi-life-insurance-statesman-house--barakhamba-road",
+     "n": "SBI Life Insurance, Statesman House",
+     "s": "sales-and-call-centres",
+     "km": 0.8,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    }
    ]
   },
   {
@@ -1125,6 +1348,16 @@
      "src": "https://www.elloracreations.com/contactus.html",
      "st": "jasola-apollo",
      "stn": "Jasola Apollo"
+    }
+   ],
+   "nearby": [
+    {
+     "id": "indraprastha-apollo-hospitals--jasola-vihar-shaheen-bagh",
+     "n": "Indraprastha Apollo Hospitals",
+     "s": "hospital-and-diagnostics",
+     "km": 0.3,
+     "stn": "Jasola Vihar Shaheen Bagh",
+     "slug": "jasola-vihar-shaheen-bagh"
     }
    ]
   },
@@ -1145,9 +1378,14 @@
      "stn": "Jasola Vihar Shaheen Bagh",
      "km": 1.4,
      "min": 26,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.5406218,
+      77.28309569999999
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "jawaharlal-nehru-stadium",
@@ -1202,7 +1440,11 @@
      "stn": "Jawaharlal Nehru Stadium",
      "km": 0.9,
      "min": 16,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.5899769,
+      77.22483129999999
+     ]
     },
     {
      "id": "nbcc-india--jawaharlal-nehru-stadium",
@@ -1214,7 +1456,11 @@
      "stn": "Jawaharlal Nehru Stadium",
      "km": 0.5,
      "min": 9,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.5918663,
+      77.23666999999999
+     ]
     },
     {
      "id": "ntpc--jawaharlal-nehru-stadium",
@@ -1226,7 +1472,11 @@
      "stn": "Jawaharlal Nehru Stadium",
      "km": 0.4,
      "min": 8,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.585865799999997,
+      77.2372517
+     ]
     },
     {
      "id": "steel-authority-of-india-sail--jawaharlal-nehru-stadium",
@@ -1240,7 +1490,8 @@
      "min": 11,
      "fix": "bus_stop"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "kailash-colony",
@@ -1270,7 +1521,11 @@
      "note": "Registered office as the broadcaster publishes it.",
      "km": 1.1,
      "min": 20,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.550813599999998,
+      77.2316238
+     ]
     },
     {
      "id": "devil-z-tattooz--kailash-colony",
@@ -1282,9 +1537,30 @@
      "stn": "Kailash Colony",
      "km": 0.8,
      "min": 15,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.5498561,
+      77.2365252
+     ]
+    },
+    {
+     "id": "lady-shri-ram-college-for-women--kailash-colony",
+     "n": "Lady Shri Ram College for Women",
+     "s": "education-and-training",
+     "a": "Lajpat Nagar IV, New Delhi 110024",
+     "src": "https://lsr.edu.in/contact/",
+     "st": "kailash-colony",
+     "stn": "Kailash Colony",
+     "km": 0.6,
+     "min": 12,
+     "fix": "place",
+     "pt": [
+      28.55993,
+      77.23805
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "kalkaji-mandir",
@@ -1303,9 +1579,14 @@
      "stn": "Kalkaji Mandir",
      "km": 1.1,
      "min": 20,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.53977,
+      77.25562
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "karkarduma",
@@ -1324,9 +1605,14 @@
      "stn": "Karkarduma",
      "km": 1.0,
      "min": 18,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.657629399999998,
+      77.302511
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "karol-bagh",
@@ -1404,7 +1690,8 @@
      "st": "karol-bagh",
      "stn": "Karol Bagh"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "khan-market",
@@ -1474,6 +1761,16 @@
      "stn": "Khan Market",
      "note": "Address from the Zomato listing; the restaurant's own site publishes no address."
     }
+   ],
+   "nearby": [
+    {
+     "id": "taj-mahal-new-delhi--seva-teerth",
+     "n": "Taj Mahal, New Delhi",
+     "s": "hotel",
+     "km": 0.6,
+     "stn": "Seva Teerth",
+     "slug": "seva-teerth"
+    }
    ]
   },
   {
@@ -1491,10 +1788,14 @@
      "src": "https://www.bharatibiz.com/en/enrich_69U-088009-98738",
      "st": "lajpat-nagar",
      "stn": "Lajpat Nagar",
-     "note": "Directory listing.",
+     "note": "Directory listing. Its current map listing gives Shop E-182, Banphul Marg, Krishna Market, Lajpat Nagar I; the address here is the one the directory publishes.",
      "km": 0.7,
      "min": 13,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.5750893,
+      77.2421449
+     ]
     },
     {
      "id": "angels-in-my-kitchen--lajpat-nagar",
@@ -1506,25 +1807,11 @@
      "stn": "Lajpat Nagar",
      "km": 0.9,
      "min": 17,
-     "fix": "place"
-    },
-    {
-     "id": "theobroma-lajpat-nagar--lajpat-nagar",
-     "n": "Theobroma, Lajpat Nagar",
-     "s": "bakery",
-     "a": "K-98, Ground Floor, Lajpat Nagar II, New Delhi 110024",
-     "src": "https://theobroma.in/store-locator/new-delhi/theobroma-lajpat-nagar-new-delhi",
-     "st": "lajpat-nagar",
-     "stn": "Lajpat Nagar"
-    },
-    {
-     "id": "tattoo-villa--lajpat-nagar",
-     "n": "Tattoo Villa",
-     "s": "tattoo-studio",
-     "a": "K-100B, 2nd Floor, Central Market, Lajpat Nagar II, New Delhi 110024",
-     "src": "https://tattooartistindelhi.com/contact-us/",
-     "st": "lajpat-nagar",
-     "stn": "Lajpat Nagar"
+     "fix": "place",
+     "pt": [
+      28.5738697,
+      77.2304764
+     ]
     },
     {
      "id": "tribal-ink-tattoos--lajpat-nagar",
@@ -1536,19 +1823,21 @@
      "stn": "Lajpat Nagar",
      "km": 0.1,
      "min": 1,
-     "fix": "place"
-    },
+     "fix": "place",
+     "pt": [
+      28.5699262,
+      77.2381182
+     ]
+    }
+   ],
+   "nearby": [
     {
-     "id": "lady-shri-ram-college-for-women--lajpat-nagar",
-     "n": "Lady Shri Ram College for Women",
-     "s": "education-and-training",
-     "a": "Lajpat Nagar IV, New Delhi 110024",
-     "src": "https://lsr.edu.in/contact/",
-     "st": "lajpat-nagar",
-     "stn": "Lajpat Nagar",
-     "km": 1.1,
-     "min": 19,
-     "fix": "place"
+     "id": "tattoo-villa--vinobapuri",
+     "n": "Tattoo Villa",
+     "s": "tattoo-studio",
+     "km": 0.8,
+     "stn": "Vinobapuri",
+     "slug": "vinobapuri"
     }
    ]
   },
@@ -1569,9 +1858,14 @@
      "stn": "Lal Qila",
      "km": 0.9,
      "min": 17,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6494961,
+      77.2337642
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "madhuban-chowk",
@@ -1592,7 +1886,8 @@
      "min": 1,
      "fix": "station"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "major-mohit-sharma-rajendra-nagar",
@@ -1610,7 +1905,8 @@
      "st": "major-mohit-sharma-rajendra-nagar",
      "stn": "Major Mohit Sharma Rajendra Nagar"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "malviya-nagar",
@@ -1629,9 +1925,14 @@
      "stn": "Malviya Nagar",
      "km": 1.3,
      "min": 23,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.5378476,
+      77.2135107
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "mandi-house",
@@ -1686,7 +1987,11 @@
      "stn": "Mandi House",
      "km": 0.1,
      "min": 2,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6246504,
+      77.2338086
+     ]
     },
     {
      "id": "shri-ram-centre-for-performing-arts--mandi-house",
@@ -1712,7 +2017,8 @@
      "min": 4,
      "fix": "gallery"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "model-town",
@@ -1731,9 +2037,14 @@
      "stn": "Model Town",
      "km": 1.1,
      "min": 19,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.706977,
+      77.1843296
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "moti-nagar",
@@ -1752,9 +2063,14 @@
      "stn": "Moti Nagar",
      "km": 1.8,
      "min": 32,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6656479,
+      77.1583422
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "nehru-place",
@@ -1801,7 +2117,8 @@
      "min": 5,
      "fix": "administrative"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "new-delhi",
@@ -1822,6 +2139,24 @@
      "km": 0.0,
      "min": 1,
      "fix": "station"
+    }
+   ],
+   "nearby": [
+    {
+     "id": "kake-da-hotel--rajiv-chowk",
+     "n": "Kake Da Hotel",
+     "s": "restaurant-and-kitchen",
+     "km": 0.9,
+     "stn": "Rajiv Chowk",
+     "slug": "rajiv-chowk"
+    },
+    {
+     "id": "thomas-cook-connaught-place--rajiv-chowk",
+     "n": "Thomas Cook, Connaught Place",
+     "s": "travel-and-airline",
+     "km": 1.0,
+     "stn": "Rajiv Chowk",
+     "slug": "rajiv-chowk"
     }
    ]
   },
@@ -1850,7 +2185,8 @@
      "st": "okhla-nsic",
      "stn": "Okhla NSIC"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "panchsheel-park",
@@ -1869,7 +2205,11 @@
      "stn": "Panchsheel Park",
      "km": 1.4,
      "min": 24,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.5519066,
+      77.2123342
+     ]
     },
     {
      "id": "college-of-vocational-studies--panchsheel-park",
@@ -1881,7 +2221,11 @@
      "stn": "Panchsheel Park",
      "km": 1.2,
      "min": 22,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.533095199999998,
+      77.2276562
+     ]
     },
     {
      "id": "gargi-college--panchsheel-park",
@@ -1893,7 +2237,11 @@
      "stn": "Panchsheel Park",
      "km": 1.4,
      "min": 26,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.55487,
+      77.21819
+     ]
     },
     {
      "id": "kamala-nehru-college--panchsheel-park",
@@ -1905,7 +2253,29 @@
      "stn": "Panchsheel Park",
      "km": 1.6,
      "min": 28,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.55573,
+      77.21644
+     ]
+    }
+   ],
+   "nearby": [
+    {
+     "id": "voiceline-studio--hauz-khas",
+     "n": "Voiceline Studio",
+     "s": "studio-and-production",
+     "km": 0.8,
+     "stn": "Hauz Khas",
+     "slug": "hauz-khas"
+    },
+    {
+     "id": "swastika-films-post-production--malviya-nagar",
+     "n": "Swastika Films (post production)",
+     "s": "studio-and-production",
+     "km": 0.9,
+     "stn": "Malviya Nagar",
+     "slug": "malviya-nagar"
     }
    ]
   },
@@ -1926,7 +2296,11 @@
      "stn": "Paschim Vihar East",
      "km": 1.2,
      "min": 22,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.670642299999997,
+      77.10214739999999
+     ]
     },
     {
      "id": "radisson-blu-hotel-new-delhi-paschim-vihar--paschim-vihar-east",
@@ -1940,7 +2314,8 @@
      "min": 32,
      "fix": "primary"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "patel-chowk",
@@ -1987,7 +2362,8 @@
      "min": 14,
      "fix": "government"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "patel-nagar",
@@ -2006,9 +2382,14 @@
      "stn": "Patel Nagar",
      "km": 1.2,
      "min": 22,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6487452,
+      77.1576522
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "pul-bangash",
@@ -2027,9 +2408,14 @@
      "stn": "Pul Bangash",
      "km": 0.2,
      "min": 3,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.668082599999998,
+      77.2071563
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "punjabi-bagh-east",
@@ -2048,9 +2434,14 @@
      "stn": "Punjabi Bagh East",
      "km": 0.5,
      "min": 9,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.674254299999998,
+      77.1412603
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "punjabi-bagh-west",
@@ -2080,6 +2471,16 @@
      "st": "punjabi-bagh-west",
      "stn": "Punjabi Bagh West"
     }
+   ],
+   "nearby": [
+    {
+     "id": "elan-bake-houz--punjabi-bagh-east",
+     "n": "Elan Bake Houz",
+     "s": "bakery",
+     "km": 0.3,
+     "stn": "Punjabi Bagh East",
+     "slug": "punjabi-bagh-east"
+    }
    ]
   },
   {
@@ -2099,9 +2500,14 @@
      "stn": "Qutab Minar",
      "km": 1.5,
      "min": 27,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.526104099999998,
+      77.1839786
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "rajiv-chowk",
@@ -2143,7 +2549,11 @@
      "stn": "Rajiv Chowk",
      "km": 0.2,
      "min": 5,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.63387,
+      77.22152
+     ]
     },
     {
      "id": "wenger-s--rajiv-chowk",
@@ -2155,7 +2565,11 @@
      "stn": "Rajiv Chowk",
      "km": 0.1,
      "min": 3,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6334122,
+      77.2181287
+     ]
     },
     {
      "id": "hard-rock-cafe--rajiv-chowk",
@@ -2180,7 +2594,11 @@
      "note": "Address from the Zomato listing; the restaurant's own site publishes no address.",
      "km": 0.4,
      "min": 7,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.63497,
+      77.22203
+     ]
     },
     {
      "id": "saravana-bhavan-connaught-place--rajiv-chowk",
@@ -2202,7 +2620,11 @@
      "stn": "Rajiv Chowk",
      "km": 0.2,
      "min": 4,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.634607,
+      77.2187783
+     ]
     },
     {
      "id": "sotc-connaught-place--rajiv-chowk",
@@ -2214,7 +2636,11 @@
      "stn": "Rajiv Chowk",
      "km": 0.1,
      "min": 3,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6339313,
+      77.2185966
+     ]
     },
     {
      "id": "thomas-cook-connaught-place--rajiv-chowk",
@@ -2226,7 +2652,37 @@
      "stn": "Rajiv Chowk",
      "km": 0.3,
      "min": 5,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6350439,
+      77.2197802
+     ]
+    }
+   ],
+   "nearby": [
+    {
+     "id": "sbi-life-insurance-amba-deep-building--barakhamba-road",
+     "n": "SBI Life Insurance, Amba Deep Building",
+     "s": "sales-and-call-centres",
+     "km": 0.4,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
+     "id": "sbi-life-insurance-statesman-house--barakhamba-road",
+     "n": "SBI Life Insurance, Statesman House",
+     "s": "sales-and-call-centres",
+     "km": 0.4,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
+     "id": "hindustan-times-ht-house--barakhamba-road",
+     "n": "Hindustan Times (HT House)",
+     "s": "media-and-broadcast",
+     "km": 0.6,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
     }
    ]
   },
@@ -2259,7 +2715,11 @@
      "stn": "Rajouri Garden",
      "km": 0.6,
      "min": 10,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6546818,
+      77.11998659999999
+     ]
     },
     {
      "id": "theobroma-rajouri-garden--rajouri-garden",
@@ -2270,7 +2730,8 @@
      "st": "rajouri-garden",
      "stn": "Rajouri Garden"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "rithala",
@@ -2300,7 +2761,8 @@
      "min": 25,
      "fix": "place"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "saket",
@@ -2353,7 +2815,11 @@
      "note": "Directory listing.",
      "km": 1.6,
      "min": 29,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.5278341,
+      77.21694049999999
+     ]
     },
     {
      "id": "select-citywalk--saket",
@@ -2365,7 +2831,11 @@
      "stn": "Saket",
      "km": 1.8,
      "min": 33,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.5283482,
+      77.2189538
+     ]
     },
     {
      "id": "ircon-international--saket",
@@ -2379,7 +2849,8 @@
      "min": 29,
      "fix": "commercial"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "seva-teerth",
@@ -2399,9 +2870,14 @@
      "note": "Station is the one DMRC now calls Seva Teerth (formerly Udyog Bhawan).",
      "km": 1.3,
      "min": 23,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6047652,
+      77.2234847
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "shalimar-bagh",
@@ -2420,9 +2896,14 @@
      "stn": "Shalimar Bagh",
      "km": 1.0,
      "min": 17,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.7093771,
+      77.1704486
+     ]
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "shivaji-stadium",
@@ -2455,6 +2936,32 @@
      "min": 32,
      "fix": "station"
     }
+   ],
+   "nearby": [
+    {
+     "id": "wenger-s--rajiv-chowk",
+     "n": "Wenger's",
+     "s": "bakery",
+     "km": 0.8,
+     "stn": "Rajiv Chowk",
+     "slug": "rajiv-chowk"
+    },
+    {
+     "id": "sotc-connaught-place--rajiv-chowk",
+     "n": "SOTC, Connaught Place",
+     "s": "travel-and-airline",
+     "km": 0.9,
+     "stn": "Rajiv Chowk",
+     "slug": "rajiv-chowk"
+    },
+    {
+     "id": "social-connaught-place--rajiv-chowk",
+     "n": "SOCIAL, Connaught Place",
+     "s": "restaurant-and-kitchen",
+     "km": 1.0,
+     "stn": "Rajiv Chowk",
+     "slug": "rajiv-chowk"
+    }
    ]
   },
   {
@@ -2485,7 +2992,8 @@
      "st": "south-extension",
      "stn": "South Extension"
     }
-   ]
+   ],
+   "nearby": []
   },
   {
    "slug": "tagore-garden",
@@ -2531,9 +3039,57 @@
      "stn": "Tagore Garden",
      "km": 0.6,
      "min": 12,
-     "fix": "place"
+     "fix": "place",
+     "pt": [
+      28.6423512,
+      77.1064208
+     ]
     }
-   ]
+   ],
+   "nearby": []
+  },
+  {
+   "slug": "vinobapuri",
+   "name": "Vinobapuri",
+   "al": "",
+   "lat": 28.565871,
+   "lon": 77.249297,
+   "employers": [
+    {
+     "id": "theobroma-lajpat-nagar--vinobapuri",
+     "n": "Theobroma, Lajpat Nagar",
+     "s": "bakery",
+     "a": "K-98, Ground Floor, Lajpat Nagar II, New Delhi 110024",
+     "src": "https://theobroma.in/store-locator/new-delhi/theobroma-lajpat-nagar-new-delhi",
+     "st": "vinobapuri",
+     "stn": "Vinobapuri",
+     "km": 0.1,
+     "min": 1,
+     "fix": "place",
+     "pt": [
+      28.5662575,
+      77.2498317
+     ]
+    },
+    {
+     "id": "tattoo-villa--vinobapuri",
+     "n": "Tattoo Villa",
+     "s": "tattoo-studio",
+     "a": "K-100B, 2nd Floor, Central Market, Lajpat Nagar II, New Delhi 110024",
+     "src": "https://tattooartistindelhi.com/contact-us/",
+     "st": "vinobapuri",
+     "stn": "Vinobapuri",
+     "note": "Address as the studio publishes it. Its current map listing gives 2nd Floor, K100, opposite Domino's Pizza, Central Market.",
+     "km": 0.3,
+     "min": 6,
+     "fix": "place",
+     "pt": [
+      28.5670815,
+      77.2464088
+     ]
+    }
+   ],
+   "nearby": []
   },
   {
    "slug": "vishwa-vidyalaya",
@@ -2600,7 +3156,8 @@
      "min": 13,
      "fix": "suburb"
     }
-   ]
+   ],
+   "nearby": []
   }
  ],
  "slugAliases": {
