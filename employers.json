@@ -601,6 +601,15 @@
    "lon": 77.194555,
    "employers": [
     {
+     "id": "theobroma-sda-community-centre--iit-delhi",
+     "n": "Theobroma, SDA Community Centre",
+     "s": "bakery",
+     "a": "Shop No 2, Ground Floor, C-11, Safdarjung Development Area Community Centre, New Delhi 110016",
+     "src": "https://theobroma.in/store-locator/new-delhi/sda-outlet-new-delhi",
+     "st": "iit-delhi",
+     "stn": "IIT Delhi"
+    },
+    {
      "id": "indian-institute-of-technology-delhi--iit-delhi",
      "n": "Indian Institute of Technology Delhi",
      "s": "education-and-training",
@@ -1025,6 +1034,23 @@
    ]
   },
   {
+   "slug": "malviya-nagar",
+   "name": "Malviya Nagar",
+   "lat": 28.529066,
+   "lon": 77.204824,
+   "employers": [
+    {
+     "id": "swastika-films-post-production--malviya-nagar",
+     "n": "Swastika Films (post production)",
+     "s": "studio-and-production",
+     "a": "Shop 24, New Market, Malviya Nagar, New Delhi 110017",
+     "src": "https://swastikafilms.com/post-production-studio-delhi-ncr/",
+     "st": "malviya-nagar",
+     "stn": "Malviya Nagar"
+    }
+   ]
+  },
+  {
    "slug": "mandi-house",
    "name": "Mandi House",
    "lat": 28.625612,
@@ -1344,6 +1370,23 @@
    ]
   },
   {
+   "slug": "punjabi-bagh",
+   "name": "Punjabi Bagh",
+   "lat": 28.672995,
+   "lon": 77.146124,
+   "employers": [
+    {
+     "id": "elan-bake-houz--punjabi-bagh",
+     "n": "Elan Bake Houz",
+     "s": "bakery",
+     "a": "26, Transport Centre, Punjabi Bagh, New Delhi 110026",
+     "src": "https://www.zomato.com/ncr/elan-bake-houz-punjabi-bagh-new-delhi",
+     "st": "punjabi-bagh",
+     "stn": "Punjabi Bagh"
+    }
+   ]
+  },
+  {
    "slug": "punjabi-bagh-west",
    "name": "Punjabi Bagh West",
    "lat": 28.672767,
@@ -1496,6 +1539,15 @@
      "km": 0.7,
      "min": 13,
      "fix": "supermarket"
+    },
+    {
+     "id": "the-leisure-spa-rajouri-garden--rajouri-garden",
+     "n": "The Leisure Spa, Rajouri Garden",
+     "s": "spa",
+     "a": "GN-3, Second Floor, Shivaji Enclave, Rajouri Garden, Delhi 110027",
+     "src": "https://theleisurespa.in/spa-in-delhi/",
+     "st": "rajouri-garden",
+     "stn": "Rajouri Garden"
     }
    ]
   },

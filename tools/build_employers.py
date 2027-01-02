@@ -408,6 +408,19 @@ ROWS = [
     ("Paschim Vihar East", "sales-and-call-centres", "Axis Max Life Insurance, Paschim Vihar",
      "1st, 2nd and 3rd Floor, A-29 Gupta Towers, Community Centre, Paschim Vihar, New Delhi 110063",
      "https://www.axismaxlife.com/branches/delhi", ""),
+    # ---- thin sectors, first pass
+    ("Malviya Nagar", "studio-and-production", "Swastika Films (post production)",
+     "Shop 24, New Market, Malviya Nagar, New Delhi 110017",
+     "https://swastikafilms.com/post-production-studio-delhi-ncr/", ""),
+    ("IIT Delhi", "bakery", "Theobroma, SDA Community Centre",
+     "Shop No 2, Ground Floor, C-11, Safdarjung Development Area Community Centre, New Delhi 110016",
+     "https://theobroma.in/store-locator/new-delhi/sda-outlet-new-delhi", ""),
+    ("Punjabi Bagh", "bakery", "Elan Bake Houz",
+     "26, Transport Centre, Punjabi Bagh, New Delhi 110026",
+     "https://www.zomato.com/ncr/elan-bake-houz-punjabi-bagh-new-delhi", ""),
+    ("Rajouri Garden", "spa", "The Leisure Spa, Rajouri Garden",
+     "GN-3, Second Floor, Shivaji Enclave, Rajouri Garden, Delhi 110027",
+     "https://theleisurespa.in/spa-in-delhi/", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
