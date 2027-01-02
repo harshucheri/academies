@@ -1090,7 +1090,6 @@ NOTE_RAW = {
     'wigp-model-training--karol-bagh': "The gallery is pageant stages, a runway, a workshop audience and WIGP promo cards. No photograph of the premises.",
     'ihbas-college-of-nursing--dilshad-garden': "The Maps page returns two images and only one of them opens, a tree-lined road. Nothing of the college.",
     'sandhya-ramanadhar-foundation--bawana': "The gallery is an AGM in a hotel banquet hall, with chandeliers and a seated audience, plus group photos and a selfie. Nothing of the foundation's own premises.",
-    'sushanto-institute-of-beauty-wellness--west-delhi': "No address. Its own page says the institute moved to West Delhi and gives no street. It also says the original Aerocity spa closed in 2017. Area-level only, as the app already shows. Three of the four images are placeholder letter tiles and the fourth is a portrait. No photograph of the institute.",
     'dharamshila-narayana-college-of-nursing--vasundhara-enclave': "The photograph is the Dharamshila Narayana Superspeciality Hospital, the hospital the college sits in, not a separate college building.",
     'panna-dai-college-of-nursing-ddu-hospital--hari-nagar': "The photograph is Deen Dayal Upadhyay Hospital, the hospital the college sits in.",
     'sir-ganga-ram-college-of-nursing--rajinder-nagar': "The photographs are Sir Ganga Ram Hospital, the hospital the college sits in, not the college building.",
@@ -1576,6 +1575,27 @@ DROPPED_PHOTOS = {
     'tritya-air-hostess-academy-taha--south-extension': [1],
     'vlcc-school-of-beauty--dwarka': [1],
 }
+
+
+# Rows whose area changed inside their own entry, rather than through AREA_FIX. Their id is the new
+# one from the first line of the row loop, so every id-keyed lookup misses a key written for the id
+# they had before: photographs, the note explaining a missing photograph, the seats, the maps fix.
+# AREA_FIX moves are safe without this, because those lookups run before the id changes; these are
+# not. Two rows moved this way on 2 January and lost four photographs and two sentences.
+MOVED_FROM = {
+    'dhmi-run-by-dpmi-vocational-institute--new-ashok-nagar':
+        'dhmi-run-by-dpmi-vocational-institute--central-delhi',
+    'keywest-academy--lajpat-nagar': 'keywest-academy--central-delhi',
+    'sushanto-institute-of-beauty-wellness--kirti-nagar':
+        'sushanto-institute-of-beauty-wellness--west-delhi',
+}
+
+
+def by_id(table, key, prev):
+    """The value under this row's id, or under the id it carried before an entry-level move."""
+    if key in table:
+        return table[key]
+    return table.get(prev) if prev else None
 
 
 PHOTOS = {
@@ -2804,15 +2824,22 @@ def _dedupe_ncr(rows):
     return kept
 
 
-def _own_site_note(rid, photos, base):
+def _own_site_note(rid, photos, base, prev=None):
     """A row that carries a picture never keeps the sentence saying where a picture was missing."""
-    note = NOTE_RAW.get(rid) if rid in NOTE_RAW else strip_commercial(base or "")
+    if rid in NOTE_RAW:
+        note = NOTE_RAW[rid]
+    elif prev and prev in NOTE_RAW:
+        note = NOTE_RAW[prev]
+    else:
+        note = strip_commercial(base or "")
     if not photos:
         # 1 Jan: a rewrite replaces what the row said, it does not extend it.
-        if NOTE_REWRITE.get(rid):
-            return NOTE_REWRITE[rid]
-        if NOTE_APPEND.get(rid):
-            note = (note.rstrip() + " " + NOTE_APPEND[rid]).strip()
+        _rw = NOTE_REWRITE.get(rid) or (NOTE_REWRITE.get(prev) if prev else None)
+        if _rw:
+            return _rw
+        _ap = NOTE_APPEND.get(rid) or (NOTE_APPEND.get(prev) if prev else None)
+        if _ap:
+            note = (note.rstrip() + " " + _ap).strip()
     return note
 
 
@@ -2875,7 +2902,6 @@ NOTE_APPEND = {
     'pachouli-school-of-aesthetics-nutrition-and-wellness--model-town': "Its own site advertises treatments with banner cards, not the institute's premises.",
     'pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh': "Its own site advertises treatments with banner cards, not the institute's premises.",
     'london-beauty-academy--paschim-vihar': "Its own site publishes model portraits, not the premises.",
-    'sushanto-institute-of-beauty-wellness--west-delhi': "Its own site carries product and graphic imagery, not the institute.",
     # Makeup and beauty, from the own-site pass.
     'lakme-academy-powered-by-aptech--dwarka-sector-12': "Its own centre page shows the same chain-wide gallery of models and events, not the centre.",
     'lakme-academy-powered-by-aptech--karol-bagh': "Its own centre page shows the same chain-wide gallery of models and events, not the centre.",
@@ -2990,15 +3016,7 @@ for _k, _v in NOTE_ADDRESS_FIX.items():
 def build():
     carry = carried_photos()
     OLD_ID = {}
-    # A row whose area changed in its own entry, rather than through AREA_FIX, still needs the
-    # id it had before the move: its photographs and dropped frames are keyed on that id, and
-    # the filename carries it, so a new id finds nothing and the row silently loses its frames.
-    # Two rows moved this way on 2 January and lost four photographs between them.
-    OLD_ID.update({
-        'dhmi-run-by-dpmi-vocational-institute--new-ashok-nagar':
-            'dhmi-run-by-dpmi-vocational-institute--central-delhi',
-        'keywest-academy--lajpat-nagar': 'keywest-academy--central-delhi',
-    })
+    OLD_ID.update(MOVED_FROM)
     pairs = []
     for cat in CATEGORIES:
         for ent in cat["entries"]:
@@ -3059,8 +3077,11 @@ def build():
 
         # The address pass, the seat set and the corrections, all keyed by the
         # id the app already uses.
+        _prev = MOVED_FROM.get(r["id"])
         FILLS_SEEN.add(r["id"])
-        f = FILLS.get(r["id"])
+        if _prev:
+            FILLS_SEEN.add(_prev)
+        f = by_id(FILLS, r["id"], _prev)
         if f:
             if f["addr"]:
                 r["addrs"] = [f["addr"]] + [a for a in r["addrs"] if a != f["addr"]]
@@ -3071,15 +3092,19 @@ def build():
                 r["phone"] = f["phone"]
         if r["id"] == "k2n-beauty-lounge-academy--rohini":
             r["addnote"] = FILLS[r["id"]]["note"]
-        if r["id"] in PHOTO_NOTE:
-            r["addnote"] = PHOTO_NOTE[r["id"]]
-        if r["id"] in ADDNOTE:
-            r["addnote"] = (ADDNOTE[r["id"]] + " " + r.get("addnote", "")).strip()
-        if r["id"] in PHOTO_APPEND:
-            r["addnote"] = (r.get("addnote", "").rstrip() + " " + PHOTO_APPEND[r["id"]]).strip()
-        if r["id"] in SEATS:
+        _pn = by_id(PHOTO_NOTE, r["id"], _prev)
+        if _pn:
+            r["addnote"] = _pn
+        _an = by_id(ADDNOTE, r["id"], _prev)
+        if _an:
+            r["addnote"] = (_an + " " + r.get("addnote", "")).strip()
+        _pa = by_id(PHOTO_APPEND, r["id"], _prev)
+        if _pa:
+            r["addnote"] = (r.get("addnote", "").rstrip() + " " + _pa).strip()
+        _st = by_id(SEATS, r["id"], _prev)
+        if _st:
             c = r["cats"].setdefault("nursing", {"seats": "", "notes": [], "worth": "", "worth_kind": ""})
-            c["seats"] = SEATS[r["id"]]
+            c["seats"] = _st
         _pre_id = r["id"]
         if r["id"] in AREA_FIX:
             r["area"] = AREA_FIX[r["id"]]
@@ -3126,8 +3151,9 @@ def build():
             r["metro"] = {"station": STATION_LABEL.get(st, st), "km": None,
                           "basis": "address" if _slug else "area"}
         r["maps"] = maps_url(r["name"], r["addrs"][0] if r["addrs"] else "", r["areaName"]) if r["addrs"] else None
-        if r["id"] in MAPS_FIX:
-            r["maps"] = MAPS_FIX[r["id"]]
+        _mf = by_id(MAPS_FIX, r["id"], _prev)
+        if _mf:
+            r["maps"] = _mf
 
     cat_names = {c["slug"]: c["name"] for c in CATEGORIES}
     out = {"version": 2, "built": datetime.date.today().isoformat(),
@@ -3159,7 +3185,8 @@ def build():
                 **({"kind": c["kind"]} if c.get("kind") else {}),
                 "metro": r["metro"], "maps": r["maps"],
                 "phone": r.get("phone", ""),
-                "addnote": _drop_photo_reason(_own_site_note(r["id"], kept, r.get("addnote", "")), kept),
+                "addnote": _drop_photo_reason(
+                    _own_site_note(r["id"], kept, r.get("addnote", ""), MOVED_FROM.get(r["id"])), kept),
                 **({"cross": CROSS[r["id"]]} if r["id"] in CROSS else {}),
                 "photos": kept[:3],
                 "cats": [{"slug": s, "name": cat_names[s]} for s in cat_names if s in r["cats"]],
