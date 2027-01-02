@@ -588,8 +588,8 @@
        "worthKind": "",
        "metro": {
         "station": "Pul Bangash",
-        "km": null,
-        "basis": "area"
+        "km": 1.56,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20UA-38%2C%20Bungalow%20Road%2C%20above%20KFC%2C%20Kamla%20Nagar%2C%20Delhi",
        "phone": "",
@@ -616,9 +616,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Pul Bangash",
-        "km": null,
-        "basis": "address"
+        "station": "Vidhan Sabha",
+        "km": 1.5,
+        "basis": "address",
+        "wasStation": "Pul Bangash"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%202nd%20%26%203rd%20Floor%2C%2014%20UB%2C%20Bungalow%20Road%2C%20above%20Reebok%20showroom%2C%20Kamla%20Nagar%2C%20Delhi%20110007%2C%20Kamla%20Nagar%2C%20Delhi",
        "phone": "",
@@ -648,7 +649,7 @@
        "worthKind": "",
        "metro": {
         "station": "Pul Bangash",
-        "km": null,
+        "km": 1.61,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20Kamla%20Nagar%2C%20Kamla%20Nagar%2C%20Delhi",
@@ -853,7 +854,7 @@
        "worthKind": "",
        "metro": {
         "station": "Kailash Colony",
-        "km": null,
+        "km": 0.71,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Blossom%20Kochhar%20College%20of%20Creative%20Arts%20%26%20Design%2C%20R-67%2C%20Hansraj%20Gupta%20Road%2C%20Greater%20Kailash%20Part%201%2C%20Greater%20Kailash%2C%20Delhi",
@@ -921,7 +922,7 @@
        "worthKind": "",
        "metro": {
         "station": "Rajendra Place",
-        "km": null,
+        "km": 0.1,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20174-175%2C%20Rajendra%20Bhawan%2C%20Pusa%20Road%2C%20Karol%20Bagh%2C%20Delhi",
@@ -7659,7 +7660,7 @@
        "worthKind": "checkable",
        "metro": {
         "station": "Kailash Colony",
-        "km": null,
+        "km": 0.71,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Blossom%20Kochhar%20College%20of%20Creative%20Arts%20%26%20Design%2C%20R-67%2C%20Hansraj%20Gupta%20Road%2C%20Greater%20Kailash%20Part%201%2C%20Greater%20Kailash%2C%20Delhi",

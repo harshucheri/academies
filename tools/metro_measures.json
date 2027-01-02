@@ -585,5 +585,41 @@
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027",
   "station": "Rajendra Place"
+ },
+ "lakme-academy-powered-by-aptech--kamla-nagar": {
+  "km": 1.56,
+  "lat": 28.680424,
+  "lon": 77.2081529,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "orane-international--kamla-nagar": {
+  "km": 1.5,
+  "lat": 28.6812942,
+  "lon": 77.2074267,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Vidhan Sabha"
+ },
+ "vlcc-school-of-beauty--kamla-nagar": {
+  "km": 1.61,
+  "lat": 28.6804071,
+  "lon": 77.2033562,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "blossom-kochhar-college-of-creative-arts-design--greater-kailash": {
+  "km": 0.71,
+  "lat": 28.5489884,
+  "lon": 77.2430137,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "lakme-academy-powered-by-aptech--karol-bagh": {
+  "km": 0.1,
+  "lat": 28.6433646,
+  "lon": 77.1779257,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }
