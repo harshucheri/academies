@@ -1494,6 +1494,8 @@ PHOTO_NOTE['esic-medical-college-and-hospital--basaidarapur'] = (
 LISTING_DISAGREES = {
     "the-ink-boy-tattoo-and-piercing-studio--lajpat-nagar":
         "Address as the studio publishes it. Its current map listing gives 1st Floor, C-8, above Lenskart, Main Market, Block C, Amar Colony.",
+    "the-red-fox-makeup-academy--rajouri-garden":
+        "Address as the academy publishes it. Its current map listing gives 28 FB-1, Shivaji Enclave Road, Tagore Garden Extension.",
 }
 
 try:

@@ -402,7 +402,7 @@
        "worthKind": "",
        "metro": {
         "station": "Rajouri Garden",
-        "km": null,
+        "km": 0.71,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=The%20Red%20Fox%20Makeup%20Academy%2C%20F-5%2C%20Shivaji%20Enclave%2C%20Rajouri%20Garden%2C%20New%20Delhi%20110027%2C%20Rajouri%20Garden%2C%20Delhi",
@@ -2402,7 +2402,7 @@
        "worthKind": "",
        "metro": {
         "station": "Rajouri Garden",
-        "km": null,
+        "km": 0.6,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=LA%20International%20Makeup%20Academy%2C%202nd%20floor%2C%20A6%2C%20Vishal%20Enclave%2C%20Vishal%20Enclave%2C%20Delhi",
@@ -3544,9 +3544,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Rajouri Garden",
-        "km": null,
-        "basis": "address"
+        "station": "Ramesh Nagar",
+        "km": 0.27,
+        "basis": "address",
+        "wasStation": "Rajouri Garden"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Aptech%20Aviation%20Academy%2C%20A-1%2C%20Ring%20Road%2C%20Rajouri%20Garden%2C%20Rajouri%20Garden%2C%20Delhi",
        "phone": "",
@@ -3658,7 +3659,7 @@
        "worthKind": "",
        "metro": {
         "station": "Rajouri Garden",
-        "km": null,
+        "km": 0.51,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20A-16%2C%20Vishal%20Enclave%2C%20Rajouri%20Garden%2C%20Vishal%20Enclave%2C%20Delhi",
@@ -4469,9 +4470,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Rajouri Garden",
-        "km": null,
-        "basis": "address"
+        "station": "Ramesh Nagar",
+        "km": 0.05,
+        "basis": "address",
+        "wasStation": "Rajouri Garden"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Edu%20Brain%20Academy%2C%20C-134%2C%20Ramesh%20Nagar%2C%20Rajouri%20Garden%2C%20Ramesh%20Nagar%2C%20Delhi",
        "phone": "",
@@ -6717,7 +6719,7 @@
        "worthKind": "",
        "metro": {
         "station": "Rajouri Garden",
-        "km": null,
+        "km": 0.51,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20A-16%2C%202nd%20floor%2C%20Vishal%20Enclave%2C%20Rajouri%20Garden%2C%20Delhi",
@@ -7425,8 +7427,8 @@
        "worthKind": "",
        "metro": {
         "station": "Rajouri Garden",
-        "km": null,
-        "basis": "area"
+        "km": 0.64,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=New%20Talent%20Models%20Grooming%20School%2C%20G-28/1A%2C%20Basement%2C%20near%20Sai%20Baba%20Mandir%2C%20Main%20Market%2C%20Rajouri%20Garden%2C%20Delhi%20110027%2C%20Rajouri%20Garden%2C%20Delhi",
        "phone": "",

@@ -230,5 +230,56 @@
   "lon": 77.0715697,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "the-red-fox-makeup-academy--rajouri-garden": {
+  "km": 0.71,
+  "lat": 28.6542942,
+  "lon": 77.1179513,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "la-international-makeup-academy--vishal-enclave": {
+  "km": 0.6,
+  "lat": 28.6479252,
+  "lon": 77.1193255,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "aptech-aviation-academy--rajouri-garden": {
+  "km": 0.27,
+  "lat": 28.6532716,
+  "lon": 77.1289869,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Ramesh Nagar"
+ },
+ "frankfinn-institute-of-air-hostess-training--vishal-enclave": {
+  "km": 0.51,
+  "lat": 28.6483004,
+  "lon": 77.1202261,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "frankfinn-institute-of-air-hostess-training--rajouri-garden": {
+  "km": 0.51,
+  "lat": 28.6483004,
+  "lon": 77.1202261,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "edu-brain-academy--ramesh-nagar": {
+  "km": 0.05,
+  "lat": 28.6523742,
+  "lon": 77.1313267,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Ramesh Nagar"
+ },
+ "new-talent-models-grooming-school--rajouri-garden": {
+  "km": 0.64,
+  "lat": 28.6468193,
+  "lon": 77.1199304,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }
