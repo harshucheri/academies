@@ -886,6 +886,15 @@ def main():
             row["fix"] = g.get("type") or "place"
         st["employers"].append(row)
 
+    # A row with no point of its own says why, so a blank is never read as unfinished work.
+    for st in stations.values():
+        for row in st["employers"]:
+            if row.get("min") or row.get("cluster"):
+                continue
+            tail = ("No walk time: this address has no point of its own on the map, "
+                    "and a mall, market or street point is not the shop's door.")
+            row["note"] = (row["note"] + " " + tail).strip() if row.get("note") else tail
+
     sec_index = {s[0]: i for i, s in enumerate(SECTORS)}
     for st in stations.values():
         st["employers"].sort(key=lambda r: (sec_index[r["s"]], 0 if r.get("lead") else 1, r["n"].lower()))

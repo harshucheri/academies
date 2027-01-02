@@ -221,7 +221,8 @@
      "a": "City Park Hotel, Pitampura, New Delhi 110034",
      "src": "https://tattvaspa.com/locations/day-spa-in-delhi/tattva-wellness-spa-adarsh-nagar-pitampura-delhi/",
      "st": "adarsh-nagar",
-     "stn": "Adarsh Nagar"
+     "stn": "Adarsh Nagar",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     }
    ],
    "nearby": [
@@ -806,7 +807,14 @@
      "a": "Unity One Mall, Rohini West, New Delhi 110085",
      "src": "https://www.westside.com/apps/s/storelocator/delhi/newdelhi/unity-one-mall-rohini-w104",
      "st": "dr-baba-saheb-ambedkar-hospital",
-     "stn": "Dr. Baba Saheb Ambedkar Hospital"
+     "stn": "Dr. Baba Saheb Ambedkar Hospital",
+     "km": 0.1,
+     "min": 1,
+     "fix": "place",
+     "pt": [
+      28.7150341,
+      77.1160854
+     ]
     }
    ],
    "nearby": []
@@ -842,7 +850,8 @@
      "a": "Benito Juarez Road, Dhaula Kuan, New Delhi 110021",
      "src": "https://www.svc.ac.in/SVC_MAIN/AboutUs/AboutUs.php",
      "st": "durgabai-deshmukh-south-campus",
-     "stn": "Durgabai Deshmukh South Campus"
+     "stn": "Durgabai Deshmukh South Campus",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     }
    ],
    "nearby": []
@@ -984,7 +993,7 @@
      "src": "https://coxandkings.com/faq",
      "st": "ghitorni",
      "stn": "Ghitorni",
-     "note": "The sales and marketing head office as the company gives it."
+     "note": "The sales and marketing head office as the company gives it. No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     }
    ],
    "nearby": []
@@ -1019,7 +1028,8 @@
      "a": "M-37, M Block Market, Greater Kailash II, New Delhi 110048",
      "src": "https://loperaindia.com/pages/greater-kailash-2",
      "st": "greater-kailash",
-     "stn": "Greater Kailash"
+     "stn": "Greater Kailash",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     }
    ],
    "nearby": [
@@ -1228,7 +1238,8 @@
      "a": "1st Floor, C8, SDA Market, above Subway, behind PNB Bank, Hauz Khas Enclave, New Delhi 110016",
      "src": "https://euphoriawellnessspa.in/",
      "st": "hauz-khas",
-     "stn": "Hauz Khas"
+     "stn": "Hauz Khas",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     },
     {
      "id": "greek-spa--hauz-khas",
@@ -1253,7 +1264,8 @@
      "a": "C7, SDA Market, Hauz Khas, Green Park, New Delhi 110016",
      "src": "https://rainbowspa.in/",
      "st": "hauz-khas",
-     "stn": "Hauz Khas"
+     "stn": "Hauz Khas",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     },
     {
      "id": "voiceline-studio--hauz-khas",
@@ -1763,7 +1775,8 @@
      "a": "F-23/1, Okhla Industrial Area Phase II, New Delhi 110020",
      "src": "https://www.elloracreations.com/contactus.html",
      "st": "jasola-apollo",
-     "stn": "Jasola Apollo"
+     "stn": "Jasola Apollo",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     },
     {
      "id": "maestro-film-and-music-studios--jasola-apollo",
@@ -1967,7 +1980,7 @@
      "src": "https://jupiteryellowdetail.com/search-by-listings/luxury-hair-salon-/greater-kailash-part-2-/b-blunt-salon/465831.jws",
      "st": "kailash-colony",
      "stn": "Kailash Colony",
-     "note": "Directory listing."
+     "note": "Directory listing. No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     },
     {
      "id": "ndtv-registered-office--kailash-colony",
@@ -2168,7 +2181,8 @@
      "a": "16A/2, W.E.A., Karol Bagh, New Delhi 110060",
      "src": "https://www.newdelhitattoo.com/",
      "st": "karol-bagh",
-     "stn": "Karol Bagh"
+     "stn": "Karol Bagh",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     },
     {
      "id": "akbar-travels-of-india--karol-bagh",
@@ -2193,7 +2207,14 @@
      "a": "Plot No 30, Pusa Road, Karol Bagh, near Metro Pillar 110, New Delhi 110005",
      "src": "https://www.westside.com/apps/s/storelocator/delhi/delhi/delhi-pusa-road-w350",
      "st": "karol-bagh",
-     "stn": "Karol Bagh"
+     "stn": "Karol Bagh",
+     "km": 0.1,
+     "min": 2,
+     "fix": "place",
+     "pt": [
+      28.6440743,
+      77.1873742
+     ]
     }
    ],
    "nearby": []
@@ -2224,7 +2245,8 @@
      "a": "Shop No 41, Rabindra Nagar, New Delhi 110003",
      "src": "https://salons.geetanjalisalon.com/",
      "st": "khan-market",
-     "stn": "Khan Market"
+     "stn": "Khan Market",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     },
     {
      "id": "toniandguy-khan-market--khan-market",
@@ -2233,7 +2255,14 @@
      "a": "1st and 2nd Floor, Shop No 44, Khan Market, Rabindra Nagar, New Delhi 110003",
      "src": "https://toniandguy.com/pages/khan-market",
      "st": "khan-market",
-     "stn": "Khan Market"
+     "stn": "Khan Market",
+     "km": 0.2,
+     "min": 4,
+     "fix": "place",
+     "pt": [
+      28.6009478,
+      77.2273045
+     ]
     },
     {
      "id": "l-opera--khan-market",
@@ -2448,7 +2477,8 @@
      "a": "27/1 Old Rajendra Nagar, New Delhi 110060",
      "src": "https://hair-salon-en.lorealprofessionnel.com/166036-enrich-beauty-salon",
      "st": "major-mohit-sharma-rajendra-nagar",
-     "stn": "Major Mohit Sharma Rajendra Nagar"
+     "stn": "Major Mohit Sharma Rajendra Nagar",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     }
    ],
    "nearby": []
@@ -2805,7 +2835,8 @@
      "a": "E-48/3, 2nd Floor, Okhla Industrial Estate Phase 2, New Delhi 110020",
      "src": "https://citrusstudio.in/contact",
      "st": "okhla-nsic",
-     "stn": "Okhla NSIC"
+     "stn": "Okhla NSIC",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     },
     {
      "id": "culture-karkhana--okhla-nsic",
@@ -2814,7 +2845,8 @@
      "a": "D-9/2, Pocket D, Okhla Phase I, Okhla Industrial Estate, New Delhi 110020",
      "src": "https://culturekarkhana.com/contact/",
      "st": "okhla-nsic",
-     "stn": "Okhla NSIC"
+     "stn": "Okhla NSIC",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     },
     {
      "id": "pixel-film-production--okhla-nsic",
@@ -3212,7 +3244,7 @@
      "src": "https://www.sulekha.com/icici-prudential-life-insurance-co-connaught-place-delhi-contact-address",
      "st": "rajiv-chowk",
      "stn": "Rajiv Chowk",
-     "note": "Directory listing."
+     "note": "Directory listing. No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     },
     {
      "id": "lakme-salon-connaught-place--rajiv-chowk",
@@ -3296,7 +3328,7 @@
      "src": "https://www.zomato.com/ncr/saravana-bhavan-connaught-place-new-delhi",
      "st": "rajiv-chowk",
      "stn": "Rajiv Chowk",
-     "note": "Address from the Zomato listing; the restaurant's own site publishes no address."
+     "note": "Address from the Zomato listing; the restaurant's own site publishes no address. No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     },
     {
      "id": "social-connaught-place--rajiv-chowk",
@@ -3464,7 +3496,8 @@
      "a": "J-13/56, Ground Floor, Rajouri Garden, New Delhi 110027",
      "src": "https://theobroma.in/store-locator/new-delhi/theobroma-rajouri-garden-new-delhi",
      "st": "rajouri-garden",
-     "stn": "Rajouri Garden"
+     "stn": "Rajouri Garden",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     }
    ],
    "nearby": []
@@ -3483,7 +3516,8 @@
      "a": "1st Floor, Metro Walk Mall, near Rithala Metro Station, Sector 10, Rohini, New Delhi 110085",
      "src": "https://www.decathlon.in/store/rohini",
      "st": "rithala",
-     "stn": "Rithala"
+     "stn": "Rithala",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     },
     {
      "id": "metro-walk--rithala",
@@ -3538,7 +3572,14 @@
      "a": "LGF-09-A, Nexus Select Citywalk Mall, District Centre, Sector 6, Pushp Vihar, New Delhi 110017",
      "src": "https://www.decathlon.in/store/saket",
      "st": "saket",
-     "stn": "Saket"
+     "stn": "Saket",
+     "km": 1.8,
+     "min": 32,
+     "fix": "place",
+     "pt": [
+      28.5284845,
+      77.2182117
+     ]
     },
     {
      "id": "dlf-place-saket--saket",
@@ -3794,7 +3835,14 @@
      "a": "Plot No 5, Block M-2, next to HP petrol pump, South Extension I, New Delhi 110049",
      "src": "https://www.westside.com/apps/s/storelocator/delhi/newdelhi/south-extn-w088",
      "st": "south-extension",
-     "stn": "South Extension"
+     "stn": "South Extension",
+     "km": 0.3,
+     "min": 6,
+     "fix": "place",
+     "pt": [
+      28.5678629,
+      77.223995
+     ]
     }
    ],
    "nearby": []
@@ -3813,7 +3861,14 @@
      "a": "LGF-27, Pacific Mall, Najafgarh Road, opposite Woodland Park, Tagore Garden, New Delhi 110018",
      "src": "https://www.decathlon.in/store/tagoregarden",
      "st": "tagore-garden",
-     "stn": "Tagore Garden"
+     "stn": "Tagore Garden",
+     "km": 0.6,
+     "min": 11,
+     "fix": "place",
+     "pt": [
+      28.6425661,
+      77.1064629
+     ]
     },
     {
      "id": "lifestyle-pacific-mall-tagore-garden--tagore-garden",
@@ -3822,7 +3877,14 @@
      "a": "Pacific Mall, Tagore Garden, New Delhi 110018",
      "src": "https://stores.lifestylestores.com/lifestyle-stores-pacific-mall-shopping-centre-tagore-garden-new-delhi-68804/Home",
      "st": "tagore-garden",
-     "stn": "Tagore Garden"
+     "stn": "Tagore Garden",
+     "km": 0.6,
+     "min": 12,
+     "fix": "place",
+     "pt": [
+      28.642957,
+      77.1062775
+     ]
     },
     {
      "id": "pacific-mall-tagore-garden--tagore-garden",
@@ -3926,7 +3988,8 @@
      "a": "U005, 115-A Kamala Nagar, Bichcha Mal Building, near Pachranga Achar, Delhi 110007",
      "src": "https://www.westside.com/apps/s/storelocator/delhi/delhi/bichcha-mal-building-kamala-nagar",
      "st": "vishwa-vidyalaya",
-     "stn": "Vishwa Vidyalaya"
+     "stn": "Vishwa Vidyalaya",
+     "note": "No walk time: this address has no point of its own on the map, and a mall, market or street point is not the shop's door."
     },
     {
      "id": "hansraj-college--vishwa-vidyalaya",

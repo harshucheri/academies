@@ -554,5 +554,47 @@
   "lon": 77.1993187,
   "place": "Rajinder Da Dhaba",
   "why": "place-pin"
+ },
+ "Decathlon, Select Citywalk Saket": {
+  "lat": 28.5284845,
+  "lon": 77.2182117,
+  "place": "Decathlon Sports - Nexus Select CityWalk",
+  "why": "shop-in-mall"
+ },
+ "Decathlon, Pacific Mall Tagore Garden": {
+  "lat": 28.6425661,
+  "lon": 77.1064629,
+  "place": "Decathlon Sports - Pacific Mall",
+  "why": "shop-in-mall"
+ },
+ "Lifestyle, Pacific Mall Tagore Garden": {
+  "lat": 28.642957,
+  "lon": 77.1062775,
+  "place": "Lifestyle Stores",
+  "why": "shop-in-mall"
+ },
+ "Westside, Unity One Mall Rohini": {
+  "lat": 28.7150341,
+  "lon": 77.1160854,
+  "place": "Westside - Unity One Mall, Rohini",
+  "why": "shop-in-mall"
+ },
+ "Westside, South Extension": {
+  "lat": 28.5678629,
+  "lon": 77.223995,
+  "place": "Westside - South Ex., Delhi",
+  "why": "shop-in-mall"
+ },
+ "Westside, Pusa Road": {
+  "lat": 28.6440743,
+  "lon": 77.1873742,
+  "place": "Westside - Delhi, Pusa Road",
+  "why": "shop-in-mall"
+ },
+ "TONI&GUY, Khan Market": {
+  "lat": 28.6009478,
+  "lon": 77.2273045,
+  "place": "Toni & Guy",
+  "why": "shop-in-mall"
  }
 }
