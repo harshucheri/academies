@@ -1,5 +1,5 @@
 {
- "build": "fdccd81ccc",
+ "build": "e12b874a9e",
  "rows": {
   "aarya-beauty-wellness-academy--chhatarpur": [
    "aarya-beauty-wellness-academy--chhatarpur-1.jpg"
@@ -172,7 +172,11 @@
   "dharamshila-narayana-college-of-nursing--vasundhara-enclave": [
    "dharamshila-narayana-college-of-nursing--vasundhara-enclave-1.jpg"
   ],
-  "dhmi-run-by-dpmi-vocational-institute--new-ashok-nagar": [],
+  "dhmi-run-by-dpmi-vocational-institute--new-ashok-nagar": [
+   "dhmi-run-by-dpmi-vocational-institute--central-delhi-1.jpg",
+   "dhmi-run-by-dpmi-vocational-institute--central-delhi-2.jpg",
+   "dhmi-run-by-dpmi-vocational-institute--central-delhi-3.jpg"
+  ],
   "dpmi-vocational-institute--new-ashok-nagar": [
    "dpmi-vocational-institute--new-ashok-nagar-1.jpg",
    "dpmi-vocational-institute--new-ashok-nagar-2.jpg",
@@ -385,7 +389,9 @@
    "kathak-kendra--chanakyapuri-2.jpg",
    "kathak-kendra--chanakyapuri-3.jpg"
   ],
-  "keywest-academy--lajpat-nagar": [],
+  "keywest-academy--lajpat-nagar": [
+   "keywest-academy--central-delhi-1.jpg"
+  ],
   "la-international-makeup-academy--vishal-enclave": [
    "la-international-makeup-academy--vishal-enclave-1.jpg",
    "la-international-makeup-academy--vishal-enclave-2.jpg",

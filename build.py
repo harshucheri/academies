@@ -979,11 +979,9 @@ FILLS = {
     'delhi-govt-iti-mori-gate--mori-gate': {'addr': '', 'phone': '011-23967449', 'note': 'DTE lists "ITI (W) Mori Gate, Gokhle Road, Delhi" with phones 011-23967449 and 011-23929889. A road, no number.'},
     'delhi-govt-iti-siri-fort--siri-fort': {'addr': '', 'phone': '011-26491842', 'note': 'DTE lists "ITI Siri Fort (W), New Delhi" with phones 011-26491842 and 011-26494358. No street.'},
     'dharamshila-narayana-college-of-nursing--vasundhara-enclave': {'addr': 'Vasundhara Enclave, New Delhi 110096', 'phone': '', 'note': ''},
-    'dhmi-run-by-dpmi-vocational-institute--central-delhi': {'addr': '', 'phone': '', 'note': 'No address. Its site carries no Delhi branch address at all, and the Delhi branch is a franchise of a chain that also runs outside Delhi. Phone or an enquiry form is all there is.'},
     'dpmi-vocational-institute--new-ashok-nagar': {'addr': 'B-20, New Ashok Nagar, Delhi 110096', 'phone': '', 'note': ''},
     'dr-rml-hospital--baba-kharak-singh-marg': {'addr': 'Dr RML Hospital, Baba Kharak Singh Marg, near Gurudwara Bangla Sahib, Connaught Place, New Delhi 110001', 'phone': '', 'note': "hospital's own site"},
     'florence-nightingale-college-of-nursing-gtb-hospital--dilshad-garden': {'addr': 'G.T.B. Hospital, Dilshad Garden, Delhi 110095', 'phone': '', 'note': ''},
-    'g-g-modeling-academy--delhi-city': {'addr': '', 'phone': '', 'note': 'No address. Both the agency site and the academy page give "Delhi" only, no area even. This row cannot carry a map link or a metro without a phone call.'},
     'ginni-devi-action-college-of-nursing--paschim-vihar': {'addr': 'FC-34-A-4, Paschim Vihar, New Delhi 110063', 'phone': '', 'note': ''},
     'hindu-rao-college-of-nursing--malka-ganj': {'addr': 'Hindu Rao Hospital, Bara Hindu Rao, Delhi 110007', 'phone': '', 'note': ''},
     'holy-family-college-of-nursing--okhla': {'addr': 'Okhla Road, New Delhi 110025', 'phone': '', 'note': ''},
@@ -1036,7 +1034,6 @@ FILLS = {
     'skillup-pace--vikaspuri': {'addr': '', 'phone': '', 'note': 'Same: Vikaspuri, West Delhi, area only.'},
     'smt-j-r-t-moolchand-college-of-nursing--lajpat-nagar': {'addr': 'MCKR Hospital, Lajpat Nagar III, New Delhi 110024', 'phone': '', 'note': "Nursing Council; Moolchand's own site confirms Lajpat Nagar III near Moolchand metro"},
     'st-stephen-s-college-of-nursing--tis-hazari': {'addr': "St Stephen's Hospital, near Tis Hazari, Delhi 110054", 'phone': '', 'note': ''},
-    'sushanto-institute-of-beauty-wellness--west-delhi': {'addr': '', 'phone': '', 'note': 'No address. Its own page says the institute moved to West Delhi and gives no street; it also says the original Aerocity spa closed in 2017. Area-level only, as the app already shows.'},
     'sushila-college-of-nursing--narela': {'addr': 'Gali No. 9, Gautam Colony, opposite Shiv Mandir, Safiabad Road, Narela, Delhi 110040', 'phone': '', 'note': ''},
     'swiss-school-of-beauty--dwarka': {'addr': 'Plot No 15, 2nd Floor, Palam Extension, Sector 7, Dwarka, New Delhi', 'phone': '', 'note': 'own microsite; it prints no pin code'},
     'swiss-school-of-beauty--rohini': {'addr': '240, Second Floor, Sector 7, Rohini, Delhi 110085', 'phone': '', 'note': 'own microsite'},
@@ -2966,6 +2963,12 @@ _FILL_RESTORE = {
 }
 for _k, _v in _FILL_RESTORE.items():
     FILLS.setdefault(_k, {'addr': '', 'phone': '', 'note': ''}).update(_v)
+
+# Every id FILLS is actually consulted with. A key that never appears here is
+# orphaned: the row it was written for has moved or been renamed, so nothing reads
+# it and nothing errors. Reported at the end of the build, never fatal - a dead key
+# is harmless and a blocked publish is not.
+FILLS_SEEN = set()
 MAPS_FIX.update({
     'delhi-govt-iti-hastsal--hastsal': 'https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Hastsal%2C%20Old%20Employment%20Exchange%20Building%2C%20Hastsal%2C%20New%20Delhi%20110059%2C%20Hastsal%2C%20Delhi',
     'delhi-govt-iti-jahangirpuri--jahangirpuri': 'https://www.google.com/maps/search/?api=1&query=Delhi%20Govt%20ITI%2C%20Jahangirpuri%2C%20Main%20Jahangirpuri%20Road%2C%20Block%20A%2C%20Jahangirpuri%2C%20Delhi%20110033%2C%20Jahangirpuri%2C%20Delhi',
@@ -2987,6 +2990,15 @@ for _k, _v in NOTE_ADDRESS_FIX.items():
 def build():
     carry = carried_photos()
     OLD_ID = {}
+    # A row whose area changed in its own entry, rather than through AREA_FIX, still needs the
+    # id it had before the move: its photographs and dropped frames are keyed on that id, and
+    # the filename carries it, so a new id finds nothing and the row silently loses its frames.
+    # Two rows moved this way on 2 January and lost four photographs between them.
+    OLD_ID.update({
+        'dhmi-run-by-dpmi-vocational-institute--new-ashok-nagar':
+            'dhmi-run-by-dpmi-vocational-institute--central-delhi',
+        'keywest-academy--lajpat-nagar': 'keywest-academy--central-delhi',
+    })
     pairs = []
     for cat in CATEGORIES:
         for ent in cat["entries"]:
@@ -3047,6 +3059,7 @@ def build():
 
         # The address pass, the seat set and the corrections, all keyed by the
         # id the app already uses.
+        FILLS_SEEN.add(r["id"])
         f = FILLS.get(r["id"])
         if f:
             if f["addr"]:
@@ -3203,6 +3216,31 @@ def build():
         total += c["count"]
         print(f"{c['name']}: {c['count']} entries, {len(c['areas'])} areas")
     print("institute records:", len(recs), "entries total:", total, "| NCR held back:", len(out["outsideDelhi"]))
+    # Orphaned FILLS keys, reported rather than refused. A key can look dead against the
+    # final ids and still be read: FILLS runs before AREA_FIX and NAME_FIX rename the row,
+    # so the id it is consulted with is the one before the move. This checks what was
+    # actually read, not what the ids ended up as. The line says which kind: a duplicate
+    # already sits on the row inline, an empty one carries nothing, and a value found on
+    # no row is the only kind that would mean something went missing.
+    _known = set()
+    for c in out["categories"]:
+        for a in c["areas"]:
+            for i in a["institutes"]:
+                _known.update(x for x in [i.get("addr"), i.get("phone"), i.get("addnote")] if x)
+                _known.update(i.get("addrs") or [])
+    _orphans = [k for k in FILLS if k not in FILLS_SEEN]
+    for k in sorted(_orphans):
+        _f = FILLS[k] or {}
+        _vals = [v for v in (_f.get("addr"), _f.get("phone"), _f.get("note")) if v]
+        if not _vals:
+            _why = "orphan, empty"
+        elif any(v in _known for v in _vals):
+            _why = "orphan, duplicate of inline"
+        else:
+            _why = "orphan, value not found on any row - check whether it was meant for a row that moved"
+        print("FILLS orphan:", k, "-", _why)
+    if _orphans:
+        print("FILLS orphans:", len(_orphans), "key(s) nothing reads, out of", len(FILLS))
     print("written", path, os.path.getsize(path), "bytes")
     write_service_worker()
 

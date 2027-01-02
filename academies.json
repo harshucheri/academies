@@ -43,7 +43,9 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Keywest%20Academy%2C%20Building%20No.%2063%2C%201st%20floor%2C%20Ring%20Road%2C%20Block%20L%2C%20Lajpat%20Nagar%20III%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/keywest-academy--central-delhi-1.jpg"
+       ],
        "cats": [
         {
          "slug": "makeup-and-beauty",
@@ -4247,7 +4249,11 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=DHMI%20%28run%20by%20DPMI%20Vocational%20Institute%29%2C%20B-20%2C%20New%20Ashok%20Nagar%2C%20Delhi%20110096%2C%20New%20Ashok%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
-       "photos": [],
+       "photos": [
+        "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-1.jpg",
+        "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-2.jpg",
+        "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-3.jpg"
+       ],
        "cats": [
         {
          "slug": "hotel-training",
