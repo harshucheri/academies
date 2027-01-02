@@ -238,5 +238,29 @@
   "lon": 77.22152,
   "place": "Theobroma, Middle Circle, Connaught Place, New Delhi (OSM shop=pastry)",
   "why": "theobroma,inner circle,connaught place"
+ },
+ "Lady Shri Ram College for Women": {
+  "lat": 28.55993,
+  "lon": 77.23805,
+  "place": "Lady Shri Ram College, Lala Lajpat Rai Marg (OSM amenity=college)",
+  "why": "lsr,lajpat nagar"
+ },
+ "Kamala Nehru College": {
+  "lat": 28.55573,
+  "lon": 77.21644,
+  "place": "Kamala Nehru College, August Kranti Marg (OSM amenity=college)",
+  "why": "kamala nehru"
+ },
+ "Gargi College": {
+  "lat": 28.55487,
+  "lon": 77.21819,
+  "place": "Gargi College, Siri Fort Road (OSM)",
+  "why": "gargi"
+ },
+ "Deshbandhu College": {
+  "lat": 28.53977,
+  "lon": 77.25562,
+  "place": "Deshbandhu College, Hansraj Sethi Marg, Kalkaji (OSM amenity=college)",
+  "why": "deshbandhu"
  }
 }

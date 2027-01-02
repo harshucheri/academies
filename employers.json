@@ -532,6 +532,23 @@
    ]
   },
   {
+   "slug": "durgabai-deshmukh-south-campus",
+   "name": "Durgabai Deshmukh South Campus",
+   "lat": 28.58937,
+   "lon": 77.16939,
+   "employers": [
+    {
+     "id": "sri-venkateswara-college--durgabai-deshmukh-south-campus",
+     "n": "Sri Venkateswara College",
+     "s": "education-and-training",
+     "a": "Benito Juarez Road, Dhaula Kuan, New Delhi 110021",
+     "src": "https://www.svc.ac.in/SVC_MAIN/AboutUs/AboutUs.php",
+     "st": "durgabai-deshmukh-south-campus",
+     "stn": "Durgabai Deshmukh South Campus"
+    }
+   ]
+  },
+  {
    "slug": "dwarka-sector-10",
    "name": "Dwarka Sector 10",
    "lat": 28.581058,
@@ -1097,6 +1114,26 @@
    ]
   },
   {
+   "slug": "kalkaji-mandir",
+   "name": "Kalkaji Mandir",
+   "lat": 28.549478,
+   "lon": 77.25909,
+   "employers": [
+    {
+     "id": "deshbandhu-college--kalkaji-mandir",
+     "n": "Deshbandhu College",
+     "s": "education-and-training",
+     "a": "Kalkaji Main Road, Block H, Kalkaji, New Delhi 110019",
+     "src": "https://deshbandhucollege.ac.in/",
+     "st": "kalkaji-mandir",
+     "stn": "Kalkaji Mandir",
+     "km": 1.1,
+     "min": 20,
+     "fix": "place"
+    }
+   ]
+  },
+  {
    "slug": "karkarduma",
    "name": "Karkarduma",
    "lat": 28.649343,
@@ -1252,6 +1289,18 @@
      "src": "https://www.tribalinktattoos.com/best-tattoo-studio-delhi",
      "st": "lajpat-nagar",
      "stn": "Lajpat Nagar"
+    },
+    {
+     "id": "lady-shri-ram-college-for-women--lajpat-nagar",
+     "n": "Lady Shri Ram College for Women",
+     "s": "education-and-training",
+     "a": "Lajpat Nagar IV, New Delhi 110024",
+     "src": "https://lsr.edu.in/contact/",
+     "st": "lajpat-nagar",
+     "stn": "Lajpat Nagar",
+     "km": 1.1,
+     "min": 19,
+     "fix": "place"
     }
    ]
   },
@@ -1556,6 +1605,30 @@
      "stn": "Panchsheel Park",
      "km": 1.2,
      "min": 22,
+     "fix": "place"
+    },
+    {
+     "id": "gargi-college--panchsheel-park",
+     "n": "Gargi College",
+     "s": "education-and-training",
+     "a": "Siri Fort Road, New Delhi 110049",
+     "src": "https://www.gargicollege.in/",
+     "st": "panchsheel-park",
+     "stn": "Panchsheel Park",
+     "km": 1.4,
+     "min": 26,
+     "fix": "place"
+    },
+    {
+     "id": "kamala-nehru-college--panchsheel-park",
+     "n": "Kamala Nehru College",
+     "s": "education-and-training",
+     "a": "August Kranti Marg, New Delhi 110049",
+     "src": "https://knc.du.ac.in/",
+     "st": "panchsheel-park",
+     "stn": "Panchsheel Park",
+     "km": 1.6,
+     "min": 28,
      "fix": "place"
     }
    ]

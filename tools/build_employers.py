@@ -534,6 +534,23 @@ ROWS = [
     ("Barakhambha Road", "sales-and-call-centres", "Genpact",
      "12A, Ground Floor, Prakash Deep Building 7, Tolstoy Marg, New Delhi 110001",
      "https://www.genpact.com/about-us/locations", ""),
+
+    # ---- colleges outside North Campus, addresses from each college's own site
+    ("Lajpat Nagar", "education-and-training", "Lady Shri Ram College for Women",
+     "Lajpat Nagar IV, New Delhi 110024",
+     "https://lsr.edu.in/contact/", ""),
+    ("Panchsheel Park", "education-and-training", "Kamala Nehru College",
+     "August Kranti Marg, New Delhi 110049",
+     "https://knc.du.ac.in/", ""),
+    ("Panchsheel Park", "education-and-training", "Gargi College",
+     "Siri Fort Road, New Delhi 110049",
+     "https://www.gargicollege.in/", ""),
+    ("Durgabai Deshmukh South Campus", "education-and-training", "Sri Venkateswara College",
+     "Benito Juarez Road, Dhaula Kuan, New Delhi 110021",
+     "https://www.svc.ac.in/SVC_MAIN/AboutUs/AboutUs.php", ""),
+    ("Kalkaji Mandir", "education-and-training", "Deshbandhu College",
+     "Kalkaji Main Road, Block H, Kalkaji, New Delhi 110019",
+     "https://deshbandhucollege.ac.in/", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
