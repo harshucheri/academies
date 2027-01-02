@@ -574,6 +574,16 @@ ROWS = [
      "AB 14, Safdarjung Enclave Market, Safdarjung, New Delhi",
      "https://www.zomato.com/ncr/rajinder-da-dhaba-safdarjung-new-delhi",
      "Address from the Zomato listing; the restaurant's own site publishes no address."),
+
+    # ---- airlines, Delhi registered and corporate offices, from each airline's own page
+    ("Janpath", "travel-and-airline", "IndiGo (InterGlobe Aviation)",
+     "Upper Ground Floor, Thapar House, Gate No. 2, Western Wing, 124 Janpath, New Delhi 110001",
+     "https://www.goindigo.in/contact-us.html",
+     "Registered office, not a crew base or a workplace floor."),
+    ("Bhikaji Cama Place", "travel-and-airline", "Sky One Airways",
+     "604, Bhikaji Cama Bhawan, Bhikaji Cama Place, New Delhi 110066",
+     "https://skyoneairways.in/contact",
+     "Charter operator's Delhi corporate office."),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}

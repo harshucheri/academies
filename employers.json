@@ -396,6 +396,16 @@
      "note": "Address from the Zomato listing; the restaurant's own site publishes no address."
     },
     {
+     "id": "sky-one-airways--bhikaji-cama-place",
+     "n": "Sky One Airways",
+     "s": "travel-and-airline",
+     "a": "604, Bhikaji Cama Bhawan, Bhikaji Cama Place, New Delhi 110066",
+     "src": "https://skyoneairways.in/contact",
+     "st": "bhikaji-cama-place",
+     "stn": "Bhikaji Cama Place",
+     "note": "Charter operator's Delhi corporate office."
+    },
+    {
      "id": "engineers-india-eil--bhikaji-cama-place",
      "n": "Engineers India (EIL)",
      "s": "corporate-office",
@@ -966,6 +976,16 @@
      "km": 0.3,
      "min": 5,
      "fix": "residential"
+    },
+    {
+     "id": "indigo-interglobe-aviation--janpath",
+     "n": "IndiGo (InterGlobe Aviation)",
+     "s": "travel-and-airline",
+     "a": "Upper Ground Floor, Thapar House, Gate No. 2, Western Wing, 124 Janpath, New Delhi 110001",
+     "src": "https://www.goindigo.in/contact-us.html",
+     "st": "janpath",
+     "stn": "Janpath",
+     "note": "Registered office, not a crew base or a workplace floor."
     }
    ]
   },
