@@ -608,6 +608,23 @@ ROWS = [
     ("Karol Bagh", "spa", "Treat International Spa",
      "17A/61, Block 8, W.E.A., Karol Bagh, New Delhi 110005",
      "https://treatinternationalspa.com/contact-us", ""),
+    ("Hauz Khas", "spa", "Rainbow Spa",
+     "C7, SDA Market, Hauz Khas, Green Park, New Delhi 110016",
+     "https://rainbowspa.in/", ""),
+    ("Hauz Khas", "spa", "Euphoria Wellness Spa",
+     "1st Floor, C8, SDA Market, above Subway, behind PNB Bank, Hauz Khas Enclave, New Delhi 110016",
+     "https://euphoriawellnessspa.in/", ""),
+    ("Hauz Khas", "spa", "Greek Spa",
+     "First Floor, E-48, Hauz Khas Market, New Delhi 110016",
+     "https://greekspa.co.in/contact/", ""),
+    ("Green Park", "spa", "Aluna Luxury Spa",
+     "2nd Floor, Main Green Park Market, 37/A, Block S, New Delhi 110016",
+     "https://alunaluxuryspa.com/contact.php", ""),
+
+    # ---- tattoo studio with a full address on its own site
+    ("Karol Bagh", "tattoo-studio", "New Delhi Tattoo",
+     "16A/2, W.E.A., Karol Bagh, New Delhi 110060",
+     "https://www.newdelhitattoo.com/", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}

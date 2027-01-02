@@ -668,6 +668,23 @@
    ]
   },
   {
+   "slug": "green-park",
+   "name": "Green Park",
+   "lat": 28.558007,
+   "lon": 77.206793,
+   "employers": [
+    {
+     "id": "aluna-luxury-spa--green-park",
+     "n": "Aluna Luxury Spa",
+     "s": "spa",
+     "a": "2nd Floor, Main Green Park Market, 37/A, Block S, New Delhi 110016",
+     "src": "https://alunaluxuryspa.com/contact.php",
+     "st": "green-park",
+     "stn": "Green Park"
+    }
+   ]
+  },
+  {
    "slug": "gtb-nagar",
    "name": "GTB Nagar",
    "lat": 28.698133,
@@ -748,6 +765,33 @@
    "lat": 28.544256,
    "lon": 77.206707,
    "employers": [
+    {
+     "id": "euphoria-wellness-spa--hauz-khas",
+     "n": "Euphoria Wellness Spa",
+     "s": "spa",
+     "a": "1st Floor, C8, SDA Market, above Subway, behind PNB Bank, Hauz Khas Enclave, New Delhi 110016",
+     "src": "https://euphoriawellnessspa.in/",
+     "st": "hauz-khas",
+     "stn": "Hauz Khas"
+    },
+    {
+     "id": "greek-spa--hauz-khas",
+     "n": "Greek Spa",
+     "s": "spa",
+     "a": "First Floor, E-48, Hauz Khas Market, New Delhi 110016",
+     "src": "https://greekspa.co.in/contact/",
+     "st": "hauz-khas",
+     "stn": "Hauz Khas"
+    },
+    {
+     "id": "rainbow-spa--hauz-khas",
+     "n": "Rainbow Spa",
+     "s": "spa",
+     "a": "C7, SDA Market, Hauz Khas, Green Park, New Delhi 110016",
+     "src": "https://rainbowspa.in/",
+     "st": "hauz-khas",
+     "stn": "Hauz Khas"
+    },
     {
      "id": "voiceline-studio--hauz-khas",
      "n": "Voiceline Studio",
@@ -1273,6 +1317,15 @@
      "s": "spa",
      "a": "17A/61, Block 8, W.E.A., Karol Bagh, New Delhi 110005",
      "src": "https://treatinternationalspa.com/contact-us",
+     "st": "karol-bagh",
+     "stn": "Karol Bagh"
+    },
+    {
+     "id": "new-delhi-tattoo--karol-bagh",
+     "n": "New Delhi Tattoo",
+     "s": "tattoo-studio",
+     "a": "16A/2, W.E.A., Karol Bagh, New Delhi 110060",
+     "src": "https://www.newdelhitattoo.com/",
      "st": "karol-bagh",
      "stn": "Karol Bagh"
     }
