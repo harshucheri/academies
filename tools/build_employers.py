@@ -603,6 +603,11 @@ ROWS = [
     ("Khan Market", "salon", "TONI&GUY, Khan Market",
      "1st and 2nd Floor, Shop No 44, Khan Market, Rabindra Nagar, New Delhi 110003",
      "https://toniandguy.com/pages/khan-market", ""),
+
+    # ---- spa, address from the spa's own contact page
+    ("Karol Bagh", "spa", "Treat International Spa",
+     "17A/61, Block 8, W.E.A., Karol Bagh, New Delhi 110005",
+     "https://treatinternationalspa.com/contact-us", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
