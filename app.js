@@ -515,6 +515,7 @@ function search(q) {
   const needle = q.trim().toLowerCase();
   if (!needle) { qres.hidden = true; qin.setAttribute('aria-expanded', 'false'); return; }
   const hits = [];
+  const empHits = [];
   if (DATA) {
     for (const c of DATA.categories) {
       for (const a of c.areas) {
@@ -529,15 +530,24 @@ function search(q) {
     for (const s of EMP.stations) {
       for (const e of s.employers) {
         const hay = `${e.n} ${e.a} ${sectorName(e.s)} ${s.name} ${s.al || ""}`.toLowerCase();
-        if (hay.includes(needle)) hits.push({ href: `#/emp/s/${s.slug}`, name: e.n, meta: `${sectorName(e.s)} \u00b7 ${s.name} \u00b7 Employee` });
+        if (hay.includes(needle)) empHits.push({ href: `#/emp/s/${s.slug}`, name: e.n, meta: `${sectorName(e.s)} \u00b7 ${s.name} \u00b7 Employee` });
       }
       if (`${s.name} ${s.al || ""}`.toLowerCase().includes(needle) && s.employers.length) {
-        hits.push({ href: `#/emp/s/${s.slug}`, name: s.name, meta: `Station \u00b7 ${s.employers.length} ${s.employers.length === 1 ? 'employer' : 'employers'} \u00b7 Employee` });
+        empHits.push({ href: `#/emp/s/${s.slug}`, name: s.name, meta: `Station \u00b7 ${s.employers.length} ${s.employers.length === 1 ? 'employer' : 'employers'} \u00b7 Employee` });
       }
     }
   }
-  qres.innerHTML = hits.length
-    ? hits.slice(0, 14).map((h) => `<a class="qhit" href="${esc(h.href)}">
+  // Both sections keep a share of the panel: neither may crowd the other out.
+  const CAP = 14, HALF = 7;
+  let shown = hits.slice(0, CAP);
+  if (empHits.length) {
+    const internTake = Math.min(hits.length, hits.length && empHits.length ? Math.max(HALF, CAP - empHits.length) : CAP);
+    const empTake = Math.min(empHits.length, CAP - Math.min(internTake, CAP));
+    shown = hits.slice(0, internTake).concat(empHits.slice(0, empTake));
+    if (shown.length < CAP) shown = shown.concat(hits.slice(internTake, internTake + (CAP - shown.length)));
+  }
+  qres.innerHTML = shown.length
+    ? shown.map((h) => `<a class="qhit" href="${esc(h.href)}">
         <span class="qhit-name">${esc(h.name)}</span>
         <span class="qhit-meta">${esc(h.meta)}</span></a>`).join('')
     : '<div class="qhit"><span class="qhit-name">Nothing matches that</span></div>';
