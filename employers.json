@@ -361,6 +361,23 @@
      "fix": "bus_stop"
     },
     {
+     "id": "amar-ujala--barakhamba-road",
+     "n": "Amar Ujala",
+     "s": "media-and-broadcast",
+     "a": "1101, 11th Floor, Antriksh Bhawan, 22 Kasturba Gandhi Marg, New Delhi 110001",
+     "src": "https://www.amarujala.com/company-information",
+     "st": "barakhamba-road",
+     "stn": "Barakhamba Road",
+     "note": "The registered office, read off the paper's own company page. Its corporate office is in Noida and is not this row. The walk time is measured to the address point for Antriksh Bhawan, which has no place listing of its own.",
+     "km": 0.3,
+     "min": 5,
+     "fix": "address",
+     "pt": [
+      28.6289518,
+      77.2223683
+     ]
+    },
+    {
      "id": "hindustan-times-ht-house--barakhamba-road",
      "n": "Hindustan Times (HT House)",
      "s": "media-and-broadcast",
@@ -422,6 +439,14 @@
      "km": 0.6,
      "stn": "Rajiv Chowk",
      "slug": "rajiv-chowk"
+    },
+    {
+     "id": "sangeet-natak-akademi-rabindra-bhavan--mandi-house",
+     "n": "Sangeet Natak Akademi (Rabindra Bhavan)",
+     "s": "theatre",
+     "km": 0.8,
+     "stn": "Mandi House",
+     "slug": "mandi-house"
     },
     {
      "id": "wenger-s--rajiv-chowk",
@@ -667,7 +692,16 @@
      "fix": "railway"
     }
    ],
-   "nearby": []
+   "nearby": [
+    {
+     "id": "theprint--ito",
+     "n": "ThePrint",
+     "s": "media-and-broadcast",
+     "km": 0.7,
+     "stn": "ITO",
+     "slug": "ito"
+    }
+   ]
   },
   {
    "slug": "dilshad-garden",
@@ -721,6 +755,23 @@
    "lat": 28.58937,
    "lon": 77.16939,
    "employers": [
+    {
+     "id": "kathak-kendra--durgabai-deshmukh-south-campus",
+     "n": "Kathak Kendra",
+     "s": "theatre",
+     "a": "2, San Martin Marg, Chanakyapuri, New Delhi 110021",
+     "src": "https://kathakkendra.in/contact-us/",
+     "st": "durgabai-deshmukh-south-campus",
+     "stn": "Durgabai Deshmukh South Campus",
+     "note": "The Kathak teaching and performance institution of the Sangeet Natak Akademi.",
+     "km": 1.2,
+     "min": 22,
+     "fix": "place",
+     "pt": [
+      28.5961665,
+      77.1790183
+     ]
+    },
     {
      "id": "sri-venkateswara-college--durgabai-deshmukh-south-campus",
      "n": "Sri Venkateswara College",
@@ -1265,6 +1316,23 @@
      "km": 0.4,
      "min": 7,
      "fix": "commercial"
+    },
+    {
+     "id": "theprint--ito",
+     "n": "ThePrint",
+     "s": "media-and-broadcast",
+     "a": "3rd Floor, 9 & 10 Bahadur Shah Zafar Marg, New Delhi 110002",
+     "src": "https://theprint.in/contact/",
+     "st": "ito",
+     "stn": "ITO",
+     "note": "The same building as the Indian Express; ThePrint occupies the 3rd floor.",
+     "km": 0.5,
+     "min": 10,
+     "fix": "place",
+     "pt": [
+      28.6329871,
+      77.2415506
+     ]
     }
    ],
    "nearby": [
@@ -1436,6 +1504,14 @@
    ],
    "nearby": [
     {
+     "id": "amar-ujala--barakhamba-road",
+     "n": "Amar Ujala",
+     "s": "media-and-broadcast",
+     "km": 0.6,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
      "id": "hindustan-times-ht-house--barakhamba-road",
      "n": "Hindustan Times (HT House)",
      "s": "media-and-broadcast",
@@ -1466,6 +1542,14 @@
      "km": 0.8,
      "stn": "Barakhamba Road",
      "slug": "barakhamba-road"
+    },
+    {
+     "id": "press-trust-of-india-pti-building--patel-chowk",
+     "n": "Press Trust of India (PTI Building)",
+     "s": "media-and-broadcast",
+     "km": 0.9,
+     "stn": "Patel Chowk",
+     "slug": "patel-chowk"
     }
    ]
   },
@@ -1641,6 +1725,33 @@
      "km": 0.6,
      "min": 11,
      "fix": "bus_stop"
+    }
+   ],
+   "nearby": []
+  },
+  {
+   "slug": "jor-bagh",
+   "name": "Jor Bagh",
+   "al": "",
+   "lat": 28.586509,
+   "lon": 77.212527,
+   "employers": [
+    {
+     "id": "alliance-francaise-de-delhi--jor-bagh",
+     "n": "Alliance Francaise de Delhi",
+     "s": "theatre",
+     "a": "72, KK Birla Lane, Lodhi Estate, New Delhi 110003",
+     "src": "https://afdelhi.org/locations/alliance-francaise-de-delhi/",
+     "st": "jor-bagh",
+     "stn": "Jor Bagh",
+     "note": "Runs the M L Bhartia Auditorium and a cultural programme alongside its language school.",
+     "km": 1.1,
+     "min": 21,
+     "fix": "place",
+     "pt": [
+      28.591751,
+      77.2225651
+     ]
     }
    ],
    "nearby": []
@@ -1937,6 +2048,23 @@
      "st": "khan-market",
      "stn": "Khan Market",
      "note": "Address from the Zomato listing; the restaurant's own site publishes no address."
+    },
+    {
+     "id": "india-international-centre--khan-market",
+     "n": "India International Centre",
+     "s": "theatre",
+     "a": "40, Max Mueller Marg, Lodhi Estate, New Delhi 110003",
+     "src": "https://iicdelhi.in/contact-us",
+     "st": "khan-market",
+     "stn": "Khan Market",
+     "note": "A cultural centre with auditoria that programme music, dance and theatre, so it hires stage, light, sound and front-of-house staff.",
+     "km": 1.1,
+     "min": 21,
+     "fix": "place",
+     "pt": [
+      28.5936083,
+      77.2227395
+     ]
     }
    ],
    "nearby": [
@@ -2185,6 +2313,23 @@
      "pt": [
       28.6246504,
       77.2338086
+     ]
+    },
+    {
+     "id": "sangeet-natak-akademi-rabindra-bhavan--mandi-house",
+     "n": "Sangeet Natak Akademi (Rabindra Bhavan)",
+     "s": "theatre",
+     "a": "Rabindra Bhavan, 35 Ferozeshah Road, New Delhi 110001",
+     "src": "https://www.sangeetnatak.gov.in/",
+     "st": "mandi-house",
+     "stn": "Mandi House",
+     "note": "The national academy for performing arts; its registered office is Rabindra Bhavan, and the building also holds its galleries and auditoria.",
+     "km": 0.3,
+     "min": 5,
+     "fix": "place",
+     "pt": [
+      28.6249934,
+      77.2313921
      ]
     },
     {
@@ -2595,6 +2740,22 @@
      "fix": "government"
     },
     {
+     "id": "press-trust-of-india-pti-building--patel-chowk",
+     "n": "Press Trust of India (PTI Building)",
+     "s": "media-and-broadcast",
+     "a": "PTI Building, 4 Parliament Street, New Delhi 110001",
+     "src": "https://www.ptinews.com/public-notice",
+     "st": "patel-chowk",
+     "stn": "Patel Chowk",
+     "km": 0.5,
+     "min": 8,
+     "fix": "place",
+     "pt": [
+      28.6200569,
+      77.210875
+     ]
+    },
+    {
      "id": "air-india-airlines-house--patel-chowk",
      "n": "Air India (Airlines House)",
      "s": "travel-and-airline",
@@ -2923,6 +3084,14 @@
      "slug": "barakhamba-road"
     },
     {
+     "id": "amar-ujala--barakhamba-road",
+     "n": "Amar Ujala",
+     "s": "media-and-broadcast",
+     "km": 0.5,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
      "id": "riya-travel-new-delhi-branch--barakhamba-road",
      "n": "Riya Travel (New Delhi branch)",
      "s": "travel-and-airline",
@@ -3242,6 +3411,14 @@
      "km": 0.9,
      "stn": "Rajiv Chowk",
      "slug": "rajiv-chowk"
+    },
+    {
+     "id": "press-trust-of-india-pti-building--patel-chowk",
+     "n": "Press Trust of India (PTI Building)",
+     "s": "media-and-broadcast",
+     "km": 1.0,
+     "stn": "Patel Chowk",
+     "slug": "patel-chowk"
     },
     {
      "id": "social-connaught-place--rajiv-chowk",

@@ -384,5 +384,48 @@
   "lon": 77.0857751,
   "place": "Lakme Salon Janakpuri",
   "why": "lakme"
+ },
+ "India International Centre": {
+  "lat": 28.5936083,
+  "lon": 77.2227395,
+  "place": "India International Centre",
+  "why": "own-page"
+ },
+ "Alliance Francaise de Delhi": {
+  "lat": 28.591751,
+  "lon": 77.2225651,
+  "place": "Alliance Française de Delhi",
+  "why": "own-page"
+ },
+ "Kathak Kendra": {
+  "lat": 28.5961665,
+  "lon": 77.1790183,
+  "place": "Kathak Kendra",
+  "why": "own-page"
+ },
+ "Sangeet Natak Akademi (Rabindra Bhavan)": {
+  "lat": 28.6249934,
+  "lon": 77.2313921,
+  "place": "SANGEET NATAK AKADEMI",
+  "why": "own-page"
+ },
+ "Press Trust of India (PTI Building)": {
+  "lat": 28.6200569,
+  "lon": 77.210875,
+  "place": "Press Trust Of India",
+  "why": "own-page"
+ },
+ "Amar Ujala": {
+  "lat": 28.6289518,
+  "lon": 77.2223683,
+  "place": "Antriksh Bhawan",
+  "why": "own-page",
+  "kind": "address-point"
+ },
+ "ThePrint": {
+  "lat": 28.6329871,
+  "lon": 77.2415506,
+  "place": "ThePrint",
+  "why": "own-page"
  }
 }
