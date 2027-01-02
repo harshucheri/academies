@@ -1049,7 +1049,7 @@
        "worthKind": "",
        "metro": {
         "station": "Janakpuri West",
-        "km": null,
+        "km": 0.06,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20C-6%2C%20First%20Floor%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
@@ -1822,7 +1822,7 @@
        "worthKind": "",
        "metro": {
         "station": "Janakpuri West",
-        "km": null,
+        "km": 0.13,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%20C2%2C%20New%20Krishna%20Park%2C%20next%20to%20Janakpuri%20West%20metro%2C%20New%20Krishna%20Park%2C%20Delhi",
@@ -2668,7 +2668,7 @@
        "worthKind": "",
        "metro": {
         "station": "Janakpuri West",
-        "km": null,
+        "km": 0.43,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=IGIA%20India%2C%20A-1/175%2C%20Janakpuri%20West%2C%20Najafgarh%20Road%2C%20opposite%20metro%20pillar%20612%2C%20Janakpuri%2C%20Delhi",
@@ -4287,7 +4287,7 @@
        "worthKind": "",
        "metro": {
         "station": "Janakpuri West",
-        "km": null,
+        "km": 0.13,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20C-6%20and%207%2C%20Ground%20Floor%2C%20New%20Krishna%20Park%2C%20Vikaspuri%2C%20near%20Janakpuri%20West%20metro%2C%20New%20Krishna%20Park%2C%20Delhi",
@@ -4611,7 +4611,7 @@
        "worthKind": "",
        "metro": {
         "station": "Janakpuri West",
-        "km": null,
+        "km": 0.13,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20WZ%2014A%2C%203rd%20floor%2C%20Mandap%20Banquet%20Building%2C%20DG-II%20Road%2C%20DDA%20Flats%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
@@ -6956,7 +6956,7 @@
        "worthKind": "claim",
        "metro": {
         "station": "Janakpuri West",
-        "km": null,
+        "km": 0.13,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20C-6%20and%207%2C%20Ground%20Floor%2C%20New%20Krishna%20Park%2C%20Vikaspuri%2C%20near%20Janakpuri%20West%20metro%2C%20New%20Krishna%20Park%2C%20Delhi",
@@ -7030,7 +7030,7 @@
        "worthKind": "claim",
        "metro": {
         "station": "Janakpuri West",
-        "km": null,
+        "km": 0.13,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Institute%20of%20Bakery%20%26%20Culinary%20Arts%20%28IBCA%29%2C%20WZ%2014A%2C%203rd%20floor%2C%20Mandap%20Banquet%20Building%2C%20DG-II%20Road%2C%20DDA%20Flats%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
@@ -8036,7 +8036,7 @@
        "worthKind": "",
        "metro": {
         "station": "Janakpuri West",
-        "km": null,
+        "km": 0.06,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20C-6%2C%20First%20Floor%2C%20Vikaspuri%2C%20Vikaspuri%2C%20Delhi",
@@ -8818,8 +8818,8 @@
        "worthKind": "",
        "metro": {
         "station": "Janakpuri West",
-        "km": null,
-        "basis": "area"
+        "km": 0.67,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=ICE%20Institute%20-%20Institute%20of%20Creative%20Excellence%2C%20Delhi%2C%20A-163%2C%201st%20Floor%2C%20opposite%20Metro%20Pillar%20621%2C%20Janakpuri%2C%20New%20Delhi%20110058%2C%20Janakpuri%2C%20Delhi",
        "phone": "",
@@ -9526,8 +9526,8 @@
        "worthKind": "",
        "metro": {
         "station": "Janakpuri West",
-        "km": null,
-        "basis": "area"
+        "km": 0.67,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=ICE%20Institute%20-%20Institute%20of%20Creative%20Excellence%2C%20Delhi%2C%20A-163%2C%201st%20Floor%2C%20opposite%20Metro%20Pillar%20621%2C%20Janakpuri%2C%20New%20Delhi%20110058%2C%20Janakpuri%2C%20Delhi",
        "phone": "",

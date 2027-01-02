@@ -188,5 +188,47 @@
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027",
   "station": "Dwarka Sector 10"
+ },
+ "orane-international--vikaspuri": {
+  "km": 0.06,
+  "lat": 28.6294531,
+  "lon": 77.0778107,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "lakme-academy-powered-by-aptech--new-krishna-park": {
+  "km": 0.13,
+  "lat": 28.6298031,
+  "lon": 77.0771078,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "igia-india--janakpuri": {
+  "km": 0.43,
+  "lat": 28.6276696,
+  "lon": 77.0737829,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "institute-of-bakery-culinary-arts-ibca--new-krishna-park": {
+  "km": 0.13,
+  "lat": 28.6296416,
+  "lon": 77.0768397,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "institute-of-bakery-culinary-arts-ibca--vikaspuri": {
+  "km": 0.13,
+  "lat": 28.6296416,
+  "lon": 77.0768397,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "ice-institute-institute-of-creative-excellence-delhi--janakpuri": {
+  "km": 0.67,
+  "lat": 28.6266402,
+  "lon": 77.0715697,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }
