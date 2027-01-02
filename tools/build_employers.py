@@ -474,6 +474,25 @@ ROWS = [
     ("Ghitorni", "travel-and-airline", "Cox & Kings (head office)",
      "35, 100 Feet Road, Ghitorni, New Delhi 110030",
      "https://coxandkings.com/faq", "The sales and marketing head office as the company gives it."),
+    # ---- hotels, more of the city
+    ("Udyog Bhawan", "hotel", "Taj Mahal, New Delhi",
+     "Number One Mansingh Road, New Delhi 110011",
+     "https://www.tajhotels.com/en-in/hotels/taj-mahal-new-delhi", ""),
+    ("Khan Market", "hotel", "The Oberoi, New Delhi",
+     "Dr Zakir Hussain Marg, New Delhi 110003",
+     "https://www.oberoihotels.com/hotels-in-delhi/contact-us/", ""),
+    ("Jawaharlal Nehru Stadium", "hotel", "The Lodhi",
+     "Lodhi Road, New Delhi 110003",
+     "https://www.thelodhi.com/contact-us/", ""),
+    ("Bhikaji Cama Place", "hotel", "Hyatt Regency Delhi",
+     "Bhikaiji Cama Place, Ring Road, New Delhi 110066",
+     "https://www.hyatt.com/hyatt-regency/en-US/delrd-hyatt-regency-delhi", ""),
+    ("Saket", "hotel", "Sheraton New Delhi",
+     "District Centre, Saket, New Delhi 110017",
+     "https://www.itchotels.com/in/en/sheraton-new-delhi", ""),
+    ("Delhi Aerocity", "hotel", "Novotel New Delhi Aerocity",
+     "Asset No 2, Aerocity Hospitality District, IGI Airport, New Delhi 110037",
+     "https://all.accor.com/hotel/7560/index.en.shtml", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}

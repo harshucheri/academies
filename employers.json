@@ -365,6 +365,18 @@
      "fix": "retail"
     },
     {
+     "id": "hyatt-regency-delhi--bhikaji-cama-place",
+     "n": "Hyatt Regency Delhi",
+     "s": "hotel",
+     "a": "Bhikaiji Cama Place, Ring Road, New Delhi 110066",
+     "src": "https://www.hyatt.com/hyatt-regency/en-US/delrd-hyatt-regency-delhi",
+     "st": "bhikaji-cama-place",
+     "stn": "Bhikaji Cama Place",
+     "km": 0.3,
+     "min": 5,
+     "fix": "primary"
+    },
+    {
      "id": "engineers-india-eil--bhikaji-cama-place",
      "n": "Engineers India (EIL)",
      "s": "corporate-office",
@@ -426,6 +438,18 @@
      "s": "hotel",
      "a": "Asset No 6, Aerocity Hospitality District, IGI Airport, New Delhi 110037",
      "src": "https://www.lemontreehotels.com/lemon-tree-premier/delhi/hotels-near-delhi-airport/contact-us",
+     "st": "delhi-aerocity",
+     "stn": "Delhi Aerocity",
+     "km": 0.3,
+     "min": 5,
+     "fix": "hotel"
+    },
+    {
+     "id": "novotel-new-delhi-aerocity--delhi-aerocity",
+     "n": "Novotel New Delhi Aerocity",
+     "s": "hotel",
+     "a": "Asset No 2, Aerocity Hospitality District, IGI Airport, New Delhi 110037",
+     "src": "https://all.accor.com/hotel/7560/index.en.shtml",
      "st": "delhi-aerocity",
      "stn": "Delhi Aerocity",
      "km": 0.3,
@@ -915,6 +939,18 @@
    "lon": 77.233783,
    "employers": [
     {
+     "id": "the-lodhi--jawaharlal-nehru-stadium",
+     "n": "The Lodhi",
+     "s": "hotel",
+     "a": "Lodhi Road, New Delhi 110003",
+     "src": "https://www.thelodhi.com/contact-us/",
+     "st": "jawaharlal-nehru-stadium",
+     "stn": "Jawaharlal Nehru Stadium",
+     "km": 1.6,
+     "min": 29,
+     "fix": "secondary"
+    },
+    {
      "id": "india-habitat-centre--jawaharlal-nehru-stadium",
      "n": "India Habitat Centre",
      "s": "theatre",
@@ -1089,6 +1125,18 @@
    "lat": 28.602245,
    "lon": 77.229128,
    "employers": [
+    {
+     "id": "the-oberoi-new-delhi--khan-market",
+     "n": "The Oberoi, New Delhi",
+     "s": "hotel",
+     "a": "Dr Zakir Hussain Marg, New Delhi 110003",
+     "src": "https://www.oberoihotels.com/hotels-in-delhi/contact-us/",
+     "st": "khan-market",
+     "stn": "Khan Market",
+     "km": 0.7,
+     "min": 13,
+     "fix": "secondary"
+    },
     {
      "id": "l-opera--khan-market",
      "n": "L'Opera",
@@ -1769,6 +1817,18 @@
      "fix": "secondary"
     },
     {
+     "id": "sheraton-new-delhi--saket",
+     "n": "Sheraton New Delhi",
+     "s": "hotel",
+     "a": "District Centre, Saket, New Delhi 110017",
+     "src": "https://www.itchotels.com/in/en/sheraton-new-delhi",
+     "st": "saket",
+     "stn": "Saket",
+     "km": 1.9,
+     "min": 34,
+     "fix": "company"
+    },
+    {
      "id": "dlf-place-saket--saket",
      "n": "DLF Place Saket",
      "s": "retail-and-mall",
@@ -1896,6 +1956,23 @@
      "km": 0.6,
      "min": 12,
      "fix": "place"
+    }
+   ]
+  },
+  {
+   "slug": "udyog-bhawan",
+   "name": "Udyog Bhawan",
+   "lat": null,
+   "lon": null,
+   "employers": [
+    {
+     "id": "taj-mahal-new-delhi--udyog-bhawan",
+     "n": "Taj Mahal, New Delhi",
+     "s": "hotel",
+     "a": "Number One Mansingh Road, New Delhi 110011",
+     "src": "https://www.tajhotels.com/en-in/hotels/taj-mahal-new-delhi",
+     "st": "udyog-bhawan",
+     "stn": "Udyog Bhawan"
     }
    ]
   },
