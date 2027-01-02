@@ -1289,7 +1289,7 @@
        "worthKind": "",
        "metro": {
         "station": "Dwarka Sector 12",
-        "km": null,
+        "km": 0.3,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Sector%2012B%2C%20Dwarka%2C%20Dwarka%20Sector%2012%2C%20Delhi",
@@ -1362,7 +1362,7 @@
        "worthKind": "",
        "metro": {
         "station": "Dwarka Sector 12",
-        "km": null,
+        "km": 1.07,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakm%C3%A9%20Academy%20Dwarka%20Pankaj%20Plaza%20Sector%206",
@@ -2287,7 +2287,7 @@
        "worthKind": "",
        "metro": {
         "station": "South Extension",
-        "km": null,
+        "km": 0.15,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=London%20Beauty%20Academy%2C%20F-38%2C%202nd%20floor%2C%20South%20Extension%20Part-1%2C%20South%20Extension%2C%20Delhi",
@@ -2807,7 +2807,7 @@
        "worthKind": "",
        "metro": {
         "station": "South Extension",
-        "km": null,
+        "km": 0.13,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Camrin%20Airhostess%2C%20G-10%2C%20South%20Extension%20Part%201%2C%20South%20Extension%2C%20Delhi",
@@ -2834,7 +2834,7 @@
        "worthKind": "",
        "metro": {
         "station": "South Extension",
-        "km": null,
+        "km": 0.4,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn+Institute+of+Air+Hostess+Training",
@@ -2868,7 +2868,7 @@
        "worthKind": "",
        "metro": {
         "station": "South Extension",
-        "km": null,
+        "km": 0.09,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Tritya%20Air%20Hostess%20Academy%20%28TAHA%29%2C%20G-5%2C%20South%20Extension%20Part%201%2C%20opposite%20South%20Ex%20metro%20gate%202%2C%20South%20Extension%2C%20Delhi",
@@ -2932,7 +2932,7 @@
        "worthKind": "",
        "metro": {
         "station": "Dwarka Sector 12",
-        "km": null,
+        "km": 1.58,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=YKG%20Aviation%20Academy%2C%20RZ-9%2C%202nd%20floor%2C%20Palam%20Vihar%2C%20Sector%206%2C%20Dwarka%2C%20Dwarka%20Sector%201%2C%20Delhi",
@@ -3108,7 +3108,7 @@
        "worthKind": "",
        "metro": {
         "station": "Dwarka Sector 12",
-        "km": null,
+        "km": 0.26,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Flywings%20%28fwstc%29%2C%20Dwarka%20campus%2C%20Dwarka%2C%20Delhi",
@@ -6564,7 +6564,7 @@
        "worthKind": "checkable",
        "metro": {
         "station": "South Extension",
-        "km": null,
+        "km": 0.36,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=TMI%20Academy%2C%20E-4%2C%20Defence%20Colony%2C%20Ring%20Road%2C%20Defence%20Colony%2C%20Delhi",
@@ -6798,7 +6798,7 @@
        "worthKind": "own",
        "metro": {
         "station": "South Extension",
-        "km": null,
+        "km": 0.4,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn+Institute+of+Air+Hostess+Training",
@@ -7997,7 +7997,7 @@
        "worthKind": "checkable",
        "metro": {
         "station": "South Extension",
-        "km": null,
+        "km": 0.15,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=London%20Beauty%20Academy%2C%20F-38%2C%202nd%20floor%2C%20South%20Extension%20Part-1%2C%20South%20Extension%2C%20Delhi",
@@ -8261,8 +8261,8 @@
        "worthKind": "",
        "metro": {
         "station": "South Extension",
-        "km": null,
-        "basis": "area"
+        "km": 0.59,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Inkinn%20Tattoo%20Studio%20%26%20Academy%2C%201497%2C%202nd%20Floor%2C%20Bhisham%20Pitamah%20Marg%2C%20Wazir%20Nagar%2C%20South%20Extension%20Part%201%2C%20New%20Delhi%20110049%2C%20South%20Extension%2C%20Delhi",
        "phone": "",
@@ -8539,8 +8539,8 @@
        "worthKind": "",
        "metro": {
         "station": "Dwarka Sector 12",
-        "km": null,
-        "basis": "area"
+        "km": 0.55,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Tarang%20Global%20Music%20Academy%2C%20Plot%20No.%2045%2C%20Sector%2012-A%2C%20Dwarka%2C%20Delhi%20110078%2C%20Dwarka%20Sector%2012%2C%20Delhi",
        "phone": "",

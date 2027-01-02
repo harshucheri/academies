@@ -281,5 +281,82 @@
   "lon": 77.1199304,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "orane-international--dwarka-sector-12": {
+  "km": 0.3,
+  "lat": 28.5946195,
+  "lon": 77.0421099,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "lakme-academy-powered-by-aptech--dwarka-sector-12": {
+  "km": 1.07,
+  "lat": 28.5910341,
+  "lon": 77.0591057,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "london-beauty-academy--south-extension": {
+  "km": 0.15,
+  "lat": 28.5696876,
+  "lon": 77.2197199,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "camrin-airhostess--south-extension": {
+  "km": 0.13,
+  "lat": 28.569639,
+  "lon": 77.2200503,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "frankfinn-institute-of-air-hostess-training--south-extension": {
+  "km": 0.4,
+  "lat": 28.5679005,
+  "lon": 77.2246179,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "tritya-air-hostess-academy-taha--south-extension": {
+  "km": 0.09,
+  "lat": 28.5692613,
+  "lon": 77.2200348,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "ykg-aviation-academy--dwarka-sector-1": {
+  "km": 1.58,
+  "lat": 28.5947349,
+  "lon": 77.0682978,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "flywings-fwstc--dwarka": {
+  "km": 0.26,
+  "lat": 28.5944117,
+  "lon": 77.0417544,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "tmi-academy--defence-colony": {
+  "km": 0.36,
+  "lat": 28.5659584,
+  "lon": 77.2310548,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "inkinn-tattoo-studio-academy--south-extension": {
+  "km": 0.59,
+  "lat": 28.5701443,
+  "lon": 77.2263822,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "tarang-global-music-academy--dwarka-sector-12": {
+  "km": 0.55,
+  "lat": 28.5971783,
+  "lon": 77.0414819,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }
