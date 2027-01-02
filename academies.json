@@ -8507,8 +8507,8 @@
        "worthKind": "",
        "metro": {
         "station": "Lok Kalyan Marg",
-        "km": null,
-        "basis": "area"
+        "km": 1.21,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Kathak%20Kendra%2C%202%2C%20San%20Martin%20Marg%2C%20Chanakyapuri%2C%20New%20Delhi%20110021%2C%20Chanakyapuri%2C%20Delhi",
        "phone": "",
@@ -8668,8 +8668,8 @@
        "worthKind": "",
        "metro": {
         "station": "Green Park",
-        "km": null,
-        "basis": "area"
+        "km": 0.14,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=NRAI%20School%20of%20Mass%20Communication%2C%20M-161/1A%2C%20Gautam%20Nagar%2C%20beside%20Axis%20Bank%2C%20near%20Green%20Park%20Metro%20Station%20Gate%202%2C%20New%20Delhi%20110049%2C%20Gautam%20Nagar%2C%20Delhi",
        "phone": "",
@@ -8707,8 +8707,8 @@
        "worthKind": "",
        "metro": {
         "station": "ITO",
-        "km": null,
-        "basis": "area"
+        "km": 0.38,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Gandharva%20Mahavidyalaya%2C%20New%20Delhi%2C%20212%2C%20Deen%20Dayal%20Upadhyaya%20Marg%2C%20New%20Delhi%20110002%2C%20ITO%2C%20Delhi",
        "phone": "",
@@ -8748,8 +8748,8 @@
        "worthKind": "",
        "metro": {
         "station": "IP Extension",
-        "km": null,
-        "basis": "area"
+        "km": 0.36,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20School%20of%20Photography%20-%20Patparganj%2C%20Mayo%20International%20School%2C%20I.P.%20Extension%2C%20Patparganj%2C%20New%20Delhi%20110092%2C%20Ip%20Extension%2C%20Delhi",
        "phone": "",
@@ -8785,8 +8785,8 @@
        "worthKind": "",
        "metro": {
         "station": "Jamia Millia Islamia",
-        "km": null,
-        "basis": "area"
+        "km": 0.41,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Jamia%20Millia%20Islamia%20-%20A.J.K.%20Mass%20Communication%20Research%20Centre%2C%20Jamia%20Millia%20Islamia%2C%20Jamia%20Nagar%2C%20New%20Delhi%20110025%2C%20Jamia%20Nagar%2C%20Delhi",
        "phone": "",
@@ -8959,8 +8959,8 @@
        "worthKind": "",
        "metro": {
         "station": "Guru Tegh Bahadur Nagar",
-        "km": null,
-        "basis": "area",
+        "km": 0.33,
+        "basis": "address",
         "was": "GTB Nagar"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=DCOP%20-%20Delhi%20College%20of%20Photography%2C%201st%20Floor%2C%2057-58%20Outram%20Lines%2C%20Kingsway%20Camp%2C%20New%20Delhi%20110009%2C%20Kingsway%20Camp%2C%20Delhi",
@@ -9043,8 +9043,8 @@
        "worthKind": "",
        "metro": {
         "station": "Qutab Minar",
-        "km": null,
-        "basis": "area"
+        "km": 1.12,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Film%20Academy%2C%201092/1%2C%20Third%20Floor%2C%20near%20Agrawal%20Sweets%2C%20Mehrauli%2C%20New%20Delhi%20110030%2C%20Mehrauli%2C%20Delhi",
        "phone": "",
@@ -9122,8 +9122,8 @@
        "worthKind": "",
        "metro": {
         "station": "Vishwa Vidyalaya",
-        "km": null,
-        "basis": "area"
+        "km": 0.36,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Faculty%20of%20Music%2C%20University%20of%20Delhi%2C%20Faculty%20of%20Music%2C%20University%20of%20Delhi%2C%20Delhi%20110007%2C%20North%20Campus%2C%20Delhi",
        "phone": "",
@@ -9162,8 +9162,8 @@
        "worthKind": "",
        "metro": {
         "station": "Paschim Vihar East",
-        "km": null,
-        "basis": "area"
+        "km": 0.44,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pixel%20Photography%20Institute%2C%20Building%20No%2084%2C%202nd%20Floor%2C%20Avtar%20Enclave%2C%20Paschim%20Vihar%2C%20New%20Delhi%20110063%2C%20Paschim%20Vihar%2C%20Delhi",
        "phone": "",
@@ -9202,8 +9202,8 @@
        "worthKind": "",
        "metro": {
         "station": "Netaji Subhash Place",
-        "km": null,
-        "basis": "area"
+        "km": 0.87,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Shiamak%20Davar%20Institute%20for%20the%20Performing%20Arts%20%28SDIPA%29%20-%20Delhi%2C%202nd%20Floor%2C%20Samsaara%20Fitness%20Figure%2C%203%2C%20Vaishali%2C%20Pitampura%2C%20Delhi%20110034%2C%20Pitampura%2C%20Delhi",
        "phone": "",
@@ -9497,8 +9497,8 @@
        "worthKind": "",
        "metro": {
         "station": "Jamia Millia Islamia",
-        "km": null,
-        "basis": "area"
+        "km": 0.41,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Jamia%20Millia%20Islamia%20-%20A.J.K.%20Mass%20Communication%20Research%20Centre%2C%20Jamia%20Millia%20Islamia%2C%20Jamia%20Nagar%2C%20New%20Delhi%20110025%2C%20Jamia%20Nagar%2C%20Delhi",
        "phone": "",

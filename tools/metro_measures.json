@@ -846,5 +846,75 @@
   "lon": 77.1213,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "kathak-kendra--chanakyapuri": {
+  "km": 1.21,
+  "lat": 28.5961665,
+  "lon": 77.1790183,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "nrai-school-of-mass-communication--gautam-nagar": {
+  "km": 0.14,
+  "lat": 28.5585432,
+  "lon": 77.2081111,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "gandharva-mahavidyalaya-new-delhi--ito": {
+  "km": 0.38,
+  "lat": 28.629783,
+  "lon": 77.2376271,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "delhi-school-of-photography-patparganj--ip-extension": {
+  "km": 0.36,
+  "lat": 28.6313875,
+  "lon": 77.3143858,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "jamia-millia-islamia-a-j-k-mass-communication-research-centr--jamia-nagar": {
+  "km": 0.41,
+  "lat": 28.5598123,
+  "lon": 77.2843203,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "dcop-delhi-college-of-photography--kingsway-camp": {
+  "km": 0.33,
+  "lat": 28.7008958,
+  "lon": 77.2052191,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "delhi-film-academy--mehrauli": {
+  "km": 1.12,
+  "lat": 28.5222233,
+  "lon": 77.1819174,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "faculty-of-music-university-of-delhi--north-campus": {
+  "km": 0.36,
+  "lat": 28.6930088,
+  "lon": 77.2176071,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "pixel-photography-institute--paschim-vihar": {
+  "km": 0.44,
+  "lat": 28.6776104,
+  "lon": 77.1078248,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "shiamak-davar-institute-for-the-performing-arts-sdipa-delhi--pitampura": {
+  "km": 0.87,
+  "lat": 28.6952028,
+  "lon": 77.1099593,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }
