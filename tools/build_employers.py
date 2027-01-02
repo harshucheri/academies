@@ -467,6 +467,13 @@ ROWS = [
     ("Hauz Khas", "studio-and-production", "Voiceline Studio",
      "146-B/4, First Floor, Shahpur Jat, New Delhi",
      "https://www.voiceline.in/contact", ""),
+    # ---- travel agencies
+    ("Rajiv Chowk", "travel-and-airline", "SOTC, Connaught Place",
+     "No B/33, First Floor, Kuthiala Building, Connaught Place, New Delhi 110001",
+     "https://stores.sotc.in/locator/travel-agency-in-new-delhi/travel-agency-in-connaught-place/sotc-for-holidays-in-connaught-place-new-delhi--4fE4He/home", ""),
+    ("Ghitorni", "travel-and-airline", "Cox & Kings (head office)",
+     "35, 100 Feet Road, Ghitorni, New Delhi 110030",
+     "https://coxandkings.com/faq", "The sales and marketing head office as the company gives it."),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}

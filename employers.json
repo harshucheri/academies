@@ -568,6 +568,24 @@
    ]
   },
   {
+   "slug": "ghitorni",
+   "name": "Ghitorni",
+   "lat": 28.493751,
+   "lon": 77.149187,
+   "employers": [
+    {
+     "id": "cox-and-kings-head-office--ghitorni",
+     "n": "Cox & Kings (head office)",
+     "s": "travel-and-airline",
+     "a": "35, 100 Feet Road, Ghitorni, New Delhi 110030",
+     "src": "https://coxandkings.com/faq",
+     "st": "ghitorni",
+     "stn": "Ghitorni",
+     "note": "The sales and marketing head office as the company gives it."
+    }
+   ]
+  },
+  {
    "slug": "gtb-nagar",
    "name": "GTB Nagar",
    "lat": 28.698133,
@@ -1629,6 +1647,15 @@
      "km": 0.2,
      "min": 4,
      "fix": "place"
+    },
+    {
+     "id": "sotc-connaught-place--rajiv-chowk",
+     "n": "SOTC, Connaught Place",
+     "s": "travel-and-airline",
+     "a": "No B/33, First Floor, Kuthiala Building, Connaught Place, New Delhi 110001",
+     "src": "https://stores.sotc.in/locator/travel-agency-in-new-delhi/travel-agency-in-connaught-place/sotc-for-holidays-in-connaught-place-new-delhi--4fE4He/home",
+     "st": "rajiv-chowk",
+     "stn": "Rajiv Chowk"
     },
     {
      "id": "thomas-cook-connaught-place--rajiv-chowk",
