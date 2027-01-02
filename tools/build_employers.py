@@ -39,7 +39,7 @@ ROWS = [
     ("Patel Chowk", "travel-and-airline", "Air India (Airlines House)",
      "Airlines House, 113 Gurudwara Rakabganj Road, New Delhi 110001",
      "https://find-and-update.company-information.service.gov.uk/company/FC028304",
-     "The airline's Delhi city office address as filed in its UK establishment record."),
+     "Air India's Delhi city office. Not the registered office: airindia.com gives the registered office as Block-4, Vatika One on One, Sector-16, NH-48, Gurugram HR 122007."),
     ("Patel Chowk", "media-and-broadcast", "All India Radio (Akashvani Bhawan)",
      "Akashvani Bhawan, Parliament Street, New Delhi 110001",
      "https://cstore.prasarbharati.org/contact/", ""),
@@ -584,6 +584,25 @@ ROWS = [
      "604, Bhikaji Cama Bhawan, Bhikaji Cama Place, New Delhi 110066",
      "https://skyoneairways.in/contact",
      "Charter operator's Delhi corporate office."),
+
+    # ---- tattoo studios with a full address on their own site
+    ("Hauz Khas", "tattoo-studio", "Sea of Ink Tattoos, Hauz Khas",
+     "Building Number 12, First Floor, Hauz Khas Village, New Delhi 110016",
+     "https://seaofinktattoos.com/contact-us", ""),
+    ("Punjabi Bagh", "tattoo-studio", "Sea of Ink Tattoos, Punjabi Bagh",
+     "23, N W Avenue Road, Club Road, West Punjabi Bagh, New Delhi 110026",
+     "https://seaofinktattoos.com/contact-us", ""),
+
+    # ---- salons, outlet addresses from the chain's own locator or salon page
+    ("Barakhambha Road", "salon", "Geetanjali Salon, Scindia House",
+     "No 7, Scindia House, Block N, New Delhi 110001",
+     "https://salons.geetanjalisalon.com/", ""),
+    ("Khan Market", "salon", "Geetanjali Salon, Khan Market",
+     "Shop No 41, Rabindra Nagar, New Delhi 110003",
+     "https://salons.geetanjalisalon.com/", ""),
+    ("Khan Market", "salon", "TONI&GUY, Khan Market",
+     "1st and 2nd Floor, Shop No 44, Khan Market, Rabindra Nagar, New Delhi 110003",
+     "https://toniandguy.com/pages/khan-market", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
