@@ -441,6 +441,16 @@ ROWS = [
     ("Panchsheel Park", "education-and-training", "College of Vocational Studies",
      "Triveni, Sheikh Sarai-II, New Delhi 110017",
      "https://cvs.du.ac.in/contact_us.php", ""),
+    # ---- call centres with their own published address
+    ("Harkesh Nagar Okhla", "sales-and-call-centres", "HeadwayBPO",
+     "D-15, 3rd Floor, Okhla Phase 1, New Delhi 110020",
+     "https://www.headwaybpo.com/contact-us/", ""),
+    ("Janakpuri West", "sales-and-call-centres", "Times BPO",
+     "214 No. 1, DDA Building, Janakpuri, New Delhi 110058",
+     "https://www.timesbpo.com/contact/", ""),
+    ("Bhikaji Cama Place", "sales-and-call-centres", "IGI Marketcare",
+     "A/606, Ansal Chambers 1, Bhikaji Cama Place, New Delhi 110066",
+     "https://igimarketcare.com/contact", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}

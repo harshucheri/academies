@@ -353,6 +353,18 @@
    "lon": 77.187871,
    "employers": [
     {
+     "id": "igi-marketcare--bhikaji-cama-place",
+     "n": "IGI Marketcare",
+     "s": "sales-and-call-centres",
+     "a": "A/606, Ansal Chambers 1, Bhikaji Cama Place, New Delhi 110066",
+     "src": "https://igimarketcare.com/contact",
+     "st": "bhikaji-cama-place",
+     "stn": "Bhikaji Cama Place",
+     "km": 2.4,
+     "min": 43,
+     "fix": "retail"
+    },
+    {
      "id": "engineers-india-eil--bhikaji-cama-place",
      "n": "Engineers India (EIL)",
      "s": "corporate-office",
@@ -594,6 +606,18 @@
    "lon": 77.275041,
    "employers": [
     {
+     "id": "headwaybpo--harkesh-nagar-okhla",
+     "n": "HeadwayBPO",
+     "s": "sales-and-call-centres",
+     "a": "D-15, 3rd Floor, Okhla Phase 1, New Delhi 110020",
+     "src": "https://www.headwaybpo.com/contact-us/",
+     "st": "harkesh-nagar-okhla",
+     "stn": "Harkesh Nagar Okhla",
+     "km": 1.1,
+     "min": 20,
+     "fix": "house"
+    },
+    {
      "id": "crowne-plaza-new-delhi-okhla--harkesh-nagar-okhla",
      "n": "Crowne Plaza New Delhi Okhla",
      "s": "hotel",
@@ -753,6 +777,23 @@
      "km": 1.0,
      "min": 18,
      "fix": "place_of_worship"
+    }
+   ]
+  },
+  {
+   "slug": "janakpuri-west",
+   "name": "Janakpuri West",
+   "lat": 28.628947,
+   "lon": 77.077949,
+   "employers": [
+    {
+     "id": "times-bpo--janakpuri-west",
+     "n": "Times BPO",
+     "s": "sales-and-call-centres",
+     "a": "214 No. 1, DDA Building, Janakpuri, New Delhi 110058",
+     "src": "https://www.timesbpo.com/contact/",
+     "st": "janakpuri-west",
+     "stn": "Janakpuri West"
     }
    ]
   },
