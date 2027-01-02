@@ -505,8 +505,8 @@
   {
    "slug": "dilshad-garden",
    "name": "Dilshad Garden",
-   "lat": null,
-   "lon": null,
+   "lat": 28.67587,
+   "lon": 77.32145,
    "employers": [
     {
      "id": "guru-teg-bahadur-hospital--dilshad-garden",
@@ -515,7 +515,10 @@
      "a": "Tahirpur Road, GTB Enclave, Dilshad Garden, Delhi 110095",
      "src": "https://dmshahdara.delhi.gov.in/public-utility/jag-pravesh-chandra-hospital/",
      "st": "dilshad-garden",
-     "stn": "Dilshad Garden"
+     "stn": "Dilshad Garden",
+     "km": 1.5,
+     "min": 27,
+     "fix": "place"
     }
    ]
   },
@@ -1868,6 +1871,27 @@
    ]
   },
   {
+   "slug": "seva-teerth",
+   "name": "Seva Teerth",
+   "lat": 28.609514,
+   "lon": 77.211796,
+   "employers": [
+    {
+     "id": "taj-mahal-new-delhi--seva-teerth",
+     "n": "Taj Mahal, New Delhi",
+     "s": "hotel",
+     "a": "Number One Mansingh Road, New Delhi 110011",
+     "src": "https://www.tajhotels.com/en-in/hotels/taj-mahal-new-delhi",
+     "st": "seva-teerth",
+     "stn": "Seva Teerth",
+     "note": "Station is the one DMRC now calls Seva Teerth (formerly Udyog Bhawan).",
+     "km": 1.3,
+     "min": 23,
+     "fix": "place"
+    }
+   ]
+  },
+  {
    "slug": "shalimar-bagh",
    "name": "Shalimar Bagh",
    "lat": 28.701957,
@@ -1956,23 +1980,6 @@
      "km": 0.6,
      "min": 12,
      "fix": "place"
-    }
-   ]
-  },
-  {
-   "slug": "udyog-bhawan",
-   "name": "Udyog Bhawan",
-   "lat": null,
-   "lon": null,
-   "employers": [
-    {
-     "id": "taj-mahal-new-delhi--udyog-bhawan",
-     "n": "Taj Mahal, New Delhi",
-     "s": "hotel",
-     "a": "Number One Mansingh Road, New Delhi 110011",
-     "src": "https://www.tajhotels.com/en-in/hotels/taj-mahal-new-delhi",
-     "st": "udyog-bhawan",
-     "stn": "Udyog Bhawan"
     }
    ]
   },

@@ -2,7 +2,7 @@
    The version is a hash of the shell files, so every rebuild that changes
    anything produces a new cache name and the old one is thrown away. */
 
-const VERSION = '8097f75b28';
+const VERSION = '4d1c39908a';
 const CACHE = 'bullseye-' + VERSION;
 
 const SHELL = [

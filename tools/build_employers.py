@@ -475,9 +475,10 @@ ROWS = [
      "35, 100 Feet Road, Ghitorni, New Delhi 110030",
      "https://coxandkings.com/faq", "The sales and marketing head office as the company gives it."),
     # ---- hotels, more of the city
-    ("Udyog Bhawan", "hotel", "Taj Mahal, New Delhi",
+    ("Seva Teerth", "hotel", "Taj Mahal, New Delhi",
      "Number One Mansingh Road, New Delhi 110011",
-     "https://www.tajhotels.com/en-in/hotels/taj-mahal-new-delhi", ""),
+     "https://www.tajhotels.com/en-in/hotels/taj-mahal-new-delhi",
+     "Station is the one DMRC now calls Seva Teerth (formerly Udyog Bhawan)."),
     ("Khan Market", "hotel", "The Oberoi, New Delhi",
      "Dr Zakir Hussain Marg, New Delhi 110003",
      "https://www.oberoihotels.com/hotels-in-delhi/contact-us/", ""),
@@ -574,7 +575,7 @@ def main():
     # outside the station's own area is refused rather than trusted.
     places = {}
     try:
-        with open("/tmp/places.json") as f:
+        with open(os.path.join(HERE, "tools", "places.json")) as f:
             places = json.load(f)
     except Exception:
         pass
