@@ -434,7 +434,13 @@ function renderEmpBody() {
 
 function stationPage(slug) {
   if (!EMP) return empMissing();
-  const st = EMP.stations.find((s) => s.slug === slug);
+  let st = EMP.stations.find((s) => s.slug === slug);
+  if (!st && EMP.slugAliases && EMP.slugAliases[slug]) {
+    // A station renamed to the DMRC spelling: an older link still lands here.
+    const to = EMP.slugAliases[slug];
+    history.replaceState(null, '', `#/emp/s/${to}`);
+    st = EMP.stations.find((s) => s.slug === to);
+  }
   if (!st) return notFound();
   const blocks = [];
   EMP.sectors.forEach((sec) => {

@@ -1989,15 +1989,6 @@
      "km": 0.5,
      "min": 9,
      "fix": "place"
-    },
-    {
-     "id": "sea-of-ink-tattoos-punjabi-bagh--punjabi-bagh-east",
-     "n": "Sea of Ink Tattoos, Punjabi Bagh",
-     "s": "tattoo-studio",
-     "a": "23, N W Avenue Road, Club Road, West Punjabi Bagh, New Delhi 110026",
-     "src": "https://seaofinktattoos.com/contact-us",
-     "st": "punjabi-bagh-east",
-     "stn": "Punjabi Bagh East"
     }
    ]
   },
@@ -2019,6 +2010,15 @@
      "km": 0.0,
      "min": 1,
      "fix": "station"
+    },
+    {
+     "id": "sea-of-ink-tattoos-punjabi-bagh--punjabi-bagh-west",
+     "n": "Sea of Ink Tattoos, Punjabi Bagh",
+     "s": "tattoo-studio",
+     "a": "23, N W Avenue Road, Club Road, West Punjabi Bagh, New Delhi 110026",
+     "src": "https://seaofinktattoos.com/contact-us",
+     "st": "punjabi-bagh-west",
+     "stn": "Punjabi Bagh West"
     }
    ]
   },
@@ -2470,5 +2470,18 @@
     }
    ]
   }
- ]
+ ],
+ "slugAliases": {
+  "barakhambha-road": "barakhamba-road",
+  "chawri-bazaar": "chawri-bazar",
+  "gtb-nagar": "guru-tegh-bahadur-nagar",
+  "iit-delhi": "iit",
+  "lal-quila": "lal-qila",
+  "peera-garhi": "peeragarhi",
+  "rajendra-nagar": "major-mohit-sharma-rajendra-nagar",
+  "rohini-west": "dr-baba-saheb-ambedkar-hospital",
+  "surajmal-stadium": "maharaja-surajmal-stadium",
+  "north-pitampura-prashant-vihar": "uttari-pitampura-prashant-vihar",
+  "punjabi-bagh": "punjabi-bagh-east"
+ }
 }

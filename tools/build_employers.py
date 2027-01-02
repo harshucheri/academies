@@ -10,7 +10,7 @@ marked as one, rather than filled with guesses.
 import json, math, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from station_names import canon, alias_text
+from station_names import CANONICAL, canon, alias_text
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -632,6 +632,15 @@ ROWS = [
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
 
+# Old station names still resolve: a link copied before the spelling was unified
+# lands on the station's page today. Built from the same table search uses.
+SLUG_ALIASES = {}
+for _old_name, _new_name in CANONICAL.items():
+    _a = SLUG_OVERRIDE.get(_old_name) or re.sub(r"[^a-z0-9]+", "-", _old_name.lower()).strip("-")
+    _b = SLUG_OVERRIDE.get(_new_name) or re.sub(r"[^a-z0-9]+", "-", _new_name.lower()).strip("-")
+    if _a != _b:
+        SLUG_ALIASES[_a] = _b
+
 CLUSTERS = [
     ("Nehru Place", "corporate-office", "Nehru Place office towers",
      "Nehru Place, New Delhi 110019",
@@ -779,6 +788,7 @@ def main():
                  "without a time rather than with a guess."),
         "sectors": sectors,
         "stations": stations_out,
+        "slugAliases": SLUG_ALIASES,
     }
 
     path = os.path.join(HERE, "employers.json")
