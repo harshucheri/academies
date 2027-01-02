@@ -336,5 +336,17 @@
   "lon": 77.2810983,
   "place": "Studiomaker",
   "why": "studiomaker"
+ },
+ "Akbar Travels of India": {
+  "lat": 28.6447028,
+  "lon": 77.1913294,
+  "place": "Akbar Travels of India Pvt Ltd",
+  "why": "akbar,pusa"
+ },
+ "Riya Travel (New Delhi branch)": {
+  "lat": 28.6299002,
+  "lon": 77.2233635,
+  "place": "Riya - The Travel Expert | New Delhi",
+  "why": "riya,barakhamba"
  }
 }

@@ -694,6 +694,14 @@ ROWS = [
     ("Sarita Vihar", "studio-and-production", "Studiomaker",
      "F-32, Okhla Industrial Area, Phase-I, New Delhi 110020",
      "https://studiomaker.in/contact/", ""),
+    # ---- Travel: branch addresses published by the operator.
+    ("Karol Bagh", "travel-and-airline", "Akbar Travels of India",
+     "Plot No 17, 1st Floor, Opp City Hospital, Pusa Road, Karol Bagh, New Delhi 110005",
+     "https://www.akbartravels.com/address/akbar-travels-delhi", ""),
+    ("Barakhamba Road", "travel-and-airline", "Riya Travel (New Delhi branch)",
+     "119, New Delhi House, 27 Barakhamba Road, Connaught Place, New Delhi 110001",
+     "https://riyagroup.travel/contact-us",
+     "The map listing gives the same building as 1st Floor, 27, Barakhamba Road."),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}

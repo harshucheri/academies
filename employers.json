@@ -387,6 +387,23 @@
      "km": 0.1,
      "min": 2,
      "fix": "bus_stop"
+    },
+    {
+     "id": "riya-travel-new-delhi-branch--barakhamba-road",
+     "n": "Riya Travel (New Delhi branch)",
+     "s": "travel-and-airline",
+     "a": "119, New Delhi House, 27 Barakhamba Road, Connaught Place, New Delhi 110001",
+     "src": "https://riyagroup.travel/contact-us",
+     "st": "barakhamba-road",
+     "stn": "Barakhamba Road",
+     "note": "The map listing gives the same building as 1st Floor, 27, Barakhamba Road.",
+     "km": 0.2,
+     "min": 3,
+     "fix": "place",
+     "pt": [
+      28.6299002,
+      77.2233635
+     ]
     }
    ],
    "nearby": [
@@ -1364,6 +1381,14 @@
      "km": 0.8,
      "stn": "Barakhamba Road",
      "slug": "barakhamba-road"
+    },
+    {
+     "id": "riya-travel-new-delhi-branch--barakhamba-road",
+     "n": "Riya Travel (New Delhi branch)",
+     "s": "travel-and-airline",
+     "km": 0.8,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
     }
    ]
   },
@@ -1739,6 +1764,22 @@
      "src": "https://www.newdelhitattoo.com/",
      "st": "karol-bagh",
      "stn": "Karol Bagh"
+    },
+    {
+     "id": "akbar-travels-of-india--karol-bagh",
+     "n": "Akbar Travels of India",
+     "s": "travel-and-airline",
+     "a": "Plot No 17, 1st Floor, Opp City Hospital, Pusa Road, Karol Bagh, New Delhi 110005",
+     "src": "https://www.akbartravels.com/address/akbar-travels-delhi",
+     "st": "karol-bagh",
+     "stn": "Karol Bagh",
+     "km": 0.3,
+     "min": 5,
+     "fix": "place",
+     "pt": [
+      28.6447028,
+      77.1913294
+     ]
     },
     {
      "id": "westside-pusa-road--karol-bagh",
@@ -2766,6 +2807,14 @@
      "n": "SBI Life Insurance, Statesman House",
      "s": "sales-and-call-centres",
      "km": 0.4,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
+     "id": "riya-travel-new-delhi-branch--barakhamba-road",
+     "n": "Riya Travel (New Delhi branch)",
+     "s": "travel-and-airline",
+     "km": 0.5,
      "stn": "Barakhamba Road",
      "slug": "barakhamba-road"
     },
