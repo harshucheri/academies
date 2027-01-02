@@ -465,8 +465,8 @@
        "worthKind": "",
        "metro": {
         "station": "Preet Vihar",
-        "km": null,
-        "basis": "area"
+        "km": 0.28,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Lakme%20Academy%20powered%20by%20Aptech%2C%204%2C%20Park%20End%2C%20Vikas%20Marg%2C%20Preet%20Vihar%2C%20Delhi",
        "phone": "",
@@ -523,7 +523,7 @@
        "worthKind": "",
        "metro": {
         "station": "Preet Vihar",
-        "km": null,
+        "km": 0.06,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%203rd%20floor%2C%20Vikas%20Marg%2C%20Preet%20Vihar%2C%20Preet%20Vihar%2C%20Delhi",
@@ -2969,7 +2969,7 @@
        "worthKind": "",
        "metro": {
         "station": "Dwarka Sector 9",
-        "km": null,
+        "km": 1.05,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Airolus%20Academy%2C%20Bagdola%2C%20Sector%208%2C%20Dwarka%2C%20Dwarka%20Sector%208%2C%20Delhi",
@@ -8423,8 +8423,8 @@
        "worthKind": "",
        "metro": {
         "station": "Mandi House",
-        "km": null,
-        "basis": "area"
+        "km": 0.37,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Shriram%20Bharatiya%20Kala%20Kendra%20-%20Kendra%20Training%20Institute%2C%201%2C%20Copernicus%20Marg%2C%20New%20Delhi%20110001%2C%20Mandi%20House%2C%20Delhi",
        "phone": "",
@@ -8458,8 +8458,8 @@
        "worthKind": "",
        "metro": {
         "station": "Mandi House",
-        "km": null,
-        "basis": "area"
+        "km": 0.26,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Triveni%20Kala%20Sangam%20-%20Music%20Department%2C%20205%2C%20Tansen%20Marg%2C%20Mandi%20House%2C%20New%20Delhi%20110001%2C%20Mandi%20House%2C%20Delhi",
        "phone": "",
@@ -9280,8 +9280,8 @@
        "worthKind": "",
        "metro": {
         "station": "Mandi House",
-        "km": null,
-        "basis": "area"
+        "km": 0.11,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=National%20School%20of%20Drama%20%28NSD%29%2C%20Bahawalpur%20House%2C%201%20Bhagwandas%20Road%2C%20New%20Delhi%20110001%2C%20Mandi%20House%2C%20Delhi",
        "phone": "",
@@ -9311,8 +9311,8 @@
        "worthKind": "",
        "metro": {
         "station": "Mandi House",
-        "km": null,
-        "basis": "area"
+        "km": 0.2,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Shri%20Ram%20Centre%20for%20Performing%20Arts%20%28SRCPA%29%2C%204%2C%20Safdar%20Hashmi%20Marg%2C%20Mandi%20House%2C%20New%20Delhi%20110001%2C%20Mandi%20House%2C%20Delhi",
        "phone": "",
@@ -9342,8 +9342,8 @@
        "worthKind": "",
        "metro": {
         "station": "Mandi House",
-        "km": null,
-        "basis": "area"
+        "km": 0.26,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Triveni%20Kala%20Sangam%20-%20Theatre%20Department%2C%20205%2C%20Tansen%20Marg%2C%20Mandi%20House%2C%20New%20Delhi%20110001%2C%20Mandi%20House%2C%20Delhi",
        "phone": "",

@@ -458,5 +458,61 @@
   "lon": 77.1135662,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "lakme-academy-powered-by-aptech--preet-vihar": {
+  "km": 0.28,
+  "lat": 28.6433059,
+  "lon": 77.2972392,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "vlcc-school-of-beauty--preet-vihar": {
+  "km": 0.06,
+  "lat": 28.6415806,
+  "lon": 77.2958364,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "airolus-academy--dwarka-sector-8": {
+  "km": 1.05,
+  "lat": 28.5721289,
+  "lon": 77.075758,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "shriram-bharatiya-kala-kendra-kendra-training-institute--mandi-house": {
+  "km": 0.37,
+  "lat": 28.6235188,
+  "lon": 77.2312444,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "triveni-kala-sangam-music-department--mandi-house": {
+  "km": 0.26,
+  "lat": 28.6273175,
+  "lon": 77.2324302,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "national-school-of-drama-nsd--mandi-house": {
+  "km": 0.11,
+  "lat": 28.6246504,
+  "lon": 77.2338086,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "shri-ram-centre-for-performing-arts-srcpa--mandi-house": {
+  "km": 0.2,
+  "lat": 28.627022,
+  "lon": 77.2329372,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "triveni-kala-sangam-theatre-department--mandi-house": {
+  "km": 0.26,
+  "lat": 28.6273175,
+  "lon": 77.2324302,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }
