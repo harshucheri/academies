@@ -116,5 +116,77 @@
   "station": "Vinobapuri",
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "swiss-school-of-beauty--dwarka": {
+  "km": 1.13,
+  "lat": 28.5899981,
+  "lon": 77.0715696,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "vlcc-school-of-beauty--dwarka": {
+  "km": 1.06,
+  "lat": 28.5852528,
+  "lon": 77.0672339,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Dwarka Sector 10"
+ },
+ "alaska-aviation-academy--dwarka-sector-7": {
+  "km": 1.18,
+  "lat": 28.5860794,
+  "lon": 77.0713811,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "alaska-aviation-academy--palam-village": {
+  "km": 1.18,
+  "lat": 28.5860794,
+  "lon": 77.0713811,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "ambiance-fly-institute--dwarka-sector-7": {
+  "km": 1.11,
+  "lat": 28.5888035,
+  "lon": 77.0717578,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "delhi-air-hostess-academy--dwarka-sector-7": {
+  "km": 1.19,
+  "lat": 28.5851599,
+  "lon": 77.0716874,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "vision-institute-of-aviation--dwarka-sector-7": {
+  "km": 1.25,
+  "lat": 28.5850059,
+  "lon": 77.0711074,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "fly-aia--sadh-nagar": {
+  "km": 0.77,
+  "lat": 28.5851972,
+  "lon": 77.0897695,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "abhi-institute-of-hotel-management--dwarka-sector-7": {
+  "km": 1.13,
+  "lat": 28.5854301,
+  "lon": 77.0721512,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "ipsm-institute-of-hotel-management--dwarka-sector-7": {
+  "km": 1.2,
+  "lat": 28.5846733,
+  "lon": 77.0690379,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Dwarka Sector 10"
  }
 }

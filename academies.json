@@ -780,7 +780,7 @@
        "worthKind": "",
        "metro": {
         "station": "Palam",
-        "km": null,
+        "km": 1.13,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Swiss%20School%20of%20Beauty%2C%20Plot%20No%2015%2C%202nd%20Floor%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%2C%20New%20Delhi%2C%20Dwarka%20Sector%207%2C%20Delhi",
@@ -810,9 +810,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Palam",
-        "km": null,
-        "basis": "area"
+        "station": "Dwarka Sector 10",
+        "km": 1.06,
+        "basis": "address",
+        "wasStation": "Palam"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20C1/713E%2C%20Palam%20Extension%2C%20Sector%207%2C%20Shiksha%20Bharti%20School%20Road%2C%20above%20Yes%20Bank%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
@@ -2482,8 +2483,8 @@
        "worthKind": "",
        "metro": {
         "station": "Palam",
-        "km": null,
-        "basis": "area"
+        "km": 1.18,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Alaska%20Aviation%20Academy%2C%20B-173%2C%20Palam%20Extension%2C%20Ramphal%20Chowk%2C%20Sector%207%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
@@ -2509,8 +2510,8 @@
        "worthKind": "",
        "metro": {
         "station": "Palam",
-        "km": null,
-        "basis": "area"
+        "km": 1.11,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Ambiance%20Fly%20Institute%2C%202nd%20floor%2C%20Plot%20160%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
@@ -2538,7 +2539,7 @@
        "worthKind": "",
        "metro": {
         "station": "Palam",
-        "km": null,
+        "km": 1.19,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Air%20Hostess%20Academy%2C%20E-1081%2C%20Ramphal%20Chowk%2C%20Sector%207%2C%20Dwarka%2C%20Dwarka%20Sector%207%2C%20Delhi",
@@ -2569,8 +2570,8 @@
        "worthKind": "",
        "metro": {
         "station": "Palam",
-        "km": null,
-        "basis": "area"
+        "km": 1.25,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Vision%20Institute%20of%20Aviation%2C%20F-647%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
@@ -3439,7 +3440,7 @@
        "worthKind": "",
        "metro": {
         "station": "Palam",
-        "km": null,
+        "km": 1.18,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Alaska%20Aviation%20Academy%2C%20WZ-303%2C%20Palam%20Village%2C%20Palam%20Village%2C%20Delhi",
@@ -3580,7 +3581,7 @@
        "worthKind": "",
        "metro": {
         "station": "Palam",
-        "km": null,
+        "km": 0.77,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Fly%20AIA%2C%20WZ-194%2C%20Sadh%20Nagar%2C%20Palam%20Colony%2C%20Sadh%20Nagar%2C%20Delhi",
@@ -3770,7 +3771,7 @@
        "worthKind": "",
        "metro": {
         "station": "Palam",
-        "km": null,
+        "km": 1.13,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=ABHI%20Institute%20of%20Hotel%20Management%2C%20E-1065%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%2C%20Dwarka%20Sector%207%2C%20Delhi",
@@ -3799,9 +3800,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Palam",
-        "km": null,
-        "basis": "address"
+        "station": "Dwarka Sector 10",
+        "km": 1.2,
+        "basis": "address",
+        "wasStation": "Palam"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=IPSM%20Institute%20of%20Hotel%20Management%2C%20D-507%20%26%20508%2C%20Ramphal%20Chowk%2C%20Sector%207%2C%20Block%20D%2C%20Palam%20Extension%2C%20Dwarka%2C%20Delhi%20110075%20%28own%20site%29.%20Area%20should%20change%20to%20Dwarka.%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
@@ -7610,9 +7612,10 @@
        "worth": "Own certificate.",
        "worthKind": "own",
        "metro": {
-        "station": "Palam",
-        "km": null,
-        "basis": "area"
+        "station": "Dwarka Sector 10",
+        "km": 1.06,
+        "basis": "address",
+        "wasStation": "Palam"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20C1/713E%2C%20Palam%20Extension%2C%20Sector%207%2C%20Shiksha%20Bharti%20School%20Road%2C%20above%20Yes%20Bank%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
