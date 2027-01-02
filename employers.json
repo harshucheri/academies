@@ -673,7 +673,10 @@
      "a": "146-B/4, First Floor, Shahpur Jat, New Delhi",
      "src": "https://www.voiceline.in/contact",
      "st": "hauz-khas",
-     "stn": "Hauz Khas"
+     "stn": "Hauz Khas",
+     "km": 0.9,
+     "min": 17,
+     "fix": "place"
     }
    ]
   },
@@ -1009,7 +1012,10 @@
      "src": "https://www.ndtv.com/convergence/ndtv/new/feedback.aspx",
      "st": "kailash-colony",
      "stn": "Kailash Colony",
-     "note": "Registered office as the broadcaster publishes it."
+     "note": "Registered office as the broadcaster publishes it.",
+     "km": 1.1,
+     "min": 20,
+     "fix": "place"
     },
     {
      "id": "devil-z-tattooz--kailash-colony",
@@ -1140,7 +1146,10 @@
      "a": "16 Gali Kababian, Jama Masjid, Old Delhi 110006",
      "src": "https://karimhotels.com/contact-us/",
      "st": "lal-quila",
-     "stn": "Lal Quila"
+     "stn": "Lal Quila",
+     "km": 0.9,
+     "min": 17,
+     "fix": "place"
     }
    ]
   },
@@ -1177,7 +1186,10 @@
      "a": "Shop 24, New Market, Malviya Nagar, New Delhi 110017",
      "src": "https://swastikafilms.com/post-production-studio-delhi-ncr/",
      "st": "malviya-nagar",
-     "stn": "Malviya Nagar"
+     "stn": "Malviya Nagar",
+     "km": 1.3,
+     "min": 23,
+     "fix": "place"
     }
    ]
   },
@@ -1274,7 +1286,10 @@
      "a": "2nd Floor, G-3, Phase III, Model Town, New Delhi 110009",
      "src": "https://branches.sbilife.co.in/location/delhi",
      "st": "model-town",
-     "stn": "Model Town"
+     "stn": "Model Town",
+     "km": 1.1,
+     "min": 19,
+     "fix": "place"
     }
    ]
   },
@@ -1390,7 +1405,10 @@
      "a": "Triveni, Sheikh Sarai-II, New Delhi 110017",
      "src": "https://cvs.du.ac.in/contact_us.php",
      "st": "panchsheel-park",
-     "stn": "Panchsheel Park"
+     "stn": "Panchsheel Park",
+     "km": 1.2,
+     "min": 22,
+     "fix": "place"
     }
    ]
   },
@@ -1485,7 +1503,10 @@
      "a": "1st Floor, 13/30 East Patel Nagar, New Delhi 110008",
      "src": "https://branches.sbilife.co.in/location/delhi",
      "st": "patel-nagar",
-     "stn": "Patel Nagar"
+     "stn": "Patel Nagar",
+     "km": 1.2,
+     "min": 22,
+     "fix": "place"
     }
    ]
   },
@@ -1522,7 +1543,10 @@
      "a": "26, Transport Centre, Punjabi Bagh, New Delhi 110026",
      "src": "https://www.zomato.com/ncr/elan-bake-houz-punjabi-bagh-new-delhi",
      "st": "punjabi-bagh",
-     "stn": "Punjabi Bagh"
+     "stn": "Punjabi Bagh",
+     "km": 0.5,
+     "min": 9,
+     "fix": "place"
     }
    ]
   },
@@ -1655,7 +1679,10 @@
      "a": "No B/33, First Floor, Kuthiala Building, Connaught Place, New Delhi 110001",
      "src": "https://stores.sotc.in/locator/travel-agency-in-new-delhi/travel-agency-in-connaught-place/sotc-for-holidays-in-connaught-place-new-delhi--4fE4He/home",
      "st": "rajiv-chowk",
-     "stn": "Rajiv Chowk"
+     "stn": "Rajiv Chowk",
+     "km": 0.1,
+     "min": 3,
+     "fix": "place"
     },
     {
      "id": "thomas-cook-connaught-place--rajiv-chowk",
@@ -1696,7 +1723,10 @@
      "a": "GN-3, Second Floor, Shivaji Enclave, Rajouri Garden, Delhi 110027",
      "src": "https://theleisurespa.in/spa-in-delhi/",
      "st": "rajouri-garden",
-     "stn": "Rajouri Garden"
+     "stn": "Rajouri Garden",
+     "km": 0.6,
+     "min": 10,
+     "fix": "place"
     }
    ]
   },
