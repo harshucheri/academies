@@ -551,6 +551,29 @@ ROWS = [
     ("Kalkaji Mandir", "education-and-training", "Deshbandhu College",
      "Kalkaji Main Road, Block H, Kalkaji, New Delhi 110019",
      "https://deshbandhucollege.ac.in/", ""),
+
+    # ---- restaurants, address from the Zomato listing where the restaurant's
+    # own site publishes none (main's rule for this sector only)
+    ("Jama Masjid", "restaurant-and-kitchen", "Karim's, Jama Masjid",
+     "16, Gali Kababian, Jama Masjid, New Delhi",
+     "https://www.zomato.com/ncr/karims-jama-masjid-jama-masjid-new-delhi",
+     "Address from the Zomato listing; the restaurant's own site publishes no address."),
+    ("Khan Market", "restaurant-and-kitchen", "Gulati",
+     "6, Pandara Road Market, New Delhi",
+     "https://www.zomato.com/ncr/gulati-pandara-road-new-delhi",
+     "Address from the Zomato listing; the restaurant's own site publishes no address."),
+    ("Rajiv Chowk", "restaurant-and-kitchen", "Kake Da Hotel",
+     "67, Municipal Market, Connaught Circle, Connaught Place, New Delhi",
+     "https://www.zomato.com/ncr/kake-da-hotel-connaught-place-new-delhi",
+     "Address from the Zomato listing; the restaurant's own site publishes no address."),
+    ("Rajiv Chowk", "restaurant-and-kitchen", "Saravana Bhavan, Connaught Place",
+     "P-13, Connaught Circle, Connaught Place, New Delhi",
+     "https://www.zomato.com/ncr/saravana-bhavan-connaught-place-new-delhi",
+     "Address from the Zomato listing; the restaurant's own site publishes no address."),
+    ("Bhikaji Cama Place", "restaurant-and-kitchen", "Rajinder Da Dhaba",
+     "AB 14, Safdarjung Enclave Market, Safdarjung, New Delhi",
+     "https://www.zomato.com/ncr/rajinder-da-dhaba-safdarjung-new-delhi",
+     "Address from the Zomato listing; the restaurant's own site publishes no address."),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}

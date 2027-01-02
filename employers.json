@@ -386,6 +386,16 @@
      "fix": "primary"
     },
     {
+     "id": "rajinder-da-dhaba--bhikaji-cama-place",
+     "n": "Rajinder Da Dhaba",
+     "s": "restaurant-and-kitchen",
+     "a": "AB 14, Safdarjung Enclave Market, Safdarjung, New Delhi",
+     "src": "https://www.zomato.com/ncr/rajinder-da-dhaba-safdarjung-new-delhi",
+     "st": "bhikaji-cama-place",
+     "stn": "Bhikaji Cama Place",
+     "note": "Address from the Zomato listing; the restaurant's own site publishes no address."
+    },
+    {
      "id": "engineers-india-eil--bhikaji-cama-place",
      "n": "Engineers India (EIL)",
      "s": "corporate-office",
@@ -837,6 +847,24 @@
    ]
   },
   {
+   "slug": "jama-masjid",
+   "name": "Jama Masjid",
+   "lat": 28.65001,
+   "lon": 77.23768,
+   "employers": [
+    {
+     "id": "karim-s-jama-masjid--jama-masjid",
+     "n": "Karim's, Jama Masjid",
+     "s": "restaurant-and-kitchen",
+     "a": "16, Gali Kababian, Jama Masjid, New Delhi",
+     "src": "https://www.zomato.com/ncr/karims-jama-masjid-jama-masjid-new-delhi",
+     "st": "jama-masjid",
+     "stn": "Jama Masjid",
+     "note": "Address from the Zomato listing; the restaurant's own site publishes no address."
+    }
+   ]
+  },
+  {
    "slug": "jamia-millia-islamia",
    "name": "Jamia Millia Islamia",
    "lat": 28.563049,
@@ -1232,6 +1260,16 @@
      "km": 0.5,
      "min": 9,
      "fix": "residential"
+    },
+    {
+     "id": "gulati--khan-market",
+     "n": "Gulati",
+     "s": "restaurant-and-kitchen",
+     "a": "6, Pandara Road Market, New Delhi",
+     "src": "https://www.zomato.com/ncr/gulati-pandara-road-new-delhi",
+     "st": "khan-market",
+     "stn": "Khan Market",
+     "note": "Address from the Zomato listing; the restaurant's own site publishes no address."
     }
    ]
   },
@@ -1892,6 +1930,29 @@
      "km": 0.3,
      "min": 5,
      "fix": "restaurant"
+    },
+    {
+     "id": "kake-da-hotel--rajiv-chowk",
+     "n": "Kake Da Hotel",
+     "s": "restaurant-and-kitchen",
+     "a": "67, Municipal Market, Connaught Circle, Connaught Place, New Delhi",
+     "src": "https://www.zomato.com/ncr/kake-da-hotel-connaught-place-new-delhi",
+     "st": "rajiv-chowk",
+     "stn": "Rajiv Chowk",
+     "note": "Address from the Zomato listing; the restaurant's own site publishes no address.",
+     "km": 0.4,
+     "min": 7,
+     "fix": "place"
+    },
+    {
+     "id": "saravana-bhavan-connaught-place--rajiv-chowk",
+     "n": "Saravana Bhavan, Connaught Place",
+     "s": "restaurant-and-kitchen",
+     "a": "P-13, Connaught Circle, Connaught Place, New Delhi",
+     "src": "https://www.zomato.com/ncr/saravana-bhavan-connaught-place-new-delhi",
+     "st": "rajiv-chowk",
+     "stn": "Rajiv Chowk",
+     "note": "Address from the Zomato listing; the restaurant's own site publishes no address."
     },
     {
      "id": "social-connaught-place--rajiv-chowk",
