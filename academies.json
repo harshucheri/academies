@@ -1,6 +1,6 @@
 {
  "version": 2,
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "metroNote": "The station named is the nearest one. A distance is the venue's own only where the address is known, and the row says so; where only the area was pinned, the number is the area centre's distance to the station.",
  "worthNote": "Checkable means the awarding body's own register confirms it. Claim means the institute says so and no register was checked. Own means it issues its own certificate, which is not the same as a bad school: hotels and salons hire on the interview and the practical test.",
  "scopeNote": "Delhi only. The NCR entries that have been researched are held in outsideDelhi, so widening the app to NCR is a switch rather than a rebuild.",
@@ -24,6 +24,33 @@
      "slug": "lajpat-nagar",
      "name": "Lajpat Nagar",
      "institutes": [
+      {
+       "id": "keywest-academy--lajpat-nagar",
+       "name": "Keywest Academy",
+       "addr": "Building No. 63, 1st floor, Ring Road, Block L, Lajpat Nagar III, New Delhi 110024",
+       "addrs": [
+        "Building No. 63, 1st floor, Ring Road, Block L, Lajpat Nagar III, New Delhi 110024"
+       ],
+       "seats": "",
+       "note": "Makeup levels 1-2, hair, nails. Weekend batches. Address from its own contact page.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "Lajpat Nagar",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Keywest%20Academy%2C%20Building%20No.%2063%2C%201st%20floor%2C%20Ring%20Road%2C%20Block%20L%2C%20Lajpat%20Nagar%20III%2C%20New%20Delhi%20110024%2C%20Lajpat%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "makeup-and-beauty",
+         "name": "Makeup"
+        }
+       ]
+      },
       {
        "id": "lakme-academy-powered-by-aptech--lajpat-nagar",
        "name": "Lakme Academy powered by Aptech",
@@ -264,7 +291,7 @@
        ]
       }
      ],
-     "count": 8
+     "count": 9
     },
     {
      "slug": "rajouri-garden",
@@ -1101,38 +1128,6 @@
      "count": 1
     },
     {
-     "slug": "central-delhi",
-     "name": "Central Delhi",
-     "institutes": [
-      {
-       "id": "keywest-academy--central-delhi",
-       "name": "Keywest Academy",
-       "addr": "Building 63, 1st floor",
-       "addrs": [
-        "Building 63, 1st floor"
-       ],
-       "seats": "",
-       "note": "Makeup levels 1-2, hair, nails. Weekend batches. The street address was cut off on the page the research read.",
-       "worth": "",
-       "worthKind": "",
-       "metro": null,
-       "maps": "https://www.google.com/maps/search/?api=1&query=Keywest%20Academy%2C%20Building%2063%2C%201st%20floor%2C%20Central%20Delhi%2C%20Delhi",
-       "phone": "",
-       "addnote": "",
-       "photos": [
-        "photos/keywest-academy--central-delhi-1.jpg"
-       ],
-       "cats": [
-        {
-         "slug": "makeup-and-beauty",
-         "name": "Makeup"
-        }
-       ]
-      }
-     ],
-     "count": 1
-    },
-    {
      "slug": "chanderlok",
      "name": "Chanderlok",
      "institutes": [
@@ -1718,7 +1713,11 @@
        "note": "Professional makeup and hair, kit. Listings put the Delhi studio at Moti Bagh or Anand Niketan, but the academy's own contact page gives only its Gurgaon address, so the Delhi address is unpinned.",
        "worth": "",
        "worthKind": "",
-       "metro": null,
+       "metro": {
+        "station": "Sir M. Vishweshwaraiah Moti Bagh",
+        "km": null,
+        "basis": "area"
+       },
        "maps": null,
        "phone": "",
        "addnote": "Her own site's studio photographs are captioned for her Gurgaon and Delhi studios together, so none can be tied to this address. Photos left out on purpose, the gallery is bridal model portfolio shots and a logo card, no studio or building, so none are used here.",
@@ -3886,38 +3885,6 @@
      "count": 2
     },
     {
-     "slug": "central-delhi",
-     "name": "Central Delhi",
-     "institutes": [
-      {
-       "id": "dhmi-run-by-dpmi-vocational-institute--central-delhi",
-       "name": "DHMI (run by DPMI Vocational Institute)",
-       "addr": "",
-       "addrs": [],
-       "seats": "",
-       "note": "Franchise chain with branches outside Delhi too. The Delhi branch address was not on the page the research read.",
-       "worth": "",
-       "worthKind": "",
-       "metro": null,
-       "maps": null,
-       "phone": "",
-       "addnote": "No address. Its site carries no Delhi branch address at all, the Delhi branch is a franchise of a chain that also runs outside Delhi. Phone or an enquiry form is all there is.",
-       "photos": [
-        "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-1.jpg",
-        "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-2.jpg",
-        "photos/dhmi-run-by-dpmi-vocational-institute--central-delhi-3.jpg"
-       ],
-       "cats": [
-        {
-         "slug": "hotel-training",
-         "name": "Hotel"
-        }
-       ]
-      }
-     ],
-     "count": 1
-    },
-    {
      "slug": "dwarka-sector-3",
      "name": "Dwarka Sector 3",
      "institutes": [
@@ -4247,6 +4214,40 @@
         "photos/iihm-delhi--mohan-cooperative-1.jpg",
         "photos/iihm-delhi--mohan-cooperative-2.jpg"
        ],
+       "cats": [
+        {
+         "slug": "hotel-training",
+         "name": "Hotel"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
+     "slug": "new-ashok-nagar",
+     "name": "New Ashok Nagar",
+     "institutes": [
+      {
+       "id": "dhmi-run-by-dpmi-vocational-institute--new-ashok-nagar",
+       "name": "DHMI (run by DPMI Vocational Institute)",
+       "addr": "B-20, New Ashok Nagar, Delhi 110096",
+       "addrs": [
+        "B-20, New Ashok Nagar, Delhi 110096"
+       ],
+       "seats": "",
+       "note": "Franchise chain with branches outside Delhi too. Runs under PMTS of India like DPMI, whose Delhi campus this address is.",
+       "worth": "",
+       "worthKind": "",
+       "metro": {
+        "station": "New Ashok Nagar",
+        "km": null,
+        "basis": "walk"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=DHMI%20%28run%20by%20DPMI%20Vocational%20Institute%29%2C%20B-20%2C%20New%20Ashok%20Nagar%2C%20Delhi%20110096%2C%20New%20Ashok%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
        "cats": [
         {
          "slug": "hotel-training",
@@ -5784,8 +5785,9 @@
       {
        "id": "dpmi-vocational-institute--new-ashok-nagar",
        "name": "DPMI Vocational Institute",
-       "addr": "B-28 & B-5, New Ashok Nagar, Delhi 110096",
+       "addr": "B-20, New Ashok Nagar, Delhi 110096",
        "addrs": [
+        "B-20, New Ashok Nagar, Delhi 110096",
         "B-28 & B-5, New Ashok Nagar, Delhi 110096"
        ],
        "seats": "ANM 40; GNM 40",
@@ -5797,7 +5799,7 @@
         "km": 0.4,
         "basis": "walk"
        },
-       "maps": "https://www.google.com/maps/search/?api=1&query=DPMI%20Vocational%20Institute%2C%20B-28%20%26%20B-5%2C%20New%20Ashok%20Nagar%2C%20Delhi%20110096%2C%20New%20Ashok%20Nagar%2C%20Delhi",
+       "maps": "https://www.google.com/maps/search/?api=1&query=DPMI%20Vocational%20Institute%2C%20B-20%2C%20New%20Ashok%20Nagar%2C%20Delhi%20110096%2C%20New%20Ashok%20Nagar%2C%20Delhi",
        "phone": "",
        "addnote": "",
        "photos": [
@@ -7041,10 +7043,10 @@
    "name": "Modelling",
    "line": "Modelling and pageant training",
    "blurb": "Academies that teach modelling, grooming and pageant work in Delhi.",
-   "note": "14 entries, and the honest caveat is that no awarding body covers modelling in Delhi: every certificate here is the institute's own, and no academy publishes a seat or intake figure. Agencies that only sell portfolio shoots or charge for representation are left out; where the school is the training arm of an agency, the entry says so.",
-   "count": 14,
-   "academies": 14,
-   "institutions": 14,
+   "note": "13 entries, and the honest caveat is that no awarding body covers modelling in Delhi: every certificate here is the institute's own, and no academy publishes a seat or intake figure. Agencies that only sell portfolio shoots or charge for representation are left out; where the school is the training arm of an agency, the entry says so.",
+   "count": 13,
+   "academies": 13,
+   "institutions": 13,
    "areas": [
     {
      "slug": "karol-bagh",
@@ -7130,34 +7132,6 @@
        "maps": "https://www.google.com/maps/search/?api=1&query=Roxy%20Models%2C%20C-3/4%2C%20opposite%20Shastri%20Nagar%20metro%20station%2C%20Subhadra%20Colony%2C%20Daya%20Basti%2C%20New%20Delhi%20110035%2C%20Daya%20Basti%2C%20Delhi",
        "phone": "",
        "addnote": "Its own site publishes only portfolio albums of its models.",
-       "photos": [],
-       "cats": [
-        {
-         "slug": "modelling",
-         "name": "Modelling"
-        }
-       ]
-      }
-     ],
-     "count": 1
-    },
-    {
-     "slug": "delhi-city",
-     "name": "Delhi",
-     "institutes": [
-      {
-       "id": "g-g-modeling-academy-gng-models--delhi-city",
-       "name": "G&G Modeling Academy (GNG Models)",
-       "addr": "",
-       "addrs": [],
-       "seats": "",
-       "note": "The academy side of GNG Models, run by the photographer Praveen Bhat and the editor Reema Bhat, a modelling and grooming course, the agency's own shoots and bookings as the draw. No street address is published on either site, so this row has no map link.",
-       "worth": "",
-       "worthKind": "",
-       "metro": null,
-       "maps": null,
-       "phone": "",
-       "addnote": "Its own site publishes only a collage of its models.",
        "photos": [],
        "cats": [
         {
@@ -7686,6 +7660,40 @@
      "count": 1
     },
     {
+     "slug": "kirti-nagar",
+     "name": "Kirti Nagar",
+     "institutes": [
+      {
+       "id": "sushanto-institute-of-beauty-wellness--kirti-nagar",
+       "name": "Sushanto Institute of Beauty & Wellness",
+       "addr": "Patel Road, Kirti Nagar, Delhi 110015",
+       "addrs": [
+        "Patel Road, Kirti Nagar, Delhi 110015"
+       ],
+       "seats": "",
+       "note": "Therapist training, theory and practical, leading to SIBW certification, shorter at-your-pace spa and beauty courses. Its contact page gives Patel Road, Kirti Nagar as the Delhi address. The institute page says the physical institute moved to West Delhi after the Aerocity spa closed in 2017 and names no street, so the distance is from the Kirti Nagar centre.",
+       "worth": "Faculty hold CIBTAC, HABIA and CIDESCO certifications, but the institute itself is on neither register, so the certificate is SIBW's own.",
+       "worthKind": "own",
+       "metro": {
+        "station": "Kirti Nagar",
+        "km": null,
+        "basis": "address"
+       },
+       "maps": "https://www.google.com/maps/search/?api=1&query=Sushanto%20Institute%20of%20Beauty%20%26%20Wellness%2C%20Patel%20Road%2C%20Kirti%20Nagar%2C%20Delhi%20110015%2C%20Kirti%20Nagar%2C%20Delhi",
+       "phone": "",
+       "addnote": "",
+       "photos": [],
+       "cats": [
+        {
+         "slug": "spa-and-wellness",
+         "name": "Spa"
+        }
+       ]
+      }
+     ],
+     "count": 1
+    },
+    {
      "slug": "lajpat-nagar",
      "name": "Lajpat Nagar",
      "institutes": [
@@ -8023,34 +8031,6 @@
          "slug": "makeup-and-beauty",
          "name": "Makeup"
         },
-        {
-         "slug": "spa-and-wellness",
-         "name": "Spa"
-        }
-       ]
-      }
-     ],
-     "count": 1
-    },
-    {
-     "slug": "west-delhi",
-     "name": "West Delhi",
-     "institutes": [
-      {
-       "id": "sushanto-institute-of-beauty-wellness--west-delhi",
-       "name": "Sushanto Institute of Beauty & Wellness",
-       "addr": "",
-       "addrs": [],
-       "seats": "",
-       "note": "Therapist training, theory and practical, leading to SIBW certification, shorter at-your-pace spa and beauty courses. The site gives the area only, the institute records that its Aerocity spa closed in 2017 and the physical institute moved to West Delhi, so there is no address to pin.",
-       "worth": "Faculty hold CIBTAC, HABIA and CIDESCO certifications, but the institute itself is on neither register, so the certificate is SIBW's own.",
-       "worthKind": "own",
-       "metro": null,
-       "maps": null,
-       "phone": "",
-       "addnote": "No address. Its own page says the institute moved to West Delhi and gives no street. It also says the original Aerocity spa closed in 2017. Area-level only, as the app already shows. Three of the four images are placeholder letter tiles and the fourth is a portrait. No photograph of the institute. Its own site carries product and graphic imagery, not the institute.",
-       "photos": [],
-       "cats": [
         {
          "slug": "spa-and-wellness",
          "name": "Spa"
@@ -10207,6 +10187,17 @@
    "note": "Not Delhi. Certificate in Trade Fair Management, any graduate. Diploma, BA/B.Sc/BBA. Advanced Diploma, industry experience. Diploma in 3D Design. Advertises a 100% job guarantee, which is marketing.",
    "worth": "A registered non-profit education and trade-promotion body. Certificates are its own.",
    "cats": []
+  },
+  {
+   "category": "modelling",
+   "name": "G&G Modeling Academy (GNG Models)",
+   "addr": "",
+   "area": "Delhi",
+   "note": "The academy side of GNG Models, run by the photographer Praveen Bhat and the editor Reema Bhat, a modelling and grooming course, the agency's own shoots and bookings as the draw. Its own contact page gives Barola Sector 49, Noida, pin 201301, so it is an NCR academy, held out of the Delhi list.",
+   "worth": "",
+   "cats": [
+    "modelling"
+   ]
   },
   {
    "category": "cruise",

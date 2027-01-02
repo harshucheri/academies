@@ -18,6 +18,13 @@ let showAllAreas = false;
 
 /* One row: the name, a Maps button that is a button, and a strip of photographs.
    Everything else lives behind the name, for the reader who wants it. */
+/* A row with no Maps link of its own still gets a button: a search on its own
+   name, which lands on the place without inventing an address for it. */
+function mapsSearch(e) {
+  const q = [e.name, e.addr, 'Delhi'].filter(Boolean).join(', ');
+  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+}
+
 function metroLabel(m) {
   if (!m) return 'Open in Maps';
   if (m.km == null) return m.station;
@@ -66,9 +73,7 @@ function entryHTML(e, catSlug) {
   return `<article class="entry" data-id="${esc(e.id)}">
     <div class="e-head">
       <button class="e-name" aria-expanded="false">${esc(e.name)}<span class="e-more" aria-hidden="true"></span>${e.kind ? `<span class="e-kind ${/^free/i.test(e.kind) ? 'free' : 'paid'}">${esc(e.kind)}</span>` : ''}</button>
-      ${e.maps
-        ? `<a class="mapbtn" href="${esc(e.maps)}" target="_blank" rel="noopener noreferrer"><span class="mapbtn-k">Maps</span><span class="mapbtn-m">${esc(metroLabel(e.metro))}</span></a>`
-        : `<span class="mapbtn off"><span class="mapbtn-k">No address</span>${e.metro ? `<span class="mapbtn-m">${esc(metroLabel(e.metro))}</span>` : ''}</span>`}
+      <a class="mapbtn" href="${esc(e.maps || mapsSearch(e))}" target="_blank" rel="noopener noreferrer"><span class="mapbtn-k">Maps</span>${e.metro ? `<span class="mapbtn-m">${esc(metroLabel(e.metro))}</span>` : ''}</a>
     </div>
     ${shotsHTML(e)}
     ${detailHTML(e, catSlug)}
