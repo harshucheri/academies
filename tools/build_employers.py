@@ -7,7 +7,10 @@ Nothing here is inferred: a row exists because a page said where that employer i
 A tower or pocket whose tenants could not be named one by one is a cluster row,
 marked as one, rather than filled with guesses.
 """
-import json, math, os, re
+import json, math, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from station_names import canon, alias_text
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -589,7 +592,7 @@ ROWS = [
     ("Hauz Khas", "tattoo-studio", "Sea of Ink Tattoos, Hauz Khas",
      "Building Number 12, First Floor, Hauz Khas Village, New Delhi 110016",
      "https://seaofinktattoos.com/contact-us", ""),
-    ("Punjabi Bagh", "tattoo-studio", "Sea of Ink Tattoos, Punjabi Bagh",
+    ("Punjabi Bagh West", "tattoo-studio", "Sea of Ink Tattoos, Punjabi Bagh",
      "23, N W Avenue Road, Club Road, West Punjabi Bagh, New Delhi 110026",
      "https://seaofinktattoos.com/contact-us", ""),
 
@@ -715,8 +718,9 @@ def main():
     stations = {}
     for station, sector, name, addr, src, note in ROWS + [(c[0], c[1], c[2], c[3], c[4], c[5]) for c in CLUSTERS]:
         is_cluster = any(c[2] == name and c[0] == station for c in CLUSTERS)
+        station = canon(station)
         st = stations.setdefault(station, {
-            "slug": station_slug(station), "name": station,
+            "slug": station_slug(station), "name": station, "al": alias_text(station),
             "lat": net.get(station, {}).get("lat"), "lon": net.get(station, {}).get("lon"),
             "employers": []})
         row = {"id": f"{slugify(name)}--{station_slug(station)}", "n": name, "s": sector,

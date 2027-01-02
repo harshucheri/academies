@@ -312,7 +312,7 @@ function matchEmployers(q) {
 
 function matchStations(q) {
   const needle = q.trim().toLowerCase();
-  return (EMP ? EMP.stations : []).filter((s) => s.name.toLowerCase().includes(needle));
+  return (EMP ? EMP.stations : []).filter((s) => `${s.name} ${s.al || ""}`.toLowerCase().includes(needle));
 }
 
 function employerRow(e, show) {
@@ -501,7 +501,7 @@ function search(q) {
     for (const c of DATA.categories) {
       for (const a of c.areas) {
         for (const e of a.institutes) {
-          const hay = `${e.name} ${a.name} ${e.addr} ${c.name}`.toLowerCase();
+          const hay = `${e.name} ${a.name} ${e.addr} ${c.name} ${(e.metro && e.metro.station) || ""} ${(e.metro && e.metro.was) || ""}`.toLowerCase();
           if (hay.includes(needle)) hits.push({ href: `#/c/${c.slug}/a/${a.slug}`, name: e.name, meta: `${a.name} \u00b7 ${c.name} \u00b7 Intern` });
         }
       }
@@ -510,10 +510,10 @@ function search(q) {
   if (EMP) {
     for (const s of EMP.stations) {
       for (const e of s.employers) {
-        const hay = `${e.n} ${e.a} ${sectorName(e.s)} ${s.name}`.toLowerCase();
+        const hay = `${e.n} ${e.a} ${sectorName(e.s)} ${s.name} ${s.al || ""}`.toLowerCase();
         if (hay.includes(needle)) hits.push({ href: `#/emp/s/${s.slug}`, name: e.n, meta: `${sectorName(e.s)} \u00b7 ${s.name} \u00b7 Employee` });
       }
-      if (s.name.toLowerCase().includes(needle) && s.employers.length) {
+      if (`${s.name} ${s.al || ""}`.toLowerCase().includes(needle) && s.employers.length) {
         hits.push({ href: `#/emp/s/${s.slug}`, name: s.name, meta: `Station \u00b7 ${s.employers.length} ${s.employers.length === 1 ? 'employer' : 'employers'} \u00b7 Employee` });
       }
     }

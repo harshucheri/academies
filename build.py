@@ -16,13 +16,16 @@ area only and no metro station at all, rather than a guessed one.
 """
 import datetime
 import hashlib
-import json
+import json, sys
 import math
 import os
 import re
 import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "tools"))
+from station_names import canon  # noqa: E402
+
 STATIONS = json.load(open(os.path.join(HERE, "stations.json")))
 
 # DMRC lists these two as "Station Closed" (checked 9 Dec 2026), so they are
@@ -1488,9 +1491,12 @@ PHOTO_NOTE['esic-medical-college-and-hospital--basaidarapur'] = (
 
 STATION_LABEL = {
     "Barakhambha Road": "Barakhamba Road",
-    "Mayur Vihar - I": "Mayur Vihar Phase 1",
+    "Mayur Vihar - I": "Mayur Vihar-I",
+    "Mayur Vihar Phase 1": "Mayur Vihar-I",
     "Peera Garhi": "Peeragarhi",
     "Trilokpuri-Sanjay Lake": "Trilokpuri Sanjay Lake",
+    "Dr Baba Saheb Ambedkar Hospital": "Dr. Baba Saheb Ambedkar Hospital",
+    "Jasola-Apollo": "Jasola Apollo",
 }
 
 
@@ -3132,8 +3138,12 @@ def build():
         if r["nometro"]:
             r["metro"] = None
         elif r["station"]:
-            r["metro"] = {"station": STATION_LABEL.get(r["station"], r["station"]),
+            _raw = r["station"]
+            _lab = canon(STATION_LABEL.get(_raw, _raw))
+            r["metro"] = {"station": _lab,
                           "km": r["km"], "basis": r["basis"] or "walk"}
+            if _lab != _raw:
+                r["metro"]["was"] = _raw
         else:
             # The station comes from the address's own locality where the address names one; the
             # distance is left empty either way, because the point measured from is a centroid and
@@ -3150,8 +3160,12 @@ def build():
             _src = _slug or r["area"]
             lat, lon = AREAS[_src][1], AREAS[_src][2]
             st, _centroid_km = nearest(lat, lon)
-            r["metro"] = {"station": STATION_LABEL.get(st, st), "km": None,
+            _raw = st
+            _lab = canon(STATION_LABEL.get(_raw, _raw))
+            r["metro"] = {"station": _lab, "km": None,
                           "basis": "address" if _slug else "area"}
+            if _lab != _raw:
+                r["metro"]["was"] = _raw
         r["maps"] = maps_url(r["name"], r["addrs"][0] if r["addrs"] else "", r["areaName"]) if r["addrs"] else None
         _mf = by_id(MAPS_FIX, r["id"], _prev)
         if _mf:

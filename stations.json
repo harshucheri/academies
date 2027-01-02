@@ -1,6 +1,6 @@
 [
  {
-  "name": "A.I.I.M.S.",
+  "name": "AIIMS",
   "lat": 28.56686,
   "lon": 77.207806,
   "lines": ""
@@ -72,7 +72,7 @@
   "lines": ""
  },
  {
-  "name": "Barakhambha Road",
+  "name": "Barakhamba Road",
   "lat": 28.629768,
   "lon": 77.225005,
   "lines": ""
@@ -126,7 +126,7 @@
   "lines": ""
  },
  {
-  "name": "Chawri Bazaar",
+  "name": "Chawri Bazar",
   "lat": 28.649265,
   "lon": 77.226515,
   "lines": ""
@@ -234,6 +234,12 @@
   "lines": "Red"
  },
  {
+  "name": "Dr. Baba Saheb Ambedkar Hospital",
+  "lat": 28.714957,
+  "lon": 77.115385,
+  "lines": ""
+ },
+ {
   "name": "Duhai",
   "lat": 28.727017,
   "lon": 77.471407,
@@ -324,15 +330,9 @@
   "lines": ""
  },
  {
-  "name": "East Vinod Nagar - Mayur Vihar - II",
+  "name": "East Vinod Nagar - Mayur Vihar-II",
   "lat": 28.620044,
   "lon": 77.305407,
-  "lines": ""
- },
- {
-  "name": "GTB Nagar",
-  "lat": 28.698133,
-  "lon": 77.2064,
   "lines": ""
  },
  {
@@ -390,6 +390,12 @@
   "lines": ""
  },
  {
+  "name": "Guru Tegh Bahadur Nagar",
+  "lat": 28.698133,
+  "lon": 77.2064,
+  "lines": ""
+ },
+ {
   "name": "Haiderpur Badli Mor",
   "lat": 28.72994,
   "lon": 77.149104,
@@ -432,7 +438,7 @@
   "lines": ""
  },
  {
-  "name": "IIT Delhi",
+  "name": "IIT",
   "lat": 28.547012,
   "lon": 77.194555,
   "lines": ""
@@ -660,7 +666,7 @@
   "lines": ""
  },
  {
-  "name": "Lal Quila",
+  "name": "Lal Qila",
   "lat": 28.657483,
   "lon": 77.236661,
   "lines": ""
@@ -696,9 +702,21 @@
   "lines": ""
  },
  {
+  "name": "Maharaja Surajmal Stadium",
+  "lat": 28.681877,
+  "lon": 77.074,
+  "lines": ""
+ },
+ {
   "name": "Majlis Park",
   "lat": 28.724403,
   "lon": 77.181841,
+  "lines": ""
+ },
+ {
+  "name": "Major Mohit Sharma Rajendra Nagar",
+  "lat": 28.677611,
+  "lon": 77.358143,
   "lines": ""
  },
  {
@@ -738,16 +756,16 @@
   "lines": ""
  },
  {
-  "name": "Mayur Vihar - I",
-  "lat": 28.603642,
-  "lon": 77.290932,
-  "lines": ""
- },
- {
   "name": "Mayur Vihar Extension",
   "lat": 28.59419,
   "lon": 77.29462,
   "lines": "Blue"
+ },
+ {
+  "name": "Mayur Vihar-I",
+  "lat": 28.603642,
+  "lon": 77.290932,
+  "lines": ""
  },
  {
   "name": "Millennium City Centre Gurugram",
@@ -1038,12 +1056,6 @@
   "lines": ""
  },
  {
-  "name": "North Pitampura - Prashant Vihar",
-  "lat": 28.713074,
-  "lon": 77.138731,
-  "lines": ""
- },
- {
   "name": "Okhla Bird Sanctuary",
   "lat": 28.552942,
   "lon": 77.321595,
@@ -1104,7 +1116,7 @@
   "lines": ""
  },
  {
-  "name": "Peera Garhi",
+  "name": "Peeragarhi",
   "lat": 28.679807,
   "lon": 77.092679,
   "lines": ""
@@ -1134,7 +1146,7 @@
   "lines": ""
  },
  {
-  "name": "Punjabi Bagh",
+  "name": "Punjabi Bagh East",
   "lat": 28.672995,
   "lon": 77.146124,
   "lines": ""
@@ -1179,12 +1191,6 @@
   "name": "Rajdhani Park",
   "lat": 28.682309,
   "lon": 77.043944,
-  "lines": ""
- },
- {
-  "name": "Rajendra Nagar",
-  "lat": 28.677611,
-  "lon": 77.358143,
   "lines": ""
  },
  {
@@ -1233,12 +1239,6 @@
   "name": "Rohini Sector 18, 19",
   "lat": 28.73838,
   "lon": 77.139853,
-  "lines": ""
- },
- {
-  "name": "Rohini West",
-  "lat": 28.714957,
-  "lon": 77.115385,
   "lines": ""
  },
  {
@@ -1464,12 +1464,6 @@
   "lines": ""
  },
  {
-  "name": "Surajmal Stadium",
-  "lat": 28.681877,
-  "lon": 77.074,
-  "lines": ""
- },
- {
   "name": "Tagore Garden",
   "lat": 28.643726,
   "lon": 77.11282,
@@ -1533,6 +1527,12 @@
   "name": "Uttam Nagar West",
   "lat": 28.621757,
   "lon": 77.055712,
+  "lines": ""
+ },
+ {
+  "name": "Uttari Pitampura-Prashant Vihar",
+  "lat": 28.713074,
+  "lon": 77.138731,
   "lines": ""
  },
  {

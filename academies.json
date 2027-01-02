@@ -1502,7 +1502,7 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "GTB Nagar",
+        "station": "Guru Tegh Bahadur Nagar",
         "km": null,
         "basis": "address"
        },
@@ -1613,7 +1613,7 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Mayur Vihar Phase 1",
+        "station": "Mayur Vihar-I",
         "km": null,
         "basis": "address"
        },
@@ -1922,7 +1922,7 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "North Pitampura - Prashant Vihar",
+        "station": "Uttari Pitampura-Prashant Vihar",
         "km": null,
         "basis": "address"
        },
@@ -1991,7 +1991,7 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Rohini West",
+        "station": "Dr. Baba Saheb Ambedkar Hospital",
         "km": null,
         "basis": "area"
        },
@@ -2102,7 +2102,7 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Rohini West",
+        "station": "Dr. Baba Saheb Ambedkar Hospital",
         "km": null,
         "basis": "address"
        },
@@ -3834,7 +3834,7 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Rohini West",
+        "station": "Dr. Baba Saheb Ambedkar Hospital",
         "km": null,
         "basis": "address"
        },
@@ -3865,7 +3865,7 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Rohini West",
+        "station": "Dr. Baba Saheb Ambedkar Hospital",
         "km": null,
         "basis": "address"
        },
@@ -6062,9 +6062,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Dr Baba Saheb Ambedkar Hospital",
+        "station": "Dr. Baba Saheb Ambedkar Hospital",
         "km": 0.5,
-        "basis": "walk"
+        "basis": "walk",
+        "was": "Dr Baba Saheb Ambedkar Hospital"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Rajiv%20Gandhi%20Cancer%20Institute%20College%20of%20Nursing%2C%20D-18%2C%20Sector%205%2C%20Rohini%2C%20Delhi%20110085%2C%20Rohini%20Sector%205%2C%20Delhi",
        "phone": "",
@@ -6172,9 +6173,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Jasola-Apollo",
+        "station": "Jasola Apollo",
         "km": 0.2,
-        "basis": "walk"
+        "basis": "walk",
+        "was": "Jasola-Apollo"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Indraprastha%20Apollo%20College%20of%20Nursing%2C%20Indraprastha%20Apollo%20Hospitals%2C%20Mathura%20Road%2C%20Sarita%20Vihar%2C%20Jasola%20Vihar%2C%20New%20Delhi%20110076%20%28hospital%27s%20own%20site%29.%20The%20Nursing%20Council%20prints%20Sarita%20Vihar%20110044%20for%20the%20Apollo%20school%20-%20same%20campus%2C%20one%20of%20the%20two%20pins%20is%20wrong%3B%20the%20hospital%27s%20own%20110076%20is%20the%20safer%20one.%2C%20Sarita%20Vihar%2C%20Delhi",
        "phone": "",
@@ -6397,7 +6399,8 @@
        "metro": {
         "station": "Trilokpuri Sanjay Lake",
         "km": 1.7,
-        "basis": "walk"
+        "basis": "walk",
+        "was": "Trilokpuri-Sanjay Lake"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Dharamshila%20Narayana%20College%20of%20Nursing%2C%20Vasundhara%20Enclave%2C%20New%20Delhi%20110096%2C%20Vasundhara%20Enclave%2C%20Delhi",
        "phone": "",
@@ -6873,7 +6876,7 @@
        "worth": "States accreditation by City and Guilds, ProChef certification from the Culinary Institute of America.",
        "worthKind": "claim",
        "metro": {
-        "station": "IIT Delhi",
+        "station": "IIT",
         "km": null,
         "basis": "address"
        },
@@ -7342,9 +7345,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "North Pitampura - Prashant Vihar",
+        "station": "Uttari Pitampura-Prashant Vihar",
         "km": null,
-        "basis": "area"
+        "basis": "area",
+        "was": "North Pitampura - Prashant Vihar"
        },
        "maps": null,
        "phone": "",
@@ -8207,9 +8211,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Punjabi Bagh",
+        "station": "Punjabi Bagh East",
         "km": null,
-        "basis": "area"
+        "basis": "area",
+        "was": "Punjabi Bagh"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Sea%20of%20Ink%20Tattoos%20Academy%2C%2023%2C%20N%20W%20Avenue%20Road%2C%20Club%20Road%2C%20Punjabi%20Bagh%2C%20New%20Delhi%20110026%2C%20Punjabi%20Bagh%2C%20Delhi",
        "phone": "",
@@ -8933,9 +8938,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "GTB Nagar",
+        "station": "Guru Tegh Bahadur Nagar",
         "km": null,
-        "basis": "area"
+        "basis": "area",
+        "was": "GTB Nagar"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=DCOP%20-%20Delhi%20College%20of%20Photography%2C%201st%20Floor%2C%2057-58%20Outram%20Lines%2C%20Kingsway%20Camp%2C%20New%20Delhi%20110009%2C%20Kingsway%20Camp%2C%20Delhi",
        "phone": "",
@@ -9669,9 +9675,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Rohini West",
+        "station": "Dr. Baba Saheb Ambedkar Hospital",
         "km": null,
-        "basis": "area"
+        "basis": "area",
+        "was": "Rohini West"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Phoenix%20Theatre-in-Education%20Company%2C%20G-18/36%2C%203rd%20Floor%2C%20Sector%2015%2C%20Rohini%2C%20Delhi%20110089%2C%20Rohini%20Sector%2015%2C%20Delhi",
        "phone": "",
@@ -9791,9 +9798,10 @@
        "worthKind": "checkable",
        "kind": "Government college",
        "metro": {
-        "station": "A.I.I.M.S.",
+        "station": "AIIMS",
         "km": null,
-        "basis": "address"
+        "basis": "address",
+        "was": "A.I.I.M.S."
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=All%20India%20Institute%20of%20Medical%20Sciences%20%28AIIMS%29%2C%20Ansari%20Nagar%20East%2C%20Sri%20Aurobindo%20Marg%2C%20New%20Delhi%20110029%2C%20Ansari%20Nagar%2C%20Delhi",
        "phone": "011-26588500",
@@ -9821,9 +9829,10 @@
        "worthKind": "checkable",
        "kind": "Government college",
        "metro": {
-        "station": "A.I.I.M.S.",
+        "station": "AIIMS",
         "km": null,
-        "basis": "address"
+        "basis": "address",
+        "was": "A.I.I.M.S."
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Vardhman%20Mahavir%20Medical%20College%20%28VMMC%29%2C%20NH%2048%2C%20near%20AIIMS%20Hospital%2C%20Ansari%20Nagar%20West%2C%20New%20Delhi%20110029%2C%20Ansari%20Nagar%2C%20Delhi",
        "phone": "011-26165060",
@@ -10152,9 +10161,10 @@
        "worthKind": "checkable",
        "kind": "Government college",
        "metro": {
-        "station": "Rohini West",
+        "station": "Dr. Baba Saheb Ambedkar Hospital",
         "km": null,
-        "basis": "address"
+        "basis": "address",
+        "was": "Rohini West"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Dr%20Baba%20Saheb%20Ambedkar%20Medical%20College%2C%20Sector%206%20Road%2C%20near%20the%20metro%20station%2C%20Sector%206%2C%20Rohini%2C%20New%20Delhi%20110085%2C%20Rohini%20Sector%206%2C%20Delhi",
        "phone": "011-27055585",

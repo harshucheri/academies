@@ -208,40 +208,9 @@
  ],
  "stations": [
   {
-   "slug": "aiims",
-   "name": "A.I.I.M.S.",
-   "lat": 28.56686,
-   "lon": 77.207806,
-   "employers": [
-    {
-     "id": "aiims--aiims",
-     "n": "AIIMS",
-     "s": "hospital-and-diagnostics",
-     "a": "Ansari Nagar, New Delhi 110029",
-     "src": "https://www.aiims.edu/index.php/en/aiims-contact-us",
-     "st": "aiims",
-     "stn": "A.I.I.M.S.",
-     "km": 1.4,
-     "min": 25,
-     "fix": "station"
-    },
-    {
-     "id": "safdarjung-hospital--aiims",
-     "n": "Safdarjung Hospital",
-     "s": "hospital-and-diagnostics",
-     "a": "Ansari Nagar West, New Delhi 110029",
-     "src": "https://vmmc-sjh.mohfw.gov.in/safdarjung-hospital",
-     "st": "aiims",
-     "stn": "A.I.I.M.S.",
-     "km": 0.6,
-     "min": 11,
-     "fix": "neighbourhood"
-    }
-   ]
-  },
-  {
    "slug": "adarsh-nagar",
    "name": "Adarsh Nagar",
+   "al": "",
    "lat": 28.71658,
    "lon": 77.170422,
    "employers": [
@@ -257,107 +226,141 @@
    ]
   },
   {
-   "slug": "barakhambha-road",
-   "name": "Barakhambha Road",
+   "slug": "aiims",
+   "name": "AIIMS",
+   "al": "A.I.I.M.S.",
+   "lat": 28.56686,
+   "lon": 77.207806,
+   "employers": [
+    {
+     "id": "aiims--aiims",
+     "n": "AIIMS",
+     "s": "hospital-and-diagnostics",
+     "a": "Ansari Nagar, New Delhi 110029",
+     "src": "https://www.aiims.edu/index.php/en/aiims-contact-us",
+     "st": "aiims",
+     "stn": "AIIMS",
+     "km": 1.4,
+     "min": 25,
+     "fix": "station"
+    },
+    {
+     "id": "safdarjung-hospital--aiims",
+     "n": "Safdarjung Hospital",
+     "s": "hospital-and-diagnostics",
+     "a": "Ansari Nagar West, New Delhi 110029",
+     "src": "https://vmmc-sjh.mohfw.gov.in/safdarjung-hospital",
+     "st": "aiims",
+     "stn": "AIIMS",
+     "km": 0.6,
+     "min": 11,
+     "fix": "neighbourhood"
+    }
+   ]
+  },
+  {
+   "slug": "barakhamba-road",
+   "name": "Barakhamba Road",
+   "al": "Barakhambha Road",
    "lat": 28.629768,
    "lon": 77.225005,
    "employers": [
     {
-     "id": "exl-service--barakhambha-road",
+     "id": "exl-service--barakhamba-road",
      "n": "EXL Service",
      "s": "sales-and-call-centres",
      "a": "101-102, 1st Floor, New Delhi House, 27 Barakhamba Road, New Delhi 110001",
      "src": "https://exlcares.exlservice.com/home/contact/connect-with-us",
-     "st": "barakhambha-road",
-     "stn": "Barakhambha Road"
+     "st": "barakhamba-road",
+     "stn": "Barakhamba Road"
     },
     {
-     "id": "genpact--barakhambha-road",
+     "id": "genpact--barakhamba-road",
      "n": "Genpact",
      "s": "sales-and-call-centres",
      "a": "12A, Ground Floor, Prakash Deep Building 7, Tolstoy Marg, New Delhi 110001",
      "src": "https://www.genpact.com/about-us/locations",
-     "st": "barakhambha-road",
-     "stn": "Barakhambha Road"
+     "st": "barakhamba-road",
+     "stn": "Barakhamba Road"
     },
     {
-     "id": "sbi-life-insurance-amba-deep-building--barakhambha-road",
+     "id": "sbi-life-insurance-amba-deep-building--barakhamba-road",
      "n": "SBI Life Insurance, Amba Deep Building",
      "s": "sales-and-call-centres",
      "a": "901-911, 9th Floor, Amba Deep Building, 14 Kasturba Gandhi Marg, New Delhi 110001",
      "src": "https://branches.sbilife.co.in/location/delhi",
-     "st": "barakhambha-road",
-     "stn": "Barakhambha Road",
+     "st": "barakhamba-road",
+     "stn": "Barakhamba Road",
      "km": 0.3,
      "min": 5,
      "fix": "place"
     },
     {
-     "id": "sbi-life-insurance-statesman-house--barakhambha-road",
+     "id": "sbi-life-insurance-statesman-house--barakhamba-road",
      "n": "SBI Life Insurance, Statesman House",
      "s": "sales-and-call-centres",
      "a": "2nd Floor, B-201A to B-201G, The Statesman House, Barakhamba Road, New Delhi 110001",
      "src": "https://branches.sbilife.co.in/location/delhi",
-     "st": "barakhambha-road",
-     "stn": "Barakhambha Road",
+     "st": "barakhamba-road",
+     "stn": "Barakhamba Road",
      "note": "The insurer's own locator places it at Barakhamba Road metro.",
      "km": 0.3,
      "min": 5,
      "fix": "place"
     },
     {
-     "id": "the-lalit-new-delhi--barakhambha-road",
+     "id": "the-lalit-new-delhi--barakhamba-road",
      "n": "The LaLiT New Delhi",
      "s": "hotel",
      "a": "Barakhamba Avenue, Connaught Place, New Delhi 110001",
      "src": "https://www.thelalit.com/the-lalit-delhi/contact-us/",
-     "st": "barakhambha-road",
-     "stn": "Barakhambha Road",
+     "st": "barakhamba-road",
+     "stn": "Barakhamba Road",
      "km": 0.0,
      "min": 1,
      "fix": "station"
     },
     {
-     "id": "geetanjali-salon-scindia-house--barakhambha-road",
+     "id": "geetanjali-salon-scindia-house--barakhamba-road",
      "n": "Geetanjali Salon, Scindia House",
      "s": "salon",
      "a": "No 7, Scindia House, Block N, New Delhi 110001",
      "src": "https://salons.geetanjalisalon.com/",
-     "st": "barakhambha-road",
-     "stn": "Barakhambha Road"
+     "st": "barakhamba-road",
+     "stn": "Barakhamba Road"
     },
     {
-     "id": "parikrama-the-revolving-restaurant--barakhambha-road",
+     "id": "parikrama-the-revolving-restaurant--barakhamba-road",
      "n": "Parikrama, The Revolving Restaurant",
      "s": "restaurant-and-kitchen",
      "a": "22 Antriksh Bhawan, Kasturba Gandhi Marg, Connaught Place, New Delhi 110001",
      "src": "https://www.zomato.com/ncr/parikrama-the-revolving-restaurant-connaught-place-new-delhi",
-     "st": "barakhambha-road",
-     "stn": "Barakhambha Road",
+     "st": "barakhamba-road",
+     "stn": "Barakhamba Road",
      "km": 0.9,
      "min": 16,
      "fix": "bus_stop"
     },
     {
-     "id": "hindustan-times-ht-house--barakhambha-road",
+     "id": "hindustan-times-ht-house--barakhamba-road",
      "n": "Hindustan Times (HT House)",
      "s": "media-and-broadcast",
      "a": "Hindustan Times House, 18-20 Kasturba Gandhi Marg, New Delhi 110001",
      "src": "https://www.hindustantimes.com/contact-us",
-     "st": "barakhambha-road",
-     "stn": "Barakhambha Road",
+     "st": "barakhamba-road",
+     "stn": "Barakhamba Road",
      "km": 0.3,
      "min": 5,
      "fix": "place"
     },
     {
-     "id": "the-statesman-statesman-house--barakhambha-road",
+     "id": "the-statesman-statesman-house--barakhamba-road",
      "n": "The Statesman (Statesman House)",
      "s": "media-and-broadcast",
      "a": "Statesman House, 148 Barakhamba Road, New Delhi 110001",
      "src": "https://www.thestatesman.com/contact-us",
-     "st": "barakhambha-road",
-     "stn": "Barakhambha Road",
+     "st": "barakhamba-road",
+     "stn": "Barakhamba Road",
      "km": 0.1,
      "min": 2,
      "fix": "bus_stop"
@@ -367,6 +370,7 @@
   {
    "slug": "bhikaji-cama-place",
    "name": "Bhikaji Cama Place",
+   "al": "",
    "lat": 28.570262,
    "lon": 77.187871,
    "employers": [
@@ -443,6 +447,7 @@
   {
    "slug": "delhi-aerocity",
    "name": "Delhi Aerocity",
+   "al": "",
    "lat": 28.548779,
    "lon": 77.120795,
    "employers": [
@@ -511,6 +516,7 @@
   {
    "slug": "delhi-gate",
    "name": "Delhi Gate",
+   "al": "",
    "lat": 28.639217,
    "lon": 77.24078,
    "employers": [
@@ -543,6 +549,7 @@
   {
    "slug": "dilshad-garden",
    "name": "Dilshad Garden",
+   "al": "",
    "lat": 28.67587,
    "lon": 77.32145,
    "employers": [
@@ -563,6 +570,7 @@
   {
    "slug": "durgabai-deshmukh-south-campus",
    "name": "Durgabai Deshmukh South Campus",
+   "al": "",
    "lat": 28.58937,
    "lon": 77.16939,
    "employers": [
@@ -580,6 +588,7 @@
   {
    "slug": "dwarka-sector-10",
    "name": "Dwarka Sector 10",
+   "al": "",
    "lat": 28.581058,
    "lon": 77.0575,
    "employers": [
@@ -600,6 +609,7 @@
   {
    "slug": "dwarka-sector-13",
    "name": "Dwarka Sector 13",
+   "al": "",
    "lat": 28.597009,
    "lon": 77.033541,
    "employers": [
@@ -620,6 +630,7 @@
   {
    "slug": "dwarka-sector-14",
    "name": "Dwarka Sector 14",
+   "al": "",
    "lat": 28.602222,
    "lon": 77.025976,
    "employers": [
@@ -652,6 +663,7 @@
   {
    "slug": "ghitorni",
    "name": "Ghitorni",
+   "al": "",
    "lat": 28.493751,
    "lon": 77.149187,
    "employers": [
@@ -670,6 +682,7 @@
   {
    "slug": "green-park",
    "name": "Green Park",
+   "al": "",
    "lat": 28.558007,
    "lon": 77.206793,
    "employers": [
@@ -685,31 +698,32 @@
    ]
   },
   {
-   "slug": "gtb-nagar",
-   "name": "GTB Nagar",
+   "slug": "guru-tegh-bahadur-nagar",
+   "name": "Guru Tegh Bahadur Nagar",
+   "al": "GTB Nagar",
    "lat": 28.698133,
    "lon": 77.2064,
    "employers": [
     {
-     "id": "kirori-mal-college--gtb-nagar",
+     "id": "kirori-mal-college--guru-tegh-bahadur-nagar",
      "n": "Kirori Mal College",
      "s": "education-and-training",
      "a": "University of Delhi, Delhi 110007",
      "src": "https://www.kmc.du.ac.in/home/subhomepage/1/130/126/All/All/202",
-     "st": "gtb-nagar",
-     "stn": "GTB Nagar",
+     "st": "guru-tegh-bahadur-nagar",
+     "stn": "Guru Tegh Bahadur Nagar",
      "km": 0.8,
      "min": 14,
      "fix": "bus_stop"
     },
     {
-     "id": "shri-ram-college-of-commerce--gtb-nagar",
+     "id": "shri-ram-college-of-commerce--guru-tegh-bahadur-nagar",
      "n": "Shri Ram College of Commerce",
      "s": "education-and-training",
      "a": "Maurice Nagar, University of Delhi, Delhi 110007",
      "src": "https://srcc.edu/contact-us",
-     "st": "gtb-nagar",
-     "stn": "GTB Nagar",
+     "st": "guru-tegh-bahadur-nagar",
+     "stn": "Guru Tegh Bahadur Nagar",
      "km": 1.6,
      "min": 29,
      "fix": "college"
@@ -719,6 +733,7 @@
   {
    "slug": "harkesh-nagar-okhla",
    "name": "Harkesh Nagar Okhla",
+   "al": "",
    "lat": 28.542934,
    "lon": 77.275041,
    "employers": [
@@ -762,6 +777,7 @@
   {
    "slug": "hauz-khas",
    "name": "Hauz Khas",
+   "al": "",
    "lat": 28.544256,
    "lon": 77.206707,
    "employers": [
@@ -816,28 +832,29 @@
    ]
   },
   {
-   "slug": "iit-delhi",
-   "name": "IIT Delhi",
+   "slug": "iit",
+   "name": "IIT",
+   "al": "IIT Delhi",
    "lat": 28.547012,
    "lon": 77.194555,
    "employers": [
     {
-     "id": "theobroma-sda-community-centre--iit-delhi",
+     "id": "theobroma-sda-community-centre--iit",
      "n": "Theobroma, SDA Community Centre",
      "s": "bakery",
      "a": "Shop No 2, Ground Floor, C-11, Safdarjung Development Area Community Centre, New Delhi 110016",
      "src": "https://theobroma.in/store-locator/new-delhi/sda-outlet-new-delhi",
-     "st": "iit-delhi",
-     "stn": "IIT Delhi"
+     "st": "iit",
+     "stn": "IIT"
     },
     {
-     "id": "indian-institute-of-technology-delhi--iit-delhi",
+     "id": "indian-institute-of-technology-delhi--iit",
      "n": "Indian Institute of Technology Delhi",
      "s": "education-and-training",
      "a": "Hauz Khas, New Delhi 110016",
      "src": "https://home.iitd.ac.in/contact.php",
-     "st": "iit-delhi",
-     "stn": "IIT Delhi",
+     "st": "iit",
+     "stn": "IIT",
      "km": 0.7,
      "min": 13,
      "fix": "guest_house"
@@ -847,6 +864,7 @@
   {
    "slug": "ip-extension",
    "name": "IP Extension",
+   "al": "",
    "lat": 28.631903,
    "lon": 77.310718,
    "employers": [
@@ -867,6 +885,7 @@
   {
    "slug": "ito",
    "name": "ITO",
+   "al": "",
    "lat": 28.628191,
    "lon": 77.241044,
    "employers": [
@@ -921,6 +940,7 @@
   {
    "slug": "jama-masjid",
    "name": "Jama Masjid",
+   "al": "",
    "lat": 28.65001,
    "lon": 77.23768,
    "employers": [
@@ -939,6 +959,7 @@
   {
    "slug": "jamia-millia-islamia",
    "name": "Jamia Millia Islamia",
+   "al": "",
    "lat": 28.563049,
    "lon": 77.286339,
    "employers": [
@@ -983,6 +1004,7 @@
   {
    "slug": "janakpuri-west",
    "name": "Janakpuri West",
+   "al": "",
    "lat": 28.628947,
    "lon": 77.077949,
    "employers": [
@@ -1000,6 +1022,7 @@
   {
    "slug": "janpath",
    "name": "Janpath",
+   "al": "",
    "lat": 28.624049,
    "lon": 77.219259,
    "employers": [
@@ -1054,6 +1077,7 @@
   {
    "slug": "jasola-apollo",
    "name": "Jasola Apollo",
+   "al": "",
    "lat": 28.53818,
    "lon": 77.28327,
    "employers": [
@@ -1071,6 +1095,7 @@
   {
    "slug": "jasola-vihar-shaheen-bagh",
    "name": "Jasola Vihar Shaheen Bagh",
+   "al": "",
    "lat": 28.545828,
    "lon": 77.296658,
    "employers": [
@@ -1091,6 +1116,7 @@
   {
    "slug": "jawaharlal-nehru-stadium",
    "name": "Jawaharlal Nehru Stadium",
+   "al": "",
    "lat": 28.588235,
    "lon": 77.233783,
    "employers": [
@@ -1183,6 +1209,7 @@
   {
    "slug": "kailash-colony",
    "name": "Kailash Colony",
+   "al": "",
    "lat": 28.55533,
    "lon": 77.241964,
    "employers": [
@@ -1226,6 +1253,7 @@
   {
    "slug": "kalkaji-mandir",
    "name": "Kalkaji Mandir",
+   "al": "",
    "lat": 28.549478,
    "lon": 77.25909,
    "employers": [
@@ -1246,6 +1274,7 @@
   {
    "slug": "karkarduma",
    "name": "Karkarduma",
+   "al": "",
    "lat": 28.649343,
    "lon": 77.306069,
    "employers": [
@@ -1266,6 +1295,7 @@
   {
    "slug": "karol-bagh",
    "name": "Karol Bagh",
+   "al": "",
    "lat": 28.644012,
    "lon": 77.188524,
    "employers": [
@@ -1334,6 +1364,7 @@
   {
    "slug": "khan-market",
    "name": "Khan Market",
+   "al": "",
    "lat": 28.602245,
    "lon": 77.229128,
    "employers": [
@@ -1394,6 +1425,7 @@
   {
    "slug": "lajpat-nagar",
    "name": "Lajpat Nagar",
+   "al": "",
    "lat": 28.56958,
    "lon": 77.238506,
    "employers": [
@@ -1461,19 +1493,20 @@
    ]
   },
   {
-   "slug": "lal-quila",
-   "name": "Lal Quila",
+   "slug": "lal-qila",
+   "name": "Lal Qila",
+   "al": "Lal Quila",
    "lat": 28.657483,
    "lon": 77.236661,
    "employers": [
     {
-     "id": "karim-s--lal-quila",
+     "id": "karim-s--lal-qila",
      "n": "Karim's",
      "s": "restaurant-and-kitchen",
      "a": "16 Gali Kababian, Jama Masjid, Old Delhi 110006",
      "src": "https://karimhotels.com/contact-us/",
-     "st": "lal-quila",
-     "stn": "Lal Quila",
+     "st": "lal-qila",
+     "stn": "Lal Qila",
      "km": 0.9,
      "min": 17,
      "fix": "place"
@@ -1483,6 +1516,7 @@
   {
    "slug": "madhuban-chowk",
    "name": "Madhuban Chowk",
+   "al": "",
    "lat": 28.703268,
    "lon": 77.13225,
    "employers": [
@@ -1501,8 +1535,27 @@
    ]
   },
   {
+   "slug": "major-mohit-sharma-rajendra-nagar",
+   "name": "Major Mohit Sharma Rajendra Nagar",
+   "al": "Rajendra Nagar",
+   "lat": 28.677611,
+   "lon": 77.358143,
+   "employers": [
+    {
+     "id": "enrich-beauty-salon--major-mohit-sharma-rajendra-nagar",
+     "n": "Enrich Beauty Salon",
+     "s": "salon",
+     "a": "27/1 Old Rajendra Nagar, New Delhi 110060",
+     "src": "https://hair-salon-en.lorealprofessionnel.com/166036-enrich-beauty-salon",
+     "st": "major-mohit-sharma-rajendra-nagar",
+     "stn": "Major Mohit Sharma Rajendra Nagar"
+    }
+   ]
+  },
+  {
    "slug": "malviya-nagar",
    "name": "Malviya Nagar",
+   "al": "",
    "lat": 28.529066,
    "lon": 77.204824,
    "employers": [
@@ -1523,6 +1576,7 @@
   {
    "slug": "mandi-house",
    "name": "Mandi House",
+   "al": "",
    "lat": 28.625612,
    "lon": 77.234197,
    "employers": [
@@ -1603,6 +1657,7 @@
   {
    "slug": "model-town",
    "name": "Model Town",
+   "al": "",
    "lat": 28.702714,
    "lon": 77.193991,
    "employers": [
@@ -1623,6 +1678,7 @@
   {
    "slug": "moti-nagar",
    "name": "Moti Nagar",
+   "al": "",
    "lat": 28.657859,
    "lon": 77.142429,
    "employers": [
@@ -1643,6 +1699,7 @@
   {
    "slug": "nehru-place",
    "name": "Nehru Place",
+   "al": "",
    "lat": 28.551417,
    "lon": 77.251739,
    "employers": [
@@ -1689,6 +1746,7 @@
   {
    "slug": "new-delhi",
    "name": "New Delhi",
+   "al": "",
    "lat": 28.643483,
    "lon": 77.222742,
    "employers": [
@@ -1710,6 +1768,7 @@
   {
    "slug": "okhla-nsic",
    "name": "Okhla NSIC",
+   "al": "",
    "lat": 28.55449,
    "lon": 77.26488,
    "employers": [
@@ -1736,6 +1795,7 @@
   {
    "slug": "panchsheel-park",
    "name": "Panchsheel Park",
+   "al": "",
    "lat": 28.542375,
    "lon": 77.221092,
    "employers": [
@@ -1792,6 +1852,7 @@
   {
    "slug": "paschim-vihar-east",
    "name": "Paschim Vihar East",
+   "al": "",
    "lat": 28.677356,
    "lon": 77.112282,
    "employers": [
@@ -1824,6 +1885,7 @@
   {
    "slug": "patel-chowk",
    "name": "Patel Chowk",
+   "al": "",
    "lat": 28.622966,
    "lon": 77.214031,
    "employers": [
@@ -1870,6 +1932,7 @@
   {
    "slug": "patel-nagar",
    "name": "Patel Nagar",
+   "al": "",
    "lat": 28.645013,
    "lon": 77.169282,
    "employers": [
@@ -1890,6 +1953,7 @@
   {
    "slug": "pul-bangash",
    "name": "Pul Bangash",
+   "al": "",
    "lat": 28.666407,
    "lon": 77.207416,
    "employers": [
@@ -1908,37 +1972,39 @@
    ]
   },
   {
-   "slug": "punjabi-bagh",
-   "name": "Punjabi Bagh",
+   "slug": "punjabi-bagh-east",
+   "name": "Punjabi Bagh East",
+   "al": "Punjabi Bagh",
    "lat": 28.672995,
    "lon": 77.146124,
    "employers": [
     {
-     "id": "elan-bake-houz--punjabi-bagh",
+     "id": "elan-bake-houz--punjabi-bagh-east",
      "n": "Elan Bake Houz",
      "s": "bakery",
      "a": "26, Transport Centre, Punjabi Bagh, New Delhi 110026",
      "src": "https://www.zomato.com/ncr/elan-bake-houz-punjabi-bagh-new-delhi",
-     "st": "punjabi-bagh",
-     "stn": "Punjabi Bagh",
+     "st": "punjabi-bagh-east",
+     "stn": "Punjabi Bagh East",
      "km": 0.5,
      "min": 9,
      "fix": "place"
     },
     {
-     "id": "sea-of-ink-tattoos-punjabi-bagh--punjabi-bagh",
+     "id": "sea-of-ink-tattoos-punjabi-bagh--punjabi-bagh-east",
      "n": "Sea of Ink Tattoos, Punjabi Bagh",
      "s": "tattoo-studio",
      "a": "23, N W Avenue Road, Club Road, West Punjabi Bagh, New Delhi 110026",
      "src": "https://seaofinktattoos.com/contact-us",
-     "st": "punjabi-bagh",
-     "stn": "Punjabi Bagh"
+     "st": "punjabi-bagh-east",
+     "stn": "Punjabi Bagh East"
     }
    ]
   },
   {
    "slug": "punjabi-bagh-west",
    "name": "Punjabi Bagh West",
+   "al": "",
    "lat": 28.672767,
    "lon": 77.139198,
    "employers": [
@@ -1959,6 +2025,7 @@
   {
    "slug": "qutab-minar",
    "name": "Qutab Minar",
+   "al": "",
    "lat": 28.512951,
    "lon": 77.186453,
    "employers": [
@@ -1977,25 +2044,9 @@
    ]
   },
   {
-   "slug": "rajendra-nagar",
-   "name": "Rajendra Nagar",
-   "lat": 28.677611,
-   "lon": 77.358143,
-   "employers": [
-    {
-     "id": "enrich-beauty-salon--rajendra-nagar",
-     "n": "Enrich Beauty Salon",
-     "s": "salon",
-     "a": "27/1 Old Rajendra Nagar, New Delhi 110060",
-     "src": "https://hair-salon-en.lorealprofessionnel.com/166036-enrich-beauty-salon",
-     "st": "rajendra-nagar",
-     "stn": "Rajendra Nagar"
-    }
-   ]
-  },
-  {
    "slug": "rajiv-chowk",
    "name": "Rajiv Chowk",
+   "al": "",
    "lat": 28.632706,
    "lon": 77.219312,
    "employers": [
@@ -2122,6 +2173,7 @@
   {
    "slug": "rajouri-garden",
    "name": "Rajouri Garden",
+   "al": "",
    "lat": 28.65119,
    "lon": 77.12426,
    "employers": [
@@ -2154,6 +2206,7 @@
   {
    "slug": "rithala",
    "name": "Rithala",
+   "al": "",
    "lat": 28.720806,
    "lon": 77.107181,
    "employers": [
@@ -2174,6 +2227,7 @@
   {
    "slug": "saket",
    "name": "Saket",
+   "al": "",
    "lat": 28.521168,
    "lon": 77.202224,
    "employers": [
@@ -2243,6 +2297,7 @@
   {
    "slug": "seva-teerth",
    "name": "Seva Teerth",
+   "al": "",
    "lat": 28.609514,
    "lon": 77.211796,
    "employers": [
@@ -2264,6 +2319,7 @@
   {
    "slug": "shalimar-bagh",
    "name": "Shalimar Bagh",
+   "al": "",
    "lat": 28.701957,
    "lon": 77.165432,
    "employers": [
@@ -2284,6 +2340,7 @@
   {
    "slug": "shivaji-stadium",
    "name": "Shivaji Stadium",
+   "al": "",
    "lat": 28.628896,
    "lon": 77.211322,
    "employers": [
@@ -2316,6 +2373,7 @@
   {
    "slug": "south-extension",
    "name": "South Extension",
+   "al": "",
    "lat": 28.568566,
    "lon": 77.220568,
    "employers": [
@@ -2336,6 +2394,7 @@
   {
    "slug": "tagore-garden",
    "name": "Tagore Garden",
+   "al": "",
    "lat": 28.643726,
    "lon": 77.11282,
    "employers": [
@@ -2356,6 +2415,7 @@
   {
    "slug": "vishwa-vidyalaya",
    "name": "Vishwa Vidyalaya",
+   "al": "",
    "lat": 28.695077,
    "lon": 77.214746,
    "employers": [
