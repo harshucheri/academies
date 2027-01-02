@@ -161,7 +161,7 @@
   {
    "slug": "tattoo-studio",
    "name": "Tattoo studios",
-   "line": "Artists, piercers, front desk.",
+   "line": "Artists, piercers, front desk. Most Delhi studios publish only an Instagram page, so a studio appears here only when it publishes a street address.",
    "syn": [
     "tattoo",
     "piercing",
@@ -267,7 +267,16 @@
      "fix": "neighbourhood"
     }
    ],
-   "nearby": []
+   "nearby": [
+    {
+     "id": "rajinder-da-dhaba--bhikaji-cama-place",
+     "n": "Rajinder Da Dhaba",
+     "s": "restaurant-and-kitchen",
+     "km": 0.8,
+     "stn": "Bhikaji Cama Place",
+     "slug": "bhikaji-cama-place"
+    }
+   ]
   },
   {
    "slug": "barakhamba-road",
@@ -283,7 +292,15 @@
      "a": "101-102, 1st Floor, New Delhi House, 27 Barakhamba Road, New Delhi 110001",
      "src": "https://exlcares.exlservice.com/home/contact/connect-with-us",
      "st": "barakhamba-road",
-     "stn": "Barakhamba Road"
+     "stn": "Barakhamba Road",
+     "km": 0.2,
+     "min": 3,
+     "fix": "address",
+     "note": "The walk time is measured to the address point for this building; it has no place listing of its own on the map.",
+     "pt": [
+      28.629848,
+      77.22303
+     ]
     },
     {
      "id": "genpact--barakhamba-road",
@@ -292,7 +309,15 @@
      "a": "12A, Ground Floor, Prakash Deep Building 7, Tolstoy Marg, New Delhi 110001",
      "src": "https://www.genpact.com/about-us/locations",
      "st": "barakhamba-road",
-     "stn": "Barakhamba Road"
+     "stn": "Barakhamba Road",
+     "km": 0.3,
+     "min": 5,
+     "fix": "address",
+     "note": "The walk time is measured to the address point for this building; it has no place listing of its own on the map.",
+     "pt": [
+      28.6274004,
+      77.2248054
+     ]
     },
     {
      "id": "sbi-life-insurance-amba-deep-building--barakhamba-road",
@@ -346,7 +371,15 @@
      "a": "No 7, Scindia House, Block N, New Delhi 110001",
      "src": "https://salons.geetanjalisalon.com/",
      "st": "barakhamba-road",
-     "stn": "Barakhamba Road"
+     "stn": "Barakhamba Road",
+     "km": 0.7,
+     "min": 12,
+     "fix": "address",
+     "note": "The walk time is measured to the address point for this building; it has no place listing of its own on the map.",
+     "pt": [
+      28.624286,
+      77.222433
+     ]
     },
     {
      "id": "parikrama-the-revolving-restaurant--barakhamba-road",
@@ -479,6 +512,14 @@
      "km": 0.8,
      "stn": "Rajiv Chowk",
      "slug": "rajiv-chowk"
+    },
+    {
+     "id": "indigo-interglobe-aviation--janpath",
+     "n": "IndiGo (InterGlobe Aviation)",
+     "s": "travel-and-airline",
+     "km": 0.9,
+     "stn": "Janpath",
+     "slug": "janpath"
     }
    ]
   },
@@ -521,7 +562,14 @@
      "src": "https://www.zomato.com/ncr/rajinder-da-dhaba-safdarjung-new-delhi",
      "st": "bhikaji-cama-place",
      "stn": "Bhikaji Cama Place",
-     "note": "Address from the Zomato listing; the restaurant's own site publishes no address."
+     "note": "Address from the Zomato listing; the restaurant's own site publishes no address.",
+     "km": 1.2,
+     "min": 22,
+     "fix": "place",
+     "pt": [
+      28.5655965,
+      77.1993187
+     ]
     },
     {
      "id": "sky-one-airways--bhikaji-cama-place",
@@ -531,7 +579,14 @@
      "src": "https://skyoneairways.in/contact",
      "st": "bhikaji-cama-place",
      "stn": "Bhikaji Cama Place",
-     "note": "Charter operator's Delhi corporate office."
+     "note": "Charter operator's Delhi corporate office. The walk time is measured to the address point for this building; it has no place listing of its own on the map.",
+     "km": 0.2,
+     "min": 3,
+     "fix": "address",
+     "pt": [
+      28.5689589,
+      77.1871404
+     ]
     },
     {
      "id": "engineers-india-eil--bhikaji-cama-place",
@@ -698,6 +753,14 @@
      "n": "ThePrint",
      "s": "media-and-broadcast",
      "km": 0.7,
+     "stn": "ITO",
+     "slug": "ito"
+    },
+    {
+     "id": "the-pioneer-pratap-bhawan--ito",
+     "n": "The Pioneer (Pratap Bhawan)",
+     "s": "media-and-broadcast",
+     "km": 0.9,
      "stn": "ITO",
      "slug": "ito"
     }
@@ -992,10 +1055,25 @@
      "a": "2nd Floor, Main Green Park Market, 37/A, Block S, New Delhi 110016",
      "src": "https://alunaluxuryspa.com/contact.php",
      "st": "green-park",
-     "stn": "Green Park"
+     "stn": "Green Park",
+     "km": 0.5,
+     "min": 10,
+     "fix": "place",
+     "pt": [
+      28.5555686,
+      77.2021277
+     ]
     }
    ],
    "nearby": [
+    {
+     "id": "greek-spa--hauz-khas",
+     "n": "Greek Spa",
+     "s": "spa",
+     "km": 0.7,
+     "stn": "Hauz Khas",
+     "slug": "hauz-khas"
+    },
     {
      "id": "bhel--panchsheel-park",
      "n": "BHEL",
@@ -1159,7 +1237,14 @@
      "a": "First Floor, E-48, Hauz Khas Market, New Delhi 110016",
      "src": "https://greekspa.co.in/contact/",
      "st": "hauz-khas",
-     "stn": "Hauz Khas"
+     "stn": "Hauz Khas",
+     "km": 0.9,
+     "min": 16,
+     "fix": "place",
+     "pt": [
+      28.5521537,
+      77.2072112
+     ]
     },
     {
      "id": "rainbow-spa--hauz-khas",
@@ -1193,10 +1278,25 @@
      "a": "Building Number 12, First Floor, Hauz Khas Village, New Delhi 110016",
      "src": "https://seaofinktattoos.com/contact-us",
      "st": "hauz-khas",
-     "stn": "Hauz Khas"
+     "stn": "Hauz Khas",
+     "km": 1.7,
+     "min": 30,
+     "fix": "place",
+     "pt": [
+      28.5544894,
+      77.1941373
+     ]
     }
    ],
    "nearby": [
+    {
+     "id": "theobroma-sda-community-centre--iit",
+     "n": "Theobroma, SDA Community Centre",
+     "s": "bakery",
+     "km": 0.9,
+     "stn": "IIT",
+     "slug": "iit"
+    },
     {
      "id": "swastika-films-post-production--malviya-nagar",
      "n": "Swastika Films (post production)",
@@ -1221,7 +1321,14 @@
      "a": "Shop No 2, Ground Floor, C-11, Safdarjung Development Area Community Centre, New Delhi 110016",
      "src": "https://theobroma.in/store-locator/new-delhi/sda-outlet-new-delhi",
      "st": "iit",
-     "stn": "IIT"
+     "stn": "IIT",
+     "km": 0.3,
+     "min": 6,
+     "fix": "place",
+     "pt": [
+      28.54619,
+      77.197668
+     ]
     },
     {
      "id": "indian-institute-of-technology-delhi--iit",
@@ -1236,7 +1343,16 @@
      "fix": "guest_house"
     }
    ],
-   "nearby": []
+   "nearby": [
+    {
+     "id": "sea-of-ink-tattoos-hauz-khas--hauz-khas",
+     "n": "Sea of Ink Tattoos, Hauz Khas",
+     "s": "tattoo-studio",
+     "km": 0.8,
+     "stn": "Hauz Khas",
+     "slug": "hauz-khas"
+    }
+   ]
   },
   {
    "slug": "ip-extension",
@@ -1302,7 +1418,15 @@
      "a": "201-205, 2nd Floor, Pratap Bhawan 5, Bahadur Shah Zafar Marg, New Delhi 110002",
      "src": "https://dailypioneer.com/contact-us",
      "st": "ito",
-     "stn": "ITO"
+     "stn": "ITO",
+     "km": 0.4,
+     "min": 6,
+     "fix": "address",
+     "note": "The walk time is measured to the address point for this building; it has no place listing of its own on the map.",
+     "pt": [
+      28.6313847,
+      77.2418175
+     ]
     },
     {
      "id": "the-times-of-india-times-house--ito",
@@ -1361,7 +1485,14 @@
      "src": "https://www.zomato.com/ncr/karims-jama-masjid-jama-masjid-new-delhi",
      "st": "jama-masjid",
      "stn": "Jama Masjid",
-     "note": "Address from the Zomato listing; the restaurant's own site publishes no address."
+     "note": "Address from the Zomato listing; the restaurant's own site publishes no address.",
+     "km": 0.4,
+     "min": 7,
+     "fix": "place",
+     "pt": [
+      28.6494961,
+      77.2337642
+     ]
     }
    ],
    "nearby": [
@@ -1443,7 +1574,15 @@
      "a": "214 No. 1, DDA Building, Janakpuri, New Delhi 110058",
      "src": "https://www.timesbpo.com/contact/",
      "st": "janakpuri-west",
-     "stn": "Janakpuri West"
+     "stn": "Janakpuri West",
+     "km": 0.8,
+     "min": 15,
+     "fix": "address",
+     "note": "The walk time is measured to the address point for this building; it has no place listing of its own on the map.",
+     "pt": [
+      28.6292912,
+      77.0694268
+     ]
     }
    ],
    "nearby": []
@@ -1499,10 +1638,25 @@
      "src": "https://www.goindigo.in/contact-us.html",
      "st": "janpath",
      "stn": "Janpath",
-     "note": "Registered office, not a crew base or a workplace floor."
+     "note": "Registered office, not a crew base or a workplace floor. The walk time is measured to the address point for this building; it has no place listing of its own on the map.",
+     "km": 0.1,
+     "min": 2,
+     "fix": "address",
+     "pt": [
+      28.6244991,
+      77.2180888
+     ]
     }
    ],
    "nearby": [
+    {
+     "id": "geetanjali-salon-scindia-house--barakhamba-road",
+     "n": "Geetanjali Salon, Scindia House",
+     "s": "salon",
+     "km": 0.3,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
     {
      "id": "amar-ujala--barakhamba-road",
      "n": "Amar Ujala",
@@ -1516,6 +1670,22 @@
      "n": "Hindustan Times (HT House)",
      "s": "media-and-broadcast",
      "km": 0.6,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
+     "id": "exl-service--barakhamba-road",
+     "n": "EXL Service",
+     "s": "sales-and-call-centres",
+     "km": 0.7,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
+     "id": "genpact--barakhamba-road",
+     "n": "Genpact",
+     "s": "sales-and-call-centres",
+     "km": 0.7,
      "stn": "Barakhamba Road",
      "slug": "barakhamba-road"
     },
@@ -1924,7 +2094,14 @@
      "a": "1st Floor, 15A/61, Ajmal Khan Road, Block 15A, W.E.A., Karol Bagh, New Delhi 110005",
      "src": "https://fabiospa.com/contact-us/",
      "st": "karol-bagh",
-     "stn": "Karol Bagh"
+     "stn": "Karol Bagh",
+     "km": 0.3,
+     "min": 6,
+     "fix": "place",
+     "pt": [
+      28.6468657,
+      77.1890955
+     ]
     },
     {
      "id": "illume-luxury-spa--karol-bagh",
@@ -1933,7 +2110,14 @@
      "a": "15-A/57, Ground Floor, W.E.A., Karol Bagh, New Delhi 110005",
      "src": "https://illumeluxuryspa.com/contact-us/",
      "st": "karol-bagh",
-     "stn": "Karol Bagh"
+     "stn": "Karol Bagh",
+     "km": 0.3,
+     "min": 6,
+     "fix": "place",
+     "pt": [
+      28.6470722,
+      77.188553
+     ]
     },
     {
      "id": "treat-international-spa--karol-bagh",
@@ -1942,7 +2126,14 @@
      "a": "17A/61, Block 8, W.E.A., Karol Bagh, New Delhi 110005",
      "src": "https://treatinternationalspa.com/contact-us",
      "st": "karol-bagh",
-     "stn": "Karol Bagh"
+     "stn": "Karol Bagh",
+     "km": 0.3,
+     "min": 5,
+     "fix": "place",
+     "pt": [
+      28.646375,
+      77.1898517
+     ]
     },
     {
      "id": "new-delhi-tattoo--karol-bagh",
@@ -2037,7 +2228,14 @@
      "a": "Bikaner House Complex, Pandara Road, India Gate, New Delhi 110003",
      "src": "https://loperaindia.com/pages/bikaner-house",
      "st": "khan-market",
-     "stn": "Khan Market"
+     "stn": "Khan Market",
+     "km": 0.8,
+     "min": 14,
+     "fix": "place",
+     "pt": [
+      28.6090033,
+      77.2297362
+     ]
     },
     {
      "id": "gulati--khan-market",
@@ -2047,7 +2245,14 @@
      "src": "https://www.zomato.com/ncr/gulati-pandara-road-new-delhi",
      "st": "khan-market",
      "stn": "Khan Market",
-     "note": "Address from the Zomato listing; the restaurant's own site publishes no address."
+     "note": "Address from the Zomato listing; the restaurant's own site publishes no address.",
+     "km": 0.6,
+     "min": 11,
+     "fix": "place",
+     "pt": [
+      28.6078373,
+      77.2300666
+     ]
     },
     {
      "id": "india-international-centre--khan-market",
@@ -2170,7 +2375,16 @@
      ]
     }
    ],
-   "nearby": []
+   "nearby": [
+    {
+     "id": "karim-s-jama-masjid--jama-masjid",
+     "n": "Karim's, Jama Masjid",
+     "s": "restaurant-and-kitchen",
+     "km": 0.9,
+     "stn": "Jama Masjid",
+     "slug": "jama-masjid"
+    }
+   ]
   },
   {
    "slug": "madhuban-chowk",
@@ -2357,7 +2571,24 @@
      "fix": "gallery"
     }
    ],
-   "nearby": []
+   "nearby": [
+    {
+     "id": "genpact--barakhamba-road",
+     "n": "Genpact",
+     "s": "sales-and-call-centres",
+     "km": 0.9,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
+     "id": "the-pioneer-pratap-bhawan--ito",
+     "n": "The Pioneer (Pratap Bhawan)",
+     "s": "media-and-broadcast",
+     "km": 1.0,
+     "stn": "ITO",
+     "slug": "ito"
+    }
+   ]
   },
   {
    "slug": "model-town",
@@ -2770,7 +3001,24 @@
      "fix": "government"
     }
    ],
-   "nearby": []
+   "nearby": [
+    {
+     "id": "indigo-interglobe-aviation--janpath",
+     "n": "IndiGo (InterGlobe Aviation)",
+     "s": "travel-and-airline",
+     "km": 0.4,
+     "stn": "Janpath",
+     "slug": "janpath"
+    },
+    {
+     "id": "geetanjali-salon-scindia-house--barakhamba-road",
+     "n": "Geetanjali Salon, Scindia House",
+     "s": "salon",
+     "km": 0.8,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    }
+   ]
   },
   {
    "slug": "patel-nagar",
@@ -2876,7 +3124,14 @@
      "a": "23, N W Avenue Road, Club Road, West Punjabi Bagh, New Delhi 110026",
      "src": "https://seaofinktattoos.com/contact-us",
      "st": "punjabi-bagh-west",
-     "stn": "Punjabi Bagh West"
+     "stn": "Punjabi Bagh West",
+     "km": 1.6,
+     "min": 28,
+     "fix": "place",
+     "pt": [
+      28.6666135,
+      77.1247989
+     ]
     }
    ],
    "nearby": [
@@ -3084,6 +3339,14 @@
      "slug": "barakhamba-road"
     },
     {
+     "id": "exl-service--barakhamba-road",
+     "n": "EXL Service",
+     "s": "sales-and-call-centres",
+     "km": 0.5,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
      "id": "amar-ujala--barakhamba-road",
      "n": "Amar Ujala",
      "s": "media-and-broadcast",
@@ -3104,6 +3367,30 @@
      "n": "Hindustan Times (HT House)",
      "s": "media-and-broadcast",
      "km": 0.6,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
+     "id": "genpact--barakhamba-road",
+     "n": "Genpact",
+     "s": "sales-and-call-centres",
+     "km": 0.8,
+     "stn": "Barakhamba Road",
+     "slug": "barakhamba-road"
+    },
+    {
+     "id": "indigo-interglobe-aviation--janpath",
+     "n": "IndiGo (InterGlobe Aviation)",
+     "s": "travel-and-airline",
+     "km": 0.9,
+     "stn": "Janpath",
+     "slug": "janpath"
+    },
+    {
+     "id": "geetanjali-salon-scindia-house--barakhamba-road",
+     "n": "Geetanjali Salon, Scindia House",
+     "s": "salon",
+     "km": 1.0,
      "stn": "Barakhamba Road",
      "slug": "barakhamba-road"
     }
@@ -3396,6 +3683,14 @@
     }
    ],
    "nearby": [
+    {
+     "id": "indigo-interglobe-aviation--janpath",
+     "n": "IndiGo (InterGlobe Aviation)",
+     "s": "travel-and-airline",
+     "km": 0.8,
+     "stn": "Janpath",
+     "slug": "janpath"
+    },
     {
      "id": "wenger-s--rajiv-chowk",
      "n": "Wenger's",

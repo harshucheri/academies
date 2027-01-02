@@ -26,7 +26,7 @@ SECTORS = [
     ("media-and-broadcast", "Media and broadcast", "Newsroom, studio floor, production control."),
     ("studio-and-production", "Studios and production", "Shoot floors, post, audio, sets."),
     ("theatre", "Theatre and performing arts", "Stage, light, sound, front of house."),
-    ("tattoo-studio", "Tattoo studios", "Artists, piercers, front desk."),
+    ("tattoo-studio", "Tattoo studios", "Artists, piercers, front desk. Most Delhi studios publish only an Instagram page, so a studio appears here only when it publishes a street address."),
     ("travel-and-airline", "Travel and airlines", "Cabin crew and flight attendant, ticketing, city offices."),
     ("retail-and-mall", "Retail and malls", "Stores, mall operations, visual merchandising."),
     ("corporate-office", "Corporate offices", "Head offices and registered offices."),
@@ -871,6 +871,10 @@ def main():
                     row["km"] = round(pkm, 1)
                     row["min"] = max(1, int(round(pkm * 1.35 / 0.075)))
                     row["fix"] = "address" if pl.get("kind") == "address-point" else "place"
+                    if row["fix"] == "address" and "address point" not in row.get("note", ""):
+                        tail = ("The walk time is measured to the address point for this building; "
+                                "it has no place listing of its own on the map.")
+                        row["note"] = (row["note"] + " " + tail).strip() if row.get("note") else tail
                     row["pt"] = [pl["lat"], pl["lon"]]
                     st["employers"].append(row)
                     continue

@@ -427,5 +427,132 @@
   "lon": 77.2415506,
   "place": "ThePrint",
   "why": "own-page"
+ },
+ "EXL Service": {
+  "lat": 28.629848,
+  "lon": 77.22303,
+  "place": "New Delhi House",
+  "why": "address-point",
+  "kind": "address-point"
+ },
+ "Genpact": {
+  "lat": 28.6274004,
+  "lon": 77.2248054,
+  "place": "Prakash Deep Building",
+  "why": "address-point",
+  "kind": "address-point"
+ },
+ "Geetanjali Salon, Scindia House": {
+  "lat": 28.624286,
+  "lon": 77.222433,
+  "place": "Scindia House",
+  "why": "address-point",
+  "kind": "address-point"
+ },
+ "Sky One Airways": {
+  "lat": 28.5689589,
+  "lon": 77.1871404,
+  "place": "Bhikaji Cama Bhawan",
+  "why": "address-point",
+  "kind": "address-point"
+ },
+ "IndiGo (InterGlobe Aviation)": {
+  "lat": 28.6244991,
+  "lon": 77.2180888,
+  "place": "Thapar House",
+  "why": "address-point",
+  "kind": "address-point"
+ },
+ "Theobroma, SDA Community Centre": {
+  "lat": 28.54619,
+  "lon": 77.197668,
+  "place": "Theobroma SDA",
+  "why": "address-point"
+ },
+ "Theobroma, Vikas Puri": {
+  "lat": 28.6385132,
+  "lon": 77.0782598,
+  "place": "Theobroma Vikas Puri",
+  "why": "address-point"
+ },
+ "L'Opera, Bikaner House": {
+  "lat": 28.6090033,
+  "lon": 77.2297362,
+  "place": "L'Opéra Bikaner House",
+  "why": "address-point"
+ },
+ "Karim's, Jama Masjid": {
+  "lat": 28.6494961,
+  "lon": 77.2337642,
+  "place": "Karim Hotel",
+  "why": "address-point"
+ },
+ "Gulati": {
+  "lat": 28.6078373,
+  "lon": 77.2300666,
+  "place": "Gulati Restaurant, Pandara Road",
+  "why": "address-point"
+ },
+ "The Pioneer (Pratap Bhawan)": {
+  "lat": 28.6313847,
+  "lon": 77.2418175,
+  "place": "Pratap Bhawan",
+  "why": "address-point",
+  "kind": "address-point"
+ },
+ "Times BPO": {
+  "lat": 28.6292912,
+  "lon": 77.0694268,
+  "place": "DDA Building Janakpuri",
+  "why": "address-point",
+  "kind": "address-point"
+ },
+ "Fabio Spa": {
+  "lat": 28.6468657,
+  "lon": 77.1890955,
+  "place": "Fabio Spa",
+  "why": "place-pin"
+ },
+ "Illume Luxury Spa": {
+  "lat": 28.6470722,
+  "lon": 77.188553,
+  "place": "illume Luxury Spa",
+  "why": "place-pin"
+ },
+ "Treat International Spa": {
+  "lat": 28.646375,
+  "lon": 77.1898517,
+  "place": "Treat International Spa",
+  "why": "place-pin"
+ },
+ "Aluna Luxury Spa": {
+  "lat": 28.5555686,
+  "lon": 77.2021277,
+  "place": "Aluna Luxury Spa",
+  "why": "place-pin"
+ },
+ "Greek Spa": {
+  "lat": 28.5521537,
+  "lon": 77.2072112,
+  "place": "Greek Spa",
+  "why": "place-pin"
+ },
+ "Sea of Ink Tattoos, Hauz Khas": {
+  "lat": 28.5544894,
+  "lon": 77.1941373,
+  "place": "Sea Of Ink Tattoo Studio",
+  "why": "place-pin"
+ },
+ "Sea of Ink Tattoos, Punjabi Bagh": {
+  "lat": 28.6666135,
+  "lon": 77.1247989,
+  "place": "Sea of Ink Tattoo Studio",
+  "why": "place-pin"
+ },
+ "Rajinder Da Dhaba": {
+  "lat": 28.5655965,
+  "lon": 77.1993187,
+  "place": "Rajinder Da Dhaba",
+  "why": "place-pin"
  }
 }
