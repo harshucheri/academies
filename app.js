@@ -114,15 +114,27 @@ function tradeGlyph(slug) {
   return `<svg class="trade-glyph" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${g}</svg>`;
 }
 
-function home() {
-  const entries = DATA.categories.reduce((n, c) => n + c.count, 0);
+/* One definition of the Intern counts. The front door, the Intern home and the
+   footer all read it, so the three can never print different numbers for the
+   same data - which is the only way a count can drift without anyone noticing. */
+function internCounts() {
   const areas = new Set();
   const names = new Set();
-  DATA.categories.forEach((c) => c.areas.forEach((a) => {
-    areas.add(a.name);
-    a.institutes.forEach((i) => names.add(i.name));
-  }));
-  const trades = DATA.categories.length;
+  let centres = 0;
+  if (DATA) {
+    DATA.categories.forEach((c) => {
+      centres += c.count;
+      c.areas.forEach((a) => {
+        areas.add(a.name);
+        a.institutes.forEach((i) => names.add(i.name));
+      });
+    });
+  }
+  return { trades: DATA ? DATA.categories.length : 0, centres, academies: names.size, areas: areas.size };
+}
+
+function home() {
+  const { trades, centres: entries, academies: names, areas } = internCounts();
 
   const cards = DATA.categories.map((c, i) => `<a class="trade" href="#/c/${esc(c.slug)}">
       ${tradeGlyph(c.slug)}
@@ -140,8 +152,8 @@ function home() {
     </section>
     <dl class="figures">
       <div class="figure"><dt>Centres</dt><dd>${entries}</dd></div>
-      <div class="figure"><dt>Academies</dt><dd>${names.size}</dd></div>
-      <div class="figure"><dt>Areas</dt><dd>${areas.size}</dd></div>
+      <div class="figure"><dt>Academies</dt><dd>${names}</dd></div>
+      <div class="figure"><dt>Areas</dt><dd>${areas}</dd></div>
       <div class="figure"><dt>Trades</dt><dd>${trades}</dd></div>
     </dl>
     <section class="trades">
@@ -220,10 +232,7 @@ function empMissing() {
 }
 
 function doors() {
-  const centres = DATA ? DATA.categories.reduce((n, c) => n + c.count, 0) : 0;
-  const trades = DATA ? DATA.categories.length : 0;
-  const areas = new Set();
-  if (DATA) DATA.categories.forEach((c) => c.areas.forEach((a) => areas.add(a.name)));
+  const intern = internCounts();
   const st = empStations().length;
   view.innerHTML = `<div class="wrap fade">
     <section class="doors-mast">
@@ -236,7 +245,7 @@ function doors() {
         <span class="door-k">Section one</span>
         <span class="door-name">Intern</span>
         <span class="door-line">Every training academy in Delhi, by trade and by area, with the nearest metro station and a map link.</span>
-        <span class="door-figs">${trades} trades &middot; ${centres} centres &middot; ${areas.size} areas</span>
+        <span class="door-figs">${intern.trades} trades &middot; ${intern.centres} centres &middot; ${intern.areas} areas</span>
         <span class="door-go">Open Intern ${'→'}</span>
       </a>
       <a class="door door-employee" href="#/emp">
@@ -387,10 +396,9 @@ function footer() {
     footCounts.textContent = `${empRows()} employers \u00b7 ${empStations().length} stations \u00b7 ${empSectorCount()} sectors \u00b7 addresses checked 2 Jan 2027`;
     return;
   }
-  const entries = DATA.categories.reduce((n, c) => n + c.count, 0);
-  const areas = new Set();
-  DATA.categories.forEach((c) => c.areas.forEach((a) => areas.add(a.name)));
-  footCounts.textContent = `${DATA.categories.length} trades \u00b7 ${entries} centres \u00b7 ${areas.size} areas`;
+  const entries = internCounts().centres;
+  const areas = internCounts().areas;
+  footCounts.textContent = `${DATA.categories.length} trades \u00b7 ${entries} centres \u00b7 ${areas} areas`;
 }
 
 qin.addEventListener('input', (ev) => search(ev.target.value));

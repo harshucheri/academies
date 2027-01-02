@@ -99,6 +99,18 @@
    ]
   },
   {
+   "slug": "adarsh-nagar",
+   "name": "Adarsh Nagar",
+   "employers": [
+    {
+     "n": "Tattva Wellness Spa, City Park Hotel",
+     "s": "spa",
+     "a": "City Park Hotel, Pitampura, New Delhi 110034",
+     "src": "https://tattvaspa.com/locations/day-spa-in-delhi/tattva-wellness-spa-adarsh-nagar-pitampura-delhi/"
+    }
+   ]
+  },
+  {
    "slug": "barakhambha-road",
    "name": "Barakhambha Road",
    "employers": [
@@ -107,6 +119,12 @@
      "s": "hotel",
      "a": "Barakhamba Avenue, Connaught Place, New Delhi 110001",
      "src": "https://www.thelalit.com/the-lalit-delhi/contact-us/"
+    },
+    {
+     "n": "Parikrama, The Revolving Restaurant",
+     "s": "restaurant-and-kitchen",
+     "a": "22 Antriksh Bhawan, Kasturba Gandhi Marg, Connaught Place, New Delhi 110001",
+     "src": "https://www.zomato.com/ncr/parikrama-the-revolving-restaurant-connaught-place-new-delhi"
     },
     {
      "n": "Hindustan Times (HT House)",
@@ -155,6 +173,12 @@
      "s": "hotel",
      "a": "Asset No 1, Aerocity, New Delhi 110037",
      "src": "https://www.hyatt.com/andaz/en-US/delaz-andaz-delhi"
+    },
+    {
+     "n": "Lemon Tree Premier, Delhi Airport",
+     "s": "hotel",
+     "a": "Asset No 6, Aerocity Hospitality District, IGI Airport, New Delhi 110037",
+     "src": "https://www.lemontreehotels.com/lemon-tree-premier/delhi/hotels-near-delhi-airport/contact-us"
     },
     {
      "n": "Pullman New Delhi Aerocity",
@@ -243,6 +267,18 @@
    ]
   },
   {
+   "slug": "harkesh-nagar-okhla",
+   "name": "Harkesh Nagar Okhla",
+   "employers": [
+    {
+     "n": "Crowne Plaza New Delhi Okhla",
+     "s": "hotel",
+     "a": "Plot 1, Community Centre, Okhla Phase 1, New Delhi 110020",
+     "src": "https://www.ihg.com/crowneplaza/hotels/us/en/new-delhi/ndeol/hoteldetail"
+    }
+   ]
+  },
+  {
    "slug": "iit-delhi",
    "name": "IIT Delhi",
    "employers": [
@@ -271,6 +307,18 @@
    "name": "ITO",
    "employers": [
     {
+     "n": "Business Standard (Nehru House)",
+     "s": "media-and-broadcast",
+     "a": "Nehru House, 4 Bahadur Shah Zafar Marg, New Delhi 110002",
+     "src": "https://www.business-standard.com/contact-us"
+    },
+    {
+     "n": "The Indian Express (Express Building)",
+     "s": "media-and-broadcast",
+     "a": "Express Building, 9 & 10 Bahadur Shah Zafar Marg, New Delhi 110002",
+     "src": "https://www.expresshealthcare.in/archive/contacts/4/"
+    },
+    {
      "n": "The Times of India (Times House)",
      "s": "media-and-broadcast",
      "a": "7 Times House, Bahadur Shah Zafar Marg, New Delhi 110002",
@@ -288,6 +336,12 @@
      "s": "hospital-and-diagnostics",
      "a": "Okhla Road, New Delhi 110025",
      "src": "https://www.hfhdelhi.org/contact"
+    },
+    {
+     "n": "The Suryaa New Delhi",
+     "s": "hotel",
+     "a": "MMA Road, New Friends Colony, New Delhi 110025",
+     "src": "https://www.thesuryaa.com/contact-us.html"
     },
     {
      "n": "Jamia Millia Islamia",
@@ -312,6 +366,12 @@
      "s": "hotel",
      "a": "Janpath Lane, Connaught Place, New Delhi 110001",
      "src": "https://www.theimperialindia.com/contact-us"
+    },
+    {
+     "n": "Saravana Bhavan, Janpath",
+     "s": "restaurant-and-kitchen",
+     "a": "50 Atul Grove Road, Janpath, New Delhi 110001",
+     "src": "https://www.zomato.com/ncr/saravana-bhavan-janpath-new-delhi"
     }
    ]
   },
@@ -413,9 +473,28 @@
    ]
   },
   {
+   "slug": "khan-market",
+   "name": "Khan Market",
+   "employers": [
+    {
+     "n": "L'Opera",
+     "s": "bakery",
+     "a": "5B, Rabindra Nagar, Khan Market, New Delhi 110003",
+     "src": "https://loperaindia.com/pages/khan-market"
+    }
+   ]
+  },
+  {
    "slug": "lajpat-nagar",
    "name": "Lajpat Nagar",
    "employers": [
+    {
+     "n": "Enrich Salon, Lajpat Nagar",
+     "s": "salon",
+     "a": "G-24, first floor, opposite Karnataka Bank, Lajpat Nagar, New Delhi 110024",
+     "src": "https://www.bharatibiz.com/en/enrich_69U-088009-98738",
+     "note": "Directory listing."
+    },
     {
      "n": "Angels in My Kitchen",
      "s": "bakery",
@@ -495,6 +574,12 @@
    "name": "Nehru Place",
    "employers": [
     {
+     "n": "Eros Hotel New Delhi, Nehru Place",
+     "s": "hotel",
+     "a": "Nehru Place, New Delhi 110019",
+     "src": "https://www.ihg.com/spnd/hotels/us/en/new-delhi/delen/hoteldetail/directions"
+    },
+    {
      "n": "HCL Infosystems",
      "s": "corporate-office",
      "a": "806 Siddharth, 96 Nehru Place, New Delhi 110019",
@@ -507,6 +592,19 @@
      "src": "https://www.google.com/maps/search/?api=1&query=Nehru%20Place%2C%20New%20Delhi",
      "cluster": true,
      "note": "A cluster: Delhi's densest IT and back-office quarter, twenty-odd towers. Only the tenants named on this page have a checked address; the rest of the towers are not individually verified."
+    }
+   ]
+  },
+  {
+   "slug": "new-delhi",
+   "name": "New Delhi",
+   "employers": [
+    {
+     "n": "Ginger Rail Yatri Niwas, New Delhi station",
+     "s": "hotel",
+     "a": "Bhav Bhuti Marg, New Delhi Railway Station, Ajmeri Gate side, New Delhi 110002",
+     "src": "https://www.mapsofindia.com/whitepages/businesses/index/gingerho",
+     "note": "An IRCTC property inside the station complex. Directory listing."
     }
    ]
   },
@@ -533,6 +631,18 @@
      "s": "corporate-office",
      "a": "BHEL House, Siri Fort, New Delhi 110049",
      "src": "https://www.bhel.com/contact-us"
+    }
+   ]
+  },
+  {
+   "slug": "paschim-vihar-east",
+   "name": "Paschim Vihar East",
+   "employers": [
+    {
+     "n": "Radisson Blu Hotel, New Delhi Paschim Vihar",
+     "s": "hotel",
+     "a": "Outer Ring Road, Paschim Vihar, New Delhi 110063",
+     "src": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-new-delhi-paschim-vihar"
     }
    ]
   },
@@ -609,10 +719,28 @@
      "note": "Directory listing; the salon's own locator was not readable at the time of the check."
     },
     {
+     "n": "Wenger's",
+     "s": "bakery",
+     "a": "Shop No A/16, near Inner Circle Road, Rajiv Chowk, Connaught Place, New Delhi 110001",
+     "src": "https://wengers.in/contact-us/"
+    },
+    {
+     "n": "Hard Rock Cafe",
+     "s": "restaurant-and-kitchen",
+     "a": "Atma Ram Mansion, Connaught Circus, New Delhi 110001",
+     "src": "https://jsmcorp.in/hard-rock-cafe/"
+    },
+    {
      "n": "SOCIAL, Connaught Place",
      "s": "restaurant-and-kitchen",
      "a": "First Floor, The Colonnade, Plot 5, Middle Circle, Block B, Connaught Place, New Delhi 110001",
      "src": "https://socialoffline.in/restaurant/connaught-place-social/"
+    },
+    {
+     "n": "Thomas Cook, Connaught Place",
+     "s": "travel-and-airline",
+     "a": "Mezzanine Floor, PVR Plaza Building, H Block, Connaught Place, New Delhi 110001",
+     "src": "https://stores.thomascook.in/?view=map"
     }
    ]
   },
