@@ -592,6 +592,25 @@ ROWS = [
     ("Hauz Khas", "tattoo-studio", "Sea of Ink Tattoos, Hauz Khas",
      "Building Number 12, First Floor, Hauz Khas Village, New Delhi 110016",
      "https://seaofinktattoos.com/contact-us", ""),
+    # ---- bakeries, more outlets from the chain's own store locator
+    ("Rajouri Garden", "bakery", "Theobroma, Rajouri Garden",
+     "J-13/56, Ground Floor, Rajouri Garden, New Delhi 110027",
+     "https://theobroma.in/store-locator/new-delhi/theobroma-rajouri-garden-new-delhi", ""),
+    ("Tagore Garden", "bakery", "Theobroma, Vikas Puri",
+     "MID Flat No-91, Ground Floor, Block/Pocket KG-1, Housing Estate, Vikas Puri, New Delhi 110018",
+     "https://theobroma.in/store-locator/new-delhi/theobroma-vikas-puri-new-delhi", ""),
+
+    # ---- retail, store addresses from the chain's own store pages
+    ("Tagore Garden", "retail-and-mall", "Decathlon, Pacific Mall Tagore Garden",
+     "LGF-27, Pacific Mall, Najafgarh Road, opposite Woodland Park, Tagore Garden, New Delhi 110018",
+     "https://www.decathlon.in/store/tagoregarden", ""),
+    ("Rithala", "retail-and-mall", "Decathlon, Rohini",
+     "1st Floor, Metro Walk Mall, near Rithala Metro Station, Sector 10, Rohini, New Delhi 110085",
+     "https://www.decathlon.in/store/rohini", ""),
+    ("Saket", "retail-and-mall", "Decathlon, Select Citywalk Saket",
+     "LGF-09-A, Nexus Select Citywalk Mall, District Centre, Sector 6, Pushp Vihar, New Delhi 110017",
+     "https://www.decathlon.in/store/saket", ""),
+
     ("Punjabi Bagh West", "tattoo-studio", "Sea of Ink Tattoos, Punjabi Bagh",
      "23, N W Avenue Road, Club Road, West Punjabi Bagh, New Delhi 110026",
      "https://seaofinktattoos.com/contact-us", ""),

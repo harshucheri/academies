@@ -2200,6 +2200,15 @@
      "km": 0.6,
      "min": 10,
      "fix": "place"
+    },
+    {
+     "id": "theobroma-rajouri-garden--rajouri-garden",
+     "n": "Theobroma, Rajouri Garden",
+     "s": "bakery",
+     "a": "J-13/56, Ground Floor, Rajouri Garden, New Delhi 110027",
+     "src": "https://theobroma.in/store-locator/new-delhi/theobroma-rajouri-garden-new-delhi",
+     "st": "rajouri-garden",
+     "stn": "Rajouri Garden"
     }
    ]
   },
@@ -2210,6 +2219,15 @@
    "lat": 28.720806,
    "lon": 77.107181,
    "employers": [
+    {
+     "id": "decathlon-rohini--rithala",
+     "n": "Decathlon, Rohini",
+     "s": "retail-and-mall",
+     "a": "1st Floor, Metro Walk Mall, near Rithala Metro Station, Sector 10, Rohini, New Delhi 110085",
+     "src": "https://www.decathlon.in/store/rohini",
+     "st": "rithala",
+     "stn": "Rithala"
+    },
     {
      "id": "metro-walk--rithala",
      "n": "Metro Walk",
@@ -2254,6 +2272,15 @@
      "km": 1.9,
      "min": 34,
      "fix": "company"
+    },
+    {
+     "id": "decathlon-select-citywalk-saket--saket",
+     "n": "Decathlon, Select Citywalk Saket",
+     "s": "retail-and-mall",
+     "a": "LGF-09-A, Nexus Select Citywalk Mall, District Centre, Sector 6, Pushp Vihar, New Delhi 110017",
+     "src": "https://www.decathlon.in/store/saket",
+     "st": "saket",
+     "stn": "Saket"
     },
     {
      "id": "dlf-place-saket--saket",
@@ -2398,6 +2425,24 @@
    "lat": 28.643726,
    "lon": 77.11282,
    "employers": [
+    {
+     "id": "theobroma-vikas-puri--tagore-garden",
+     "n": "Theobroma, Vikas Puri",
+     "s": "bakery",
+     "a": "MID Flat No-91, Ground Floor, Block/Pocket KG-1, Housing Estate, Vikas Puri, New Delhi 110018",
+     "src": "https://theobroma.in/store-locator/new-delhi/theobroma-vikas-puri-new-delhi",
+     "st": "tagore-garden",
+     "stn": "Tagore Garden"
+    },
+    {
+     "id": "decathlon-pacific-mall-tagore-garden--tagore-garden",
+     "n": "Decathlon, Pacific Mall Tagore Garden",
+     "s": "retail-and-mall",
+     "a": "LGF-27, Pacific Mall, Najafgarh Road, opposite Woodland Park, Tagore Garden, New Delhi 110018",
+     "src": "https://www.decathlon.in/store/tagoregarden",
+     "st": "tagore-garden",
+     "stn": "Tagore Garden"
+    },
     {
      "id": "pacific-mall-tagore-garden--tagore-garden",
      "n": "Pacific Mall Tagore Garden",
