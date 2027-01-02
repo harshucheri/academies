@@ -643,6 +643,23 @@
    ]
   },
   {
+   "slug": "hauz-khas",
+   "name": "Hauz Khas",
+   "lat": 28.544256,
+   "lon": 77.206707,
+   "employers": [
+    {
+     "id": "voiceline-studio--hauz-khas",
+     "n": "Voiceline Studio",
+     "s": "studio-and-production",
+     "a": "146-B/4, First Floor, Shahpur Jat, New Delhi",
+     "src": "https://www.voiceline.in/contact",
+     "st": "hauz-khas",
+     "stn": "Hauz Khas"
+    }
+   ]
+  },
+  {
    "slug": "iit-delhi",
    "name": "IIT Delhi",
    "lat": 28.547012,
@@ -720,6 +737,15 @@
      "km": 0.5,
      "min": 9,
      "fix": "commercial"
+    },
+    {
+     "id": "the-pioneer-pratap-bhawan--ito",
+     "n": "The Pioneer (Pratap Bhawan)",
+     "s": "media-and-broadcast",
+     "a": "201-205, 2nd Floor, Pratap Bhawan 5, Bahadur Shah Zafar Marg, New Delhi 110002",
+     "src": "https://dailypioneer.com/contact-us",
+     "st": "ito",
+     "stn": "ITO"
     },
     {
      "id": "the-times-of-india-times-house--ito",
@@ -880,6 +906,18 @@
      "fix": "secondary"
     },
     {
+     "id": "lok-kala-manch--jawaharlal-nehru-stadium",
+     "n": "Lok Kala Manch",
+     "s": "theatre",
+     "a": "20, Institutional Area, Lodi Road, New Delhi 110003",
+     "src": "https://delhitourism.gov.in/entertainment/theaters_and_auditorium.html",
+     "st": "jawaharlal-nehru-stadium",
+     "stn": "Jawaharlal Nehru Stadium",
+     "km": 1.3,
+     "min": 23,
+     "fix": "residential"
+    },
+    {
      "id": "hudco--jawaharlal-nehru-stadium",
      "n": "HUDCO",
      "s": "corporate-office",
@@ -944,6 +982,16 @@
      "st": "kailash-colony",
      "stn": "Kailash Colony",
      "note": "Directory listing."
+    },
+    {
+     "id": "ndtv-registered-office--kailash-colony",
+     "n": "NDTV (registered office)",
+     "s": "media-and-broadcast",
+     "a": "W-17, 2nd Floor, Greater Kailash I, New Delhi 110048",
+     "src": "https://www.ndtv.com/convergence/ndtv/new/feedback.aspx",
+     "st": "kailash-colony",
+     "stn": "Kailash Colony",
+     "note": "Registered office as the broadcaster publishes it."
     },
     {
      "id": "devil-z-tattooz--kailash-colony",
@@ -1739,6 +1787,18 @@
      "km": 0.5,
      "min": 9,
      "fix": "secondary"
+    },
+    {
+     "id": "akshara-theatre--shivaji-stadium",
+     "n": "Akshara Theatre",
+     "s": "theatre",
+     "a": "11-B, Baba Kharak Singh Marg, next to RML Hospital Emergency Gate 5, New Delhi 110001",
+     "src": "https://www.aksharatheatre.in/contact",
+     "st": "shivaji-stadium",
+     "stn": "Shivaji Stadium",
+     "km": 1.8,
+     "min": 32,
+     "fix": "station"
     }
    ]
   },

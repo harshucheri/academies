@@ -451,6 +451,22 @@ ROWS = [
     ("Bhikaji Cama Place", "sales-and-call-centres", "IGI Marketcare",
      "A/606, Ansal Chambers 1, Bhikaji Cama Place, New Delhi 110066",
      "https://igimarketcare.com/contact", ""),
+    # ---- theatre and media, more of the city
+    ("Shivaji Stadium", "theatre", "Akshara Theatre",
+     "11-B, Baba Kharak Singh Marg, next to RML Hospital Emergency Gate 5, New Delhi 110001",
+     "https://www.aksharatheatre.in/contact", ""),
+    ("Jawaharlal Nehru Stadium", "theatre", "Lok Kala Manch",
+     "20, Institutional Area, Lodi Road, New Delhi 110003",
+     "https://delhitourism.gov.in/entertainment/theaters_and_auditorium.html", ""),
+    ("ITO", "media-and-broadcast", "The Pioneer (Pratap Bhawan)",
+     "201-205, 2nd Floor, Pratap Bhawan 5, Bahadur Shah Zafar Marg, New Delhi 110002",
+     "https://dailypioneer.com/contact-us", ""),
+    ("Kailash Colony", "media-and-broadcast", "NDTV (registered office)",
+     "W-17, 2nd Floor, Greater Kailash I, New Delhi 110048",
+     "https://www.ndtv.com/convergence/ndtv/new/feedback.aspx", "Registered office as the broadcaster publishes it."),
+    ("Hauz Khas", "studio-and-production", "Voiceline Studio",
+     "146-B/4, First Floor, Shahpur Jat, New Delhi",
+     "https://www.voiceline.in/contact", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
