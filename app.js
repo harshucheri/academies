@@ -211,6 +211,7 @@ function areaPage(slug, areaSlug) {
 /* ---------- the two sections ---------- */
 
 const EMP_SECTOR = {};
+const EMP_SYN = {};
 const empStations = () => (EMP ? EMP.stations.filter((s) => s.employers.length || (s.nearby || []).length) : []);
 const empRows = () => (EMP ? EMP.stations.reduce((n, s) => n + s.employers.length, 0) : 0);
 const empSectorCount = () => {
@@ -220,6 +221,7 @@ const empSectorCount = () => {
   return set.size;
 };
 const sectorName = (slug) => EMP_SECTOR[slug] || slug;
+const sectorWords = (slug) => `${EMP_SECTOR[slug] || slug} ${(EMP_SYN[slug] || []).join(' ')}`;
 
 function empMissing() {
   view.innerHTML = `<div class="wrap"><a class="back" href="#/">${arrow}Sections</a>
@@ -529,7 +531,7 @@ function search(q) {
   if (EMP) {
     for (const s of EMP.stations) {
       for (const e of s.employers) {
-        const hay = `${e.n} ${e.a} ${sectorName(e.s)} ${s.name} ${s.al || ""}`.toLowerCase();
+        const hay = `${e.n} ${e.a} ${sectorWords(e.s)} ${s.name} ${s.al || ""}`.toLowerCase();
         if (hay.includes(needle)) empHits.push({ href: `#/emp/s/${s.slug}`, name: e.n, meta: `${sectorName(e.s)} \u00b7 ${s.name} \u00b7 Employee` });
       }
       if (`${s.name} ${s.al || ""}`.toLowerCase().includes(needle) && s.employers.length) {
@@ -609,7 +611,7 @@ Promise.all([
   .then(([a, e]) => {
     DATA = a;
     EMP = e;
-    if (EMP && EMP.sectors) EMP.sectors.forEach((s) => { EMP_SECTOR[s.slug] = s.name; });
+    if (EMP && EMP.sectors) EMP.sectors.forEach((s) => { EMP_SECTOR[s.slug] = s.name; EMP_SYN[s.slug] = s.syn || []; });
     window.addEventListener('hashchange', () => { showAllAreas = false; route(); });
     try { route(); } catch (err) {
       console.error('BULLSEYE: a page failed to render', err);
