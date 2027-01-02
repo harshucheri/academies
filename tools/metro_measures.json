@@ -995,5 +995,69 @@
   "lon": 77.1989419,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "the-tourism-school--connaught-place": {
+  "km": 0.22,
+  "lat": 28.6278081,
+  "lon": 77.2245857,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "tgca-tedco-global-chefs-academy--connaught-place": {
+  "km": 0.33,
+  "lat": 28.6319918,
+  "lon": 77.2226239,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "cook-bake-academy--paschim-vihar": {
+  "km": 0.69,
+  "lat": 28.6711597,
+  "lon": 77.1116865,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "roxy-models--daya-basti": {
+  "km": 0.09,
+  "lat": 28.6696916,
+  "lon": 77.1810587,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "gleamdiva-academy--dwarka-sector-7": {
+  "km": 1.18,
+  "lat": 28.5851651,
+  "lon": 77.0717257,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Palam"
+ },
+ "fima-frankfinn-institute-of-modelling-and-acting-tagore-gard--tagore-garden": {
+  "km": 0.32,
+  "lat": 28.6464114,
+  "lon": 77.1138932,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "sea-of-ink-tattoos-academy--punjabi-bagh": {
+  "km": 0.98,
+  "lat": 28.6666135,
+  "lon": 77.1247989,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "pancham-acting-academy--dwarka-sector-7": {
+  "km": 1.22,
+  "lat": 28.5876826,
+  "lon": 77.0706618,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "dr-b-r-ambedkar-university-delhi-ma-performance-studies--kashmere-gate": {
+  "km": 0.71,
+  "lat": 28.6638368,
+  "lon": 77.2342542,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }

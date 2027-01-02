@@ -6493,7 +6493,7 @@
        "worthKind": "own",
        "metro": {
         "station": "Barakhamba Road",
-        "km": null,
+        "km": 0.22,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=The%20Tourism%20School%2C%20801%2C%20Rohit%20House%2C%203%20Tolstoy%20Marg%2C%20near%20Barakhamba%20Road%20metro%20gate%204%2C%20Connaught%20Place%2C%20Delhi",
@@ -6859,7 +6859,7 @@
        "worthKind": "claim",
        "metro": {
         "station": "Rajiv Chowk",
-        "km": null,
+        "km": 0.33,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=TGCA%20-%20Tedco%20Global%20Chefs%20Academy%2C%20M-72%2C%20Connaught%20Circus%2C%20Block%20M%2C%20Connaught%20Place%2C%20Connaught%20Place%2C%20Delhi",
@@ -7004,7 +7004,7 @@
        "worthKind": "claim",
        "metro": {
         "station": "Paschim Vihar West",
-        "km": null,
+        "km": 0.69,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Cook%20%26%20Bake%20Academy%2C%2027%2C%20Shiv%20Market%2C%20A-4%20Block%2C%20Paschim%20Vihar%2C%20near%20Paschim%20Vihar%20West%20metro%2C%20Paschim%20Vihar%2C%20Delhi",
@@ -7151,8 +7151,8 @@
        "worthKind": "",
        "metro": {
         "station": "Shastri Nagar",
-        "km": null,
-        "basis": "area"
+        "km": 0.09,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Roxy%20Models%2C%20C-3/4%2C%20opposite%20Shastri%20Nagar%20metro%20station%2C%20Subhadra%20Colony%2C%20Daya%20Basti%2C%20New%20Delhi%20110035%2C%20Daya%20Basti%2C%20Delhi",
        "phone": "",
@@ -7184,9 +7184,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Dwarka Sector 9",
-        "km": null,
-        "basis": "area"
+        "station": "Palam",
+        "km": 1.18,
+        "basis": "address",
+        "wasStation": "Dwarka Sector 9"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Gleamdiva%20Academy%2C%20E-1082%2C%202nd%20Floor%2C%20Ramphal%20Chowk%20Road%2C%20Road%20No.%20224%2C%20Block%20F%2C%20Sector%207%20Dwarka%2C%20Delhi%20110075%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
@@ -7469,8 +7470,8 @@
        "worthKind": "",
        "metro": {
         "station": "Tagore Garden",
-        "km": null,
-        "basis": "area"
+        "km": 0.32,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=FIMA%20-%20Frankfinn%20Institute%20of%20Modelling%20and%20Acting%20%28Tagore%20Garden%29%2C%20DE-84%2C%202nd%20%26%203rd%20Floor%2C%20opposite%20Metro%20Pillar%20422%2C%20Tagore%20Garden%2C%20New%20Delhi%20110064%2C%20Tagore%20Garden%2C%20Delhi",
        "phone": "",
@@ -8231,8 +8232,8 @@
        "worthKind": "",
        "metro": {
         "station": "Punjabi Bagh East",
-        "km": null,
-        "basis": "area",
+        "km": 0.98,
+        "basis": "address",
         "was": "Punjabi Bagh"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Sea%20of%20Ink%20Tattoos%20Academy%2C%2023%2C%20N%20W%20Avenue%20Road%2C%20Club%20Road%2C%20Punjabi%20Bagh%2C%20New%20Delhi%20110026%2C%20Punjabi%20Bagh%2C%20Delhi",
@@ -9460,8 +9461,8 @@
        "worthKind": "",
        "metro": {
         "station": "Dwarka Sector 9",
-        "km": null,
-        "basis": "area"
+        "km": 1.22,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pancham%20Acting%20Academy%2C%20A-109%2C%20Palam%20Extension%2C%20Sector%207%2C%20Dwarka%2C%20near%20Bharti%20Nursing%20Home%2C%20ICICI%20Bank%20lane%2C%20New%20Delhi%20110077%2C%20Dwarka%20Sector%207%2C%20Delhi",
        "phone": "",
@@ -9660,8 +9661,8 @@
        "worthKind": "",
        "metro": {
         "station": "Kashmere Gate",
-        "km": null,
-        "basis": "area"
+        "km": 0.71,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Dr%20B.R.%20Ambedkar%20University%20Delhi%20-%20MA%20Performance%20Studies%2C%20Kashmere%20Gate%20Campus%2C%20Lothian%20Road%2C%20Kashmere%20Gate%2C%20Delhi%20110006%2C%20Kashmere%20Gate%2C%20Delhi",
        "phone": "",
