@@ -7,7 +7,7 @@ Nothing here is inferred: a row exists because a page said where that employer i
 A tower or pocket whose tenants could not be named one by one is a cluster row,
 marked as one, rather than filled with guesses.
 """
-import json, os, re
+import json, math, os, re
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -428,6 +428,14 @@ SYNS = {
 LEAD = {"Air India (Airlines House)"}
 
 
+def haversine(a1, o1, a2, o2):
+    r = 6371.0
+    p1, p2 = math.radians(a1), math.radians(a2)
+    dp, dl = p2 - p1, math.radians(o2 - o1)
+    h = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(h))
+
+
 def slugify(s):
     s = s.lower().replace("&", "and")
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
@@ -443,6 +451,16 @@ def main():
     try:
         with open("/tmp/geo.json") as f:
             geo = json.load(f)
+    except Exception:
+        pass
+    # Pins read off each employer's own Google Maps place page. These are the
+    # authority: a place pin is the venue itself, where a geocoder only ever
+    # guesses from the address text. Same gate as the geocoder: a pin that lands
+    # outside the station's own area is refused rather than trusted.
+    places = {}
+    try:
+        with open("/tmp/places.json") as f:
+            places = json.load(f)
     except Exception:
         pass
     net = {x["name"]: x for x in json.load(open(os.path.join(HERE, "stations.json")))}
@@ -462,6 +480,17 @@ def main():
             row["cluster"] = True
         if name in LEAD:
             row["lead"] = True
+        pl = places.get(name) or {}
+        if pl.get("lat") is not None and pl.get("lon") is not None:
+            stl = net.get(station) or {}
+            if stl.get("lat") is not None:
+                pkm = round(haversine(stl["lat"], stl["lon"], pl["lat"], pl["lon"]), 2)
+                if pkm <= 2.5:
+                    row["km"] = round(pkm, 1)
+                    row["min"] = max(1, int(round(pkm * 1.35 / 0.075)))
+                    row["fix"] = "place"
+                    st["employers"].append(row)
+                    continue
         g = geo.get(addr) or {}
         if g.get("ok"):
             km = round(float(g["km"]), 1)
