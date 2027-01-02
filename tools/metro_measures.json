@@ -801,5 +801,50 @@
   "lon": 77.1039655,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "rkaad-r-k-academy-of-art-and-design--punjabi-bagh": {
+  "km": 1.1,
+  "lat": 28.6668235,
+  "lon": 77.1218259,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "balajee-academy-of-talents--west-patel-nagar": {
+  "km": 0.24,
+  "lat": 28.6510434,
+  "lon": 77.1606538,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "sandhya-ramanadhar-foundation--bawana": {
+  "km": 8.8,
+  "lat": 28.8024536,
+  "lon": 77.0765737,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "listing": "B-49, DSIIDC Industrial Area, Sector 5, Holambi Khurd"
+ },
+ "aarya-beauty-wellness-academy--chhatarpur": {
+  "km": 0.7,
+  "lat": 28.506707,
+  "lon": 77.1853999,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Qutab Minar"
+ },
+ "sushanto-institute-of-beauty-wellness--kirti-nagar": {
+  "km": 0.1,
+  "lat": 28.633921,
+  "lon": 77.0868592,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "listing": "2nd Floor, Shivaji Enclave GN-3, East Janakpuri"
+ },
+ "pachouli-school-of-aesthetics-nutrition-and-wellness--punjabi-bagh": {
+  "km": 1.1,
+  "lat": 28.6667241,
+  "lon": 77.1213,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }

@@ -3188,6 +3188,9 @@ def build():
             r["note"] = (_ld if not r.get("note") else r["note"] + " " + _ld)
         _mm = METRO_MEASURES.get(r["id"])
         if _mm and r.get("metro"):
+            if _mm.get("listing"):
+                _ln = "Address as published. Its current map listing gives " + _mm["listing"] + "."
+                r["note"] = (_ln if not r.get("note") else r["note"] + " " + _ln)
             r["metro"]["km"] = _mm["km"]
             r["metro"]["basis"] = _mm.get("basis", "address")
             if _mm.get("station") and _mm["station"] != r["metro"]["station"]:

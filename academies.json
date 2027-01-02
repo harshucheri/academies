@@ -7397,8 +7397,8 @@
        "worthKind": "",
        "metro": {
         "station": "Punjabi Bagh West",
-        "km": null,
-        "basis": "area"
+        "km": 1.1,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=RKAAD%20-%20R.K.%20Academy%20of%20Art%20and%20Design%2C%2021%20NWA%2C%20Third%20Floor%2C%20Club%20Road%2C%20Punjabi%20Bagh%20West%2C%20New%20Delhi%20110026%2C%20Punjabi%20Bagh%2C%20Delhi",
        "phone": "",
@@ -7503,8 +7503,8 @@
        "worthKind": "",
        "metro": {
         "station": "Shadipur",
-        "km": null,
-        "basis": "area"
+        "km": 0.24,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Balajee%20Academy%20of%20Talents%2C%20Cottage%20No.%205%2C%20Basement%2C%20West%20Patel%20Nagar%2C%20opposite%20J-Block%20Mother%20Dairy%2C%20New%20Delhi%20110008%2C%20West%20Patel%20Nagar%2C%20Delhi",
        "phone": "",
@@ -7553,7 +7553,7 @@
        "worthKind": "own",
        "metro": {
         "station": "Rithala",
-        "km": null,
+        "km": 8.8,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Sandhya%20Ramanadhar%20Foundation%2C%20B-48%2C%20Sector%205%2C%20Bawana%20Industrial%20Area%2C%20Bawana%2C%20Delhi",
@@ -7586,9 +7586,10 @@
        "worth": "Claims government affiliation supported by Skill India, NSDC and CPISD. It is not on the Beauty and Wellness Sector Skill Council's empanelled list, so the claim is unverified and the certificate is its own.",
        "worthKind": "claim",
        "metro": {
-        "station": "Chhatarpur",
-        "km": null,
-        "basis": "address"
+        "station": "Qutab Minar",
+        "km": 0.7,
+        "basis": "address",
+        "wasStation": "Chhatarpur"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Aarya%20Beauty%20%26%20Wellness%20Academy%2C%20D-35%2C%20Building%20No.%20711%2C%20100ft%20Road%2C%20near%20Jal%20Board%2C%20Chhatarpur%2C%20Chhatarpur%2C%20Delhi",
        "phone": "",
@@ -7703,7 +7704,7 @@
        "worthKind": "own",
        "metro": {
         "station": "Kirti Nagar",
-        "km": null,
+        "km": 0.1,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Sushanto%20Institute%20of%20Beauty%20%26%20Wellness%2C%20Patel%20Road%2C%20Kirti%20Nagar%2C%20Delhi%20110015%2C%20Kirti%20Nagar%2C%20Delhi",
@@ -7886,7 +7887,7 @@
        "worthKind": "",
        "metro": {
         "station": "Shivaji Park",
-        "km": null,
+        "km": 1.1,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Pachouli%20School%20of%20Aesthetics%2C%20Nutrition%20and%20Wellness%2C%2030%2C%20NWA%20Club%20Road%20West%2C%20Punjabi%20Bagh%2C%20Punjabi%20Bagh%2C%20Delhi",
@@ -9769,8 +9770,8 @@
        "worthKind": "",
        "metro": {
         "station": "Shadipur",
-        "km": null,
-        "basis": "area"
+        "km": 0.24,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Balajee%20Academy%20of%20Talents%2C%20Cottage%20No.%205%2C%20Basement%2C%20West%20Patel%20Nagar%2C%20opposite%20J-Block%20Mother%20Dairy%2C%20New%20Delhi%20110008%2C%20West%20Patel%20Nagar%2C%20Delhi",
        "phone": "",
