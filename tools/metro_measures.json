@@ -358,5 +358,105 @@
   "lon": 77.0414819,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "orane-international--kohat-enclave": {
+  "km": 0.08,
+  "lat": 28.6973973,
+  "lon": 77.1409452,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "vlcc-school-of-beauty--kohat-enclave": {
+  "km": 0.05,
+  "lat": 28.7032356,
+  "lon": 77.132762,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "jawed-habib-academy--laxmi-nagar": {
+  "km": 0.27,
+  "lat": 28.6354102,
+  "lon": 77.2843428,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "swiss-school-of-beauty--rohini": {
+  "km": 0.37,
+  "lat": 28.7127503,
+  "lon": 77.1181992,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "flying-queen-air-hostess-academy--kohat-enclave": {
+  "km": 0.12,
+  "lat": 28.70282,
+  "lon": 77.133361,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Madhuban Chowk"
+ },
+ "frankfinn-institute-of-air-hostess-training--nirman-vihar": {
+  "km": 0.08,
+  "lat": 28.6359577,
+  "lon": 77.2862454,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "jims-jagan-institute--rohini": {
+  "km": 0.25,
+  "lat": 28.7190103,
+  "lon": 77.1087901,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027",
+  "station": "Rithala"
+ },
+ "lbiihm-lakshya-bhartee-institute-of-international-hotel-mana--rohini": {
+  "km": 0.63,
+  "lat": 28.6959404,
+  "lon": 77.1122668,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "hope-institute-of-hospitality-management--laxmi-nagar": {
+  "km": 0.34,
+  "lat": 28.6349923,
+  "lon": 77.2837315,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "british-ihm--nirman-vihar": {
+  "km": 0.22,
+  "lat": 28.6352666,
+  "lon": 77.2850645,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "delhi-bakery-school--kohat-enclave": {
+  "km": 0.13,
+  "lat": 28.6981849,
+  "lon": 77.1392631,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "tattoosphere-tattoo-piercing-academy--surajmal-vihar": {
+  "km": 1.12,
+  "lat": 28.6593598,
+  "lon": 77.3066774,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "phoenix-theatre-in-education-company--rohini": {
+  "km": 1.64,
+  "lat": 28.730733,
+  "lon": 77.1255061,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "dr-baba-saheb-ambedkar-medical-college--rohini-sector-6": {
+  "km": 0.21,
+  "lat": 28.7159436,
+  "lon": 77.1135662,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }

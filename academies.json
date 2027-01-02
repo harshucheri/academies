@@ -714,7 +714,7 @@
        "worthKind": "",
        "metro": {
         "station": "Kohat Enclave",
-        "km": null,
+        "km": 0.08,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Orane%20International%2C%20Kohat%20Enclave%2C%20Pitampura%2C%20Kohat%20Enclave%2C%20Delhi",
@@ -743,7 +743,7 @@
        "worthKind": "",
        "metro": {
         "station": "Kohat Enclave",
-        "km": null,
+        "km": 0.05,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=VLCC%20School%20of%20Beauty%2C%20Pitampura%2C%20Kohat%20Enclave%2C%20Delhi",
@@ -1544,7 +1544,7 @@
        "worthKind": "",
        "metro": {
         "station": "Nirman Vihar",
-        "km": null,
+        "km": 0.27,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Jawed%20Habib%20Academy%2C%2065-A%2C%20near%20Nirman%20Vihar%20metro%2C%20Laxmi%20Nagar%2C%20Delhi",
@@ -2106,7 +2106,7 @@
        "worthKind": "",
        "metro": {
         "station": "Dr. Baba Saheb Ambedkar Hospital",
-        "km": null,
+        "km": 0.37,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Swiss%20School%20of%20Beauty%2C%20240%2C%20Second%20Floor%2C%20Sector%207%2C%20Rohini%2C%20Delhi%20110085%2C%20Rohini%20Sector%207%2C%20Delhi",
@@ -3255,9 +3255,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Kohat Enclave",
-        "km": null,
-        "basis": "address"
+        "station": "Madhuban Chowk",
+        "km": 0.12,
+        "basis": "address",
+        "wasStation": "Kohat Enclave"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Flying%20Queen%20Air%20Hostess%20Academy%2C%20Pitampura%2C%20Kohat%20Enclave%2C%20Delhi",
        "phone": "",
@@ -3399,7 +3400,7 @@
        "worthKind": "",
        "metro": {
         "station": "Nirman Vihar",
-        "km": null,
+        "km": 0.08,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20E-354%2C%20near%20Nirman%20Vihar%20metro%20gate%202%2C%20Nirman%20Vihar%2C%20Delhi",
@@ -3840,9 +3841,10 @@
        "worth": "",
        "worthKind": "",
        "metro": {
-        "station": "Dr. Baba Saheb Ambedkar Hospital",
-        "km": null,
-        "basis": "address"
+        "station": "Rithala",
+        "km": 0.25,
+        "basis": "address",
+        "wasStation": "Dr. Baba Saheb Ambedkar Hospital"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=JIMS%20%28Jagan%20Institute%29%2C%20Rohini%2C%20Rohini%2C%20Delhi",
        "phone": "",
@@ -3872,7 +3874,7 @@
        "worthKind": "",
        "metro": {
         "station": "Dr. Baba Saheb Ambedkar Hospital",
-        "km": null,
+        "km": 0.63,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=LBIIHM%20%28Lakshya%20Bhartee%20Institute%20of%20International%20Hotel%20Management%29%2C%20Rohini%2C%20Rohini%2C%20Delhi",
@@ -4139,7 +4141,7 @@
        "worthKind": "",
        "metro": {
         "station": "Nirman Vihar",
-        "km": null,
+        "km": 0.34,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Hope%20Institute%20of%20Hospitality%20Management%2C%2015A%2C%20Main%20Vikas%20Marg%2C%20Metro%20Pillar%2054-55%2C%20Laxmi%20Nagar%2C%20Delhi%20110092%2C%20near%20Nirman%20Vihar%20metro%20station%20%28own%20site%29.%20Area%20should%20change%20to%20Laxmi%20Nagar.%2C%20Laxmi%20Nagar%2C%20Delhi",
@@ -4326,7 +4328,7 @@
        "worthKind": "",
        "metro": {
         "station": "Nirman Vihar",
-        "km": null,
+        "km": 0.22,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=British+IHM",
@@ -6679,7 +6681,7 @@
        "worthKind": "",
        "metro": {
         "station": "Nirman Vihar",
-        "km": null,
+        "km": 0.08,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Frankfinn%20Institute%20of%20Air%20Hostess%20Training%2C%20E-354%2C%20near%20Nirman%20Vihar%20metro%20gate%202%2C%20Nirman%20Vihar%2C%20Delhi",
@@ -6921,7 +6923,7 @@
        "worthKind": "claim",
        "metro": {
         "station": "Kohat Enclave",
-        "km": null,
+        "km": 0.13,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Delhi%20Bakery%20School%2C%20370%2C%20Kohat%20Enclave%2C%20Pitampura%2C%20opposite%20metro%20pillar%20342%2C%20Kohat%20Enclave%2C%20Delhi",
@@ -8299,8 +8301,8 @@
        "worthKind": "",
        "metro": {
         "station": "Nirman Vihar",
-        "km": null,
-        "basis": "area"
+        "km": 1.12,
+        "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Tattoosphere%20Tattoo%20%26%20Piercing%20Academy%2C%20101%2C%20Plot%20No.%201%2C%20LSC%20Market%2C%20Surajmal%20Vihar%2C%20New%20Delhi%20110092%2C%20Surajmal%20Vihar%2C%20Delhi",
        "phone": "",
@@ -9687,8 +9689,8 @@
        "worthKind": "",
        "metro": {
         "station": "Dr. Baba Saheb Ambedkar Hospital",
-        "km": null,
-        "basis": "area",
+        "km": 1.64,
+        "basis": "address",
         "was": "Rohini West"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Phoenix%20Theatre-in-Education%20Company%2C%20G-18/36%2C%203rd%20Floor%2C%20Sector%2015%2C%20Rohini%2C%20Delhi%20110089%2C%20Rohini%20Sector%2015%2C%20Delhi",
@@ -10173,7 +10175,7 @@
        "kind": "Government college",
        "metro": {
         "station": "Dr. Baba Saheb Ambedkar Hospital",
-        "km": null,
+        "km": 0.21,
         "basis": "address",
         "was": "Rohini West"
        },
