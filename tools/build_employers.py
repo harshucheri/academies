@@ -421,6 +421,26 @@ ROWS = [
     ("Rajouri Garden", "spa", "The Leisure Spa, Rajouri Garden",
      "GN-3, Second Floor, Shivaji Enclave, Rajouri Garden, Delhi 110027",
      "https://theleisurespa.in/spa-in-delhi/", ""),
+    # ---- tattoo, second outlet
+    ("Dwarka Sector 14", "tattoo-studio", "Devil'z Tattooz, Vegas Mall",
+     "Shop 168, 1st Floor, Block B, High Street, Vegas Mall, Dwarka, New Delhi 110075",
+     "https://www.tattoosnewdelhi.com/contact-us/", ""),
+    # ---- education, North Campus and Sheikh Sarai
+    ("Vishwa Vidyalaya", "education-and-training", "Miranda House",
+     "University of Delhi, Delhi 110007",
+     "https://www.mirandahouse.ac.in/contact.php", ""),
+    ("Vishwa Vidyalaya", "education-and-training", "Ramjas College",
+     "University Enclave, Delhi 110007",
+     "https://sites.google.com/view/ramjascollege-du/home", ""),
+    ("Vishwa Vidyalaya", "education-and-training", "Hindu College",
+     "Sudhir Bose Marg, University Enclave, Delhi 110007",
+     "https://www.collegeadmission.in/college/hindu-college-delhi-537/contact", "Directory listing."),
+    ("GTB Nagar", "education-and-training", "Kirori Mal College",
+     "University of Delhi, Delhi 110007",
+     "https://www.kmc.du.ac.in/home/subhomepage/1/130/126/All/All/202", ""),
+    ("Panchsheel Park", "education-and-training", "College of Vocational Studies",
+     "Triveni, Sheikh Sarai-II, New Delhi 110017",
+     "https://cvs.du.ac.in/contact_us.php", ""),
 ]
 
 SLUG_OVERRIDE = {"A.I.I.M.S.": "aiims"}
