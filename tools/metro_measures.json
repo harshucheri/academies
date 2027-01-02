@@ -916,5 +916,47 @@
   "lon": 77.1099593,
   "basis": "address",
   "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "ihm-pusa--pusa": {
+  "km": 1.17,
+  "lat": 28.6344983,
+  "lon": 77.1692454,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "bird-education-society-for-travel-tourism--connaught-place": {
+  "km": 0.32,
+  "lat": 28.6347155,
+  "lon": 77.2217273,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "army-college-of-medical-sciences--delhi-cantt": {
+  "km": 0.17,
+  "lat": 28.6086397,
+  "lon": 77.1387116,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "maulana-azad-medical-college-mamc--delhi-gate": {
+  "km": 0.39,
+  "lat": 28.6357398,
+  "lon": 77.2400709,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "university-college-of-medical-sciences-ucms--dilshad-garden": {
+  "km": 1.12,
+  "lat": 28.6852773,
+  "lon": 77.3086385,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
+ },
+ "hamdard-institute-of-medical-sciences-and-research-himsr--jamia-hamdard": {
+  "km": 3.28,
+  "lat": 28.5142559,
+  "lon": 77.2503008,
+  "basis": "address",
+  "src": "Google Maps place page, 2 Jan 2027"
  }
 }

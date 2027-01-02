@@ -4441,7 +4441,7 @@
        "worthKind": "",
        "metro": {
         "station": "Patel Nagar",
-        "km": null,
+        "km": 1.17,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=IHM%20Pusa%2C%20Library%20Avenue%2C%20Pusa%2C%20Pusa%2C%20Delhi",
@@ -6463,7 +6463,7 @@
        "worthKind": "checkable",
        "metro": {
         "station": "Rajiv Chowk",
-        "km": null,
+        "km": 0.32,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Bird%20Education%20Society%20for%20Travel%20%26%20Tourism%2C%20L-40%2C%20Connaught%20Circus%2C%20Connaught%20Place%2C%20Connaught%20Place%2C%20Delhi",
@@ -9999,7 +9999,7 @@
        "kind": "Private college",
        "metro": {
         "station": "Delhi Cantt",
-        "km": null,
+        "km": 0.17,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Army%20College%20of%20Medical%20Sciences%2C%20Brar%20Square%2C%20near%20Base%20Hospital%2C%20Delhi%20Cantonment%2C%20New%20Delhi%20110010%2C%20Delhi%20Cantt%2C%20Delhi",
@@ -10036,7 +10036,7 @@
        "kind": "Government college",
        "metro": {
         "station": "Delhi Gate",
-        "km": null,
+        "km": 0.39,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Maulana%20Azad%20Medical%20College%20%28MAMC%29%2C%202%2C%20Bahadur%20Shah%20Zafar%20Marg%2C%20Balmiki%20Basti%2C%20New%20Delhi%20110002%2C%20Delhi%20Gate%2C%20Delhi",
@@ -10073,7 +10073,7 @@
        "kind": "Government college",
        "metro": {
         "station": "Jhilmil",
-        "km": null,
+        "km": 1.12,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=University%20College%20of%20Medical%20Sciences%20%28UCMS%29%2C%202%2C%20Taharpur%20Road%2C%20GTB%20Enclave%2C%20Dilshad%20Garden%2C%20Delhi%20110095%2C%20Dilshad%20Garden%2C%20Delhi",
@@ -10110,7 +10110,7 @@
        "kind": "Private college",
        "metro": {
         "station": "Greater Kailash",
-        "km": null,
+        "km": 3.28,
         "basis": "address"
        },
        "maps": "https://www.google.com/maps/search/?api=1&query=Hamdard%20Institute%20of%20Medical%20Sciences%20and%20Research%20%28HIMSR%29%2C%20Block%20D%2C%20Hamdard%20Nagar%2C%20New%20Delhi%20110062%2C%20Jamia%20Hamdard%2C%20Delhi",
